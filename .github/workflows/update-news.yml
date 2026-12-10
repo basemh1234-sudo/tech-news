@@ -1,0 +1,70 @@
+name: Update news
+
+on:
+  schedule:
+    # Every 3 hours. GitHub may start the run a few minutes late.
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Fetch feeds into news.json
+        run: python3 scripts/fetch_news.py
+
+      - name: Commit news.json when headlines change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --cached --quiet; then
+            echo "Headlines unchanged."
+          else
+            git commit -m "Update tech headlines from RSS feeds"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Prepare site folder
+        run: |
+          rm -rf _site
+          mkdir -p _site/fonts
+          cp index.html styles.css app.js news.json favicon.svg _site/
+          cp fonts/*.woff2 fonts/OFL.txt _site/fonts/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
