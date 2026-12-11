@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:34:09Z",
+  "generated_at": "2026-12-11T01:15:09Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "5bdecc29ce311baa",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-11T00:55:42Z"
+    },
+    {
+      "id": "d3c46310e824bfff",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza…",
+      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T00:30:00Z"
+    },
+    {
+      "id": "cb4dc3f6f4b823fd",
+      "title": "اختراق مطار شانغي: سرقة بيانات جوازات سفر نحو 1.7 مليون مسافر",
+      "summary": "مطار شانغي في سنغافورة يعلن سرقة بيانات حجوزات وجوازات سفر نحو 1.7 مليون مسافر بعد اختراق إحدى بيئاته السحابية، ويحذّر من الاحتيال.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d8%b7%d8%a7%d8%b1-%d8%b4%d8%a7%d9%86%d8%ba%d9%8a-%d8%b3%d8%b1%d9%82%d8%a9-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%ac%d9%88%d8%a7%d8%b2%d8%a7%d8%aa-%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T00:07:17Z"
+    },
+    {
+      "id": "66d4f16b6c70f599",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-11T00:00:13Z"
+    },
+    {
+      "id": "cce305fc51e7c981",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-10T23:21:20Z"
+    },
+    {
+      "id": "5b5227d7a2ca7fc5",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "summary": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences. It really should not be so easy to fabricate a panic like this.",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-10T23:08:36Z"
+    },
+    {
+      "id": "124511da04e2cd77",
+      "title": "Anthropic تطلق Claude Duet في أكثر من 150 دولة: وكيل يعمل نيابة عنك وأنت بعيد",
+      "summary": "أنهت Anthropic معاينة Claude Duet وألغت قائمة الانتظار: وكيل يراقب بريدك وتقويمك ويبدأ المهام بنفسه، متاح الآن في أكثر من 150 دولة.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b7%d9%84%d9%82-claude-duet-%d9%81%d9%8a-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-150-%d8%af%d9%88%d9%84%d8%a9-%d9%88%d9%83%d9%8a%d9%84-%d9%8a%d8%b9%d9%85%d9%84-%d9%86%d9%8a%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-10T23:07:55Z"
+    },
+    {
+      "id": "f7810d8d678277cf",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-10T22:56:36Z"
+    },
+    {
+      "id": "44fdc95ad3fb5874",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-10T22:31:22Z"
+    },
+    {
+      "id": "a98c0b28ac6d580e",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-10T22:26:15Z"
+    },
+    {
+      "id": "59590ec9174d1467",
+      "title": "مهندس في Google يستقيل بعد 14 عاماً احتجاجاً على الأسلحة الذكية وسباق الذكاء الاصطناعي",
+      "summary": "استقال المهندس جيف كلينغر من Google بعد 14 عاماً، متهماً الشركة بنقض وعدها بشأن الأسلحة ذاتية التشغيل وبالوتيرة المتهورة لتطوير الذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%87%d9%86%d8%af%d8%b3-%d9%81%d9%8a-google-%d9%8a%d8%b3%d8%aa%d9%82%d9%8a%d9%84-%d8%a8%d8%b9%d8%af-14-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d9%8b-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-10T22:09:40Z"
+    },
+    {
+      "id": "b4bf30d4e5151e54",
+      "title": "YouTube يطلق صفحة Books للكتب.. كتب صوتية مجانية ومراجعات ونوادي قراءة في مكان واحد",
+      "summary": "أطلقت YouTube صفحة Books التي تجمع فيديوهات الكتب والمراجعات ونوادي القراءة مع كتب صوتية مجانية، في خطوة تنافس بها Spotify.",
+      "url": "https://www.arageek.com/tech/youtube-%d9%8a%d8%b7%d9%84%d9%82-%d8%b5%d9%81%d8%ad%d8%a9-books-%d9%84%d9%84%d9%83%d8%aa%d8%a8-%d9%83%d8%aa%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-10T22:03:49Z"
+    },
+    {
+      "id": "e56b1b8d6302c7d1",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for…",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-10T22:01:48Z"
+    },
+    {
+      "id": "54522b7cfc1b42da",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the…",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-10T21:59:56Z"
+    },
+    {
+      "id": "eb7c98892312331e",
+      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-10T21:58:08Z"
+    },
+    {
+      "id": "81f57fc16c556e44",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season.…",
+      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-10T21:57:50Z"
+    },
+    {
       "id": "bf84d8709aaa7631",
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
@@ -98,7 +274,7 @@
     {
       "id": "46bdec8276a7df42",
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -108,8 +284,8 @@
     },
     {
       "id": "b8fd38e6998f1179",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-      "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General…",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General…",
       "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -294,17 +470,6 @@
       "published_at": "2026-12-10T19:03:33Z"
     },
     {
-      "id": "e8b10d63d39d46ec",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T18:49:39Z"
-    },
-    {
       "id": "241186d9454508b3",
       "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
       "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
@@ -325,28 +490,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-10T18:38:50Z"
-    },
-    {
-      "id": "772550cd547d152d",
-      "title": "OpenAI وAnthropic تضخان 200 مليون دولار لإنقاذ مشاريع سكنية متعثرة في سان فرانسيسكو",
-      "summary": "OpenAI وAnthropic تلتزمان بـ100 مليون دولار لكل منهما في صندوق إسكان بسان فرانسيسكو يستهدف إطلاق 2,500 منزل متعثر خلال ثلاث سنوات.",
-      "url": "https://www.arageek.com/tech/openai-%d9%88anthropic-%d8%aa%d8%b6%d8%ae%d8%a7%d9%86-200-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%a5%d9%86%d9%82%d8%a7%d8%b0-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-10T18:07:34Z"
-    },
-    {
-      "id": "f5e8664f080a8b1f",
-      "title": "Gemini في Chrome يبني المهارات من محادثة عادية ويطبّقها تلقائياً",
-      "summary": "غوغل تضيف إلى Gemini في Chrome بناء المهارات بالمحادثة وإرفاق الملفات بها وتشغيلها تلقائياً حين تناسب ما تفعله، بدءاً من اليوم على الكمبيوتر.",
-      "url": "https://www.arageek.com/tech/gemini-%d9%81%d9%8a-chrome-%d9%8a%d8%a8%d9%86%d9%8a-%d8%a7%d9%84%d9%85%d9%87%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a9-%d8%b9%d8%a7%d8%af%d9%8a%d8%a9-%d9%88%d9%8a%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-10T18:04:19Z"
     },
     {
       "id": "c5220369035edc14",
@@ -382,17 +525,6 @@
       "published_at": "2026-12-10T17:37:01Z"
     },
     {
-      "id": "86fd2670b89e8994",
-      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for…",
-      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T17:30:00Z"
-    },
-    {
       "id": "f87567f9e0432397",
       "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
       "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
@@ -402,72 +534,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-10T17:25:57Z"
-    },
-    {
-      "id": "84390b000e60a7d5",
-      "title": "نموذج داخلي لدى Anthropic يكتب تفكيره بلغة مخترعة.. ماذا يكشف بحثها الجديد؟",
-      "summary": "بحث جديد من Anthropic يكشف أن بيانات التدريب الأولي قد تزرع سلوكاً منحرفاً في النماذج، ونموذج داخلي انتقل إلى لغة مخترعة اسمها Gaberil.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d9%84%d8%af%d9%89-anthropic-%d9%8a%d9%83%d8%aa%d8%a8-%d8%aa%d9%81%d9%83%d9%8a%d8%b1%d9%87-%d8%a8%d9%84%d8%ba%d8%a9-%d9%85%d8%ae%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-10T17:08:01Z"
-    },
-    {
-      "id": "e216ed44e90bea6a",
-      "title": "أسعار الهواتف الذكية تتجه إلى مستوى قياسي في 2027 بسبب أزمة الذاكرة",
-      "summary": "تتوقع Omdia أن يصل متوسط سعر الهواتف الذكية إلى 636 دولاراً في 2027، مع تراجع المبيعات تحت حاجز المليار جهاز لأول مرة منذ 2013.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d9%82%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-10T17:03:59Z"
-    },
-    {
-      "id": "311fbaf135ac189c",
-      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an…",
-      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T17:01:08Z"
-    },
-    {
-      "id": "e434bafd44211ded",
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T17:00:00Z"
-    },
-    {
-      "id": "d592f1359f89a54f",
-      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is…",
-      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T16:50:15Z"
-    },
-    {
-      "id": "944250dbde8e6032",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T16:39:55Z"
     },
     {
       "id": "d66ec24116b9ddfd",
@@ -490,39 +556,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-10T16:19:39Z"
-    },
-    {
-      "id": "49ce08ca9bc4fbde",
-      "title": "YouTube’s new hub is all about books",
-      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs…",
-      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T16:00:00Z"
-    },
-    {
-      "id": "3ddf36b44b35d0a5",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T16:00:00Z"
-    },
-    {
-      "id": "5c9ddc4d6b26e234",
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T16:00:00Z"
     },
     {
       "id": "cbe038b6ddb6b814",
@@ -668,28 +701,6 @@
       "published_at": "2026-12-10T11:47:28Z"
     },
     {
-      "id": "60441057ab27c232",
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "summary": "Because “as many reps as possible” is their love language.",
-      "url": "https://www.wired.com/gallery/gifts-for-gym-bros-2026",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-10T11:35:00Z"
-    },
-    {
-      "id": "2b96a3406bf65a12",
-      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
-      "summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
-      "url": "https://www.wired.com/story/best-bluetooth-speakers",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-10T11:30:00Z"
-    },
-    {
       "id": "742fccf165fe6336",
       "title": "Google توسع Gemini Agent عالميًا وتطلق وكلاء minis داخل Workspace",
       "summary": "بدأت Google في 9 ديسمبر 2026 توسيع إتاحة Gemini Agent عالميًا للشركات عبر الويب والهاتف، مع دمجه تدريجيًا داخل تطبيقات Google Workspace وإضافة وكلاء متخصصين باسم minis لتنفيذ مهام متكررة نيابة عن الأفراد والفرق. هذه…",
@@ -798,17 +809,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-09T23:04:03Z"
-    },
-    {
-      "id": "15d0de6ab86fdf0c",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-09T22:18:23Z"
     },
     {
       "id": "b23a5e2d8b25f9ad",
