@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:27:39Z",
+  "generated_at": "2026-12-11T19:06:58Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,248 @@
   ],
   "items": [
     {
+      "id": "e96512e666fbe03c",
+      "title": "هواوي تطلق Pura X Max عالمياً.. هاتف عريض قابل للطي يفتح بأبعاد تشبه ورقة A4",
+      "summary": "أطلقت هواوي هاتف Pura X Max العريض القابل للطي عالمياً من إسطنبول بواجهة EMUI 16 وتقريب بصري 3.5x. إليك ما يميزه وما ينقصه.",
+      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-pura-x-max-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d9%87%d8%a7%d8%aa%d9%81-%d8%b9%d8%b1%d9%8a%d8%b6-%d9%82%d8%a7%d8%a8%d9%84-%d9%84%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T19:03:38Z"
+    },
+    {
+      "id": "a3f4883076ee273c",
+      "title": "أفضل لابتوب من أيسر (Acer) في 2026: 6 أجهزة من الطالب إلى اللاعب",
+      "summary": "أفضل لابتوب من أيسر في 2026: من Swift 16 AI بشاشة OLED إلى Swift Air 14 الاقتصادي وPredator للألعاب، مع دليل شراء ومواصفات وأسعار كل جهاز.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d9%86-%d8%a3%d9%8a%d8%b3%d8%b1-acer-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b7%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T19:01:49Z"
+    },
+    {
+      "id": "60f20c4bbcf1400f",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T18:41:06Z"
+    },
+    {
+      "id": "03641063bb0644aa",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-11T18:35:40Z"
+    },
+    {
+      "id": "0fefb86de18ce2c6",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T18:13:47Z"
+    },
+    {
+      "id": "4327d3bd88fca8eb",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows…",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T18:10:38Z"
+    },
+    {
+      "id": "d329288bc50fdc9d",
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and…",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T18:09:24Z"
+    },
+    {
+      "id": "1d349b7c81090464",
+      "title": "Mozilla تكشف 146 خللاً في Firefox خلال ثلاثة أسابيع بمساعدة GPT-6 Cyber",
+      "summary": "كيف استخدمت Mozilla نموذج GPT-6 Cyber من OpenAI لاكتشاف 146 خللاً في Firefox خلال ثلاثة أسابيع، بينها 17 ثغرة عالية الخطورة؟",
+      "url": "https://www.arageek.com/tech/mozilla-%d8%aa%d9%83%d8%b4%d9%81-146-%d8%ae%d9%84%d9%84%d8%a7%d9%8b-%d9%81%d9%8a-firefox-%d8%ae%d9%84%d8%a7%d9%84-%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d8%b3%d8%a7%d8%a8%d9%8a%d8%b9-%d8%a8%d9%85%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T18:07:21Z"
+    },
+    {
+      "id": "4741cd3297bc312f",
+      "title": "WhatsApp يختبر إرسال الصور والفيديوهات بجودتها الأصلية.. لمشتركي WhatsApp Plus فقط",
+      "summary": "WhatsApp يختبر خيار الجودة الأصلية لإرسال الصور والفيديوهات دون ضغط على Android، لكنه حتى الآن ميزة مدفوعة لمشتركي WhatsApp Plus.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a8%d8%ac%d9%88%d8%af%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T18:03:56Z"
+    },
+    {
+      "id": "8b47e1a6e13cd157",
+      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its…",
+      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T18:02:18Z"
+    },
+    {
+      "id": "e2ad9bd26cc2136b",
+      "title": "أفضل كاميرا لتصوير الحياة البرية في 2026: 6 كاميرات للطيور والحيوانات من Sony Alpha 1 II إلى OM-1 Mark II",
+      "summary": "اخترنا 6 كاميرات لتصوير الطيور والحيوانات في 2026، من سوني ونيكون وكانون وأو إم سيستم وباناسونيك، مع دليل لما يهم فعلًا قبل الشراء.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-2026-6-%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T18:00:06Z"
+    },
+    {
+      "id": "8e4ffa3ccbc50fde",
+      "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+      "summary": "Netflix will stream the 2030 and 2034 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\"…",
+      "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T17:49:08Z"
+    },
+    {
+      "id": "31ce2166f70b1d9f",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-11T17:45:13Z"
+    },
+    {
+      "id": "ad116edc284e2bbe",
+      "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+      "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702…",
+      "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T17:23:51Z"
+    },
+    {
+      "id": "b89a9d2ce5ef2578",
+      "title": "What Counts As a Measles Death?",
+      "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
+      "url": "https://www.wired.com/story/what-counts-as-a-measles-death",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-11T17:23:37Z"
+    },
+    {
+      "id": "3468267efba4d296",
+      "title": "كم يستهلك سؤالك في ChatGPT من الماء والكهرباء؟ OpenAI تنشر أرقامها الأولى",
+      "summary": "تكشف OpenAI لأول مرة استهلاك طلبات ChatGPT وCodex من الكهرباء والماء: الطلب العادي زهيد، لكن أثقل الطلبات تستهلك أضعافه.",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%85-%d9%8a%d8%b3%d8%aa%d9%87%d9%84%d9%83-%d8%b3%d8%a4%d8%a7%d9%84%d9%83-%d9%81%d9%8a-chatgpt-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T17:07:03Z"
+    },
+    {
+      "id": "cde184027c2b6470",
+      "title": "تسريب: iPhone 21 قد يأتي بمنطقة خصوصية تخفي محتوى Dynamic Island عن الآخرين",
+      "summary": "تسريب جديد يشير إلى أن iPhone 21 قد يخفي محتوى Dynamic Island عمّن ينظر إلى الشاشة من زاوية جانبية، مع بقاء باقي الشاشة ظاهراً.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-iphone-21-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%aa%d8%ae%d9%81%d9%8a-%d9%85%d8%ad%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T17:03:27Z"
+    },
+    {
+      "id": "3f38e993d52a7345",
+      "title": "أفضل برامج من أوتوديسك (Autodesk) في 2026: من AutoCAD وRevit إلى Fusion وMaya",
+      "summary": "دليل لأهم برامج Autodesk في 2026: ما الذي يقدمه كل برنامج، ولمن يناسب، وكم يكلف الاشتراك فيه، وما الخيارات المجانية المتاحة.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d9%85%d9%86-%d8%a3%d9%88%d8%aa%d9%88%d8%af%d9%8a%d8%b3%d9%83-autodesk-%d9%81%d9%8a-2026-%d9%85%d9%86-autocad-%d9%88revit-%d8%a5%d9%84%d9%89",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T16:54:12Z"
+    },
+    {
+      "id": "4bc48dcd695dccc9",
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-11T16:50:02Z"
+    },
+    {
+      "id": "add7b9d4276b342e",
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering…",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T16:40:45Z"
+    },
+    {
+      "id": "75e3121961855432",
+      "title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
+      "summary": "خبر صحفي: يمثل موسم الأعياد فرصة مثالية للارتقاء بتجربة استخدام الحاسوب، ومع حلول هذا الموسم، تسلط NVIDIA الضوء على أجهزة الكمبيوتر المكتبية والمحمولة المزودة ببطاقات GeForce RTX 50 Series، إلى جانب أجهزة RTX Spark…",
+      "url": "https://arabhardware.net/news/nvidia-geforce-rtx-holiday-deals-2",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-11T16:27:59Z"
+    },
+    {
+      "id": "887fd371e8fb36f7",
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T16:25:10Z"
+    },
+    {
       "id": "8039e3c419e537c5",
       "title": "بعد جلسة سرية في الكونغرس.. نائب جمهوري: جنسن هوانغ لا يجب أن يقود Nvidia",
       "summary": "نائب في لجنة الاستخبارات بمجلس النواب يرى أن جنسن هوانغ لا يجب أن يبقى رئيساً تنفيذياً لـ Nvidia بعد جلسة سرية حول تسرب الرقائق إلى الصين.",
@@ -87,7 +329,7 @@
     {
       "id": "e07f65f3a4356402",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -140,17 +382,6 @@
       "published_at": "2026-12-11T15:59:27Z"
     },
     {
-      "id": "f4f8dae735512e9c",
-      "title": "أفضل برنامج لإدارة المشاريع في 2026: 7 أدوات تناسب كل فريق وكل ميزانية",
-      "summary": "مقارنة بين أفضل برامج إدارة المشاريع في 2026: monday وAsana وClickUp وTrello وJira وWrike وSmartsheet، مع الخطط المجانية والأسعار ولمن يناسب كل برنامج.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d9%81%d9%8a-2026-7-%d8%a3%d8%af%d9%88%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T15:57:57Z"
-    },
-    {
       "id": "5a9802a632913299",
       "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
       "summary": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the…",
@@ -162,17 +393,6 @@
       "published_at": "2026-12-11T15:42:37Z"
     },
     {
-      "id": "28354ccf6b0b3c2c",
-      "title": "OpenAI تؤسس أول شركة تابعة لها في الصين القارية.. والهدف سلسلة التوريد",
-      "summary": "OpenAI تسجّل أول شركة تابعة لها في شنغهاي لدعم سلسلة التوريد، بينما يبقى ChatGPT غير متاح رسمياً في الصين. ما علاقة ذلك بأجهزتها القادمة؟",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%a4%d8%b3%d8%b3-%d8%a3%d9%88%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%a7%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T15:07:12Z"
-    },
-    {
       "id": "80f4ab00a2a117f2",
       "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
       "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99…",
@@ -182,17 +402,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-11T15:03:52Z"
-    },
-    {
-      "id": "57ea28f54fdc9c55",
-      "title": "أفضل طابعة ثلاثية الأبعاد من كرياليتي في 2026: من SPARKX i7 للمبتدئين إلى K3 الرائدة",
-      "summary": "دليل لأفضل طابعات كرياليتي ثلاثية الأبعاد في 2026: K3 بأربع فوهات، وسلسلة K2 بأحجامها الثلاثة، وSPARKX i7 للمبتدئين.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a9-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%a8%d8%b9%d8%a7%d8%af-%d9%85%d9%86-%d9%83%d8%b1%d9%8a%d8%a7%d9%84%d9%8a%d8%aa%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T15:01:06Z"
     },
     {
       "id": "67b6b3df4eeca85b",
@@ -217,17 +426,6 @@
       "published_at": "2026-12-11T15:00:00Z"
     },
     {
-      "id": "ec7075570b60bf58",
-      "title": "Android Auto’s big redesign is starting to roll out",
-      "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's…",
-      "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T14:52:05Z"
-    },
-    {
       "id": "d9898f8715884dc0",
       "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
       "summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
@@ -237,39 +435,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-11T14:26:56Z"
-    },
-    {
-      "id": "cd8e262d6814610c",
-      "title": "Nscale توقف بناء مجمع Monarch مؤقتاً رغم عقود تتجاوز 100 مليار دولار",
-      "summary": "Nscale توقف مؤقتاً بناء مجمعها الضخم في فرجينيا الغربية بانتظار التمويل، رغم عقود مع Anthropic وMicrosoft تتجاوز 100 مليار دولار.",
-      "url": "https://www.arageek.com/tech/nscale-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%86%d8%a7%d8%a1-%d9%85%d8%ac%d9%85%d8%b9-monarch-%d9%85%d8%a4%d9%82%d8%aa%d8%a7%d9%8b-%d8%b1%d8%ba%d9%85-%d8%b9%d9%82%d9%88%d8%af-%d8%aa%d8%aa%d8%ac%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T14:08:34Z"
-    },
-    {
-      "id": "dbb22a78118db0b0",
-      "title": "One UI 9.5 يقترب من تسجيل مكالمات WhatsApp على هواتف Galaxy مع نص مكتوب وتلخيص",
-      "summary": "أول نظرة على ميزة تسجيل مكالمات WhatsApp في One UI 9.5 على هواتف Galaxy: زر عائم، ونص كامل للمحادثة، وتنبيه للطرف الآخر.",
-      "url": "https://www.arageek.com/tech/one-ui-9-5-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d9%85%d9%83%d8%a7%d9%84%d9%85%d8%a7%d8%aa-whatsapp-%d8%b9%d9%84%d9%89-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T14:04:00Z"
-    },
-    {
-      "id": "7c423d2e47e017a9",
-      "title": "Everything looks like GTA VI now",
-      "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the…",
-      "url": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T14:00:00Z"
     },
     {
       "id": "0c30c6837f63d7c6",
@@ -283,61 +448,6 @@
       "published_at": "2026-12-11T13:34:23Z"
     },
     {
-      "id": "4d5118707eaa99c0",
-      "title": "Anthropic ترفع تقييم خطر أتمتة أبحاث الذكاء الاصطناعي بعد تخطي Model 7 خط التحذير",
-      "summary": "Anthropic ترفع خطر أتمتة أبحاث الذكاء الاصطناعي إلى غير مؤكد بعد تقدم نموذجها الداخلي Model 7، وتؤجل تدريب نموذجها الرئيسي القادم.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b1%d9%81%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d8%ae%d8%b7%d8%b1-%d8%a3%d8%aa%d9%85%d8%aa%d8%a9-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T13:07:02Z"
-    },
-    {
-      "id": "6619eb60116a49ff",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of…",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T13:00:00Z"
-    },
-    {
-      "id": "fd3121c665c84e41",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able…",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T13:00:00Z"
-    },
-    {
-      "id": "96e38c43f4e44299",
-      "title": "إلى المبتدئين في صناعة البرمجيات.. حان الوقت للانتقال إلى المستوى التالي باعتماد قواعد الكود النظيف Clean Code",
-      "summary": "مجموعة كبيرة جدًا من الفروقات التي تميّز المبرمج الذي دخل توّاً إلى سوق العمل والمبرمج المحترف…",
-      "url": "https://www.arageek.com/tech/%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%81%d9%8a-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d9%8a%d8%a7%d8%aa-%d8%ad%d8%a7%d9%86-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T12:30:00Z"
-    },
-    {
-      "id": "afb769d6bae66578",
-      "title": "ثغرات في أنظمة الحدود تكشف جوازات سام ألتمان وبيل غيتس وأفراد من عائلات ملكية",
-      "summary": "باحث أمني يكشف ثغرات في أنظمة الحدود بست دول أتاحت الوصول إلى جوازات سفر وبيانات بيومترية لسام ألتمان وبيل غيتس وقادة عالميين.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%aa%d9%83%d8%b4%d9%81-%d8%ac%d9%88%d8%a7%d8%b2%d8%a7%d8%aa-%d8%b3%d8%a7%d9%85-%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T12:07:01Z"
-    },
-    {
       "id": "523973012eaadfe5",
       "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
       "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
@@ -345,17 +455,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "42bf070c3c3facdf",
-      "title": "2026 was a year for the film nerds",
-      "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not…",
-      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-11T12:00:00Z"
     },
@@ -424,17 +523,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T09:20:00Z"
-    },
-    {
-      "id": "85f4d672811eb9c7",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T09:07:13Z"
     },
     {
       "id": "311434bbbf85dcd0",
@@ -536,28 +624,6 @@
       "published_at": "2026-12-11T06:00:00Z"
     },
     {
-      "id": "3e0856337eff35b6",
-      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
-      "summary": "Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.",
-      "url": "https://www.wired.com/story/hellofresh-coupon",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-11T06:00:00Z"
-    },
-    {
-      "id": "84d332220d07d7e5",
-      "title": "Birdfy Discount Codes: 15% Off Sitewide",
-      "summary": "Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.",
-      "url": "https://www.wired.com/story/birdfy-discount-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-11T06:00:00Z"
-    },
-    {
       "id": "f0fe8edd21df6659",
       "title": "الكشف عن لعبة Injustice 3 | عودة الصراع بين سوبرمان وباتمان",
       "summary": "أعلن استوديو NetherRealm Studios أخيرًا عن لعبة Injustice 3. كما أكد العرض الدعائي الأول أن موعد الإصدار ليس بعيدًا، إذ ستصدر اللعبة في 27 أبريل 2027 على أجهزة Xbox Series X/S وPS5 وPC وNintendo Switch 2، مع حصول…",
@@ -591,20 +657,9 @@
       "published_at": "2026-12-11T04:27:07Z"
     },
     {
-      "id": "18c7799a4d6d45df",
-      "title": "الكشف عن موعد إطلاق ريميك Resident Evil Veronica في حفل جوائز الألعاب",
-      "summary": "حصلت لعبة Resident Evil Veronica على عرض جديد خلال حفل The Game Awards 2026، قدم لقطات إضافية من أحداث اللعبة، وكشف عن موعد إصدارها خلال خريف عام 2027، لتكون أحدث مشاريع إعادة إنتاج الأجزاء الكلاسيكية من سلسلة Resident…",
-      "url": "https://arabhardware.net/news/alkshf-aan-moaad-atlak-rymyk-resident-evil-veronica-fy-hfl-goayz-alalaaab",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T04:03:40Z"
-    },
-    {
       "id": "5bdecc29ce311baa",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -624,10 +679,10 @@
       "published_at": "2026-12-10T23:08:36Z"
     },
     {
-      "id": "f7810d8d678277cf",
-      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "id": "453c7435ff8bb5b0",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
       "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4",
       "source_id": "techcrunch",
       "source": "TechCrunch",
       "source_ar": "تك كرانش",
@@ -644,28 +699,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-10T22:31:22Z"
-    },
-    {
-      "id": "a98c0b28ac6d580e",
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T22:26:15Z"
-    },
-    {
-      "id": "eb7c98892312331e",
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T21:58:08Z"
     },
     {
       "id": "2eff0a45181ecbdf",
@@ -699,39 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-10T19:06:48Z"
-    },
-    {
-      "id": "241186d9454508b3",
-      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-10T18:41:42Z"
-    },
-    {
-      "id": "f87567f9e0432397",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-10T17:25:57Z"
-    },
-    {
-      "id": "ba083aa69a565bf6",
-      "title": "The 2027 Rivian R2 more than lives up to the hype",
-      "summary": "The electric midsize SUV goes right to the head of the pack.",
-      "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-10T16:19:39Z"
     },
     {
       "id": "b6a071dbfd125908",
