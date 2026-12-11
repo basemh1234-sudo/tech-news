@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:35:49Z",
+  "generated_at": "2026-12-11T13:20:09Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,160 @@
   ],
   "items": [
     {
+      "id": "4d5118707eaa99c0",
+      "title": "Anthropic ترفع تقييم خطر أتمتة أبحاث الذكاء الاصطناعي بعد تخطي Model 7 خط التحذير",
+      "summary": "Anthropic ترفع خطر أتمتة أبحاث الذكاء الاصطناعي إلى غير مؤكد بعد تقدم نموذجها الداخلي Model 7، وتؤجل تدريب نموذجها الرئيسي القادم.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b1%d9%81%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d8%ae%d8%b7%d8%b1-%d8%a3%d8%aa%d9%85%d8%aa%d8%a9-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T13:07:02Z"
+    },
+    {
+      "id": "6619eb60116a49ff",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of…",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T13:00:00Z"
+    },
+    {
+      "id": "fd3121c665c84e41",
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able…",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T13:00:00Z"
+    },
+    {
+      "id": "96e38c43f4e44299",
+      "title": "إلى المبتدئين في صناعة البرمجيات.. حان الوقت للانتقال إلى المستوى التالي باعتماد قواعد الكود النظيف Clean Code",
+      "summary": "مجموعة كبيرة جدًا من الفروقات التي تميّز المبرمج الذي دخل توّاً إلى سوق العمل والمبرمج المحترف…",
+      "url": "https://www.arageek.com/tech/%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%81%d9%8a-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d9%8a%d8%a7%d8%aa-%d8%ad%d8%a7%d9%86-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T12:30:00Z"
+    },
+    {
+      "id": "afb769d6bae66578",
+      "title": "ثغرات في أنظمة الحدود تكشف جوازات سام ألتمان وبيل غيتس وأفراد من عائلات ملكية",
+      "summary": "باحث أمني يكشف ثغرات في أنظمة الحدود بست دول أتاحت الوصول إلى جوازات سفر وبيانات بيومترية لسام ألتمان وبيل غيتس وقادة عالميين.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%aa%d9%83%d8%b4%d9%81-%d8%ac%d9%88%d8%a7%d8%b2%d8%a7%d8%aa-%d8%b3%d8%a7%d9%85-%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T12:07:01Z"
+    },
+    {
+      "id": "8bb8e860a0cb3fed",
+      "title": "Google Play يجعل البصمة الطريقة الافتراضية لتأكيد المشتريات على Android",
+      "summary": "Google Play ينقل تأكيد المشتريات من كلمة مرور حساب Google إلى البصمة أو الوجه تلقائياً خلال الأسابيع المقبلة، مع تحذير مهم لمن يشارك هاتفه.",
+      "url": "https://www.arageek.com/tech/google-play-%d9%8a%d8%ac%d8%b9%d9%84-%d8%a7%d9%84%d8%a8%d8%b5%d9%85%d8%a9-%d8%a7%d9%84%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%a7%d9%81%d8%aa%d8%b1%d8%a7%d8%b6%d9%8a%d8%a9-%d9%84%d8%aa%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T12:03:42Z"
+    },
+    {
+      "id": "523973012eaadfe5",
+      "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+      "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+      "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "42bf070c3c3facdf",
+      "title": "2026 was a year for the film nerds",
+      "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not…",
+      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "e283305c5d7a3b88",
+      "title": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
+      "summary": "استعرضت شركة DOOGEE هاتف DOOGEE B20 Air ضمن معاينات سلسلة B20 بالتزامن مع معرض GITEX GLOBAL 2026 في دبي، مركزة على الجمع بين التصميم النحيف والشاشة الكبيرة والبطارية ذات السعة المرتفعة. يضيف الهاتف واجهة خلفية مضيئة…",
+      "url": "https://arabhardware.net/news/doogee-b20-air-slim-smartphone",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-11T11:29:24Z"
+    },
+    {
+      "id": "45fc31983f2ccd04",
+      "title": "هواوي تطلق هاتف HUAWEI Pura X Max في إسطنبول إلى جانب منتجات جديدة",
+      "summary": "خبر صحفي: أقامت هواوي اليوم فعالية الإطلاق العالمية للمنتجات المبتكرة “Widen the Wow” في إسطنبول بتركيا، وكشفت خلالها عن ثمانية منتجات جديدة للأسواق العالمية. وتصدر المجموعة هاتف HUAWEI Pura X Max، أول هاتف قابل للطي…",
+      "url": "https://arabhardware.net/news/huawei-pura-x-max-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-11T11:10:45Z"
+    },
+    {
+      "id": "e01b956746264cab",
+      "title": "تهريب البحث: نماذج الذكاء الاصطناعي تخمّن الإجابة ثم تبحث عمّا يؤكدها",
+      "summary": "اختبار على 11 نموذجاً من OpenAI وAnthropic وGoogle يكشف أن الذكاء الاصطناعي يضع تخمينه في خانة البحث قبل جمع البيانات، فتنحاز النتائج.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%87%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T11:06:52Z"
+    },
+    {
+      "id": "08754d85cfe07d22",
+      "title": "ChatGPT يودّع وضعي الصوت القديمين.. GPT-Live أصبح الخيار الوحيد للمحادثة الصوتية",
+      "summary": "أوقفت OpenAI وضعي Advanced وStandard في ChatGPT وأصبح GPT-Live الخيار الصوتي الوحيد. إليك حدود الاستخدام لكل خطة وما الذي تغيّر.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d9%88%d8%af%d9%91%d8%b9-%d9%88%d8%b6%d8%b9%d9%8a-%d8%a7%d9%84%d8%b5%d9%88%d8%aa-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d9%8a%d9%86-gpt-live-%d8%a3%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T11:03:46Z"
+    },
+    {
+      "id": "ec0988cf9cb9d568",
+      "title": "أفضل تابلت مزود بشبكة 5G في 2026: 6 أجهزة للإنترنت في أي مكان من iPad Pro إلى MotoPad",
+      "summary": "دليل أفضل تابلت مزود بشبكة 5G في 2026: من iPad Pro بشريحة M5 وGalaxy Tab S12 Ultra إلى خيارات اقتصادية من OnePlus وشاومي وموتورولا.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d9%85%d8%b2%d9%88%d8%af-%d8%a8%d8%b4%d8%a8%d9%83%d8%a9-5g-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d8%a5%d9%86%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T11:02:04Z"
+    },
+    {
+      "id": "75b7cb93e3710f62",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T11:00:59Z"
+    },
+    {
       "id": "fccf4690abef7919",
       "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
       "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
@@ -126,7 +280,7 @@
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-11T09:20:50Z"
+      "published_at": "2026-12-11T09:20:00Z"
     },
     {
       "id": "85f4d672811eb9c7",
@@ -151,28 +305,6 @@
       "published_at": "2026-12-11T09:07:00Z"
     },
     {
-      "id": "609ee58aee082f39",
-      "title": "WhatsApp يطلق الملصقات الصوتية لجميع المستخدمين على Android وiOS",
-      "summary": "ميزة Sound Stickers في WhatsApp تصل للجميع: حوّل أي فيديو إلى ملصق بصوته الأصلي أو بصوتك أنت، مع تشغيل صامت افتراضياً.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b7%d9%84%d9%82-%d8%a7%d9%84%d9%85%d9%84%d8%b5%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T09:03:25Z"
-    },
-    {
-      "id": "ccca7b012661f762",
-      "title": "أفضل كاميرا من باناسونيك (Panasonic Lumix) في 2026: من S1R II للمحترفين إلى L10 المدمجة",
-      "summary": "دليل لأفضل كاميرات باناسونيك لوميكس في 2026: سبع كاميرات بإطار كامل وMicro Four Thirds ومدمجة، مع نصائح الشراء والأسعار.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d9%86-%d8%a8%d8%a7%d9%86%d8%a7%d8%b3%d9%88%d9%86%d9%8a%d9%83-panasonic-lumix-%d9%81%d9%8a-2026-%d9%85%d9%86-s1r-ii-%d9%84%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T09:00:21Z"
-    },
-    {
       "id": "311434bbbf85dcd0",
       "title": "إطلاق هاتف Xiaomi 18 رسميًا ببطارية ضخمة وكاميرتين بدقة 200 ميجابكسل",
       "summary": "أعلنت شركة Xiaomi إطلاق هاتف Xiaomi 18 في الصين، لتضيف إلى سلسلتها الرائدة إصدارًا يجمع إمكانات التصوير والبطارية الكبيرة دون الشاشة الخلفية الموجودة في طرازات Pro. يأتي الإعلان ليكشف ما احتفظ به الهاتف من تجهيزات…",
@@ -195,28 +327,6 @@
       "published_at": "2026-12-11T08:28:03Z"
     },
     {
-      "id": "0deb1f66f9c8357b",
-      "title": "Meta تطلق Universal Brain Model: نموذج واحد يقرأ خمسة أنواع من إشارات الدماغ",
-      "summary": "نموذج Universal Brain Model من Meta دُرّب على 113,100 ساعة من تسجيلات الدماغ، ويفك الجمل المكتوبة من إشارات MEG بدقة 71% في الحروف.",
-      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%b7%d9%84%d9%82-universal-brain-model-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%88%d8%a7%d8%ad%d8%af-%d9%8a%d9%82%d8%b1%d8%a3-%d8%ae%d9%85%d8%b3%d8%a9-%d8%a3%d9%86%d9%88%d8%a7%d8%b9-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T08:07:41Z"
-    },
-    {
-      "id": "d7cfbda7595976a0",
-      "title": "One UI 10 وAndroid 18: أي هواتف Galaxy ستحصل على التحديث ومتى يصل؟",
-      "summary": "هل سيصل One UI 10 المبني على Android 18 إلى هاتف Galaxy الذي تملكه؟ إليك الأجهزة المرشحة، وما يحدث لهواتف 2023، وموعد وصول التحديث المتوقع.",
-      "url": "https://www.arageek.com/tech/one-ui-10-%d9%88android-18-%d8%a3%d9%8a-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-%d8%b3%d8%aa%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%88%d9%85%d8%aa%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T08:03:49Z"
-    },
-    {
       "id": "598f093dfc251ab3",
       "title": "مصر تطلق أول استراتيجية وطنية لتكنولوجيا الكم حتى 2030",
       "summary": "أعلنت وزارة الاتصالات وتكنولوجيا المعلومات في مصر نشر الاستراتيجية الوطنية لتكنولوجيا الكم 2027–2030، ووصفتها بأنها أول إطار مصري شامل لتنظيم العمل في هذا المجال. لا يقتصر الإعلان على الحوسبة الكمية؛ بل يمتد إلى…",
@@ -228,17 +338,6 @@
       "published_at": "2026-12-11T08:01:46Z"
     },
     {
-      "id": "66936ee904e2c235",
-      "title": "أفضل لابتوب برمجة في 2026: 6 أجهزة للمطورين من MacBook Pro إلى XPS 14 وThinkPad",
-      "summary": "دليل اختيار لابتوب البرمجة في 2026: ما يهم في الذاكرة والشاشة ولوحة المفاتيح، و6 أجهزة تناسب مطوري الويب وiOS وLinux والألعاب.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T07:57:53Z"
-    },
-    {
       "id": "f2fe3f5e68f9af74",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
@@ -248,17 +347,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-11T07:41:20Z"
-    },
-    {
-      "id": "5da748b9141bfe14",
-      "title": "أفضل الهواتف القابلة للطي في 2026: من Galaxy Z Fold8 Ultra إلى Pixel 11 Pro Fold",
-      "summary": "دليل شراء لأفضل الهواتف القابلة للطي في 2026: ستة هواتف من سامسونج وجوجل وهونر وموتورولا وفيفو، مع ما يجب أن تعرفه قبل الشراء.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d9%82%d8%a7%d8%a8%d9%84%d8%a9-%d9%84%d9%84%d8%b7%d9%8a-%d9%81%d9%8a-2026-%d9%85%d9%86-galaxy-z-fold8-ultra-%d8%a5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T07:01:46Z"
     },
     {
       "id": "b50c5b5deb393244",
@@ -349,17 +437,6 @@
       "published_at": "2026-12-11T06:00:00Z"
     },
     {
-      "id": "769e313e055d66c3",
-      "title": "Acer Promo Codes: 40% Off",
-      "summary": "From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.",
-      "url": "https://www.wired.com/story/acer-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-11T06:00:00Z"
-    },
-    {
       "id": "f0fe8edd21df6659",
       "title": "الكشف عن لعبة Injustice 3 | عودة الصراع بين سوبرمان وباتمان",
       "summary": "أعلن استوديو NetherRealm Studios أخيرًا عن لعبة Injustice 3. كما أكد العرض الدعائي الأول أن موعد الإصدار ليس بعيدًا، إذ ستصدر اللعبة في 27 أبريل 2027 على أجهزة Xbox Series X/S وPS5 وPC وNintendo Switch 2، مع حصول…",
@@ -373,13 +450,13 @@
     {
       "id": "d57e89aec1cfe936",
       "title": "GTA 6 تكتسح المنافسين في حفل جوائز الألعاب 2026",
-      "summary": "نجحت لعبة Grand Theft Auto 6 في حصد جائزة لعبة العام خلال حفل The Game Awards 2026، لتضيف إنجازًا جديدًا إلى مسيرتها، بعدما تفوقت على منافسيها في معظم الفئات التي ترشحت لها. وحصلت اللعبة على 7 جوائز من أصل 8 ترشيحات…",
+      "summary": "نجحت لعبة Grand Theft Auto VI في حصد جائزة لعبة العام خلال حفل The Game Awards 2026، لتضيف إنجازًا جديدًا إلى مسيرتها، بعدما تصدرت قائمة الفائزين في الحفل بحصولها على 8 جوائز من أصل 9 ترشيحات. وشملت الجوائز فئات لعبة…",
       "url": "https://arabhardware.net/news/gta-6-tktsh-almnafsyn-fy-hfl-goayz-alalaaab-2026",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-11T04:33:15Z"
+      "published_at": "2026-12-11T04:33:00Z"
     },
     {
       "id": "66656078a9053219",
@@ -402,28 +479,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T04:03:40Z"
-    },
-    {
-      "id": "11a81fdb2f3f0090",
-      "title": "لعبة Judas تحصل على عرض جديد| تأتينا من صناع بايوشوك",
-      "summary": "بعد حالة كبيرة من الغموض حول شخصية Soul الغامضة واحتمالية ارتباطها بالذكاء الاصطناعي، اتضح أنها في الواقع مرتبطة بلعبة Judas من تطوير استوديو Ghost Story Games . ويتولى قيادة المشروع كين ليفين، المعروف بعمله على سلسلة…",
-      "url": "https://arabhardware.net/news/judas-release-date-trailer",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T04:02:02Z"
-    },
-    {
-      "id": "754ac76447b31eac",
-      "title": "الكشف عن لعبة Armored Core: Prisoner’s Vigil قادمة خلال 2027",
-      "summary": "أعلنت شركة Bandai Namco وفريق FromSoftware عن جزء جديد قيد التطوير ضمن سلسلة Armored Core. وتحمل اللعبة الجديدة اسم Armored Core: Prisoner’s Vigil ، وقد تم الكشف عنها خلال حفل The Game Awards 2026 عبر عرض دعائي استعرض…",
-      "url": "https://arabhardware.net/news/armored-core-prisoners-vigil-reveal",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T03:44:47Z"
     },
     {
       "id": "bf8704e1fe508260",
@@ -479,17 +534,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-11T00:30:00Z"
-    },
-    {
-      "id": "cb4dc3f6f4b823fd",
-      "title": "اختراق مطار شانغي: سرقة بيانات جوازات سفر نحو 1.7 مليون مسافر",
-      "summary": "مطار شانغي في سنغافورة يعلن سرقة بيانات حجوزات وجوازات سفر نحو 1.7 مليون مسافر بعد اختراق إحدى بيئاته السحابية، ويحذّر من الاحتيال.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d8%b7%d8%a7%d8%b1-%d8%b4%d8%a7%d9%86%d8%ba%d9%8a-%d8%b3%d8%b1%d9%82%d8%a9-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%ac%d9%88%d8%a7%d8%b2%d8%a7%d8%aa-%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T00:07:17Z"
     },
     {
       "id": "5b5227d7a2ca7fc5",
@@ -569,28 +613,6 @@
       "published_at": "2026-12-10T21:58:08Z"
     },
     {
-      "id": "81f57fc16c556e44",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season.…",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T21:57:50Z"
-    },
-    {
-      "id": "bf84d8709aaa7631",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T21:28:16Z"
-    },
-    {
       "id": "7918e14c7f3aec75",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -633,17 +655,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-10T21:02:53Z"
-    },
-    {
-      "id": "15ef365ba0711562",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the…",
-      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-10T20:00:01Z"
     },
     {
       "id": "a4ab80caa1af117a",
@@ -798,17 +809,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-10T03:37:41Z"
-    },
-    {
-      "id": "bb447e75f3efd661",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-09T23:04:03Z"
     },
     {
       "id": "b23a5e2d8b25f9ad",
