@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:56:59Z",
+  "generated_at": "2026-12-12T21:59:47Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,116 @@
     }
   ],
   "items": [
+    {
+      "id": "1ca4fb037174e042",
+      "title": "Google تعلّق عملها مع Mercor بحسب Forbes.. والشركة تواجه اتهامات تتعلق بالصين",
+      "summary": "تقرير لـ Forbes: Google علّقت عملها مع Mercor لتصنيف البيانات، في وقت تواجه فيه الشركة اتهامات بمساعدة شركات ذكاء اصطناعي صينية.",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d8%b9-mercor-%d8%a8%d8%ad%d8%b3%d8%a8-forbes-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%88%d8%a7%d8%ac%d9%87",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T21:07:11Z"
+    },
+    {
+      "id": "b775d30da09bade5",
+      "title": "ثغرات في برنامج MediaTek للواي فاي تسمح بدخول شبكات بعض الراوترات دون كلمة سر",
+      "summary": "باحث أمني ينشر ثغرات في برنامج MediaTek لشرائح الواي فاي تطال راوترات من أسوس وTP-Link وشاومي، أخطرها دخول الشبكة دون كلمة السر.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-mediatek-%d9%84%d9%84%d9%88%d8%a7%d9%8a-%d9%81%d8%a7%d9%8a-%d8%aa%d8%b3%d9%85%d8%ad-%d8%a8%d8%af%d8%ae%d9%88%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T21:04:09Z"
+    },
+    {
+      "id": "1fdd10391b26468c",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T20:50:56Z"
+    },
+    {
+      "id": "ffdbd43fb632ccf6",
+      "title": "أمينة الخصوصية في إفلاس Character.AI: أكثر من 100 مليون مستخدم قد يكونون قاصرين",
+      "summary": "تقرير قُدّم لمحكمة الإفلاس يكشف أن Character.AI جمعت بيانات 190 مليون مستخدم، وقد يكون أكثر من 100 مليون منهم دون 18 عاماً.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%85%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a5%d9%81%d9%84%d8%a7%d8%b3-character-ai-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-100-%d9%85%d9%84%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T20:07:44Z"
+    },
+    {
+      "id": "8505e02f86347157",
+      "title": "Gemini Live بتصميم جديد يتيح لك الكلام والكتابة في المحادثة نفسها",
+      "summary": "غوغل تنشر تصميماً جديداً لـ Gemini Live في تطبيق Gemini يتيح كتابة الأسئلة أثناء المحادثة الصوتية دون إنهائها، على Android وiPhone.",
+      "url": "https://www.arageek.com/tech/gemini-live-%d8%a8%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%84%d9%83-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T20:03:59Z"
+    },
+    {
+      "id": "06c11a16b6c0e881",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T20:00:00Z"
+    },
+    {
+      "id": "8cd1a5ce94156291",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-12T19:13:02Z"
+    },
+    {
+      "id": "40228ac46e3d1c4f",
+      "title": "فخ بألعاب الفيديو يربك وكلاء الاختراق بالذكاء الاصطناعي.. وأحدهم يقضي 104 دقائق في NetHack",
+      "summary": "تجربة Tracebit تكشف كيف أبطأت ألعاب مثل Tetris وNetHack وكلاء اختراق بالذكاء الاصطناعي، وضاعفت وقت هجماتهم وتكلفتها.",
+      "url": "https://www.arageek.com/tech/%d9%81%d8%ae-%d8%a8%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%8a%d8%b1%d8%a8%d9%83-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T19:08:09Z"
+    },
+    {
+      "id": "1d5f7b4d2212a066",
+      "title": "تقنية 2 نانومتر الجديدة من سامسونغ أكفأ 2.6 مرة.. وقد تكون قلب Galaxy S27",
+      "summary": "سامسونغ تكشف تفاصيل تقنية SF2P بدقة 2 نانومتر التي يُرجّح أن يُصنع بها معالج Exynos 2700 المتوقع في هواتف Galaxy S27.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%86%d9%8a%d8%a9-2-%d9%86%d8%a7%d9%86%d9%88%d9%85%d8%aa%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%a3%d9%83%d9%81%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T19:03:52Z"
+    },
+    {
+      "id": "8c98af624907356d",
+      "title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
+      "summary": "شاركت شركة GIGABYTE في معرض GITEX GLOBAL 2026، الذي أُقيم من 8 إلى 11 ديسمبر في مركز دبي للمعارض بمدينة إكسبو دبي، بالجناح H15-E30 في القاعة 15 تحت شعار \"اكتشف مجموعة GIGABYTE الكاملة للذكاء الاصطناعي في GITEX 2026\"…",
+      "url": "https://arabhardware.net/articles/gigabyte-gitex-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-12T18:55:22Z"
+    },
     {
       "id": "e2fd490c4609b74b",
       "title": "موظفون سابقون في OpenAI وAnthropic يطلبون من المشرّعين إبطاء سباق الذكاء الاصطناعي",
@@ -206,28 +316,6 @@
       "published_at": "2026-12-12T16:12:00Z"
     },
     {
-      "id": "f395d1af9e5e4ba6",
-      "title": "حادث سيبراني يعطّل هيئة الطاقة الذرية البريطانية ويوقف بريد موظفيها وTeams",
-      "summary": "هيئة الطاقة الذرية البريطانية UKAEA تتعرض لحادث سيبراني يوقف بريدها وTeams، بينما تؤكد أن مواقعها ومفاعل الاندماج التجريبي آمنة.",
-      "url": "https://www.arageek.com/tech/%d8%ad%d8%a7%d8%af%d8%ab-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d8%b7%d9%91%d9%84-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%b0%d8%b1%d9%8a%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T16:07:23Z"
-    },
-    {
-      "id": "1a25486ff7abecfc",
-      "title": "سامسونغ تحقق في تسريب آلاف الملفات الداخلية عبر شريك خارجي",
-      "summary": "سامسونغ تحقق في هجوم إلكتروني محتمل سرّب آلاف ملفات العمل الداخلية من نظام سحابي، والاختراق بدأ من شركة شريكة.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%ad%d9%82%d9%82-%d9%81%d9%8a-%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a2%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T16:03:45Z"
-    },
-    {
       "id": "208ca6731dea1ebb",
       "title": "Boys Noize on his tech obsessions and investing in yourself",
       "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now…",
@@ -239,28 +327,6 @@
       "published_at": "2026-12-12T16:00:00Z"
     },
     {
-      "id": "ec3b8459f823a4ae",
-      "title": "أفضل سماعة رأس للأفلام في 2026: 6 خيارات من Sonos Ace Ultra إلى Sony WH-CH730N",
-      "summary": "دليل لاختيار سماعة رأس لمشاهدة الأفلام في 2026: الصوت المكاني وDolby Atmos ووضوح الحوار والتأخير، مع 6 سماعات حالية من Sonos وApple وBose وSony وSennheiser.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%84%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-sonos-ace-u",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T15:55:44Z"
-    },
-    {
-      "id": "edd0066f094537ef",
-      "title": "كاليفورنيا تلزم الشركات بالإعلان عن التسريح بسبب الذكاء الاصطناعي بدءاً من 2027",
-      "summary": "قانون جديد في كاليفورنيا يلزم الشركات بالإعلان عن التسريح الجماعي الناتج عن الذكاء الاصطناعي بدءاً من أول يناير 2027.",
-      "url": "https://www.arageek.com/tech/%d9%83%d8%a7%d9%84%d9%8a%d9%81%d9%88%d8%b1%d9%86%d9%8a%d8%a7-%d8%aa%d9%84%d8%b2%d9%85-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T15:07:38Z"
-    },
-    {
       "id": "c9a5ebc75dd76d11",
       "title": "Why the SpaceX-Tesla merger fell apart",
       "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the…",
@@ -270,28 +336,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T15:00:00Z"
-    },
-    {
-      "id": "2d7620a64e741069",
-      "title": "أفضل كاميرا لتصوير حفلات الزفاف في 2026: 7 كاميرات من Canon EOS R6 Mark III إلى Nikon Z6III",
-      "summary": "دليل لاختيار كاميرا الأعراس في 2026: ما الذي يهم فعلًا في الإضاءة الخافتة والتركيز وفتحتي البطاقة، و7 كاميرات حديثة تناسب كل ميزانية وأسلوب.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%ad%d9%81%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b2%d9%81%d8%a7%d9%81-%d9%81%d9%8a-2026-7-%d9%83%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T14:54:57Z"
-    },
-    {
-      "id": "caed96650279db6f",
-      "title": "تحقيق وزارة العدل يطال جنسن هوانغ وسهم Nvidia يعود إلى ما قبل عودته",
-      "summary": "تقرير Nvidia الفصلي يكشف تحقيقاً لوزارة العدل يشمل تصرفات جنسن هوانغ، ودور ترامب في عودته إلى قيادة الشركة يثير أسئلة جديدة.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%af%d9%84-%d9%8a%d8%b7%d8%a7%d9%84-%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%88%d8%b3%d9%87%d9%85-n",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T14:07:43Z"
     },
     {
       "id": "ff7ffab53086bcbb",
@@ -547,17 +591,6 @@
       "published_at": "2026-12-11T21:44:27Z"
     },
     {
-      "id": "f38efcb782cb38cc",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the…",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T21:30:00Z"
-    },
-    {
       "id": "6b1b1d6f97a15bdc",
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
@@ -646,17 +679,6 @@
       "published_at": "2026-12-11T18:35:40Z"
     },
     {
-      "id": "31ce2166f70b1d9f",
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T17:45:13Z"
-    },
-    {
       "id": "75e3121961855432",
       "title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
       "summary": "خبر صحفي: يمثل موسم الأعياد فرصة مثالية للارتقاء بتجربة استخدام الحاسوب، ومع حلول هذا الموسم، تسلط NVIDIA الضوء على أجهزة الكمبيوتر المكتبية والمحمولة المزودة ببطاقات GeForce RTX 50 Series، إلى جانب أجهزة RTX Spark…",
@@ -666,17 +688,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T16:27:59Z"
-    },
-    {
-      "id": "e07f65f3a4356402",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T16:10:27Z"
     },
     {
       "id": "e283305c5d7a3b88",
@@ -732,17 +743,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T08:28:03Z"
-    },
-    {
-      "id": "598f093dfc251ab3",
-      "title": "مصر تطلق أول استراتيجية وطنية لتكنولوجيا الكم حتى 2030",
-      "summary": "أعلنت وزارة الاتصالات وتكنولوجيا المعلومات في مصر نشر الاستراتيجية الوطنية لتكنولوجيا الكم 2027–2030، ووصفتها بأنها أول إطار مصري شامل لتنظيم العمل في هذا المجال. لا يقتصر الإعلان على الحوسبة الكمية؛ بل يمتد إلى…",
-      "url": "https://arabhardware.net/news/egypt-quantum-technology-strategy-2030",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T08:01:46Z"
     },
     {
       "id": "b6a071dbfd125908",
