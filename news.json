@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:54:38Z",
+  "generated_at": "2026-12-12T18:56:59Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "e2fd490c4609b74b",
+      "title": "موظفون سابقون في OpenAI وAnthropic يطلبون من المشرّعين إبطاء سباق الذكاء الاصطناعي",
+      "summary": "موظفان سابقان في فرق الأمان لدى OpenAI وAnthropic ينضمان إلى Encode لدعم قوانين تبطئ تطوير الذكاء الاصطناعي المتقدم. ما الذي رأوه في الداخل؟",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%88%d8%b8%d9%81%d9%88%d9%86-%d8%b3%d8%a7%d8%a8%d9%82%d9%88%d9%86-%d9%81%d9%8a-openai-%d9%88anthropic-%d9%8a%d8%b7%d9%84%d8%a8%d9%88%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b4%d8%b1%d9%91",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T18:06:34Z"
+    },
+    {
+      "id": "acec2d5952d256a4",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T18:06:17Z"
+    },
+    {
+      "id": "497c89e285edf90b",
+      "title": "Galaxy Watch مع iPhone أخيراً: تطبيق مجاني مفتوح المصدر يكسر الحاجز",
+      "summary": "تطبيق Galaxios المجاني يتيح استخدام ساعة Galaxy Watch مع iPhone: إشعارات ومكالمات وبيانات صحية في Apple Health، مع قيود يجب معرفتها.",
+      "url": "https://www.arageek.com/tech/galaxy-watch-%d9%85%d8%b9-iphone-%d8%a3%d8%ae%d9%8a%d8%b1%d8%a7%d9%8b-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d9%85%d8%b5%d8%af%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T18:03:38Z"
+    },
+    {
+      "id": "cf511da17a9b45bd",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid…",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": "3c0dfe4adc743ad6",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": "90ea77f72bdc46b9",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T17:27:55Z"
+    },
+    {
+      "id": "803a504f7307130c",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-12T17:24:57Z"
+    },
+    {
+      "id": "c6c5115e1786a6eb",
+      "title": "Ledger tells Taproot users to move funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent…",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-12T17:20:14Z"
+    },
+    {
+      "id": "b118df9a9f321e4d",
+      "title": "روبوت Sprout من Amazon يسقط علبة القهوة.. والحلم روبوت في كل بيت",
+      "summary": "روبوت Sprout من Fauna التابعة لـ Amazon يمشي ويصعد الدرج لكنه يخطئ في جلب مشروب. ماذا تريد Amazon من الروبوتات المنزلية؟",
+      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa-sprout-%d9%85%d9%86-amazon-%d9%8a%d8%b3%d9%82%d8%b7-%d8%b9%d9%84%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d9%87%d9%88%d8%a9-%d9%88%d8%a7%d9%84%d8%ad%d9%84%d9%85-%d8%b1%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T17:07:59Z"
+    },
+    {
+      "id": "a04a294c95a5ec70",
+      "title": "Android 18 قد يكشف لك أخيراً سبب بطء الشحن اللاسلكي في هاتفك",
+      "summary": "شيفرة في أول نسخة تجريبية من Android 18 تكشف نظاماً يعرف لماذا يخفض الشاحن اللاسلكي قوته، من الحرارة إلى الأجسام الغريبة على القاعدة.",
+      "url": "https://www.arageek.com/tech/android-18-%d9%82%d8%af-%d9%8a%d9%83%d8%b4%d9%81-%d9%84%d9%83-%d8%a3%d8%ae%d9%8a%d8%b1%d8%a7%d9%8b-%d8%b3%d8%a8%d8%a8-%d8%a8%d8%b7%d8%a1-%d8%a7%d9%84%d8%b4%d8%ad%d9%86-%d8%a7%d9%84%d9%84%d8%a7%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T17:04:24Z"
+    },
+    {
+      "id": "2e72fc81efdfc571",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T16:35:55Z"
+    },
+    {
+      "id": "54013251d75393fd",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T16:12:00Z"
+    },
+    {
+      "id": "f395d1af9e5e4ba6",
+      "title": "حادث سيبراني يعطّل هيئة الطاقة الذرية البريطانية ويوقف بريد موظفيها وTeams",
+      "summary": "هيئة الطاقة الذرية البريطانية UKAEA تتعرض لحادث سيبراني يوقف بريدها وTeams، بينما تؤكد أن مواقعها ومفاعل الاندماج التجريبي آمنة.",
+      "url": "https://www.arageek.com/tech/%d8%ad%d8%a7%d8%af%d8%ab-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d8%b7%d9%91%d9%84-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%b0%d8%b1%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T16:07:23Z"
+    },
+    {
+      "id": "1a25486ff7abecfc",
+      "title": "سامسونغ تحقق في تسريب آلاف الملفات الداخلية عبر شريك خارجي",
+      "summary": "سامسونغ تحقق في هجوم إلكتروني محتمل سرّب آلاف ملفات العمل الداخلية من نظام سحابي، والاختراق بدأ من شركة شريكة.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%ad%d9%82%d9%82-%d9%81%d9%8a-%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a2%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T16:03:45Z"
+    },
+    {
+      "id": "208ca6731dea1ebb",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now…",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-12T16:00:00Z"
+    },
+    {
+      "id": "ec3b8459f823a4ae",
+      "title": "أفضل سماعة رأس للأفلام في 2026: 6 خيارات من Sonos Ace Ultra إلى Sony WH-CH730N",
+      "summary": "دليل لاختيار سماعة رأس لمشاهدة الأفلام في 2026: الصوت المكاني وDolby Atmos ووضوح الحوار والتأخير، مع 6 سماعات حالية من Sonos وApple وBose وSony وSennheiser.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%84%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-sonos-ace-u",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T15:55:44Z"
+    },
+    {
       "id": "edd0066f094537ef",
       "title": "كاليفورنيا تلزم الشركات بالإعلان عن التسريح بسبب الذكاء الاصطناعي بدءاً من 2027",
       "summary": "قانون جديد في كاليفورنيا يلزم الشركات بالإعلان عن التسريح الجماعي الناتج عن الذكاء الاصطناعي بدءاً من أول يناير 2027.",
@@ -118,17 +294,6 @@
       "published_at": "2026-12-12T14:07:43Z"
     },
     {
-      "id": "098b9388640d7d80",
-      "title": "Huawei Watch Air تصل أوروبا وبريطانيا: ساعة تيتانيوم بسمك 6.9 ملم وسعر يبدأ من 429 يورو",
-      "summary": "أعلنت هواوي السعر العالمي لساعة Huawei Watch Air الأنحف لديها: 429 يورو في أوروبا وبيع في بريطانيا من 20 يناير 2027.",
-      "url": "https://www.arageek.com/tech/huawei-watch-air-%d8%aa%d8%b5%d9%84-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T14:04:11Z"
-    },
-    {
       "id": "ff7ffab53086bcbb",
       "title": "Teenage Engineering’s KO-Amp is almost a knockout",
       "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…",
@@ -138,28 +303,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T14:00:00Z"
-    },
-    {
-      "id": "9d7ee318d21e589d",
-      "title": "أفضل برامج عائلة Logic Pro من أبل في 2026: من Logic Pro 13 إلى MainStage وGarageBand",
-      "summary": "دليل إلى أفضل برامج عائلة Logic Pro من أبل في 2026: الإصدارات الأحدث والأسعار ولمن يناسب كل برنامج، من الهواة إلى المحترفين.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-logic-pro-%d9%85%d9%86-%d8%a3%d8%a8%d9%84-%d9%81%d9%8a-2026-%d9%85%d9%86-logic-pro-13-%d8%a5%d9%84%d9%89-mainsta",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T13:54:48Z"
-    },
-    {
-      "id": "3dd26e0b100b8d4a",
-      "title": "WhatsApp يقيّد وكلاء الذكاء الاصطناعي المنافسين.. وInstinct وTwin أول المتضررين",
-      "summary": "WhatsApp يبدأ في 14 ديسمبر تقييد وكلاء الذكاء الاصطناعي المنافسين لـMeta، فتغادره Instinct وTwin في معظم الدول بينما يتوسع وكيل Muse.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d9%82%d9%8a%d9%91%d8%af-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T13:07:42Z"
     },
     {
       "id": "f53b4417e45da1c0",
@@ -184,17 +327,6 @@
       "published_at": "2026-12-12T13:00:00Z"
     },
     {
-      "id": "524ae0c1a3d57cc6",
-      "title": "أفضل برنامج للمحاسبة وإدارة الأموال في 2026: 8 برامج للشركات الصغيرة والميزانية الشخصية",
-      "summary": "من QuickBooks Online وXero وZoho Books للشركات إلى YNAB وMonarch Money للميزانية الشخصية: مقارنة الأسعار والمزايا والعيوب.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d8%a9-%d9%88%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d8%a7%d9%84-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T12:54:00Z"
-    },
-    {
       "id": "1d4072ce7e847b1b",
       "title": "لعبة Back 4 Blood 2 قيد التطوير بالفعل| إليك أبرز المعلومات حولها",
       "summary": "نعم الأخبار والتسريبات حقيقية ولعبة Back 4 Blood 2 قيد التطوير بالفعل ومن الواضح أن فريق التطوير ينوي تقديم تجربة متماسكة تعلمت من أخطاء الجزء الأول من اللعبة الذي صدر في 2021. وبالمناسبة الجزء الأول من اللعبة كان جيد…",
@@ -217,28 +349,6 @@
       "published_at": "2026-12-12T12:11:14Z"
     },
     {
-      "id": "fc39c4ddf578c230",
-      "title": "اختراق لدى مزود مدفوعات Ryanair يكشف بيانات نحو 500 ألف مسافر",
-      "summary": "اختراق لدى APEXX، مزود مدفوعات Ryanair، كشف أسماء وأرقام حجوزات نحو 500 ألف مسافر. ما الذي تسرّب، وكيف تحمي نفسك من الاحتيال؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%84%d8%af%d9%89-%d9%85%d8%b2%d9%88%d8%af-%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-ryanair-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T12:08:18Z"
-    },
-    {
-      "id": "eb8bca902e3362b5",
-      "title": "تسريب: iPhone Air 3 غائب عن خطط آبل حتى 2028.. هل تتوقف فئة الهاتف الأنحف؟",
-      "summary": "تسريب جديد يقول إن iPhone Air 3 غير موجود في خطط آبل لعامي 2027 و2028، ما يعني أن iPhone Air 2 قد يكون الجيل الأخير.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-iphone-air-3-%d8%ba%d8%a7%d8%a6%d8%a8-%d8%b9%d9%86-%d8%ae%d8%b7%d8%b7-%d8%a2%d8%a8%d9%84-%d8%ad%d8%aa%d9%89-2028-%d9%87%d9%84-%d8%aa%d8%aa%d9%88%d9%82%d9%81-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T12:03:43Z"
-    },
-    {
       "id": "23a5f48c1ebb51bf",
       "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
       "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
@@ -259,17 +369,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T12:00:00Z"
-    },
-    {
-      "id": "a6b45d7f3f3dcfcc",
-      "title": "أفضل طابعة لاسلكية (Wireless) في 2026: 6 طابعات تطبع من الهاتف والحاسوب دون أسلاك",
-      "summary": "6 طابعات لاسلكية تطبع من الهاتف والحاسوب عبر Wi-Fi، من Brother MFC-T780DW للبيت إلى Xerox C325 للمكاتب الصغيرة.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d8%a7%d8%b3%d9%84%d9%83%d9%8a%d8%a9-wireless-%d9%81%d9%8a-2026-6-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a7%d8%aa-%d8%aa%d8%b7%d8%a8%d8%b9-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T11:54:48Z"
     },
     {
       "id": "ad4a48e568740149",
@@ -338,10 +437,10 @@
       "published_at": "2026-12-12T06:00:00Z"
     },
     {
-      "id": "5bef858525e931b3",
-      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
-      "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
-      "url": "https://www.wired.com/story/sportsmans-warehouse-promo-code",
+      "id": "e8299f7ce93fd2cf",
+      "title": "Staples Promo Codes 40% Off in December 2026",
+      "summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
+      "url": "https://www.wired.com/story/staples-promo-codes",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -349,10 +448,10 @@
       "published_at": "2026-12-12T06:00:00Z"
     },
     {
-      "id": "49870378e4ac664f",
-      "title": "Booking.com Promo Codes: 20% Off | December 2026",
-      "summary": "Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.",
-      "url": "https://www.wired.com/story/booking-com-promo-code",
+      "id": "5bef858525e931b3",
+      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
+      "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
+      "url": "https://www.wired.com/story/sportsmans-warehouse-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -481,17 +580,6 @@
       "published_at": "2026-12-11T20:57:05Z"
     },
     {
-      "id": "e33600a400591e38",
-      "title": "Matic is making a robot with arms",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the…",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T20:46:00Z"
-    },
-    {
       "id": "36783ab9b79504ea",
       "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
       "summary": "Voyager 1 is now more than one light-day from Earth.",
@@ -501,39 +589,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-11T20:07:30Z"
-    },
-    {
-      "id": "cdd7e4cb8fbbf396",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5…",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T20:00:00Z"
-    },
-    {
-      "id": "0f8398da80a3b9a0",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T20:00:00Z"
-    },
-    {
-      "id": "39a22ea7a113763b",
-      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns…",
-      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T19:55:45Z"
     },
     {
       "id": "5c0c7f9ee626ba13",
@@ -624,28 +679,6 @@
       "published_at": "2026-12-11T16:10:27Z"
     },
     {
-      "id": "9dbc0fd0b014748e",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T16:05:06Z"
-    },
-    {
-      "id": "8f9b0b042c589703",
-      "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T15:59:27Z"
-    },
-    {
       "id": "e283305c5d7a3b88",
       "title": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
       "summary": "استعرضت شركة DOOGEE هاتف DOOGEE B20 Air ضمن معاينات سلسلة B20 بالتزامن مع معرض GITEX GLOBAL 2026 في دبي، مركزة على الجمع بين التصميم النحيف والشاشة الكبيرة والبطارية ذات السعة المرتفعة. يضيف الهاتف واجهة خلفية مضيئة…",
@@ -710,39 +743,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T08:01:46Z"
-    },
-    {
-      "id": "f2fe3f5e68f9af74",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T07:41:20Z"
-    },
-    {
-      "id": "b50c5b5deb393244",
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T06:13:00Z"
-    },
-    {
-      "id": "5bdecc29ce311baa",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T00:55:42Z"
     },
     {
       "id": "b6a071dbfd125908",
