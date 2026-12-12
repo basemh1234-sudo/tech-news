@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:58:58Z",
+  "generated_at": "2026-12-12T01:14:32Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "491ca8157d3b3263",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-12T00:11:21Z"
+    },
+    {
+      "id": "2e3814a3bb6f6cdb",
+      "title": "Cybercab من Tesla تبدأ نقل الركاب في ميامي.. سيارة أجرة بلا مقود ولا دواسات",
+      "summary": "بدأت Tesla تشغيل Cybercab في ميامي، أول مدينة خارج تكساس، مع 215 سيارة مسجلة في فلوريدا وخطط لإضافة الآلاف. ما الذي يميزها وما الذي ينقصها؟",
+      "url": "https://www.arageek.com/tech/cybercab-%d9%85%d9%86-tesla-%d8%aa%d8%a8%d8%af%d8%a3-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b1%d9%83%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d9%8a%d8%a7%d9%85%d9%8a-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d8%a3%d8%ac",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-12T00:07:26Z"
+    },
+    {
+      "id": "67bd1c066472a97a",
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:40:49Z"
+    },
+    {
+      "id": "5ba0b7f89621ab98",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-11T23:13:05Z"
+    },
+    {
+      "id": "b5f713b5022c54fb",
+      "title": "ماريلاند تعلن حالة الطوارئ بعد هجمات بالذكاء الاصطناعي على نظام إعانات البطالة",
+      "summary": "حاكم ماريلاند يعلن حالة الطوارئ ويستدعي الحرس الوطني بعد هجمات سيبرانية بالذكاء الاصطناعي أوقفت نظام إعانات البطالة في الولاية.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b1%d9%8a%d9%84%d8%a7%d9%86%d8%af-%d8%aa%d8%b9%d9%84%d9%86-%d8%ad%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:07:02Z"
+    },
+    {
+      "id": "8e79fa555efa7d41",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T22:44:19Z"
+    },
+    {
+      "id": "e0d5612be9fe0507",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-11T22:24:07Z"
+    },
+    {
+      "id": "bae83c00b20ef474",
+      "title": "أسماء المستخدمين في WhatsApp: من حجز الاسم إلى مفتاح من ستة رموز يصد الغرباء",
+      "summary": "كيف تطورت أسماء المستخدمين في WhatsApp منذ يونيو، ولماذا يختبر التطبيق مفتاحاً من ستة رموز بالأرقام والحروف لحمايتك من رسائل الغرباء.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%86-%d9%81%d9%8a-whatsapp-%d9%85%d9%86-%d8%ad%d8%ac%d8%b2-%d8%a7%d9%84%d8%a7%d8%b3%d9%85-%d8%a5%d9%84%d9%89",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-11T22:03:30Z"
+    },
     {
       "id": "f993dc8b974dd62e",
       "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
@@ -382,50 +470,6 @@
       "published_at": "2026-12-11T18:09:24Z"
     },
     {
-      "id": "1d349b7c81090464",
-      "title": "Mozilla تكشف 146 خللاً في Firefox خلال ثلاثة أسابيع بمساعدة GPT-6 Cyber",
-      "summary": "كيف استخدمت Mozilla نموذج GPT-6 Cyber من OpenAI لاكتشاف 146 خللاً في Firefox خلال ثلاثة أسابيع، بينها 17 ثغرة عالية الخطورة؟",
-      "url": "https://www.arageek.com/tech/mozilla-%d8%aa%d9%83%d8%b4%d9%81-146-%d8%ae%d9%84%d9%84%d8%a7%d9%8b-%d9%81%d9%8a-firefox-%d8%ae%d9%84%d8%a7%d9%84-%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d8%b3%d8%a7%d8%a8%d9%8a%d8%b9-%d8%a8%d9%85%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T18:07:21Z"
-    },
-    {
-      "id": "4741cd3297bc312f",
-      "title": "WhatsApp يختبر إرسال الصور والفيديوهات بجودتها الأصلية.. لمشتركي WhatsApp Plus فقط",
-      "summary": "WhatsApp يختبر خيار الجودة الأصلية لإرسال الصور والفيديوهات دون ضغط على Android، لكنه حتى الآن ميزة مدفوعة لمشتركي WhatsApp Plus.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a8%d8%ac%d9%88%d8%af%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T18:03:56Z"
-    },
-    {
-      "id": "8b47e1a6e13cd157",
-      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its…",
-      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T18:02:18Z"
-    },
-    {
-      "id": "e2ad9bd26cc2136b",
-      "title": "أفضل كاميرا لتصوير الحياة البرية في 2026: 6 كاميرات للطيور والحيوانات من Sony Alpha 1 II إلى OM-1 Mark II",
-      "summary": "اخترنا 6 كاميرات لتصوير الطيور والحيوانات في 2026، من سوني ونيكون وكانون وأو إم سيستم وباناسونيك، مع دليل لما يهم فعلًا قبل الشراء.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-2026-6-%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-11T18:00:06Z"
-    },
-    {
       "id": "31ce2166f70b1d9f",
       "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
       "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
@@ -470,17 +514,6 @@
       "published_at": "2026-12-11T16:27:59Z"
     },
     {
-      "id": "887fd371e8fb36f7",
-      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-11T16:25:10Z"
-    },
-    {
       "id": "e07f65f3a4356402",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
@@ -490,17 +523,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-11T16:10:27Z"
-    },
-    {
-      "id": "1d43ff7a3af0c580",
-      "title": "We may have spotted the first exomoons",
-      "summary": "We're not sure if the planet they're orbiting orbits a star.",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-11T16:08:58Z"
     },
     {
       "id": "9dbc0fd0b014748e",
@@ -516,7 +538,7 @@
     {
       "id": "8f9b0b042c589703",
       "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -657,10 +679,10 @@
       "published_at": "2026-12-11T06:13:00Z"
     },
     {
-      "id": "53f4dd50bd36b0ac",
-      "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
-      "summary": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
-      "url": "https://www.wired.com/story/priceline-promo-code",
+      "id": "ae43107e9bb3916d",
+      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+      "summary": "Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.",
+      "url": "https://www.wired.com/story/hydrow-discount-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -668,10 +690,10 @@
       "published_at": "2026-12-11T06:00:00Z"
     },
     {
-      "id": "797f3387aa6677d2",
-      "title": "Lego Promo Code | 20% Off December 2026",
-      "summary": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
-      "url": "https://www.wired.com/story/lego-promo-code",
+      "id": "3e0856337eff35b6",
+      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+      "summary": "Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.",
+      "url": "https://www.wired.com/story/hellofresh-coupon",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -679,10 +701,10 @@
       "published_at": "2026-12-11T06:00:00Z"
     },
     {
-      "id": "8b409044acf74ec5",
-      "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
-      "summary": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
-      "url": "https://www.wired.com/story/hotels-com-coupon",
+      "id": "84d332220d07d7e5",
+      "title": "Birdfy Discount Codes: 15% Off Sitewide",
+      "summary": "Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.",
+      "url": "https://www.wired.com/story/birdfy-discount-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -721,17 +743,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-11T00:55:42Z"
-    },
-    {
-      "id": "5b5227d7a2ca7fc5",
-      "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-10T23:08:36Z"
     },
     {
       "id": "b6a071dbfd125908",
@@ -831,17 +842,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-09T05:03:53Z"
-    },
-    {
-      "id": "9516829f8b935a51",
-      "title": "كاسبرسكي: 522 ألف ملف خبيث يوميًا في هجمات تنتحل أدوات الذكاء الاصطناعي",
-      "summary": "رصدت كاسبرسكي متوسطًا يوميًا بلغ 522 ألف ملف خبيث، وارتفع عدد الهجمات التي تنتحل أدوات الذكاء الاصطناعي إلى ثلاثة أضعاف مستواه في إحصاءات عام 2025.",
-      "url": "https://aitnews.com/2026/12/09/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-09T04:45:20Z"
     }
   ]
 }
