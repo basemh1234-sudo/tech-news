@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:02:17Z",
+  "generated_at": "2026-12-13T15:57:16Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "757892b5099b2f73",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T15:34:23Z"
+    },
+    {
+      "id": "a46c3cffa3eee48e",
+      "title": "My favorite albums of 2026",
+      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media…",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T15:30:00Z"
+    },
+    {
+      "id": "66d4820c8aaee1ba",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their…",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T15:28:44Z"
+    },
+    {
+      "id": "1a52568ccc2e2167",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with…",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "3651c963154d2b16",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "05b28cc7a82f37e8",
+      "title": "إضافات Gemini تصل عالميًا بحزم للإنتاجية والسفر والأعمال",
+      "summary": "أتاحت Google إضافات Gemini الجديدة للحسابات المؤهلة، لتجمع مهام مترابطة داخل المحادثة بدل الانتقال بين خدمات متفرقة. وتشمل الإتاحة جميع عملاء Google Workspace وخطة Workspace Individual والحسابات الشخصية، مع اشتراط بلوغ…",
+      "url": "https://arabhardware.net/news/gemini-app-plugins-global-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T14:37:00Z"
+    },
+    {
+      "id": "b70924667ac436de",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly…",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T14:00:00Z"
+    },
     {
       "id": "d0d712ba721709cf",
       "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
@@ -448,39 +525,6 @@
       "published_at": "2026-12-12T16:12:00Z"
     },
     {
-      "id": "208ca6731dea1ebb",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now…",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-12T16:00:00Z"
-    },
-    {
-      "id": "c9a5ebc75dd76d11",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the…",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-12T15:00:00Z"
-    },
-    {
-      "id": "ff7ffab53086bcbb",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-12T14:00:00Z"
-    },
-    {
       "id": "f53b4417e45da1c0",
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
@@ -488,17 +532,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T13:00:00Z"
-    },
-    {
-      "id": "584784bda73e866d",
-      "title": "Time to get back into Fortnite",
-      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This…",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T13:00:00Z"
     },
@@ -521,17 +554,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T12:00:00Z"
-    },
-    {
-      "id": "c08fd95bdd04a7c4",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T12:00:00Z"
     },
@@ -569,10 +591,10 @@
       "published_at": "2026-12-12T11:00:57Z"
     },
     {
-      "id": "c65720efef188768",
-      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-      "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026",
+      "id": "884ef5579822d232",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -655,17 +677,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-11T21:21:37Z"
-    },
-    {
-      "id": "0981bf5b168793ef",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-11T20:57:05Z"
     },
     {
       "id": "36783ab9b79504ea",
@@ -754,17 +765,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T09:20:00Z"
-    },
-    {
-      "id": "311434bbbf85dcd0",
-      "title": "إطلاق هاتف Xiaomi 18 رسميًا ببطارية ضخمة وكاميرتين بدقة 200 ميجابكسل",
-      "summary": "أعلنت شركة Xiaomi إطلاق هاتف Xiaomi 18 في الصين، لتضيف إلى سلسلتها الرائدة إصدارًا يجمع إمكانات التصوير والبطارية الكبيرة دون الشاشة الخلفية الموجودة في طرازات Pro. يأتي الإعلان ليكشف ما احتفظ به الهاتف من تجهيزات…",
-      "url": "https://arabhardware.net/news/xiaomi-18-launch-battery-cameras",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T08:52:43Z"
     },
     {
       "id": "b6a071dbfd125908",
