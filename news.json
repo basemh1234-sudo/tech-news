@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:20:39Z",
+  "generated_at": "2026-12-13T13:02:17Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "d0d712ba721709cf",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our…",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T13:00:00Z"
+    },
+    {
+      "id": "a65990b5cca2e3f9",
+      "title": "شركة GIGABYTE تستعرض أحدث منتجاتها خلال معرض GITEX 2026",
+      "summary": "خبر صحفي – ديسمبر 2026 — تستعد GIGABYTE ، الشركة العالمية الرائدة في مجال مكونات الحوسبة وحلول التكنولوجيا المتقدمة، لاستعراض مجموعتها المتكاملة من حلول الحوسبة المعتمدة على الذكاء الاصطناعي خلال معرض GITEX 2026 في دبي…",
+      "url": "https://arabhardware.net/news/gigabyte-gitex-2026-products",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T12:29:25Z"
+    },
+    {
+      "id": "9a313e22c379e2ca",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-13T12:05:14Z"
+    },
+    {
+      "id": "476d405c86ec6e4e",
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "url": "https://www.wired.com/review/rocco-essential-fridge",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-13T12:04:00Z"
+    },
+    {
+      "id": "aad00242dc582f0a",
+      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "95167ca5e60ba28a",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-13T11:30:00Z"
+    },
+    {
+      "id": "2ce819ba3c8c85d8",
+      "title": "OpenAI تطلق GPT-6.3 Astra بقدرات جديدة لتحليل الفيديو والصوت",
+      "summary": "بدأت OpenAI في 11 ديسمبر طرح نموذج GPT-6.3 Astra لمشتركي ChatGPT Plus وPro وBusiness، ليكون أول إصدار من سلسلة Astra قادرًا على تحليل مقاطع الفيديو والتسجيلات الصوتية مباشرة، دون الحاجة إلى تحويلها إلى تفريغه إلى نص (في…",
+      "url": "https://arabhardware.net/news/openai-gpt-6-3-astra-video-audio-analysis",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T11:01:24Z"
+    },
+    {
+      "id": "d4f82478980c63b8",
+      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-13T10:45:00Z"
+    },
     {
       "id": "b882262772f44307",
       "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
@@ -415,17 +503,6 @@
       "published_at": "2026-12-12T13:00:00Z"
     },
     {
-      "id": "1d4072ce7e847b1b",
-      "title": "لعبة Back 4 Blood 2 قيد التطوير بالفعل| إليك أبرز المعلومات حولها",
-      "summary": "نعم الأخبار والتسريبات حقيقية ولعبة Back 4 Blood 2 قيد التطوير بالفعل ومن الواضح أن فريق التطوير ينوي تقديم تجربة متماسكة تعلمت من أخطاء الجزء الأول من اللعبة الذي صدر في 2021. وبالمناسبة الجزء الأول من اللعبة كان جيد…",
-      "url": "https://arabhardware.net/articles/back-4-blood-2-details",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-12T12:30:00Z"
-    },
-    {
       "id": "44f45f9ac0f585a8",
       "title": "For sale: Custom space program, ready to launch",
       "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
@@ -492,17 +569,6 @@
       "published_at": "2026-12-12T11:00:57Z"
     },
     {
-      "id": "884ef5579822d232",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T10:30:00Z"
-    },
-    {
       "id": "c65720efef188768",
       "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
       "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
@@ -512,39 +578,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-12T10:30:00Z"
-    },
-    {
-      "id": "5bef858525e931b3",
-      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
-      "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
-      "url": "https://www.wired.com/story/sportsmans-warehouse-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T06:00:00Z"
-    },
-    {
-      "id": "3f92c9c96fcd9605",
-      "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
-      "summary": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
-      "url": "https://www.wired.com/story/lowes-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T06:00:00Z"
-    },
-    {
-      "id": "49870378e4ac664f",
-      "title": "Booking.com Promo Codes: 20% Off | December 2026",
-      "summary": "Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.",
-      "url": "https://www.wired.com/story/booking-com-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T06:00:00Z"
     },
     {
       "id": "3048d810ad554095",
@@ -578,17 +611,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-11T23:40:49Z"
-    },
-    {
-      "id": "5ba0b7f89621ab98",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-11T23:13:05Z"
     },
     {
       "id": "8e79fa555efa7d41",
@@ -690,17 +712,6 @@
       "published_at": "2026-12-11T19:25:36Z"
     },
     {
-      "id": "0a064d942e1d6b8a",
-      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-11T19:05:47Z"
-    },
-    {
       "id": "75e3121961855432",
       "title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
       "summary": "خبر صحفي: يمثل موسم الأعياد فرصة مثالية للارتقاء بتجربة استخدام الحاسوب، ومع حلول هذا الموسم، تسلط NVIDIA الضوء على أجهزة الكمبيوتر المكتبية والمحمولة المزودة ببطاقات GeForce RTX 50 Series، إلى جانب أجهزة RTX Spark…",
@@ -754,17 +765,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-11T08:52:43Z"
-    },
-    {
-      "id": "bcd396e02641ea44",
-      "title": "ثلاث خدمات جديدة لوزارة العمل تصل إلى منصة مصر الرقمية",
-      "summary": "أصبحت ثلاث خدمات جديدة تابعة لوزارة العمل متاحة إلكترونيًا عبر منصة مصر الرقمية، وفق إعلان رسمي نُشر في 10 ديسمبر. وتشمل إصدار شهادة قياس مستوى المهارة، وترخيص مزاولة المهنة، وتحديث المهنة في شهادة القيد المعروفة باسم…",
-      "url": "https://arabhardware.net/news/digital-egypt-labor-ministry-services",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T08:28:03Z"
     },
     {
       "id": "b6a071dbfd125908",
