@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:57:16Z",
+  "generated_at": "2026-12-13T18:58:52Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "ed97e6f820029829",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T18:46:34Z"
+    },
+    {
+      "id": "64245817432e5f4e",
+      "title": "كيف تقدم محتوى مميز يخدم مشروعك الناشئ وتسّوق له؟",
+      "summary": "المحتوى جزء أساسي من مشروعك التقني الذي تنوي بدأه، وأيًا كان هدفك من هذا المشروع، وأيًا كانت الخدمات التي ستقدمها من خلاله، أنت بحاجة لمحتوى جيد يظهر قيمة ما تقدمه، وما تمتلكه من قدرات، محتوى يظهر اختلافك ونقاط قوتك…",
+      "url": "https://www.arageek.com/tech/creating-good-content",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T18:30:00Z"
+    },
+    {
+      "id": "892d5fb7ee921db8",
+      "title": "تسريب يكشف سماعات Motorola بكاميرات مدمجة وتصميم مفتوح للأذن",
+      "summary": "كشفت صورة مسربة عن سماعات جديدة من شركة Motorola تحمل كاميرات مدمجة، في توجه قد يمنح المساعد الذكي وسيلة لرؤية ما يحيط بالمستخدم أثناء ارتدائها. تظهر السماعات بتصميم قريب من سلسلة Moto Buds Loop، وسط توقعات بارتباطها…",
+      "url": "https://arabhardware.net/news/motorola-earbuds-built-in-cameras",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T17:35:32Z"
+    },
+    {
+      "id": "5216e4db3e27d822",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T17:05:00Z"
+    },
+    {
+      "id": "241b7c1386884ad5",
+      "title": "خمسة أشخاص لهم الفضل لأن يكون الانترنت كما هو عليه اليوم",
+      "summary": "تعرف على خمسة من الأشخاص الذين ساهموا في جعل شبكة الانترنت التي نستخدمها اليوم بالشكل والقوة التي هي عليه.",
+      "url": "https://www.arageek.com/tech/five-men-enhanced-internet",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T17:00:00Z"
+    },
+    {
+      "id": "73f2cc9997769362",
+      "title": "جوجل تتيح إنشاء مهارات Gemini في Chrome بالمحادثة وتفعيلها تلقائيًا",
+      "summary": "أعلنت شركة جوجل تحديث مهارات Gemini في Chrome ، لتسهيل إعداد التعليمات التي يستخدمها المساعد في المهام المتكررة وتطبيقها أثناء التصفح. يستهدف التحديث تقليل الحاجة إلى إعادة شرح أسلوب العمل والتفضيلات في كل محادثة، مع…",
+      "url": "https://arabhardware.net/news/gemini-chrome-skills-automatic-update",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T16:43:42Z"
+    },
+    {
+      "id": "be0d035cc46cc858",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T16:00:00Z"
+    },
     {
       "id": "757892b5099b2f73",
       "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
@@ -105,6 +182,17 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-13T15:28:44Z"
+    },
+    {
+      "id": "c72f6612d7ff5671",
+      "title": "خلل في مدير مهام ويندوز يعرض سرعة المعالج خطأً دون خفض الأداء",
+      "summary": "أكدت مايكروسوفت وجود خلل قد يجعل «مدير المهام» في ويندوز 11 يعرض سرعة المعالج عند التردد الأساسي أو قيمة منخفضة ثابتة، بدلًا من إظهار تغير التردد لحظيًا. الخبر الأهم للمستخدم: الخلل في القراءة المعروضة فقط، ولا يعني أن…",
+      "url": "https://arabhardware.net/news/windows-task-manager-cpu-speed-bug",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-13T15:01:56Z"
     },
     {
       "id": "1a52568ccc2e2167",
@@ -248,28 +336,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-13T10:00:00Z"
-    },
-    {
-      "id": "e0206459614f0ca5",
-      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
-      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T06:30:50Z"
-    },
-    {
-      "id": "88cfeb0cfabf75b3",
-      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
-      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T03:16:02Z"
     },
     {
       "id": "e9f8d70b47414ab7",
@@ -481,50 +547,6 @@
       "published_at": "2026-12-12T17:20:14Z"
     },
     {
-      "id": "b118df9a9f321e4d",
-      "title": "روبوت Sprout من Amazon يسقط علبة القهوة.. والحلم روبوت في كل بيت",
-      "summary": "روبوت Sprout من Fauna التابعة لـ Amazon يمشي ويصعد الدرج لكنه يخطئ في جلب مشروب. ماذا تريد Amazon من الروبوتات المنزلية؟",
-      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa-sprout-%d9%85%d9%86-amazon-%d9%8a%d8%b3%d9%82%d8%b7-%d8%b9%d9%84%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d9%87%d9%88%d8%a9-%d9%88%d8%a7%d9%84%d8%ad%d9%84%d9%85-%d8%b1%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T17:07:59Z"
-    },
-    {
-      "id": "a04a294c95a5ec70",
-      "title": "Android 18 قد يكشف لك أخيراً سبب بطء الشحن اللاسلكي في هاتفك",
-      "summary": "شيفرة في أول نسخة تجريبية من Android 18 تكشف نظاماً يعرف لماذا يخفض الشاحن اللاسلكي قوته، من الحرارة إلى الأجسام الغريبة على القاعدة.",
-      "url": "https://www.arageek.com/tech/android-18-%d9%82%d8%af-%d9%8a%d9%83%d8%b4%d9%81-%d9%84%d9%83-%d8%a3%d8%ae%d9%8a%d8%b1%d8%a7%d9%8b-%d8%b3%d8%a8%d8%a8-%d8%a8%d8%b7%d8%a1-%d8%a7%d9%84%d8%b4%d8%ad%d9%86-%d8%a7%d9%84%d9%84%d8%a7%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T17:04:24Z"
-    },
-    {
-      "id": "2e72fc81efdfc571",
-      "title": "The best apps for tracking your reading and discovering new books",
-      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T16:35:55Z"
-    },
-    {
-      "id": "54013251d75393fd",
-      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T16:12:00Z"
-    },
-    {
       "id": "f53b4417e45da1c0",
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
@@ -534,6 +556,17 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-12T13:00:00Z"
+    },
+    {
+      "id": "1d4072ce7e847b1b",
+      "title": "لعبة Back 4 Blood 2 قيد التطوير بالفعل| إليك أبرز المعلومات حولها",
+      "summary": "نعم الأخبار والتسريبات حقيقية، ولعبة Back 4 Blood 2 قيد التطوير بالفعل، ومن الواضح أن فريق التطوير ينوي تقديم تجربة متماسكة تعلمت من أخطاء الجزء الأول من اللعبة الذي صدر في 2021. وبالمناسبة الجزء الأول من اللعبة، كان…",
+      "url": "https://arabhardware.net/articles/back-4-blood-2-details",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-12T12:30:00Z"
     },
     {
       "id": "44f45f9ac0f585a8",
@@ -611,28 +644,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-12T03:17:42Z"
-    },
-    {
-      "id": "491ca8157d3b3263",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T00:11:21Z"
-    },
-    {
-      "id": "67bd1c066472a97a",
-      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
-      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-11T23:40:49Z"
     },
     {
       "id": "8e79fa555efa7d41",
@@ -721,127 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-11T19:25:36Z"
-    },
-    {
-      "id": "75e3121961855432",
-      "title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
-      "summary": "خبر صحفي: يمثل موسم الأعياد فرصة مثالية للارتقاء بتجربة استخدام الحاسوب، ومع حلول هذا الموسم، تسلط NVIDIA الضوء على أجهزة الكمبيوتر المكتبية والمحمولة المزودة ببطاقات GeForce RTX 50 Series، إلى جانب أجهزة RTX Spark…",
-      "url": "https://arabhardware.net/news/nvidia-geforce-rtx-holiday-deals-2",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T16:27:59Z"
-    },
-    {
-      "id": "e283305c5d7a3b88",
-      "title": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
-      "summary": "استعرضت شركة DOOGEE هاتف DOOGEE B20 Air ضمن معاينات سلسلة B20 بالتزامن مع معرض GITEX GLOBAL 2026 في دبي، مركزة على الجمع بين التصميم النحيف والشاشة الكبيرة والبطارية ذات السعة المرتفعة. يضيف الهاتف واجهة خلفية مضيئة…",
-      "url": "https://arabhardware.net/news/doogee-b20-air-slim-smartphone",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T11:29:24Z"
-    },
-    {
-      "id": "45fc31983f2ccd04",
-      "title": "هواوي تطلق هاتف HUAWEI Pura X Max في إسطنبول إلى جانب منتجات جديدة",
-      "summary": "خبر صحفي: أقامت هواوي أمس فعالية الإطلاق العالمية للمنتجات المبتكرة “Widen the Wow” في إسطنبول بتركيا، وكشفت خلالها عن ثمانية منتجات جديدة للأسواق العالمية. وتصدر المجموعة هاتف HUAWEI Pura X Max، أول هاتف قابل للطي…",
-      "url": "https://arabhardware.net/news/huawei-pura-x-max-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T11:10:45Z"
-    },
-    {
-      "id": "b4defb77004b4b02",
-      "title": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
-      "summary": "خبر صحفي: خلال حفل The Game Awards 2026، كشفت Turtle Rock Studios عن Back 4 Blood 2، وهي لعبة تصويب تعاونية مبتكرة من منظور الشخص الأول تركز على مواجهة حشود الأعداء. واستنادًا إلى عقود من الخبرة التي أسهمت في تشكيل هذا…",
-      "url": "https://arabhardware.net/news/back-4-blood-2-announced",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-11T09:20:00Z"
-    },
-    {
-      "id": "b6a071dbfd125908",
-      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
-      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:56:50Z"
-    },
-    {
-      "id": "1dd1e8859a36b736",
-      "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
-      "summary": "تتوقع كاسبرسكي تسارع هجمات الاختراق في 2027 وتزايد استهداف بنية الذكاء الاصطناعي، مع انتشار أدوات هجومية تعتمد على الوكلاء وبرمجيات خبيثة تقاوم التحليل الآلي.",
-      "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:49:47Z"
-    },
-    {
-      "id": "b329dcdd71b52e42",
-      "title": "ميتا تطلق Muse في الإمارات لإنجاز المهام بالذكاء الاصطناعي",
-      "summary": "أطلقت ميتا Muse في الإمارات لتنفيذ مهام التسوق والحجز والبريد، مع دعم العربية واشتراط موافقة المستخدم قبل الشراء والإرسال، وإتاحة مجانية وباقات اختيارية.",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%8a%d8%aa%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:35:37Z"
-    },
-    {
-      "id": "d630204d8a011fdc",
-      "title": "إكسباند نورث ستار 2026 يناقش عوائد الذكاء الاصطناعي",
-      "summary": "ناقش إكسباند نورث ستار 2026 قياس عوائد الذكاء الاصطناعي، وجاهزية البنية التحتية، وفرص الشركات الناشئة في برامج الذكاء الاصطناعي السيادي وتطبيقاته التجارية.",
-      "url": "https://aitnews.com/2026/12/10/%d8%b9%d9%88%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:19:30Z"
-    },
-    {
-      "id": "e7ece337c1cdef04",
-      "title": "إريكسون واتصالات الإمارات تتعاونان لتطوير المجال الجوي الرقمي المدعوم بالجيل الخامس",
-      "summary": "إريكسون واتصالات الإمارات توقعان مذكرة تفاهم لدراسة تغطية الجيل الخامس بالطائرات المسيّرة، واستعادة الاتصالات ودعم الطوارئ والمناطق النائية.",
-      "url": "https://aitnews.com/2026/12/10/%d8%a5%d8%b1%d9%8a%d9%83%d8%b3%d9%88%d9%86-%d9%88%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%ac%d9%88%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T05:59:12Z"
-    },
-    {
-      "id": "690eb53ba2713ffc",
-      "title": "درباس: نستعد لطرح جدار حماية للنماذج اللغوية الكبيرة مطلع 2027",
-      "summary": "كشف توفيق درباس، المدير التنفيذي لمنطقة الشرق الأوسط وتركيا وأفريقيا في كاسبرسكي، أن الشركة طوّرت حلًا جديدًا باسم LLM Firewall لحماية النماذج اللغوية الكبيرة، على أن يتوفر في الأسواق مطلع عام 2027. جاء ذلك في مقابلة مع…",
-      "url": "https://aitnews.com/2026/12/10/%d8%af%d8%b1%d8%a8%d8%a7%d8%b3-%d9%86%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-%d8%ac%d8%af%d8%a7%d8%b1-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d9%84%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T05:15:02Z"
-    },
-    {
-      "id": "4bee2bd2949ba43e",
-      "title": "جاستن لي: QYRO تتخذ الإمارات بوابةً لدخول الشرق الأوسط بروبوتاتها الشخصية",
-      "summary": "كشف جاستن لي، نائب الرئيس للتسويق والمبيعات والخدمات ورئيس الأعمال الخارجية في شركة QYRO، في مقابلة خاصة مع “البوابة التقنية” على هامش فعاليات معرض جيتكس جلوبال 2026 في دبي، عن توجه الشركة لدخول أسواق الشرق الأوسط…",
-      "url": "https://aitnews.com/2026/12/10/%d8%ac%d8%a7%d8%b3%d8%aa%d9%86-%d9%84%d9%8a-qyro-%d8%aa%d8%aa%d8%ae%d8%b0-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9%d9%8b-%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T03:37:41Z"
     }
   ]
 }
