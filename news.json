@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:58:52Z",
+  "generated_at": "2026-12-13T21:56:10Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,105 @@
     }
   ],
   "items": [
+    {
+      "id": "19160af9e800082f",
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T21:51:05Z"
+    },
+    {
+      "id": "2443ddbb30d90a6f",
+      "title": "تقرير: OpenAI لم تحقق معظم أهداف إيراداتها في نوفمبر مع تباطؤ نموها",
+      "summary": "بحسب تقرير Wall Street Journal، لم تحقق OpenAI معظم أهداف إيراداتها في نوفمبر، ومنتجها للشركات جاء دون الهدف بنسبة 42%.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-openai-%d9%84%d9%85-%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d8%b9%d8%b8%d9%85-%d8%a3%d9%87%d8%af%d8%a7%d9%81-%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa%d9%87%d8%a7-%d9%81%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T21:07:12Z"
+    },
+    {
+      "id": "c68d3178dd5e1c43",
+      "title": "Xiaomi 18 رسمياً: بطارية 7250 ملي أمبير في هاتف صغير وسعر يبدأ من 5499 يواناً",
+      "summary": "أطلقت شاومي هاتف Xiaomi 18 في الصين ببطارية 7250 ملي أمبير وشاشة 6.4 بوصة وكاميرتين 200 ميغابكسل، بسعر يبدأ من 5499 يواناً.",
+      "url": "https://www.arageek.com/tech/xiaomi-18-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7250-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-%d8%b5%d8%ba%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T21:03:33Z"
+    },
+    {
+      "id": "3bf502189376b7fc",
+      "title": "داريو أمودي: الذكاء الاصطناعي تقنية مختلفة وقادة الرقائق والبرمجيات يستهينون بها",
+      "summary": "رئيس Anthropic داريو أمودي يقول في 60 Minutes إن الذكاء الاصطناعي تقنية لا يمكن التنبؤ بها، ويدعو قادة مثل هوانغ وزوكربيرغ إلى قلق أعمق على السلامة.",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%a7%d8%b1%d9%8a%d9%88-%d8%a3%d9%85%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%85%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T20:08:21Z"
+    },
+    {
+      "id": "98dd8dac792a02c0",
+      "title": "تسريب: Privacy Display 2.0 في Galaxy S27 Ultra أسطع بنسبة 40% في وضع الخصوصية",
+      "summary": "تسريب جديد يقول إن ميزة Privacy Display 2.0 في Galaxy S27 Ultra أسطع بنسبة 40% وأريح للعين، فما الذي يتغيّر في شاشة سامسونغ؟",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-privacy-display-2-0-%d9%81%d9%8a-galaxy-s27-ultra-%d8%a3%d8%b3%d8%b7%d8%b9-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-40-%d9%81%d9%8a-%d9%88%d8%b6%d8%b9-%d8%a7%d9%84%d8%ae%d8%b5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T20:03:47Z"
+    },
+    {
+      "id": "88738abe2da38ba9",
+      "title": "The best apps to make new friends right now",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T20:00:00Z"
+    },
+    {
+      "id": "f00b04e117995a59",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI…",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-13T19:43:13Z"
+    },
+    {
+      "id": "caef79540627ec14",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-13T19:33:17Z"
+    },
+    {
+      "id": "64ff331600974114",
+      "title": "تقرير: آبل تعيد التفكير في تعدد المهام على iPhone مع iOS 28",
+      "summary": "آبل تعمل على إعادة تصميم تعدد المهام والتنقل بين التطبيقات في iOS 28 بحسب Bloomberg، استعداداً لهواتف iPhone ذات الشاشات الأكبر.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a2%d8%a8%d9%84-%d8%aa%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d9%81%d9%83%d9%8a%d8%b1-%d9%81%d9%8a-%d8%aa%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d9%85%d9%87%d8%a7%d9%85-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T19:03:40Z"
+    },
     {
       "id": "ed97e6f820029829",
       "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
@@ -338,6 +437,28 @@
       "published_at": "2026-12-13T10:00:00Z"
     },
     {
+      "id": "e0206459614f0ca5",
+      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
+      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
+      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T06:30:50Z"
+    },
+    {
+      "id": "88cfeb0cfabf75b3",
+      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
+      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T03:16:02Z"
+    },
+    {
       "id": "e9f8d70b47414ab7",
       "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
       "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
@@ -393,17 +514,6 @@
       "published_at": "2026-12-12T20:07:44Z"
     },
     {
-      "id": "8505e02f86347157",
-      "title": "Gemini Live بتصميم جديد يتيح لك الكلام والكتابة في المحادثة نفسها",
-      "summary": "غوغل تنشر تصميماً جديداً لـ Gemini Live في تطبيق Gemini يتيح كتابة الأسئلة أثناء المحادثة الصوتية دون إنهائها، على Android وiPhone.",
-      "url": "https://www.arageek.com/tech/gemini-live-%d8%a8%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%84%d9%83-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T20:03:59Z"
-    },
-    {
       "id": "06c11a16b6c0e881",
       "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
       "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
@@ -426,28 +536,6 @@
       "published_at": "2026-12-12T19:13:02Z"
     },
     {
-      "id": "40228ac46e3d1c4f",
-      "title": "فخ بألعاب الفيديو يربك وكلاء الاختراق بالذكاء الاصطناعي.. وأحدهم يقضي 104 دقائق في NetHack",
-      "summary": "تجربة Tracebit تكشف كيف أبطأت ألعاب مثل Tetris وNetHack وكلاء اختراق بالذكاء الاصطناعي، وضاعفت وقت هجماتهم وتكلفتها.",
-      "url": "https://www.arageek.com/tech/%d9%81%d8%ae-%d8%a8%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%8a%d8%b1%d8%a8%d9%83-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T19:08:09Z"
-    },
-    {
-      "id": "1d5f7b4d2212a066",
-      "title": "تقنية 2 نانومتر الجديدة من سامسونغ أكفأ 2.6 مرة.. وقد تكون قلب Galaxy S27",
-      "summary": "سامسونغ تكشف تفاصيل تقنية SF2P بدقة 2 نانومتر التي يُرجّح أن يُصنع بها معالج Exynos 2700 المتوقع في هواتف Galaxy S27.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%86%d9%8a%d8%a9-2-%d9%86%d8%a7%d9%86%d9%88%d9%85%d8%aa%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%a3%d9%83%d9%81%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T19:03:52Z"
-    },
-    {
       "id": "8c98af624907356d",
       "title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
       "summary": "شاركت GIGABYTE في فعاليات معرض GITEX GLOBAL 2026، الذي أُقيم خلال الفترة من 8 إلى 11 ديسمبر في مركز دبي للمعارض بمدينة إكسبو دبي، وذلك من خلال جناحها H15-E30 بالقاعة 15، تحت شعار \"اكتشف مجموعة GIGABYTE المتكاملة لحلول…",
@@ -457,39 +545,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-12T18:55:00Z"
-    },
-    {
-      "id": "e2fd490c4609b74b",
-      "title": "موظفون سابقون في OpenAI وAnthropic يطلبون من المشرّعين إبطاء سباق الذكاء الاصطناعي",
-      "summary": "موظفان سابقان في فرق الأمان لدى OpenAI وAnthropic ينضمان إلى Encode لدعم قوانين تبطئ تطوير الذكاء الاصطناعي المتقدم. ما الذي رأوه في الداخل؟",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%88%d8%b8%d9%81%d9%88%d9%86-%d8%b3%d8%a7%d8%a8%d9%82%d9%88%d9%86-%d9%81%d9%8a-openai-%d9%88anthropic-%d9%8a%d8%b7%d9%84%d8%a8%d9%88%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b4%d8%b1%d9%91",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T18:06:34Z"
-    },
-    {
-      "id": "acec2d5952d256a4",
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T18:06:17Z"
-    },
-    {
-      "id": "497c89e285edf90b",
-      "title": "Galaxy Watch مع iPhone أخيراً: تطبيق مجاني مفتوح المصدر يكسر الحاجز",
-      "summary": "تطبيق Galaxios المجاني يتيح استخدام ساعة Galaxy Watch مع iPhone: إشعارات ومكالمات وبيانات صحية في Apple Health، مع قيود يجب معرفتها.",
-      "url": "https://www.arageek.com/tech/galaxy-watch-%d9%85%d8%b9-iphone-%d8%a3%d8%ae%d9%8a%d8%b1%d8%a7%d9%8b-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d9%85%d8%b5%d8%af%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T18:03:38Z"
     },
     {
       "id": "cf511da17a9b45bd",
@@ -503,28 +558,6 @@
       "published_at": "2026-12-12T18:00:00Z"
     },
     {
-      "id": "3c0dfe4adc743ad6",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T18:00:00Z"
-    },
-    {
-      "id": "90ea77f72bdc46b9",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-12T17:27:55Z"
-    },
-    {
       "id": "803a504f7307130c",
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
@@ -534,17 +567,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-12T17:24:57Z"
-    },
-    {
-      "id": "c6c5115e1786a6eb",
-      "title": "Ledger tells Taproot users to move funds",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent…",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-12T17:20:14Z"
     },
     {
       "id": "f53b4417e45da1c0",
@@ -646,6 +668,17 @@
       "published_at": "2026-12-12T03:17:42Z"
     },
     {
+      "id": "67bd1c066472a97a",
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:40:49Z"
+    },
+    {
       "id": "8e79fa555efa7d41",
       "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
       "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
@@ -732,6 +765,83 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-11T19:25:36Z"
+    },
+    {
+      "id": "b6a071dbfd125908",
+      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:56:50Z"
+    },
+    {
+      "id": "1dd1e8859a36b736",
+      "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
+      "summary": "تتوقع كاسبرسكي تسارع هجمات الاختراق في 2027 وتزايد استهداف بنية الذكاء الاصطناعي، مع انتشار أدوات هجومية تعتمد على الوكلاء وبرمجيات خبيثة تقاوم التحليل الآلي.",
+      "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:49:47Z"
+    },
+    {
+      "id": "b329dcdd71b52e42",
+      "title": "ميتا تطلق Muse في الإمارات لإنجاز المهام بالذكاء الاصطناعي",
+      "summary": "أطلقت ميتا Muse في الإمارات لتنفيذ مهام التسوق والحجز والبريد، مع دعم العربية واشتراط موافقة المستخدم قبل الشراء والإرسال، وإتاحة مجانية وباقات اختيارية.",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%8a%d8%aa%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:35:37Z"
+    },
+    {
+      "id": "d630204d8a011fdc",
+      "title": "إكسباند نورث ستار 2026 يناقش عوائد الذكاء الاصطناعي",
+      "summary": "ناقش إكسباند نورث ستار 2026 قياس عوائد الذكاء الاصطناعي، وجاهزية البنية التحتية، وفرص الشركات الناشئة في برامج الذكاء الاصطناعي السيادي وتطبيقاته التجارية.",
+      "url": "https://aitnews.com/2026/12/10/%d8%b9%d9%88%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:19:30Z"
+    },
+    {
+      "id": "e7ece337c1cdef04",
+      "title": "إريكسون واتصالات الإمارات تتعاونان لتطوير المجال الجوي الرقمي المدعوم بالجيل الخامس",
+      "summary": "إريكسون واتصالات الإمارات توقعان مذكرة تفاهم لدراسة تغطية الجيل الخامس بالطائرات المسيّرة، واستعادة الاتصالات ودعم الطوارئ والمناطق النائية.",
+      "url": "https://aitnews.com/2026/12/10/%d8%a5%d8%b1%d9%8a%d9%83%d8%b3%d9%88%d9%86-%d9%88%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%ac%d9%88%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T05:59:12Z"
+    },
+    {
+      "id": "690eb53ba2713ffc",
+      "title": "درباس: نستعد لطرح جدار حماية للنماذج اللغوية الكبيرة مطلع 2027",
+      "summary": "كشف توفيق درباس، المدير التنفيذي لمنطقة الشرق الأوسط وتركيا وأفريقيا في كاسبرسكي، أن الشركة طوّرت حلًا جديدًا باسم LLM Firewall لحماية النماذج اللغوية الكبيرة، على أن يتوفر في الأسواق مطلع عام 2027. جاء ذلك في مقابلة مع…",
+      "url": "https://aitnews.com/2026/12/10/%d8%af%d8%b1%d8%a8%d8%a7%d8%b3-%d9%86%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-%d8%ac%d8%af%d8%a7%d8%b1-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d9%84%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T05:15:02Z"
+    },
+    {
+      "id": "4bee2bd2949ba43e",
+      "title": "جاستن لي: QYRO تتخذ الإمارات بوابةً لدخول الشرق الأوسط بروبوتاتها الشخصية",
+      "summary": "كشف جاستن لي، نائب الرئيس للتسويق والمبيعات والخدمات ورئيس الأعمال الخارجية في شركة QYRO، في مقابلة خاصة مع “البوابة التقنية” على هامش فعاليات معرض جيتكس جلوبال 2026 في دبي، عن توجه الشركة لدخول أسواق الشرق الأوسط…",
+      "url": "https://aitnews.com/2026/12/10/%d8%ac%d8%a7%d8%b3%d8%aa%d9%86-%d9%84%d9%8a-qyro-%d8%aa%d8%aa%d8%ae%d8%b0-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9%d9%8b-%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T03:37:41Z"
     }
   ]
 }
