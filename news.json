@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:15:06Z",
+  "generated_at": "2026-12-14T21:54:21Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,193 @@
     }
   ],
   "items": [
+    {
+      "id": "d41e3dc39fce30c4",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T21:38:06Z"
+    },
+    {
+      "id": "58803a4184c7fc3f",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T21:28:02Z"
+    },
+    {
+      "id": "3ff0e67e7202a6d5",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T21:18:21Z"
+    },
+    {
+      "id": "51410c181ff8440b",
+      "title": "Apple تؤجل Siri Recap وLive Rewind لساعتها الذكية بعد مخاوف الخصوصية",
+      "summary": "أجّلت Apple ميزتي Siri Recap وLive Rewind في Apple Watch لتحسينهما بعد ملاحظات العملاء ومخاوف المدافعين عن الخصوصية.",
+      "url": "https://www.arageek.com/tech/apple-%d8%aa%d8%a4%d8%ac%d9%84-siri-recap-%d9%88live-rewind-%d9%84%d8%b3%d8%a7%d8%b9%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%a8%d8%b9%d8%af-%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T21:07:29Z"
+    },
+    {
+      "id": "32bbad6d2ff1b3ec",
+      "title": "WhatsApp يختبر الربط مع Google Calendar وOutlook لجدولة المكالمات من التقويم",
+      "summary": "يختبر WhatsApp إضافات لتقويم Google وOutlook تنشئ روابط مكالمات داخل دعوات المواعيد، ويمكن لمن لا يملك حساباً الانضمام من المتصفح.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a7%d9%84%d8%b1%d8%a8%d8%b7-%d9%85%d8%b9-google-calendar-%d9%88outlook-%d9%84%d8%ac%d8%af%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d9%84%d9%85%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T21:03:54Z"
+    },
+    {
+      "id": "8cb634bc3aad8b47",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T21:00:25Z"
+    },
+    {
+      "id": "b9889c98c5cd35ad",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates…",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-14T20:48:44Z"
+    },
+    {
+      "id": "3d2aa9220e1a9c06",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-14T20:41:52Z"
+    },
+    {
+      "id": "80887b3652abfdb6",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T20:12:41Z"
+    },
+    {
+      "id": "a19574c1cf7bdd91",
+      "title": "OpenAI تطلق Skydive: تحكّم في حاسوبك بصوتك عبر تطبيق ChatGPT",
+      "summary": "أطلقت OpenAI واجهة Skydive في تطبيق ChatGPT لأجهزة Mac، لتتحكم في حاسوبك بالصوت أو النص بسرعة أكبر من قدراتها السابقة.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b7%d9%84%d9%82-skydive-%d8%aa%d8%ad%d9%83%d9%91%d9%85-%d9%81%d9%8a-%d8%ad%d8%a7%d8%b3%d9%88%d8%a8%d9%83-%d8%a8%d8%b5%d9%88%d8%aa%d9%83-%d8%b9%d8%a8%d8%b1-%d8%aa%d8%b7%d8%a8%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T20:07:01Z"
+    },
+    {
+      "id": "63c33f8cbc651fc7",
+      "title": "ChatGPT يتحكم في حاسوبك بصوتك مع Skydive.. أسرع 17 مرة من قبل",
+      "summary": "أطلقت OpenAI ميزة Skydive التي تجعل ChatGPT يستخدم حاسوبك وينفذ أوامرك الصوتية فوراً تقريباً. إليك كيف تعمل ومن يستطيع استخدامها الآن.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%aa%d8%ad%d9%83%d9%85-%d9%81%d9%8a-%d8%ad%d8%a7%d8%b3%d9%88%d8%a8%d9%83-%d8%a8%d8%b5%d9%88%d8%aa%d9%83-%d9%85%d8%b9-skydive-%d8%a3%d8%b3%d8%b1%d8%b9-17-%d9%85%d8%b1%d8%a9-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T20:04:02Z"
+    },
+    {
+      "id": "60cb40264908a7a8",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T19:47:27Z"
+    },
+    {
+      "id": "624eccd8d74d2d89",
+      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
+      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-14T19:42:07Z"
+    },
+    {
+      "id": "1ff5afe52381b0d5",
+      "title": "One label is about to change how you shop online",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.…",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-14T19:41:50Z"
+    },
+    {
+      "id": "2ee69351b67c6834",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-14T19:38:11Z"
+    },
+    {
+      "id": "9828bdc533d4108b",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-14T19:32:28Z"
+    },
+    {
+      "id": "67b24b2fe5579890",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-14T19:20:57Z"
+    },
     {
       "id": "a5bba939614b9407",
       "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
@@ -327,17 +514,6 @@
       "published_at": "2026-12-14T17:01:57Z"
     },
     {
-      "id": "2c8bc51574567721",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-14T17:00:04Z"
-    },
-    {
       "id": "b0f6a68e63c755ea",
       "title": "Gemini AI is getting a Muse-like agentic makeover",
       "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
@@ -382,50 +558,6 @@
       "published_at": "2026-12-14T16:42:43Z"
     },
     {
-      "id": "bf79bd18dfb136a7",
-      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
-      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
-      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-14T16:38:52Z"
-    },
-    {
-      "id": "a681ce0d48de81b0",
-      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-14T16:21:38Z"
-    },
-    {
-      "id": "8a59cf6a4e6ff680",
-      "title": "Agency كلمة عام 2026 من Merriam-Webster.. والذكاء الاصطناعي وراء اختيارها",
-      "summary": "اختار قاموس Merriam-Webster كلمة Agency لعام 2026، لتعكس قلق البشر من فقدان السيطرة لصالح الذكاء الاصطناعي ورغبتهم في استعادتها.",
-      "url": "https://www.arageek.com/tech/agency-%d9%83%d9%84%d9%85%d8%a9-%d8%b9%d8%a7%d9%85-2026-%d9%85%d9%86-merriam-webster-%d9%88%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-14T16:09:32Z"
-    },
-    {
-      "id": "cbd9400045aa5262",
-      "title": "Android 18 يكشف بوضوح أي التطبيقات لا تعرف موقعك الدقيق",
-      "summary": "النسخة التجريبية الأولى من Android 18 تضيف سطراً يخبرك أن التطبيق يرى موقعك التقريبي فقط، وإعداداً يحمي زر الموقع لمرة واحدة.",
-      "url": "https://www.arageek.com/tech/android-18-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d9%88%d8%b6%d9%88%d8%ad-%d8%a3%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d9%84%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d9%85%d9%88%d9%82%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-14T16:03:51Z"
-    },
-    {
       "id": "81f57fc16c556e44",
       "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
       "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this…",
@@ -437,28 +569,6 @@
       "published_at": "2026-12-14T15:59:39Z"
     },
     {
-      "id": "c6ee10d330e0fd6d",
-      "title": "أفضل كاميرا للتصوير الليلي في 2026: 6 كاميرات للمدن المضاءة ودرب التبانة",
-      "summary": "دليل لاختيار أفضل كاميرا للتصوير الليلي في 2026: من Sony a7 V وNikon Z6III إلى Canon EOS R6 Mark III وFujifilm X100VI.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d9%84%d9%8a%d9%84%d9%8a-%d9%81%d9%8a-2026-6-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-14T15:55:17Z"
-    },
-    {
-      "id": "10012007c59bf3b3",
-      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-14T15:38:29Z"
-    },
-    {
       "id": "838918bef1629a84",
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
       "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a…",
@@ -468,50 +578,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-14T15:27:04Z"
-    },
-    {
-      "id": "edd575ffc02d9d1f",
-      "title": "DeepSeek تطلق V4.1-Flash-1214: نموذج يتحكم في تطبيقات حاسوبك وتدرّبه شرائح Nvidia وHuawei",
-      "summary": "DeepSeek تطلق نموذج V4.1-Flash-1214 بميزة Computer Use للتحكم في تطبيقات الحاسوب، بعد تدريبه على شرائح Nvidia وHuawei Ascend معاً.",
-      "url": "https://www.arageek.com/tech/deepseek-%d8%aa%d8%b7%d9%84%d9%82-v4-1-flash-1214-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%8a%d8%aa%d8%ad%d9%83%d9%85-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%ad%d8%a7%d8%b3%d9%88%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-14T15:08:16Z"
-    },
-    {
-      "id": "55d4d48ed4fc933b",
-      "title": "First Love is the most charming synth I’ve played in a long time",
-      "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across…",
-      "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-14T15:00:00Z"
-    },
-    {
-      "id": "87c1519317d95ceb",
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically…",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-14T15:00:00Z"
-    },
-    {
-      "id": "29e073ec73aecee1",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "summary": "Over the past six years, NASA has inked nearly 80 agreements with nations around the world to join its international effort to return humans to the Moon as part of the Artemis Program. These agreements, known as the…",
-      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-14T14:59:03Z"
     },
     {
       "id": "681bdb0c41a1f517",
@@ -569,17 +635,6 @@
       "published_at": "2026-12-14T13:29:00Z"
     },
     {
-      "id": "a5d2413de4f4855e",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-14T12:00:59Z"
-    },
-    {
       "id": "1933026a58686371",
       "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
       "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
@@ -633,28 +688,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-14T10:39:15Z"
-    },
-    {
-      "id": "19160af9e800082f",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-13T21:51:05Z"
-    },
-    {
-      "id": "88738abe2da38ba9",
-      "title": "The best apps to make new friends right now",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-13T20:00:00Z"
     },
     {
       "id": "892d5fb7ee921db8",
@@ -712,17 +745,6 @@
       "published_at": "2026-12-13T12:29:25Z"
     },
     {
-      "id": "9a313e22c379e2ca",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-13T12:05:14Z"
-    },
-    {
       "id": "e0206459614f0ca5",
       "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
       "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
@@ -743,28 +765,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-13T03:16:02Z"
-    },
-    {
-      "id": "44f45f9ac0f585a8",
-      "title": "For sale: Custom space program, ready to launch",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-12T12:11:14Z"
-    },
-    {
-      "id": "8142cddedda39fa3",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "summary": "Alan Bean was living out the life that previously only visionaries like Arthur C. Clarke wrote about. So it only makes sense that when the fourth person to walk on the Moon and then soon-to-be space station commander…",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-12T11:00:57Z"
     },
     {
       "id": "67bd1c066472a97a",
