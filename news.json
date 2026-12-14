@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:01:04Z",
+  "generated_at": "2026-12-14T10:47:37Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,138 @@
   ],
   "items": [
     {
+      "id": "c09a73b2da082af1",
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-14T10:45:00Z"
+    },
+    {
+      "id": "3a8450411dc5fa17",
+      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
+      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
+      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:39:15Z"
+    },
+    {
+      "id": "2812192360ad0d1a",
+      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing…",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-14T10:36:50Z"
+    },
+    {
+      "id": "3514e5ef43007a44",
+      "title": "سباق الذكاء الاصطناعي يرفع فاتورة أجهزة Wikimedia إلى 13 مليون دولار",
+      "summary": "مؤسسة Wikimedia التي تدير Wikipedia تقول إن فواتير الأجهزة تضاعفت ثلاث مرات في عام بسبب نقص الرقائق الذي تغذيه مراكز بيانات الذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d8%a7%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b1%d9%81%d8%b9-%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%a3%d8%ac%d9%87",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:08:05Z"
+    },
+    {
+      "id": "1e6327c3c0c6747d",
+      "title": "أفضل سماعة رأس من سنهايزر (Sennheiser) في 2026: من Momentum 5 إلى سماعات الاستوديو",
+      "summary": "دليل شراء لأفضل سماعات سينهايزر الحالية في 2026: سماعات لاسلكية بعزل للضوضاء، وسماعات أذن، وسماعات مفتوحة للمنزل والاستوديو.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%85%d9%86-%d8%b3%d9%86%d9%87%d8%a7%d9%8a%d8%b2%d8%b1-sennheiser-%d9%81%d9%8a-2026-%d9%85%d9%86-momentum-5-%d8%a5%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:03:13Z"
+    },
+    {
+      "id": "4dd380a6d8fbbe68",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-14T10:00:00Z"
+    },
+    {
+      "id": "d272b9422835fe22",
+      "title": "كوريا الجنوبية تطلق AI for All المجانية لمنافسة ChatGPT والخدمات الأجنبية",
+      "summary": "تطلق كوريا الجنوبية خدمة الذكاء الاصطناعي المجانية AI for All بدعم حكومي ونماذج محلية، بديلاً عن ChatGPT والخدمات الأجنبية المدفوعة.",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-ai-for-all-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d9%85%d9%86%d8%a7%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T09:07:29Z"
+    },
+    {
+      "id": "3c2e763a1605b43f",
+      "title": "تعطل WhatsApp وInstagram وFacebook حول العالم لساعات.. ما الذي نعرفه حتى الآن",
+      "summary": "تعطل واسع أصاب WhatsApp وInstagram وFacebook لدى آلاف المستخدمين حول العالم صباح الإثنين، وميتا لم تكشف السبب بعد. إليك ما حدث وما يمكنك فعله.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b9%d8%b7%d9%84-whatsapp-%d9%88instagram-%d9%88facebook-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%84%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T09:04:45Z"
+    },
+    {
+      "id": "3a3708315e6564f7",
+      "title": "أفضل كاميرا من جو برو (GoPro) في 2026: من Mission 1 Pro الاحترافية إلى HERO الاقتصادية",
+      "summary": "دليل شامل لأفضل كاميرات GoPro في 2026: Mission 1 Pro وHERO13 Black وMAX2 وLIT HERO وغيرها، مع المواصفات والأسعار ولمن تناسب كل كاميرا.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d9%86-%d8%ac%d9%88-%d8%a8%d8%b1%d9%88-gopro-%d9%81%d9%8a-2026-%d9%85%d9%86-mission-1-pro-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T08:59:49Z"
+    },
+    {
+      "id": "92add65d8fef65ef",
+      "title": "عطل عالمي يضرب WhatsApp وInstagram وFacebook.. وMeta تعتذر دون كشف السبب",
+      "summary": "تعطل واسع في تطبيقات Meta: صور WhatsApp لا تُرسل، وInstagram يتجمد، وFacebook يتعثر، وأكثر من 180 ألف بلاغ على Downdetector.",
+      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%8a%d8%b6%d8%b1%d8%a8-whatsapp-%d9%88instagram-%d9%88facebook-%d9%88meta-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d8%af%d9%88%d9%86-%d9%83%d8%b4%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T08:06:57Z"
+    },
+    {
+      "id": "53af52d5410fd91f",
+      "title": "كشف الشبيه في YouTube: ماذا تفحص الأداة وماذا تحتفظ من بياناتك؟",
+      "summary": "أداة كشف الشبيه في YouTube متاحة الآن لكل الحسابات من الهاتف. ماذا تفحص، وما البيانات التي تحتفظ بها، وهل يعني التنبيه حذف الفيديو؟",
+      "url": "https://www.arageek.com/tech/%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b4%d8%a8%d9%8a%d9%87-%d9%81%d9%8a-youtube-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a9-%d9%88%d9%85%d8%a7%d8%b0%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T08:03:43Z"
+    },
+    {
+      "id": "2e38c9950ed182f8",
+      "title": "أفضل لابتوب من مايكروسوفت في 2026: 5 أجهزة Surface من Laptop 13 إلى Laptop Ultra",
+      "summary": "دليل شراء أفضل حواسيب Surface Laptop من مايكروسوفت في 2026: المقاسات والمعالجات وشاشة الخصوصية والأسعار، ولمن يناسب كل جهاز.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d9%86-%d9%85%d8%a7%d9%8a%d9%83%d8%b1%d9%88%d8%b3%d9%88%d9%81%d8%aa-%d9%81%d9%8a-2026-5-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-surface",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T08:00:24Z"
+    },
+    {
       "id": "8ca067a4008a1947",
       "title": "أفضل هواتف للمسافرين في 2026: 6 هواتف ببطارية طويلة وشرائح eSIM من iPhone 18 Pro Max إلى Pixel 10a",
       "summary": "دليل لاختيار هاتف السفر في 2026: بطارية تصمد طوال اليوم، ودعم eSIM، واتصال بالأقمار الصناعية، وترجمة فورية، ومتانة تتحمل الرحلات.",
@@ -96,50 +228,6 @@
       "published_at": "2026-12-14T06:30:00Z"
     },
     {
-      "id": "c7fbcd494dee36a6",
-      "title": "عطل في Azure Storage يوقف 12 خدمة على الأقل وMicrosoft ترجّح تغييراً برمجياً",
-      "summary": "عطل في Microsoft Azure Storage أوقف 12 خدمة على الأقل في كل المناطق عدا الصين، وMicrosoft ترجّح تغييراً برمجياً خاطئاً وتنفي وجود هجوم.",
-      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d9%81%d9%8a-azure-storage-%d9%8a%d9%88%d9%82%d9%81-12-%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d9%88microsoft-%d8%aa%d8%b1%d8%ac%d9%91%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-14T00:07:34Z"
-    },
-    {
-      "id": "7343811b48e4eecb",
-      "title": "GPT-6.3 Astra يتعلم تشغيل ماسح ميكروفيلم آلي خلال 20 دقيقة",
-      "summary": "مؤرخ يختبر GPT-6.3 Astra من OpenAI على ماسح ميكروفيلم: تعلّم التشغيل في 20 دقيقة ومسح الصفحة في 3.7 ثانية بتكلفة نحو 50 سنتاً للبكرة.",
-      "url": "https://www.arageek.com/tech/gpt-6-3-astra-%d9%8a%d8%aa%d8%b9%d9%84%d9%85-%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d9%85%d8%a7%d8%b3%d8%ad-%d9%85%d9%8a%d9%83%d8%b1%d9%88%d9%81%d9%8a%d9%84%d9%85-%d8%a2%d9%84%d9%8a-%d8%ae%d9%84%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T23:07:03Z"
-    },
-    {
-      "id": "1c5136438f11d245",
-      "title": "مصطفى سليمان يرد على داريو أمودي: قليل من التواضع مطلوب تجاه هوانغ وزوكربيرغ",
-      "summary": "رئيس Microsoft AI مصطفى سليمان يرد على انتقاد داريو أمودي لجنسن هوانغ ومارك زوكربيرغ، ويجدد اعتراضه على طريقة تدريب Claude.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%b5%d8%b7%d9%81%d9%89-%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d9%86-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%b1%d9%8a%d9%88-%d8%a3%d9%85%d9%88%d8%af%d9%8a-%d9%82%d9%84%d9%8a%d9%84-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T22:07:24Z"
-    },
-    {
-      "id": "889f97c33d0c0def",
-      "title": "Apple Watch على موعد مع تصميم جديد كلياً ونظام watchOS 28 مختلف في 2027",
-      "summary": "تقرير من Bloomberg: آبل تجهز تصميماً جديداً لساعات Apple Watch الثلاث وإعادة تفكير جذرية في watchOS 28 تركز على الصحة.",
-      "url": "https://www.arageek.com/tech/apple-watch-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%b9-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d9%83%d9%84%d9%8a%d8%a7%d9%8b-%d9%88%d9%86%d8%b8%d8%a7%d9%85-watchos-28",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T22:03:41Z"
-    },
-    {
       "id": "19160af9e800082f",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
@@ -149,50 +237,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-13T21:51:05Z"
-    },
-    {
-      "id": "2443ddbb30d90a6f",
-      "title": "تقرير: OpenAI لم تحقق معظم أهداف إيراداتها في نوفمبر مع تباطؤ نموها",
-      "summary": "بحسب تقرير Wall Street Journal، لم تحقق OpenAI معظم أهداف إيراداتها في نوفمبر، ومنتجها للشركات جاء دون الهدف بنسبة 42%.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-openai-%d9%84%d9%85-%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d8%b9%d8%b8%d9%85-%d8%a3%d9%87%d8%af%d8%a7%d9%81-%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa%d9%87%d8%a7-%d9%81%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T21:07:12Z"
-    },
-    {
-      "id": "c68d3178dd5e1c43",
-      "title": "Xiaomi 18 رسمياً: بطارية 7250 ملي أمبير في هاتف صغير وسعر يبدأ من 5499 يواناً",
-      "summary": "أطلقت شاومي هاتف Xiaomi 18 في الصين ببطارية 7250 ملي أمبير وشاشة 6.4 بوصة وكاميرتين 200 ميغابكسل، بسعر يبدأ من 5499 يواناً.",
-      "url": "https://www.arageek.com/tech/xiaomi-18-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7250-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-%d8%b5%d8%ba%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T21:03:33Z"
-    },
-    {
-      "id": "3bf502189376b7fc",
-      "title": "داريو أمودي: الذكاء الاصطناعي تقنية مختلفة وقادة الرقائق والبرمجيات يستهينون بها",
-      "summary": "رئيس Anthropic داريو أمودي يقول في 60 Minutes إن الذكاء الاصطناعي تقنية لا يمكن التنبؤ بها، ويدعو قادة مثل هوانغ وزوكربيرغ إلى قلق أعمق على السلامة.",
-      "url": "https://www.arageek.com/tech/%d8%af%d8%a7%d8%b1%d9%8a%d9%88-%d8%a3%d9%85%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%85%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T20:08:21Z"
-    },
-    {
-      "id": "98dd8dac792a02c0",
-      "title": "تسريب: Privacy Display 2.0 في Galaxy S27 Ultra أسطع بنسبة 40% في وضع الخصوصية",
-      "summary": "تسريب جديد يقول إن ميزة Privacy Display 2.0 في Galaxy S27 Ultra أسطع بنسبة 40% وأريح للعين، فما الذي يتغيّر في شاشة سامسونغ؟",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-privacy-display-2-0-%d9%81%d9%8a-galaxy-s27-ultra-%d8%a3%d8%b3%d8%b7%d8%b9-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-40-%d9%81%d9%8a-%d9%88%d8%b6%d8%b9-%d8%a7%d9%84%d8%ae%d8%b5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T20:03:47Z"
     },
     {
       "id": "88738abe2da38ba9",
@@ -558,17 +602,6 @@
       "published_at": "2026-12-12T18:00:00Z"
     },
     {
-      "id": "803a504f7307130c",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-12T17:24:57Z"
-    },
-    {
       "id": "f53b4417e45da1c0",
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
@@ -624,17 +657,6 @@
       "published_at": "2026-12-12T11:30:00Z"
     },
     {
-      "id": "319df0cf57ebb351",
-      "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-      "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-      "url": "https://www.wired.com/story/gifts-for-book-lovers",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T11:04:00Z"
-    },
-    {
       "id": "8142cddedda39fa3",
       "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
       "summary": "Alan Bean was living out the life that previously only visionaries like Arthur C. Clarke wrote about. So it only makes sense that when the fourth person to walk on the Moon and then soon-to-be space station commander…",
@@ -644,17 +666,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-12T11:00:57Z"
-    },
-    {
-      "id": "884ef5579822d232",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-12T10:30:00Z"
     },
     {
       "id": "3048d810ad554095",
@@ -831,17 +842,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-10T05:15:02Z"
-    },
-    {
-      "id": "4bee2bd2949ba43e",
-      "title": "جاستن لي: QYRO تتخذ الإمارات بوابةً لدخول الشرق الأوسط بروبوتاتها الشخصية",
-      "summary": "كشف جاستن لي، نائب الرئيس للتسويق والمبيعات والخدمات ورئيس الأعمال الخارجية في شركة QYRO، في مقابلة خاصة مع “البوابة التقنية” على هامش فعاليات معرض جيتكس جلوبال 2026 في دبي، عن توجه الشركة لدخول أسواق الشرق الأوسط…",
-      "url": "https://aitnews.com/2026/12/10/%d8%ac%d8%a7%d8%b3%d8%aa%d9%86-%d9%84%d9%8a-qyro-%d8%aa%d8%aa%d8%ae%d8%b0-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9%d9%8b-%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T03:37:41Z"
     }
   ]
 }
