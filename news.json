@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:56:10Z",
+  "generated_at": "2026-12-14T01:18:00Z",
   "sources": [
     {
       "id": "verge",
@@ -74,8 +74,52 @@
   ],
   "items": [
     {
+      "id": "c7fbcd494dee36a6",
+      "title": "عطل في Azure Storage يوقف 12 خدمة على الأقل وMicrosoft ترجّح تغييراً برمجياً",
+      "summary": "عطل في Microsoft Azure Storage أوقف 12 خدمة على الأقل في كل المناطق عدا الصين، وMicrosoft ترجّح تغييراً برمجياً خاطئاً وتنفي وجود هجوم.",
+      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d9%81%d9%8a-azure-storage-%d9%8a%d9%88%d9%82%d9%81-12-%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d9%88microsoft-%d8%aa%d8%b1%d8%ac%d9%91%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-14T00:07:34Z"
+    },
+    {
+      "id": "7343811b48e4eecb",
+      "title": "GPT-6.3 Astra يتعلم تشغيل ماسح ميكروفيلم آلي خلال 20 دقيقة",
+      "summary": "مؤرخ يختبر GPT-6.3 Astra من OpenAI على ماسح ميكروفيلم: تعلّم التشغيل في 20 دقيقة ومسح الصفحة في 3.7 ثانية بتكلفة نحو 50 سنتاً للبكرة.",
+      "url": "https://www.arageek.com/tech/gpt-6-3-astra-%d9%8a%d8%aa%d8%b9%d9%84%d9%85-%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d9%85%d8%a7%d8%b3%d8%ad-%d9%85%d9%8a%d9%83%d8%b1%d9%88%d9%81%d9%8a%d9%84%d9%85-%d8%a2%d9%84%d9%8a-%d8%ae%d9%84%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T23:07:03Z"
+    },
+    {
+      "id": "1c5136438f11d245",
+      "title": "مصطفى سليمان يرد على داريو أمودي: قليل من التواضع مطلوب تجاه هوانغ وزوكربيرغ",
+      "summary": "رئيس Microsoft AI مصطفى سليمان يرد على انتقاد داريو أمودي لجنسن هوانغ ومارك زوكربيرغ، ويجدد اعتراضه على طريقة تدريب Claude.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b5%d8%b7%d9%81%d9%89-%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d9%86-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%b1%d9%8a%d9%88-%d8%a3%d9%85%d9%88%d8%af%d9%8a-%d9%82%d9%84%d9%8a%d9%84-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T22:07:24Z"
+    },
+    {
+      "id": "889f97c33d0c0def",
+      "title": "Apple Watch على موعد مع تصميم جديد كلياً ونظام watchOS 28 مختلف في 2027",
+      "summary": "تقرير من Bloomberg: آبل تجهز تصميماً جديداً لساعات Apple Watch الثلاث وإعادة تفكير جذرية في watchOS 28 تركز على الصحة.",
+      "url": "https://www.arageek.com/tech/apple-watch-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%b9-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ac%d8%af%d9%8a%d8%af-%d9%83%d9%84%d9%8a%d8%a7%d9%8b-%d9%88%d9%86%d8%b8%d8%a7%d9%85-watchos-28",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-13T22:03:41Z"
+    },
+    {
       "id": "19160af9e800082f",
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
       "source_id": "techcrunch",
@@ -215,17 +259,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-13T17:05:00Z"
-    },
-    {
-      "id": "241b7c1386884ad5",
-      "title": "خمسة أشخاص لهم الفضل لأن يكون الانترنت كما هو عليه اليوم",
-      "summary": "تعرف على خمسة من الأشخاص الذين ساهموا في جعل شبكة الانترنت التي نستخدمها اليوم بالشكل والقوة التي هي عليه.",
-      "url": "https://www.arageek.com/tech/five-men-enhanced-internet",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-13T17:00:00Z"
     },
     {
       "id": "73f2cc9997769362",
@@ -470,28 +503,6 @@
       "published_at": "2026-12-12T22:10:44Z"
     },
     {
-      "id": "1ca4fb037174e042",
-      "title": "Google تعلّق عملها مع Mercor بحسب Forbes.. والشركة تواجه اتهامات تتعلق بالصين",
-      "summary": "تقرير لـ Forbes: Google علّقت عملها مع Mercor لتصنيف البيانات، في وقت تواجه فيه الشركة اتهامات بمساعدة شركات ذكاء اصطناعي صينية.",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d8%b9-mercor-%d8%a8%d8%ad%d8%b3%d8%a8-forbes-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%88%d8%a7%d8%ac%d9%87",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T21:07:11Z"
-    },
-    {
-      "id": "b775d30da09bade5",
-      "title": "ثغرات في برنامج MediaTek للواي فاي تسمح بدخول شبكات بعض الراوترات دون كلمة سر",
-      "summary": "باحث أمني ينشر ثغرات في برنامج MediaTek لشرائح الواي فاي تطال راوترات من أسوس وTP-Link وشاومي، أخطرها دخول الشبكة دون كلمة السر.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-mediatek-%d9%84%d9%84%d9%88%d8%a7%d9%8a-%d9%81%d8%a7%d9%8a-%d8%aa%d8%b3%d9%85%d8%ad-%d8%a8%d8%af%d8%ae%d9%88%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T21:04:09Z"
-    },
-    {
       "id": "1fdd10391b26468c",
       "title": "Google may have paused its work with data labeling startup Mercor",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -501,17 +512,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-12T20:50:56Z"
-    },
-    {
-      "id": "ffdbd43fb632ccf6",
-      "title": "أمينة الخصوصية في إفلاس Character.AI: أكثر من 100 مليون مستخدم قد يكونون قاصرين",
-      "summary": "تقرير قُدّم لمحكمة الإفلاس يكشف أن Character.AI جمعت بيانات 190 مليون مستخدم، وقد يكون أكثر من 100 مليون منهم دون 18 عاماً.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%85%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a5%d9%81%d9%84%d8%a7%d8%b3-character-ai-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-100-%d9%85%d9%84%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-12T20:07:44Z"
     },
     {
       "id": "06c11a16b6c0e881",
