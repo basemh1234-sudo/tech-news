@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:02:25Z",
+  "generated_at": "2026-12-16T00:57:34Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,138 @@
   ],
   "items": [
     {
+      "id": "a0fb9b3e4b4ff77a",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T00:30:00Z"
+    },
+    {
+      "id": "2d368735e371453f",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T00:28:40Z"
+    },
+    {
+      "id": "2fdc403f49bec589",
+      "title": "شريحة OpenAI الخاصة تتفوق على Nvidia في اختبار الوكلاء الذكية بكفاءة تصل إلى 17 ضعفاً",
+      "summary": "اختبارات SemiAnalysis تكشف أن شريحة OpenAI الخاصة Jalapeño تقدم أداءً لكل واط يصل إلى 17 ضعف Vera Rubin من Nvidia في مهام الوكلاء.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-openai-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-nvidia-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T00:06:50Z"
+    },
+    {
+      "id": "30311b347e62b076",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-15T23:48:41Z"
+    },
+    {
+      "id": "b02f2ca4e8c433e7",
+      "title": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
+      "summary": "كشف أرافيند سرينيفاس، المؤسس المشارك والرئيس التنفيذي لشركة Perplexity، أن جولتها التمويلية الأخيرة أُغلقت عند تقييم 35 مليار دولار بدعم كبير من NVIDIA ، في تحديث نشره على منصة X استعرض فيه أرقام الشركة قبل دخول عام…",
+      "url": "https://arabhardware.net/news/perplexity-35b-valuation-nvidia",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T23:48:35Z"
+    },
+    {
+      "id": "df36a00369765391",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-15T23:35:00Z"
+    },
+    {
+      "id": "52e1b77d0fbb370e",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-15T23:33:33Z"
+    },
+    {
+      "id": "3d957d26c2555a1f",
+      "title": "Anthropic ترفض طلب البرلمان البريطاني الثاني لرؤية تقرير METR كاملاً ولو بشكل سري",
+      "summary": "Anthropic ترفض مجدداً تسليم البرلمان البريطاني تقرير METR للأمان دون حجب، وتعرض بدلاً منه جلسة إحاطة سرية. ما القصة؟",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b1%d9%81%d8%b6-%d8%b7%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-15T23:07:57Z"
+    },
+    {
+      "id": "426840bb56e0c85e",
+      "title": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
+      "summary": "أعلنت Xbox عن إضافة عدد من ألعاب Bandai Namco وFromSoftware إلى ميزة تحويل الأقراص إلى نسخ رقمية (Disc-to-Digital)، وعلى رأسها Elden Ring وسلسلة Dark Souls، ليصبح بإمكان من يملك القرص تشغيل اللعبة دون إبقائه داخل…",
+      "url": "https://arabhardware.net/news/xbox-disc-to-digital-bandai-namco",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T22:48:36Z"
+    },
+    {
+      "id": "982d6aadcefea493",
+      "title": "Ask Music وAsk the App Store.. أكواد iOS 27.4 تكشف بحثاً بالمحادثة في تطبيقات آبل",
+      "summary": "أكواد في الإصدار التجريبي من iOS 27.4 تكشف ميزتي Ask Music وAsk the App Store للبحث بالمحادثة في Apple Music ومتجر التطبيقات.",
+      "url": "https://www.arageek.com/tech/ask-music-%d9%88ask-the-app-store-%d8%a3%d9%83%d9%88%d8%a7%d8%af-ios-27-4-%d8%aa%d9%83%d8%b4%d9%81-%d8%a8%d8%ad%d8%ab%d8%a7%d9%8b-%d8%a8%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a9-%d9%81%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-15T22:03:18Z"
+    },
+    {
+      "id": "fdaad2d3b291f609",
+      "title": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
+      "summary": "وقعت الهيئة الناظمة للاتصالات والبريد في سوريا اليوم الثلاثاء وثيقة ترخيص لشركة SpaceX لتقديم خدمة ستارلينك (Starlink) للإنترنت عبر الأقمار الصناعية داخل البلاد، بحضور وزير الاتصالات وتقانة المعلومات عبد السلام هيكل…",
+      "url": "https://arabhardware.net/news/syria-starlink-license",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:55:38Z"
+    },
+    {
+      "id": "d8ed59877f8f3105",
+      "title": "سامسونج وجوجل تبدآن بيع نظاراتهما الذكية بسعر يبدأ من 395 دولارًا",
+      "summary": "خبر صحفي- بدأت سامسونج وجوجل رسميًا بيع النظارات الذكية (Intelligent Eyewear) يوم 10 ديسمبر في الولايات المتحدة وكوريا الجنوبية، بتصاميم من علامتي Gentle Monster وWarby Parker وبمساعد Gemini مدمج داخل الإطار، بعد نحو…",
+      "url": "https://arabhardware.net/news/samsung-google-intelligent-eyewear-sale",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:48:06Z"
+    },
+    {
       "id": "d61874cec5e1b99f",
       "title": "Gemini’s computer use is now free on Mac",
       "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch…",
@@ -85,6 +217,28 @@
       "published_at": "2026-12-15T21:45:14Z"
     },
     {
+      "id": "eda0b320dca87d8f",
+      "title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
+      "summary": "حذّر الحساب الرسمي لشركة Sapphire في اليابان من احتمال ارتفاع أسعار كروت الشاشة AMD Radeon مجددًا، ناصحًا الراغبين في الشراء بعدم الانتظار طويلًا. وبحسب موقعي Tom's Hardware وWccftech، شمل التحذير كروت RX 9050 بذاكرة 8…",
+      "url": "https://arabhardware.net/news/sapphire-radeon-gpu-price-hike-warning",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:45:00Z"
+    },
+    {
+      "id": "10c9d44a3cf53c49",
+      "title": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
+      "summary": "خبر صحفي- كشفت شركة MSI عن كارت الشاشة GeForce RTX 5070 12G DOCTOR DOOM EDITION OC، وهو إصدار خاص مستوحى من فيلم Avengers: Doomsday الذي تستعد Marvel Studios لطرحه في دور العرض، ويأتي داخل علبة تضم مجسمًا لشخصية Doctor…",
+      "url": "https://arabhardware.net/news/msi-rtx-5070-doctor-doom-edition",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:34:23Z"
+    },
+    {
       "id": "6946ee3607c0dbe6",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
@@ -94,6 +248,28 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-15T21:34:10Z"
+    },
+    {
+      "id": "5ac37f10c852968a",
+      "title": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
+      "summary": "خبر صحفي- أعلنت شركة Fenris Creations، المطوّرة للعبتي EVE Online وEVE Vanguard (المعروفة سابقًا باسم CCP Games)، في تحديث أمني نشرته يوم 11 ديسمبر 2026، أن طرفًا ثالثًا حصل في 5 ديسمبر على بيانات اعتماد داخلية لخدمة…",
+      "url": "https://arabhardware.net/news/eve-online-data-breach",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:23:47Z"
+    },
+    {
+      "id": "2535dad497cdeec3",
+      "title": "لعبة Silver Palace تنطلق رسميًا على PC وPS5 بعد 35 مليون تسجيل مسبق",
+      "summary": "خبر صحفي- أعلنت Elementa إطلاق لعبتها Silver Palace رسميًا حول العالم في 14 ديسمبر 2026 على الحاسب الشخصي وبلايستيشن 5 وأجهزة iOS وأندرويد في وقت واحد، بعدما تجاوزت أعداد التسجيل المسبق 35 مليونًا. وبدأ تشغيل اللعبة عند…",
+      "url": "https://arabhardware.net/news/silver-palace-global-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:13:10Z"
     },
     {
       "id": "6a422d4cf6b38933",
@@ -129,6 +305,28 @@
       "published_at": "2026-12-15T21:04:10Z"
     },
     {
+      "id": "829e2eac3ed476b0",
+      "title": "11 bit studios تطلق The Surge آخر إضافات لعبة Frostpunk 2 رسميًا",
+      "summary": "خبر صحفي- تطلق 11 bit studios اليوم إضافة The Surge للعبة Frostpunk 2 على الحاسب الشخصي والمنصات المنزلية، وهي الإضافة الثالثة والأخيرة للعبة بناء المدن الاستراتيجية. وتقدم الإضافة سيناريو قصصيًا كاملًا بنهايات متعددة…",
+      "url": "https://arabhardware.net/news/frostpunk-2-the-surge-expansion",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T21:02:33Z"
+    },
+    {
+      "id": "a2f36c9de99b75ff",
+      "title": "8 ألعاب مجانية جديدة على متجر Steam قبل انطلاق تخفيضات الشتاء",
+      "summary": "وصلت إلى متجر Steam ثماني ألعاب جديدة يمكن تحميلها وإضافتها إلى مكتبتك دون مقابل، وذلك قبل أيام من فتح Valve موسم تخفيضات الشتاء على المتجر يوم 17 ديسمبر الجاري. وبمراجعة صفحات هذه الألعاب الثماني على متجر Steam يوم 14…",
+      "url": "https://arabhardware.net/news/steam-free-games-december-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-15T20:51:56Z"
+    },
+    {
       "id": "8e77cb9a926838a5",
       "title": "A new kind of cyberattack is targeting coding agents",
       "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
@@ -138,28 +336,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-15T20:49:47Z"
-    },
-    {
-      "id": "c6aef77fc19457b6",
-      "title": "لعبة Palworld تصل إلى متجر Epic Games مع عناصر مجانية في Fortnite",
-      "summary": "خبر صحفي- أعلنت شركة Pocketpair أن لعبة Palworld تصل إلى متجر Epic Games اليوم 15 ديسمبر 2026، بالتزامن مع طرح تحديثها الكبير v1.1 الذي يحمل اسم Side by Side، مع مكافأة تمنح كل من يشتري اللعبة من المتجر عنصرين تجميليين…",
-      "url": "https://arabhardware.net/news/palworld-epic-games-store-fortnite",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:41:19Z"
-    },
-    {
-      "id": "94796b23e89a6e9a",
-      "title": "مصر تخسر أول مباراتين لها في Counter-Strike 2 ببطولة WEC 2026",
-      "summary": "خسر المنتخب المصري لـ Counter-Strike 2 مباراتيه الأوليين في اليوم الأول من بطولة العالم للرياضات الإلكترونية WEC 2026 المقامة في إندونيسيا، إذ تلقى الخسارة أمام كازاخستان ثم أمام الولايات المتحدة بنتيجة 1-0 في كل مباراة…",
-      "url": "https://arabhardware.net/news/egypt-cs2-wec-2026-day-one",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:30:43Z"
     },
     {
       "id": "b1e28181e18ee72f",
@@ -184,17 +360,6 @@
       "published_at": "2026-12-15T20:28:45Z"
     },
     {
-      "id": "8002363329be6105",
-      "title": "لعبة Astro Bot متاحة الآن لمشتركي PlayStation Plus Extra وPremium",
-      "summary": "خبر صحفي- أعلنت سوني عن انضمام لعبة Astro Bot إلى مكتبة الألعاب (Game Catalog) في خدمة PlayStation Plus ، لتصبح متاحة اعتبارًا من اليوم لمشتركي الفئتين Extra وPremium دون تكلفة إضافية على الاشتراك، في وقت وصفته سوني…",
-      "url": "https://arabhardware.net/news/astro-bot-playstation-plus-game-catalog",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:20:06Z"
-    },
-    {
       "id": "bcfdc81a0aa99d75",
       "title": "نموذج DeepSeek المفتوح يتصدر اختبارات الاختراق ويسبق Claude Opus 5 بتكلفة أقل",
       "summary": "نموذج DeepSeek الجديد V4.1 Flash 1214 حلّ 37 من 100 مهمة اختراق في Blackbox Arena بتكلفة 1.08 دولار للمهمة، دون أن يرفض أي طلب.",
@@ -204,17 +369,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-15T20:11:11Z"
-    },
-    {
-      "id": "43d9594dd53ef6cb",
-      "title": "لعبة Turok: Origins تتيح لعب الحملة كاملة مع أصدقائك مجانًا",
-      "summary": "خبر صحفي- كشفت شركة Saber Interactive، بالتعاون مع Universal، عن عرض دعائي جديد للعبة Turok: Origins خلال حفل The Game Awards 2026، أعلنت خلاله عن ميزة Friend's Pass التي تتيح لعب الحملة كاملة مع الأصدقاء مجانًا، وعن…",
-      "url": "https://arabhardware.net/news/turok-origins-friends-pass-tribute-levels",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:09:39Z"
     },
     {
       "id": "d54b76e212b2f0ec",
@@ -239,17 +393,6 @@
       "published_at": "2026-12-15T20:01:22Z"
     },
     {
-      "id": "d639dba3b5f77010",
-      "title": "Path of Exile 2 تترك الوصول المبكر وتُصبح مجانية بالكامل مع تحديث 1.0",
-      "summary": "خبر صحفي- أعلنت شركة Grinding Gear Games المطوّرة للعبة Path of Exile 2 عن إطلاق تحديث 1.0 \"الإصدار الكامل\" رسميًا يوم 11 ديسمبر 2026 الساعة 11:00 صباحًا بتوقيت المحيط الهادئ (السابعة مساءً بتوقيت غرينتش)، لتترك اللعبة…",
-      "url": "https://arabhardware.net/news/path-of-exile-2-now-free",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:59:03Z"
-    },
-    {
       "id": "a107087618c69c6e",
       "title": "AI agents are running into a busywork problem",
       "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
@@ -259,17 +402,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-15T19:48:51Z"
-    },
-    {
-      "id": "74e891182ef74d51",
-      "title": "Kling 4.5 Preview متاح للمشتركين | 45 ثانية للفيديو ودعم العربية!",
-      "summary": "خبر صحفي- أعلنت Kling AI عن إتاحة نموذجها الجديد لتوليد الفيديو بالذكاء الاصطناعي Kling 4.5 Preview لمشتركي الخدمة ، وهو يرفع الحد الأقصى لمدة الفيديو الذي ينتجه دفعة واحدة إلى 45 ثانية، مقابل 30 ثانية في Kling 4.0 بحسب…",
-      "url": "https://arabhardware.net/news/kling-4-5-preview-arabic-support",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:48:26Z"
     },
     {
       "id": "109db371a53771c0",
@@ -294,28 +426,6 @@
       "published_at": "2026-12-15T19:33:05Z"
     },
     {
-      "id": "97883504ae901238",
-      "title": "Xbox تحظر حسابات لاعبي GTA 6 بسبب اسم إنجاز ثم تتراجع!",
-      "summary": "أقرت Xbox بأن أنظمتها الآلية أوقفت حسابات عدد من لاعبي GTA 6 عن طريق الخطأ، بعدما شاركت الخدمة تلقائيًا إنجازًا في اللعبة يحمل اسمًا يتضمن ألفاظًا نابية، وأكدت الشركة أنها أصدرت إصلاحًا وبدأت في رفع الحظر عن الحسابات…",
-      "url": "https://arabhardware.net/news/xbox-gta-6-achievement-suspensions",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:30:39Z"
-    },
-    {
-      "id": "0b22ca697d5d4aa9",
-      "title": "مشروع VRAMShare يتيح لكروت NVIDIA وAMD مشاركة ذاكرة VRAM في جهاز واحد!",
-      "summary": "أطلق المُطوّر المستقل Kamil Skowron مشروعًا مفتوح المصدر باسم VRAMShare يسمح لكارت شاشة من NVIDIA وآخر من AMD داخل الجهاز نفسه بتبادل البيانات مُباشرة بين ذاكرة كل منهما (VRAM)، بدلًا من نسخها إلى ذاكرة النظام وإعادتها…",
-      "url": "https://arabhardware.net/news/vramshare-nvidia-amd-vram-sharing",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:20:02Z"
-    },
-    {
       "id": "abb4602ab47b6ee8",
       "title": "Bluesky gets an edit button",
       "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only…",
@@ -325,17 +435,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-15T19:15:36Z"
-    },
-    {
-      "id": "a8433710839a804a",
-      "title": "OpenAI تطلق Skydive | ChatGPT يتحكم في أجهزة ماك بالصوت والنص",
-      "summary": "خبر صحفي- أعلنت شركة OpenAI عن Skydive، وهي واجهة جديدة داخل تطبيق ChatGPT المكتبي على نظام macOS تتيح للنموذج رؤية شاشتك والنقر والكتابة والتنقل بين تطبيقاتك بناءً على ما تكتبه أو تقوله بصوتك، مع متابعة ما يفعله وتغيير…",
-      "url": "https://arabhardware.net/news/openai-skydive-mac-control",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:09:25Z"
     },
     {
       "id": "d1d7607da6c24c54",
@@ -404,17 +503,6 @@
       "published_at": "2026-12-15T19:00:00Z"
     },
     {
-      "id": "12f68d75bb531658",
-      "title": "Cloudflare تزوّد شركة ذكاء اصطناعي بالمعالجات في صفقة 8.6 مليار دولار",
-      "summary": "خبر صحفي- أعلنت شركة Cloudflare دخولها في اتفاق مدته 7 سنوات تتجاوز قيمته 8.6 مليار دولار مع شركة ذكاء اصطناعي أمريكية رائدة لم تكشف عن اسمها، لتزويدها ببنية تحتية من المعالجات المركزية ( CPU ). ويتكوّن الاتفاق، الذي…",
-      "url": "https://arabhardware.net/news/cloudflare-ai-compute-deal",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T18:58:46Z"
-    },
-    {
       "id": "c0870e1e0851577c",
       "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
       "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
@@ -481,17 +569,6 @@
       "published_at": "2026-12-15T18:06:56Z"
     },
     {
-      "id": "306c451b6bd3700b",
-      "title": "Gemini على Mac يتصل بالبريد والرسائل والتقويم.. وميزة التحكم بالحاسوب تصبح مجانية",
-      "summary": "تحديث كبير لتطبيق Gemini على Mac وWindows: ربط بتطبيقات آبل، وتحويل الملفات إلى مستندات وعروض، وتحكم مجاني بالحاسوب.",
-      "url": "https://www.arageek.com/tech/gemini-%d8%b9%d9%84%d9%89-mac-%d9%8a%d8%aa%d8%b5%d9%84-%d8%a8%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d9%88%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d9%88%d8%a7%d9%84%d8%aa%d9%82%d9%88%d9%8a%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T18:03:36Z"
-    },
-    {
       "id": "0a6f115665021abb",
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
       "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
@@ -514,17 +591,6 @@
       "published_at": "2026-12-15T17:39:31Z"
     },
     {
-      "id": "7cf24077b251ffee",
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T17:25:56Z"
-    },
-    {
       "id": "4d427da1fd466543",
       "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
       "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
@@ -534,28 +600,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-15T17:24:20Z"
-    },
-    {
-      "id": "16f43fc5eaf7994f",
-      "title": "وكيل ذكاء اصطناعي أنهى 22 مادة جامعية بدل صاحبه دون أن يكتشفه أحد",
-      "summary": "مطوّر أمريكي سلّم دراسته الجامعية لوكيل ذكاء اصطناعي، فأنهى 22 مادة و22 امتحاناً شفهياً ونال الدبلوم دون أن يشكّ فيه أحد.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a3%d9%86%d9%87%d9%89-22-%d9%85%d8%a7%d8%af%d8%a9-%d8%ac%d8%a7%d9%85%d8%b9%d9%8a%d8%a9-%d8%a8%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T17:07:30Z"
-    },
-    {
-      "id": "be7bd300c9ee7128",
-      "title": "Skydive من OpenAI.. ChatGPT يتحكم في جهاز Mac بالأوامر الصوتية والمكتوبة",
-      "summary": "أطلقت OpenAI ميزة Skydive في تطبيق ChatGPT لأجهزة Mac، لتشغيل الحاسوب بالصوت أو الكتابة بسرعة أكبر من ميزة التحكم السابقة. إليك ما تفعله ومن يحصل عليها.",
-      "url": "https://www.arageek.com/tech/skydive-%d9%85%d9%86-openai-chatgpt-%d9%8a%d8%aa%d8%ad%d9%83%d9%85-%d9%81%d9%8a-%d8%ac%d9%87%d8%a7%d8%b2-mac-%d8%a8%d8%a7%d9%84%d8%a3%d9%88%d8%a7%d9%85%d8%b1-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T17:03:43Z"
     },
     {
       "id": "8550d7048c6e0269",
@@ -569,17 +613,6 @@
       "published_at": "2026-12-15T17:03:32Z"
     },
     {
-      "id": "bc8ccf5cd25e0434",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T16:50:53Z"
-    },
-    {
       "id": "2068e42e88dc1a5a",
       "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
       "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
@@ -589,17 +622,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-15T16:42:22Z"
-    },
-    {
-      "id": "b4630c6f8c34f2dd",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T16:07:47Z"
     },
     {
       "id": "7d8a3dc6886f4b4a",
@@ -622,17 +644,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T15:33:28Z"
-    },
-    {
-      "id": "3ab3767b19a24c0f",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T15:11:14Z"
     },
     {
       "id": "7d5b7e383d0051de",
@@ -754,17 +765,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-15T06:33:58Z"
-    },
-    {
-      "id": "d41e3dc39fce30c4",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-14T21:38:06Z"
     },
     {
       "id": "3a8450411dc5fa17",
