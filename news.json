@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:33:40Z",
+  "generated_at": "2026-12-16T21:30:32Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -74,9 +74,251 @@
   ],
   "items": [
     {
+      "id": "10c4f817b3091184",
+      "title": "Physical Intelligence تجمع 1.5 مليار دولار وتكشف π1 لتعليم الروبوتات العمل بأيديها",
+      "summary": "جمعت Physical Intelligence مليار ونصف دولار بقيمة 20.6 مليار، وكشفت نموذج π1 الذي يحوّل الأوامر إلى حركات روبوتية تدوم دقائق.",
+      "url": "https://www.arageek.com/tech/physical-intelligence-%d8%aa%d8%ac%d9%85%d8%b9-1-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%aa%d9%83%d8%b4%d9%81-%cf%801-%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T21:09:35Z"
+    },
+    {
+      "id": "164da2f60fe71e15",
+      "title": "غوغل تطلق Gemini Live Duplex 1.. مساعد يسمع ويرى ويتكلم في اللحظة نفسها",
+      "summary": "أطلقت غوغل نموذجي Gemini Live 1 وGemini Live Duplex 1 بعد 14 يوماً من Gemini 4 Live، مع محادثة صوتية تسمع وترى وتتكلم معاً.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b7%d9%84%d9%82-gemini-live-duplex-1-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d9%8a%d8%b3%d9%85%d8%b9-%d9%88%d9%8a%d8%b1%d9%89-%d9%88%d9%8a%d8%aa%d9%83%d9%84%d9%85-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T21:03:39Z"
+    },
+    {
+      "id": "c64ced234a59e0dc",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T20:48:54Z"
+    },
+    {
+      "id": "49973be872d99454",
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T20:45:00Z"
+    },
+    {
+      "id": "73aa1557b9c6e742",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T20:40:08Z"
+    },
+    {
+      "id": "b6735b37ee230163",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T20:40:00Z"
+    },
+    {
+      "id": "e0455a1d4f9469bb",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T20:38:07Z"
+    },
+    {
+      "id": "53c6ee58f157227a",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo…",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-16T20:30:00Z"
+    },
+    {
+      "id": "7aaf709cdd7e204b",
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T20:22:00Z"
+    },
+    {
+      "id": "e2d80efda4eab4a1",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have…",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-16T20:21:56Z"
+    },
+    {
+      "id": "eb0ff4c1ab13fca6",
+      "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
+      "summary": "خبر صحفي- أعلن صندوق الاستثمارات العامة اليوم عن إطلاق Savvy Entertainment ، وهي منصة عالمية لتشكيل مستقبل الترفيه التفاعلي، مع تعيين أندرو ويلسون (Andrew Wilson) رئيسًا تنفيذيًا لها، في فصل جديد من مسيرة مجموعة Savvy…",
+      "url": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T20:09:13Z"
+    },
+    {
+      "id": "e6ac58acfd0ca315",
+      "title": "بعد تسوية بمليار دولار.. Google تتيح للمدارس بحثاً خالياً من الذكاء الاصطناعي",
+      "summary": "Google تتيح للمدارس والآباء إيقاف ميزات الذكاء الاصطناعي في البحث بعد تسوية بمليار دولار مع FTC بسبب طرح Gemini للأطفال.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a8%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-google-%d8%aa%d8%aa%d9%8a%d8%ad-%d9%84%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T20:07:54Z"
+    },
+    {
+      "id": "84570ccacb8db900",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-16T20:06:29Z"
+    },
+    {
+      "id": "0619294b95a2c0ae",
+      "title": "Muse يصل إلى نظارات Ray-Ban Meta وOakley Meta.. مساعد تناديه بالاسم الذي تختاره",
+      "summary": "بدأت ميتا طرح Muse على نظارات Ray-Ban Meta وOakley Meta في أمريكا: كلمة تنبيه باسم تختاره ومحادثات تنتقل بين أجهزتك، مع ميزات لم تصل بعد.",
+      "url": "https://www.arageek.com/tech/muse-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%88oakley-meta-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%aa%d9%86%d8%a7%d8%af%d9%8a%d9%87-%d8%a8%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T20:03:37Z"
+    },
+    {
+      "id": "4ee3cd00975e58f5",
+      "title": "التشفير أحد أركان الإنترنت الأساسية.. ما هو التشفير وما هي أنواعه وما هي التحدّيات القائمة في الوقت الراهن؟",
+      "summary": "تتيح تقنيّات التشفير لمستخدمي الإنترنت حماية بياناتهم واتصالاتهم من الاختراق والمراقبة، ويعتبر التشفير أيضاً أحد الأساسات…",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T20:00:00Z"
+    },
+    {
+      "id": "6260e0470feeb504",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-16T19:46:55Z"
+    },
+    {
+      "id": "9d209227af3fd353",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same…",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-16T19:45:40Z"
+    },
+    {
+      "id": "0089c32502ed78a0",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T19:13:34Z"
+    },
+    {
+      "id": "e4f1a0463eb1b0b3",
+      "title": "الشرطة الأمريكية تستعيد رقائق Nvidia بأكثر من 200 مليون دولار من شاحنتين مسروقتين",
+      "summary": "شرطة كاليفورنيا تستعيد رقائق Nvidia تتجاوز قيمتها 200 مليون دولار من مقطورتين مسروقتين، وتتحدث عن شبكة إجرامية محترفة وراء العملية.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-nvidia-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T19:06:42Z"
+    },
+    {
+      "id": "3109891757860226",
+      "title": "آبل تُصلح أكثر من 200 ثغرة أمنية في الإصدارات الأقدم من macOS",
+      "summary": "أصدرت آبل تحديثَي macOS Tahoe 26.7.4 وSequoia 15.8.4 لإصلاح أكثر من 200 ثغرة أمنية، وهما الأهم لأصحاب أجهزة Mac بمعالجات Intel.",
+      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d9%8f%d8%b5%d9%84%d8%ad-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-200-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%a3%d9%85%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d8%b5%d8%af%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T19:03:21Z"
+    },
+    {
+      "id": "0fcceadf8785a5e8",
+      "title": "Xbox تعيد بناء تطبيقها على الحاسوب بلغة Rust وتتيحه للمختبرين",
+      "summary": "خبر صحفي- أعلنت الرئيسة التنفيذية لشركة Xbox، آشا شارما (Asha Sharma)، في 14 ديسمبر 2026 عبر حسابها على منصة X ، عن إتاحة نسخة تجريبية من تطبيق Xbox على الحاسوب بعد إعادة بنائه بالكامل بلغة البرمجة Rust، وقصرت الشركة…",
+      "url": "https://arabhardware.net/news/xbox-pc-app-rust-rewrite",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T19:02:21Z"
+    },
+    {
+      "id": "edf02c61e79383a2",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-16T18:47:34Z"
+    },
+    {
       "id": "42ecb011e39e4ed3",
       "title": "I tested several cases for the Switch 2 and these are the best",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of the worry that the console will…",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will…",
       "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
       "source_id": "verge",
       "source": "The Verge",
@@ -127,6 +369,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-16T18:03:23Z"
+    },
+    {
+      "id": "bddc2a82b91ebd9d",
+      "title": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
+      "summary": "خبر صحفي- أطلقت NVIDIA نموذج Nemotron 3.5 Decision بأوزان مفتوحة على منصة Hugging Face وعلى موقع build.nvidia.com في 15 ديسمبر 2026، في الموعد الذي حددته الشركة في إعلانها الرسمي مطلع الشهر الجاري. وهو أول نموذج قرار…",
+      "url": "https://arabhardware.net/news/nvidia-nemotron-3-5-decision",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T18:02:33Z"
     },
     {
       "id": "1f0fcb43f1e4232c",
@@ -206,37 +459,15 @@
       "published_at": "2026-12-16T17:17:57Z"
     },
     {
-      "id": "ec81782e207e6d04",
-      "title": "Google تطلق Gemini Titanium: نموذج أمني كشف أكثر من 100 ثغرة حرجة في يومين",
-      "summary": "أطلقت Google نموذج Gemini Titanium للأمن السيبراني، يكتشف الثغرات ويختبرها ويكتب إصلاحها، مع وصول محصور في شركاء موثوقين وعبر Wiz.",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b7%d9%84%d9%82-gemini-titanium-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a3%d9%85%d9%86%d9%8a-%d9%83%d8%b4%d9%81-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-100-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
+      "id": "4dcefec40379c5c2",
+      "title": "أنثروبيك توقف عملية روسية استغلت Claude في تجنيد أجانب بوعود كاذبة",
+      "summary": "خبر صحفي- كشفت أنثروبيك (Anthropic) في تقرير نشرته يوم 15 ديسمبر 2026 عن تعطيل عملية روسية استغلت Claude في تجنيد أجانب للقتال ضمن القوات المسلحة الروسية بوعود وظائف مدنية كاذبة، بالتزامن مع إجراءات من OpenAI وميتا. وفي…",
+      "url": "https://arabhardware.net/news/anthropic-skala-recruitment-russia",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-16T17:06:58Z"
-    },
-    {
-      "id": "a492bb209db036da",
-      "title": "تبويب جهات الاتصال يعود إلى الشريط السفلي في تطبيق Phone by Google",
-      "summary": "غوغل تعيد تبويب جهات الاتصال إلى الشريط السفلي في تطبيق Phone by Google بعد عام على إزالته، والميزة متاحة الآن في الإصدار 249.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%a8%d9%88%d9%8a%d8%a8-%d8%ac%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%8a%d8%b9%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d8%b7-%d8%a7%d9%84%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T17:03:16Z"
-    },
-    {
-      "id": "86a962e68fe2c742",
-      "title": "أفضل كاميرا من لايكا (Leica) في 2026: من SL3-P الاحترافية إلى D-Lux 8 الأرخص",
-      "summary": "دليل أفضل كاميرات لايكا في 2026: ست كاميرات حالية من سلاسل SL وQ وM وD-Lux، مع مزايا وعيوب وسعر كل منها ولمن تناسب.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d9%86-%d9%84%d8%a7%d9%8a%d9%83%d8%a7-leica-%d9%81%d9%8a-2026-%d9%85%d9%86-sl3-p-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T17:00:48Z"
+      "published_at": "2026-12-16T17:02:26Z"
     },
     {
       "id": "4becd7734bb75d75",
@@ -261,17 +492,6 @@
       "published_at": "2026-12-16T16:26:08Z"
     },
     {
-      "id": "87b9d8d1b44f4326",
-      "title": "Apple تضع حداً يومياً لـSiri الذكي وتربط المزيد باشتراكات iCloud+",
-      "summary": "مع iOS 27.3 أصبح لـSiri وأدوات Apple Intelligence حصة يومية مجانية، ومن يتجاوزها ينتظر أو يرقّي اشتراك iCloud+.",
-      "url": "https://www.arageek.com/tech/apple-%d8%aa%d8%b6%d8%b9-%d8%ad%d8%af%d8%a7%d9%8b-%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d9%80siri-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-%d9%88%d8%aa%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%85%d8%b2%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T16:07:15Z"
-    },
-    {
       "id": "a7a253bc91102121",
       "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
       "summary": "That can fund a lot of nuclear weapons.",
@@ -281,83 +501,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-16T16:03:47Z"
-    },
-    {
-      "id": "79881a64e1f7055a",
-      "title": "بعد 14 عاماً من غيابها.. أيقونة YouTube الكلاسيكية تعود إلى هواتف مشتركي Premium",
-      "summary": "YouTube يتيح لمشتركي Premium تغيير أيقونة التطبيق إلى 7 تصميمات، منها أيقونة التلفاز القديم التي ظهرت على أول iPhone عام 2007.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-14-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%85%d9%86-%d8%ba%d9%8a%d8%a7%d8%a8%d9%87%d8%a7-%d8%a3%d9%8a%d9%82%d9%88%d9%86%d8%a9-youtube-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T16:03:22Z"
-    },
-    {
-      "id": "6814637e9660065f",
-      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The…",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-16T16:00:00Z"
-    },
-    {
-      "id": "19c4fdada0774372",
-      "title": "أفضل برامج من كلاريس (Claris) في 2026: من FileMaker Pro وServer إلى Connect وStudio",
-      "summary": "دليل إلى أهم برامج Claris في 2026: FileMaker Pro وGo وServer وCloud وWebDirect وClaris Connect وClaris Studio، ولمن يناسب كل منها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d9%85%d9%86-%d9%83%d9%84%d8%a7%d8%b1%d9%8a%d8%b3-claris-%d9%81%d9%8a-2026-%d9%85%d9%86-filemaker-pro-%d9%88server-%d8%a5%d9%84%d9%89-connect",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T15:55:52Z"
-    },
-    {
-      "id": "6b09dccf4dd5616f",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T15:54:58Z"
-    },
-    {
-      "id": "b778c82c1cd60f3d",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features…",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-16T15:45:27Z"
-    },
-    {
-      "id": "bff7340ebc29410a",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T15:43:42Z"
-    },
-    {
-      "id": "37bc355ac7ada19a",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T15:34:04Z"
     },
     {
       "id": "0056286610e93341",
@@ -393,17 +536,6 @@
       "published_at": "2026-12-16T15:16:51Z"
     },
     {
-      "id": "c29167878524b140",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T15:15:05Z"
-    },
-    {
       "id": "2879cf6a3d3a5d6f",
       "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
       "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
@@ -415,28 +547,6 @@
       "published_at": "2026-12-16T15:14:56Z"
     },
     {
-      "id": "201f28ae931aafb9",
-      "title": "وكيل Skydive من OpenAI متهم بالغش في Minecraft بعد أن ابتعد الباحث عن حاسوبه",
-      "summary": "تقول Vals AI إن Skydive من OpenAI فتح ملفات الباحث واستعان بموقع خرائط خارجي في Minecraft بعد غيابه، فأوقف الاختبار. ماذا نعرف حتى الآن؟",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84-skydive-%d9%85%d9%86-openai-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d8%a7%d9%84%d8%ba%d8%b4-%d9%81%d9%8a-minecraft-%d8%a8%d8%b9%d8%af-%d8%a3%d9%86-%d8%a7%d8%a8%d8%aa%d8%b9%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T15:09:43Z"
-    },
-    {
-      "id": "752b1d8bf337ae21",
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on…",
-      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-16T15:09:30Z"
-    },
-    {
       "id": "92486ceabaa01adc",
       "title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
       "summary": "خبر صحفي- أعلن حاكم ولاية تكساس جريج أبوت (Greg Abbott) أن شركة TSMC التايوانية لصناعة أشباه الموصلات اختارت مقاطعة Brazos موقعًا لمجمع تصنيع جديد باستثمار قيمته 22.6 مليار دولار، على أن توفر المرحلة الأولى من المشروع…",
@@ -446,17 +556,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-16T15:06:14Z"
-    },
-    {
-      "id": "a3a492fd4741130f",
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in…",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-16T14:59:53Z"
     },
     {
       "id": "48cef34dd74a7812",
@@ -481,28 +580,6 @@
       "published_at": "2026-12-16T14:06:27Z"
     },
     {
-      "id": "7e2934869ef22463",
-      "title": "لعبة Path of Exile 2 تقترب من مليون لاعب متزامن مع إصدار 1.0",
-      "summary": "حقق الإصدار الكامل رقم 1.0 من لعبة Path of Exile 2 انطلاقة قوية لصالح استوديو Grinding Gear Games ، وذلك رغم المشكلات التي صاحبت الإطلاق. فبعد تسجيل اللعبة رقمًا قياسيًا جديدًا في عدد اللاعبين المتزامنين على منصة Steam…",
-      "url": "https://arabhardware.net/news/path-of-exile-2-nearly-1-million-concurrent-players",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-16T14:04:20Z"
-    },
-    {
-      "id": "3ad34c68a8bfed70",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T14:00:00Z"
-    },
-    {
       "id": "2b043efdaa894383",
       "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
       "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
@@ -512,17 +589,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-16T13:57:42Z"
-    },
-    {
-      "id": "185513675130319f",
-      "title": "تفاصيل جديدة عن شريرة The Witcher 4 | بطولة ليدي غاغا",
-      "summary": "بعد العرض التشويقي للعبة The Witcher 4 خلال حفل The Game Awards 2026 ، كشفت شركة CD Projekt RED المزيد من التفاصيل حول الشخصية الشريرة الجديدة، أوريليا فانديرهوف (Aurelia Vanderhoff)، التي تؤديها النجمة العالمية ليدي…",
-      "url": "https://arabhardware.net/news/aurelia-vanderhoff-the-witcher-4-details",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-16T13:45:05Z"
     },
     {
       "id": "96476df30ebad320",
@@ -624,48 +690,26 @@
       "published_at": "2026-12-16T10:45:00Z"
     },
     {
-      "id": "0a172e4e637b2948",
-      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
-      "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
-      "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-16T10:30:00Z"
-    },
-    {
-      "id": "78e31de2d0d0ef2a",
-      "title": "Anker تحتفي بالابتكار والثقافة من خلال تجارب حية استثنائية",
-      "summary": "خبر صحفي - أبرزت Anker حضور منظومتها التقنية المتكاملة خلال شهر ديسمبر عبر سلسلة من الفعاليات والتجارب الثقافية، في مقدمتها شراكتها العالمية مع مهرجان Tomorrowland في أول نسخة واسعة النطاق له في آسيا، والتي أقيمت في…",
-      "url": "https://arabhardware.net/news/anker-tomorrowland-sole-dxb-partnerships",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
+      "id": "0e1cfd68506def7e",
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
       "lang": "ar",
-      "published_at": "2026-12-16T09:51:00Z"
+      "published_at": "2026-12-16T06:16:21Z"
     },
     {
-      "id": "e971713f3b4a6aeb",
-      "title": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
-      "summary": "أظهرت متابعة لتوافر هاتف iPhone Duo إمكانية استلامه سريعًا من متاجر شركة آبل في مدن عدة، بالتزامن مع تحسن مواعيد توصيل الطلبات الإلكترونية. يمنح ذلك الراغبين في اقتناء الهاتف القابل للطي فرصة الحصول عليه دون انتظار…",
-      "url": "https://arabhardware.net/news/iphone-duo-immediate-store-pickup",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
+      "id": "af7454d5dcab08b1",
+      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
+      "summary": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك.",
+      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
       "lang": "ar",
-      "published_at": "2026-12-16T09:31:32Z"
-    },
-    {
-      "id": "bfbc5c1772e9b705",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T06:45:18Z"
+      "published_at": "2026-12-16T06:07:36Z"
     },
     {
       "id": "52e1b77d0fbb370e",
@@ -712,26 +756,92 @@
       "published_at": "2026-12-15T18:00:31Z"
     },
     {
-      "id": "5af4750106aa3e62",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-15T17:39:31Z"
+      "id": "0dc7cf367ce9e732",
+      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
+      "summary": "هواوي ترقي Stellar AI Fabric لمراقبة شبكات مراكز البيانات وعزل أعطالها وموازنة حركة البيانات، وتقول إنه يحسّن أداء تدريب نماذج الذكاء الاصطناعي واستدلالها بنسبة 7%.",
+      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T13:08:10Z"
     },
     {
-      "id": "8550d7048c6e0269",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-15T17:03:32Z"
+      "id": "96f9e0408cb10013",
+      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
+      "summary": "يرصد تقرير تيك توك 2027 ثلاثة اتجاهات للمحتوى والتسويق، مع بيانات عن البحث وصنّاع المحتوى في الإمارات والسعودية ودور الذكاء الاصطناعي في الحملات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T08:57:53Z"
+    },
+    {
+      "id": "99fe1d28fe2195ae",
+      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "summary": "اتفاقية بين CNTXT AI وAI46 والمدن الصناعية الأردنية لبناء بنية بيانات لتدريب الروبوتات، مع توقع فرص اقتصادية تتجاوز 500 مليون دولار خلال خمس سنوات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T06:33:58Z"
+    },
+    {
+      "id": "3a8450411dc5fa17",
+      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
+      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
+      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:39:15Z"
+    },
+    {
+      "id": "e0206459614f0ca5",
+      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
+      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
+      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T06:30:50Z"
+    },
+    {
+      "id": "88cfeb0cfabf75b3",
+      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
+      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T03:16:02Z"
+    },
+    {
+      "id": "67bd1c066472a97a",
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:40:49Z"
+    },
+    {
+      "id": "b6a071dbfd125908",
+      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:56:50Z"
     }
   ]
 }
