@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:57:34Z",
+  "generated_at": "2026-12-16T03:34:53Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,17 @@
     }
   ],
   "items": [
+    {
+      "id": "4d3e6eec3a0d2f9a",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding…",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-16T01:00:00Z"
+    },
     {
       "id": "a0fb9b3e4b4ff77a",
       "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -329,7 +340,7 @@
     {
       "id": "8e77cb9a926838a5",
       "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -547,17 +558,6 @@
       "published_at": "2026-12-15T18:44:04Z"
     },
     {
-      "id": "ba9dc68fc2de4b77",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-15T18:12:17Z"
-    },
-    {
       "id": "32afa44e7acba79d",
       "title": "Irregular تجمع 200 مليون دولار بعد حوادث خروج نماذج الذكاء الاصطناعي عن السيطرة في اختباراتها",
       "summary": "جمعت Irregular، مختبر نماذج OpenAI وAnthropic وMeta، 200 مليون دولار بقيمة 1.5 مليار، بعد حوادث وصول النماذج إلى أنظمة خارجية.",
@@ -679,17 +679,6 @@
       "published_at": "2026-12-15T13:30:27Z"
     },
     {
-      "id": "0dc7cf367ce9e732",
-      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
-      "summary": "هواوي ترقي Stellar AI Fabric لمراقبة شبكات مراكز البيانات وعزل أعطالها وموازنة حركة البيانات، وتقول إنه يحسّن أداء تدريب نماذج الذكاء الاصطناعي واستدلالها بنسبة 7%.",
-      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T13:08:10Z"
-    },
-    {
       "id": "83b4c731f92ede62",
       "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
       "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
@@ -743,105 +732,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-15T11:00:00Z"
-    },
-    {
-      "id": "96f9e0408cb10013",
-      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
-      "summary": "يرصد تقرير تيك توك 2027 ثلاثة اتجاهات للمحتوى والتسويق، مع بيانات عن البحث وصنّاع المحتوى في الإمارات والسعودية ودور الذكاء الاصطناعي في الحملات.",
-      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T08:57:53Z"
-    },
-    {
-      "id": "99fe1d28fe2195ae",
-      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
-      "summary": "اتفاقية بين CNTXT AI وAI46 والمدن الصناعية الأردنية لبناء بنية بيانات لتدريب الروبوتات، مع توقع فرص اقتصادية تتجاوز 500 مليون دولار خلال خمس سنوات.",
-      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T06:33:58Z"
-    },
-    {
-      "id": "3a8450411dc5fa17",
-      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
-      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
-      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-14T10:39:15Z"
-    },
-    {
-      "id": "e0206459614f0ca5",
-      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
-      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T06:30:50Z"
-    },
-    {
-      "id": "88cfeb0cfabf75b3",
-      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
-      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T03:16:02Z"
-    },
-    {
-      "id": "67bd1c066472a97a",
-      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
-      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-11T23:40:49Z"
-    },
-    {
-      "id": "b6a071dbfd125908",
-      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
-      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:56:50Z"
-    },
-    {
-      "id": "1dd1e8859a36b736",
-      "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
-      "summary": "تتوقع كاسبرسكي تسارع هجمات الاختراق في 2027 وتزايد استهداف بنية الذكاء الاصطناعي، مع انتشار أدوات هجومية تعتمد على الوكلاء وبرمجيات خبيثة تقاوم التحليل الآلي.",
-      "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:49:47Z"
-    },
-    {
-      "id": "b329dcdd71b52e42",
-      "title": "ميتا تطلق Muse في الإمارات لإنجاز المهام بالذكاء الاصطناعي",
-      "summary": "أطلقت ميتا Muse في الإمارات لتنفيذ مهام التسوق والحجز والبريد، مع دعم العربية واشتراط موافقة المستخدم قبل الشراء والإرسال، وإتاحة مجانية وباقات اختيارية.",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%8a%d8%aa%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:35:37Z"
     }
   ]
 }
