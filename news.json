@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:34:53Z",
+  "generated_at": "2026-12-16T06:44:04Z",
   "sources": [
     {
       "id": "verge",
@@ -49,7 +49,7 @@
       "site": "https://www.aitnews.com",
       "ok": false,
       "count": 0,
-      "error": "HTTP 415"
+      "error": "HTTP 403"
     },
     {
       "id": "arageek",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "020a6c1997ab0e52",
+      "title": "Vimeo Promo Codes: 40% Off This December 2026",
+      "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+      "url": "https://www.wired.com/story/vimeo-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "6e87b4215ffbf777",
+      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+      "url": "https://www.wired.com/story/ulta-coupon",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "1a256a3ec506d900",
+      "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+      "url": "https://www.wired.com/story/total-wireless-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "df954a7b7b44a61b",
+      "title": "Therabody Promo Codes: 15% Off December 2026",
+      "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
+      "url": "https://www.wired.com/story/therabody-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "5c1878a40a5bcdb9",
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+      "url": "https://www.wired.com/story/nike-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "0b2701ebe84f61a8",
+      "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+      "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+      "url": "https://www.wired.com/story/mountain-hardwear-promo-codes",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "1ac851a74488c4fa",
+      "title": "HBO Max Promo Code: 50% Off | December 2026",
+      "summary": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+      "url": "https://www.wired.com/story/max-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "0f708737a31a65dd",
+      "title": "LG Promo Code: 20% Off for December 2026",
+      "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+      "url": "https://www.wired.com/story/lg-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "27895939c2dc3627",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "url": "https://www.wired.com/story/home-depot-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "30e785795a66fa70",
+      "title": "Dell Coupon Codes: 20% Off for December 2026",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "url": "https://www.wired.com/story/dell-coupon-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-16T06:00:00Z"
+    },
+    {
+      "id": "5d88a7249303c6ae",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T03:42:00Z"
+    },
     {
       "id": "4d3e6eec3a0d2f9a",
       "title": "Sky blue is the future of LG’s RGB LED TVs",
@@ -393,17 +514,6 @@
       "published_at": "2026-12-15T20:03:31Z"
     },
     {
-      "id": "f4d89c9ce42d1bc6",
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T20:01:22Z"
-    },
-    {
       "id": "a107087618c69c6e",
       "title": "AI agents are running into a busywork problem",
       "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
@@ -468,17 +578,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-15T19:04:36Z"
-    },
-    {
-      "id": "4499db054fe87f79",
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T19:03:50Z"
     },
     {
       "id": "6e2d98bb39a2cd35",
@@ -547,17 +646,6 @@
       "published_at": "2026-12-15T18:46:25Z"
     },
     {
-      "id": "d7b29c0222a73a09",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "summary": "The fund will value Stripe at $159 billion.",
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T18:44:04Z"
-    },
-    {
       "id": "32afa44e7acba79d",
       "title": "Irregular تجمع 200 مليون دولار بعد حوادث خروج نماذج الذكاء الاصطناعي عن السيطرة في اختباراتها",
       "summary": "جمعت Irregular، مختبر نماذج OpenAI وAnthropic وMeta، 200 مليون دولار بقيمة 1.5 مليار، بعد حوادث وصول النماذج إلى أنظمة خارجية.",
@@ -591,17 +679,6 @@
       "published_at": "2026-12-15T17:39:31Z"
     },
     {
-      "id": "4d427da1fd466543",
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T17:24:20Z"
-    },
-    {
       "id": "8550d7048c6e0269",
       "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
       "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
@@ -611,28 +688,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T17:03:32Z"
-    },
-    {
-      "id": "2068e42e88dc1a5a",
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T16:42:22Z"
-    },
-    {
-      "id": "7d8a3dc6886f4b4a",
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "url": "https://www.wired.com/story/science-corp-living-brain-implant",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T16:00:00Z"
     },
     {
       "id": "fd56a944e146c899",
@@ -677,61 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T13:30:27Z"
-    },
-    {
-      "id": "83b4c731f92ede62",
-      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "url": "https://www.wired.com/story/gifts-for-friends",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T12:30:00Z"
-    },
-    {
-      "id": "9c3680e79a12a7c6",
-      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "url": "https://www.wired.com/story/best-wireless-earbuds",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T12:02:00Z"
-    },
-    {
-      "id": "521728116fd62e36",
-      "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-      "summary": "The oddball in your life will love you that much more.",
-      "url": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T11:30:00Z"
-    },
-    {
-      "id": "4e43296b7ef9306d",
-      "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-      "summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-      "url": "https://www.wired.com/story/gifts-for-parents-2026",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T11:15:00Z"
-    },
-    {
-      "id": "9d04b8fef75831c7",
-      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-      "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-      "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-15T11:00:00Z"
     }
   ]
 }
