@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:44:04Z",
+  "generated_at": "2026-12-16T09:43:51Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "56ec536ebe4e8096",
+      "title": "Goodfire تجمع 200 مليون دولار لفهم ما يحدث داخل نماذج الذكاء الاصطناعي",
+      "summary": "جمعت Goodfire المتخصصة في فهم نماذج الذكاء الاصطناعي من الداخل 200 مليون دولار بقيمة 2.1 مليار، وهي من الجهات التي تفحص نماذج OpenAI.",
+      "url": "https://www.arageek.com/tech/goodfire-%d8%aa%d8%ac%d9%85%d8%b9-200-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d9%81%d9%87%d9%85-%d9%85%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d8%af%d8%a7%d8%ae%d9%84-%d9%86%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T09:08:55Z"
+    },
+    {
+      "id": "ef8c6f294370e3cf",
+      "title": "شاومي تحدد 22 ديسمبر لإطلاق سلسلة Redmi Note 18 في الصين مع أول Pro Max",
+      "summary": "أكدت شاومي إطلاق سلسلة Redmi Note 18 في الصين يوم 22 ديسمبر بثلاثة هواتف، بينها Note 18 Pro Max لأول مرة، مع فتح الحجز المسبق.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d8%ad%d8%af%d8%af-22-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-redmi-note-18-%d9%81%d9%8a-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T09:03:51Z"
+    },
+    {
+      "id": "44e16cb3798b6e52",
+      "title": "OpenAI تضع GPT-6 داخل كود الاستغلال: هجوم يعيد التفكير في نفسه أثناء التنفيذ",
+      "summary": "تقنية جديدة من OpenAI تجعل نموذج الذكاء الاصطناعي يعدّل كود الاستغلال أثناء تشغيله، فيصبح الهجوم أكثر موثوقية ويضيق وقت المدافعين.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b6%d8%b9-gpt-6-%d8%af%d8%a7%d8%ae%d9%84-%d9%83%d9%88%d8%af-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84-%d9%87%d8%ac%d9%88%d9%85-%d9%8a%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T08:07:44Z"
+    },
+    {
+      "id": "a7c678d6e48e394a",
+      "title": "Huawei Watch Air بسمك 6.9 ملم: ما الذي تقدمه أنحف ساعات هواوي وما ثمن هذه النحافة؟",
+      "summary": "Huawei Watch Air ساعة من التيتانيوم بسمك 6.9 ملم ووزن 27 غراماً وبطارية حتى خمسة أيام. إليك ما تقدمه وحدودها وأسعارها في أوروبا وبريطانيا.",
+      "url": "https://www.arageek.com/tech/huawei-watch-air-%d8%a8%d8%b3%d9%85%d9%83-6-9-%d9%85%d9%84%d9%85-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d8%aa%d9%82%d8%af%d9%85%d9%87-%d8%a3%d9%86%d8%ad%d9%81-%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d9%87",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T08:03:56Z"
+    },
+    {
+      "id": "ccc7c8822547092b",
+      "title": "برمجية خبيثة في تحديث Mailbird Next الرسمي.. كيف تفحص جهازك؟",
+      "summary": "أعلنت شركة Mailbird أن بعض حزم التثبيت والتحديث الرسمية لبرنامج البريد Mailbird Next على ويندوز تم تعديلها لتحمل برمجية خبيثة. المشكلة في الإصدار 4.38.2 بنسخته x64، والحل الذي حددته الشركة في تنبيهها الأمني هو التحديث…",
+      "url": "https://arabhardware.net/news/brmgy-khbyth-fy-thdyth-mailbird-next-alrsmy-kyf-tfhs-ghazk",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T07:57:52Z"
+    },
+    {
+      "id": "79e74f98acb4d578",
+      "title": "جوجل تطلق Lyria 4 لتعديل جزء من الأغنية دون إعادة توليدها",
+      "summary": "ماذا لو أعجبك اللحن بأكمله باستثناء الثواني العشر الأخيرة؟ تقول جوجل إن نموذجها الموسيقي الجديد Lyria 4 يتيح لك تغيير النهاية وحدها، أو استبدال صوت آلة بعينها دون أن تبدأ من الصفر. بدأت الشركة طرح النموذج يوم 15 ديسمبر…",
+      "url": "https://arabhardware.net/news/google-lyria-4-music-editing",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T07:20:07Z"
+    },
+    {
+      "id": "ee0e5e06b44b6a4f",
+      "title": "Allstate تكشف أخيراً سبب توقف أنظمتها: هجمات سيبرانية مدفوعة بالذكاء الاصطناعي",
+      "summary": "اعترفت Allstate في إفصاح رسمي بأن توقف أنظمتها منذ نوفمبر سببه هجمات سيبرانية مدفوعة بالذكاء الاصطناعي، بعد أسابيع من الغموض.",
+      "url": "https://www.arageek.com/tech/allstate-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d8%ae%d9%8a%d8%b1%d8%a7%d9%8b-%d8%b3%d8%a8%d8%a8-%d8%aa%d9%88%d9%82%d9%81-%d8%a3%d9%86%d8%b8%d9%85%d8%aa%d9%87%d8%a7-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T07:07:26Z"
+    },
+    {
+      "id": "b879e67b37ab69b3",
+      "title": "أفضل هواتف أبل في 2026: أي آيفون يناسبك من 17e حتى Duo القابل للطي؟",
+      "summary": "دليل شامل لتشكيلة آيفون الحالية في 2026: ستة هواتف من آيفون 17e إلى آيفون Duo القابل للطي، مع الأسعار والمواصفات ولمن يناسب كل هاتف.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a3%d8%a8%d9%84-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d9%8a%d9%86%d8%a7%d8%b3%d8%a8%d9%83-%d9%85%d9%86-17e-%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T07:01:22Z"
+    },
+    {
+      "id": "bfbc5c1772e9b705",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T06:45:18Z"
+    },
+    {
+      "id": "0e1cfd68506def7e",
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-16T06:16:21Z"
+    },
+    {
+      "id": "af7454d5dcab08b1",
+      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
+      "summary": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك.",
+      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-16T06:07:36Z"
+    },
     {
       "id": "020a6c1997ab0e52",
       "title": "Vimeo Promo Codes: 40% Off This December 2026",
@@ -426,39 +547,6 @@
       "published_at": "2026-12-15T21:06:47Z"
     },
     {
-      "id": "01d64c204ea2b69e",
-      "title": "قنوات YouTube تتخلى عن الغلاف الثابت.. الفيديو يصل إلى أعلى صفحة القناة",
-      "summary": "بدأت YouTube طرح غلاف الفيديو لقنوات صنّاع المحتوى بدل الصورة الثابتة، على الهاتف والحاسوب معاً. إليك ما يتغير.",
-      "url": "https://www.arageek.com/tech/%d9%82%d9%86%d9%88%d8%a7%d8%aa-youtube-%d8%aa%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d8%ab%d8%a7%d8%a8%d8%aa-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T21:04:10Z"
-    },
-    {
-      "id": "829e2eac3ed476b0",
-      "title": "11 bit studios تطلق The Surge آخر إضافات لعبة Frostpunk 2 رسميًا",
-      "summary": "خبر صحفي- تطلق 11 bit studios اليوم إضافة The Surge للعبة Frostpunk 2 على الحاسب الشخصي والمنصات المنزلية، وهي الإضافة الثالثة والأخيرة للعبة بناء المدن الاستراتيجية. وتقدم الإضافة سيناريو قصصيًا كاملًا بنهايات متعددة…",
-      "url": "https://arabhardware.net/news/frostpunk-2-the-surge-expansion",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T21:02:33Z"
-    },
-    {
-      "id": "a2f36c9de99b75ff",
-      "title": "8 ألعاب مجانية جديدة على متجر Steam قبل انطلاق تخفيضات الشتاء",
-      "summary": "وصلت إلى متجر Steam ثماني ألعاب جديدة يمكن تحميلها وإضافتها إلى مكتبتك دون مقابل، وذلك قبل أيام من فتح Valve موسم تخفيضات الشتاء على المتجر يوم 17 ديسمبر الجاري. وبمراجعة صفحات هذه الألعاب الثماني على متجر Steam يوم 14…",
-      "url": "https://arabhardware.net/news/steam-free-games-december-2026",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:51:56Z"
-    },
-    {
       "id": "8e77cb9a926838a5",
       "title": "A new kind of cyberattack is targeting coding agents",
       "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
@@ -490,28 +578,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-15T20:28:45Z"
-    },
-    {
-      "id": "bcfdc81a0aa99d75",
-      "title": "نموذج DeepSeek المفتوح يتصدر اختبارات الاختراق ويسبق Claude Opus 5 بتكلفة أقل",
-      "summary": "نموذج DeepSeek الجديد V4.1 Flash 1214 حلّ 37 من 100 مهمة اختراق في Blackbox Arena بتكلفة 1.08 دولار للمهمة، دون أن يرفض أي طلب.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-deepseek-%d8%a7%d9%84%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:11:11Z"
-    },
-    {
-      "id": "d54b76e212b2f0ec",
-      "title": "Safari في iOS 27.4 يتيح البحث بالصور والملفات عبر Google من شريط العنوان",
-      "summary": "أضافت آبل في النسخة التجريبية الأولى من iOS 27.4 ميزة البحث بالصور إلى Safari: التقط صورة أو أرفق ملفاً وابحث به مباشرة.",
-      "url": "https://www.arageek.com/tech/safari-%d9%81%d9%8a-ios-27-4-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%b9%d8%a8%d8%b1-google",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T20:03:31Z"
     },
     {
       "id": "a107087618c69c6e",
@@ -558,17 +624,6 @@
       "published_at": "2026-12-15T19:15:36Z"
     },
     {
-      "id": "d1d7607da6c24c54",
-      "title": "اهتزازات لوحة المفاتيح تكشف ما تكتبه: حساسات MacBook تفتح بابا جديدا للتجسس",
-      "summary": "باحث أمني يثبت أن حساسات الحركة في MacBook بمعالج Apple Silicon قد تكشف ما تكتبه من اهتزازات لوحة المفاتيح، دون أي طلب إذن.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%87%d8%aa%d8%b2%d8%a7%d8%b2%d8%a7%d8%aa-%d9%84%d9%88%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%aa%d9%83%d8%b4%d9%81-%d9%85%d8%a7-%d8%aa%d9%83%d8%aa%d8%a8%d9%87-%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:07:37Z"
-    },
-    {
       "id": "f5af3b17a3a9d183",
       "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
       "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The…",
@@ -578,17 +633,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-15T19:04:36Z"
-    },
-    {
-      "id": "6e2d98bb39a2cd35",
-      "title": "هل تتراجع سامسونغ عن باقة Galaxy AI Premium المدفوعة؟ مؤشرات في One UI 9.5",
-      "summary": "إشارات باقة Galaxy AI Premium المدفوعة تختفي من One UI 9.5 التجريبي. هل تراجعت سامسونغ عن تحويل ميزات الذكاء الاصطناعي إلى اشتراك؟",
-      "url": "https://www.arageek.com/tech/%d9%87%d9%84-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%b9%d9%86-%d8%a8%d8%a7%d9%82%d8%a9-galaxy-ai-premium-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T19:03:39Z"
     },
     {
       "id": "e374c4d4b93c8b49",
@@ -613,17 +657,6 @@
       "published_at": "2026-12-15T19:00:00Z"
     },
     {
-      "id": "c0870e1e0851577c",
-      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-15T18:55:14Z"
-    },
-    {
       "id": "d4039e83d79fc053",
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
@@ -644,17 +677,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-15T18:46:25Z"
-    },
-    {
-      "id": "32afa44e7acba79d",
-      "title": "Irregular تجمع 200 مليون دولار بعد حوادث خروج نماذج الذكاء الاصطناعي عن السيطرة في اختباراتها",
-      "summary": "جمعت Irregular، مختبر نماذج OpenAI وAnthropic وMeta، 200 مليون دولار بقيمة 1.5 مليار، بعد حوادث وصول النماذج إلى أنظمة خارجية.",
-      "url": "https://www.arageek.com/tech/irregular-%d8%aa%d8%ac%d9%85%d8%b9-200-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a8%d8%b9%d8%af-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%ae%d8%b1%d9%88%d8%ac-%d9%86%d9%85%d8%a7%d8%b0",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-15T18:06:56Z"
     },
     {
       "id": "0a6f115665021abb",
@@ -732,6 +754,94 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T13:30:27Z"
+    },
+    {
+      "id": "0dc7cf367ce9e732",
+      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
+      "summary": "هواوي ترقي Stellar AI Fabric لمراقبة شبكات مراكز البيانات وعزل أعطالها وموازنة حركة البيانات، وتقول إنه يحسّن أداء تدريب نماذج الذكاء الاصطناعي واستدلالها بنسبة 7%.",
+      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T13:08:10Z"
+    },
+    {
+      "id": "96f9e0408cb10013",
+      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
+      "summary": "يرصد تقرير تيك توك 2027 ثلاثة اتجاهات للمحتوى والتسويق، مع بيانات عن البحث وصنّاع المحتوى في الإمارات والسعودية ودور الذكاء الاصطناعي في الحملات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T08:57:53Z"
+    },
+    {
+      "id": "99fe1d28fe2195ae",
+      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "summary": "اتفاقية بين CNTXT AI وAI46 والمدن الصناعية الأردنية لبناء بنية بيانات لتدريب الروبوتات، مع توقع فرص اقتصادية تتجاوز 500 مليون دولار خلال خمس سنوات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T06:33:58Z"
+    },
+    {
+      "id": "3a8450411dc5fa17",
+      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
+      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
+      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:39:15Z"
+    },
+    {
+      "id": "e0206459614f0ca5",
+      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
+      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
+      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T06:30:50Z"
+    },
+    {
+      "id": "88cfeb0cfabf75b3",
+      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
+      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T03:16:02Z"
+    },
+    {
+      "id": "67bd1c066472a97a",
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:40:49Z"
+    },
+    {
+      "id": "b6a071dbfd125908",
+      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:56:50Z"
     }
   ]
 }
