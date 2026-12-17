@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:42:49Z",
+  "generated_at": "2026-12-17T03:33:03Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "e7475ce66a5223d6",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T01:25:21Z"
+    },
+    {
+      "id": "c414574a156a1941",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T01:09:22Z"
+    },
     {
       "id": "8518ed88916f0a01",
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -108,7 +130,7 @@
     },
     {
       "id": "ff16246ed131edb9",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
       "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
       "source_id": "techcrunch",
@@ -208,7 +230,7 @@
     {
       "id": "c64ced234a59e0dc",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -250,17 +272,6 @@
       "published_at": "2026-12-16T20:40:00Z"
     },
     {
-      "id": "e0455a1d4f9469bb",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T20:38:07Z"
-    },
-    {
       "id": "53c6ee58f157227a",
       "title": "This compact 45W power bank with two built-in cables is down to $30",
       "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo…",
@@ -270,17 +281,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-16T20:30:00Z"
-    },
-    {
-      "id": "7aaf709cdd7e204b",
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T20:22:00Z"
     },
     {
       "id": "e2d80efda4eab4a1",
@@ -690,6 +690,28 @@
       "published_at": "2026-12-16T10:45:00Z"
     },
     {
+      "id": "0e1cfd68506def7e",
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-16T06:16:21Z"
+    },
+    {
+      "id": "af7454d5dcab08b1",
+      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
+      "summary": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك.",
+      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-16T06:07:36Z"
+    },
+    {
       "id": "52e1b77d0fbb370e",
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
       "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
@@ -732,6 +754,94 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T18:00:31Z"
+    },
+    {
+      "id": "0dc7cf367ce9e732",
+      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
+      "summary": "هواوي ترقي Stellar AI Fabric لمراقبة شبكات مراكز البيانات وعزل أعطالها وموازنة حركة البيانات، وتقول إنه يحسّن أداء تدريب نماذج الذكاء الاصطناعي واستدلالها بنسبة 7%.",
+      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T13:08:10Z"
+    },
+    {
+      "id": "96f9e0408cb10013",
+      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
+      "summary": "يرصد تقرير تيك توك 2027 ثلاثة اتجاهات للمحتوى والتسويق، مع بيانات عن البحث وصنّاع المحتوى في الإمارات والسعودية ودور الذكاء الاصطناعي في الحملات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T08:57:53Z"
+    },
+    {
+      "id": "99fe1d28fe2195ae",
+      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "summary": "اتفاقية بين CNTXT AI وAI46 والمدن الصناعية الأردنية لبناء بنية بيانات لتدريب الروبوتات، مع توقع فرص اقتصادية تتجاوز 500 مليون دولار خلال خمس سنوات.",
+      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-15T06:33:58Z"
+    },
+    {
+      "id": "3a8450411dc5fa17",
+      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
+      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
+      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-14T10:39:15Z"
+    },
+    {
+      "id": "e0206459614f0ca5",
+      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
+      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
+      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T06:30:50Z"
+    },
+    {
+      "id": "88cfeb0cfabf75b3",
+      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
+      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-13T03:16:02Z"
+    },
+    {
+      "id": "67bd1c066472a97a",
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-11T23:40:49Z"
+    },
+    {
+      "id": "b6a071dbfd125908",
+      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-10T09:56:50Z"
     }
   ]
 }
