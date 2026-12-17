@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:44:17Z",
+  "generated_at": "2026-12-17T09:40:15Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "bbd608c760ca7bab",
+      "title": "شهادات تحت القسم: باحثون سابقون يتهمون OpenAI وAnthropic بالتساهل في السلامة لأجل المنافسة",
+      "summary": "إفادات باحثين سابقين في OpenAI وAnthropic ضمن دعوى أربع ولايات أمريكية تكشف كيف أثّرت المنافسة في قرارات السلامة.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d9%87%d8%a7%d8%af%d8%a7%d8%aa-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d9%82%d8%b3%d9%85-%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d8%b3%d8%a7%d8%a8%d9%82%d9%88%d9%86-%d9%8a%d8%aa%d9%87%d9%85%d9%88%d9%86-o",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T09:07:21Z"
+    },
+    {
+      "id": "e23cb096791e718f",
+      "title": "Galaxy Z TriFold 2 بشاشة أعرض وتصميم داخلي.. وسامسونغ تتخلى عن فكرة Z",
+      "summary": "تسريبات جديدة عن Galaxy Z TriFold 2: شاشة أعرض وأقصر، طي إلى الداخل، إطلاق متوقع في 2027، وإنتاج محدود بنحو 40 ألف جهاز.",
+      "url": "https://www.arageek.com/tech/galaxy-z-trifold-2-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-%d8%a3%d8%b9%d8%b1%d8%b6-%d9%88%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d9%88%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T09:05:02Z"
+    },
+    {
+      "id": "05599f0dfa789e94",
+      "title": "أفضل كاميرا بحجم صغير وسهلة الحمل في 2026: 6 كاميرات من Fujifilm X100VI إلى Ricoh GR IV وLumix ZS99",
+      "summary": "6 كاميرات مدمجة تدخل الجيب أو الحقيبة الصغيرة في 2026، من X100VI وGR IV إلى زوم Lumix ZS99 وكاميرا الجيب Osmo Pocket 4، ولمن تناسب كل واحدة.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%a8%d8%ad%d8%ac%d9%85-%d8%b5%d8%ba%d9%8a%d8%b1-%d9%88%d8%b3%d9%87%d9%84%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%81%d9%8a-2026-6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T09:00:11Z"
+    },
+    {
+      "id": "b0d10d0aff9e6a3b",
+      "title": "قضية دَين منسية منذ 1593.. كيف ساعد Claude Fable مؤرخاً في العثور على اسم شكسبير",
+      "summary": "مؤرخ يستعين بنموذج Claude Fable فيعثر على قضية دَين مجهولة ضد شكسبير من عام 1593، تكشف صلة مبكرة بينه وبين الممثل ريتشارد بيرباج.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%b6%d9%8a%d8%a9-%d8%af%d9%8e%d9%8a%d9%86-%d9%85%d9%86%d8%b3%d9%8a%d8%a9-%d9%85%d9%86%d8%b0-1593-%d9%83%d9%8a%d9%81-%d8%b3%d8%a7%d8%b9%d8%af-claude-fable-%d9%85%d8%a4%d8%b1%d8%ae%d8%a7%d9%8b",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T08:07:56Z"
+    },
+    {
+      "id": "44166b023579d29b",
+      "title": "Google Search يطلب تسجيل الدخول بعد ثلاث صفحات من النتائج على الكمبيوتر",
+      "summary": "Google Search يطلب الآن تسجيل الدخول لمن يريد تجاوز الصفحة الثالثة من النتائج على الكمبيوتر. ما الذي تغيّر، ومن يتأثر، وماذا يعني لخصوصيتك؟",
+      "url": "https://www.arageek.com/tech/google-search-%d9%8a%d8%b7%d9%84%d8%a8-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%a8%d8%b9%d8%af-%d8%ab%d9%84%d8%a7%d8%ab-%d8%b5%d9%81%d8%ad%d8%a7%d8%aa-%d9%85%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T08:04:11Z"
+    },
+    {
+      "id": "822f825a6bfadb2a",
+      "title": "أفضل لابتوب مزود بمعالج قوي في 2026: 6 أجهزة من MacBook Pro إلى حواسيب Core Ultra 9 290HX Plus",
+      "summary": "ستة حواسيب محمولة بأقوى معالجات 2026، من MacBook Pro بشريحة M5 Pro إلى أجهزة Core Ultra 9 290HX Plus، مع دليل لاختيار المعالج المناسب.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d8%b2%d9%88%d8%af-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d9%82%d9%88%d9%8a-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T07:54:48Z"
+    },
+    {
+      "id": "4f8e1507c4b6d314",
+      "title": "هجوم بالذكاء الاصطناعي يطال نظام الطوارئ في وزارة العدل الأمريكية",
+      "summary": "وزارة العدل الأمريكية تؤكد اختراق نظام اتصالات الطوارئ لديها، في هجوم استغل ثغرة NemesIIS وأداة اختراق تعمل بالذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d9%87%d8%ac%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b7%d8%a7%d9%84-%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%b7%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T07:07:59Z"
+    },
+    {
+      "id": "0899a7bda84ae909",
+      "title": "أفضل هواتف سامسونج في 2026: أي جالاكسي يناسبك من الألترا إلى الاقتصادي؟",
+      "summary": "دليل شراء لأحدث هواتف سامسونج في 2026: سبعة هواتف جالاكسي من S26 ألترا وهواتف الطي إلى A57 وA17، مع ما يميز كل هاتف ولمن يناسب.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d8%ac%d8%a7%d9%84%d8%a7%d9%83%d8%b3%d9%8a-%d9%8a%d9%86%d8%a7%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T07:06:41Z"
+    },
     {
       "id": "995e5a5c2690fb16",
       "title": "Pura Promo Codes: $20 Off December 2026",
@@ -217,17 +305,6 @@
       "published_at": "2026-12-16T22:08:58Z"
     },
     {
-      "id": "182a964393cd886f",
-      "title": "بعد أيام على وصوله: ما الذي يغيّره GPT-6.3 Astra فعلاً لمستخدمي ChatGPT؟",
-      "summary": "GPT-6.3 Astra في ChatGPT: من يحصل عليه، وكيف تسأله عن فيديو أو تسجيل صوتي، وما الذي يجب أن تنتبه إليه قبل منحه أذونات على جهازك.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a3%d9%8a%d8%a7%d9%85-%d8%b9%d9%84%d9%89-%d9%88%d8%b5%d9%88%d9%84%d9%87-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ba%d9%8a%d9%91%d8%b1%d9%87-gpt-6-3-astra-%d9%81%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T22:03:52Z"
-    },
-    {
       "id": "c4216e1eab126aa1",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -250,17 +327,6 @@
       "published_at": "2026-12-16T21:51:20Z"
     },
     {
-      "id": "10c4f817b3091184",
-      "title": "Physical Intelligence تجمع 1.5 مليار دولار وتكشف π1 لتعليم الروبوتات العمل بأيديها",
-      "summary": "جمعت Physical Intelligence مليار ونصف دولار بقيمة 20.6 مليار، وكشفت نموذج π1 الذي يحوّل الأوامر إلى حركات روبوتية تدوم دقائق.",
-      "url": "https://www.arageek.com/tech/physical-intelligence-%d8%aa%d8%ac%d9%85%d8%b9-1-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%aa%d9%83%d8%b4%d9%81-%cf%801-%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T21:09:35Z"
-    },
-    {
       "id": "137c14569ea854c5",
       "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
       "summary": "خبر صحفي- بدأت آبل اليوم بيع مجموعة مختارة من ملحقات Apple Home Collection في متاجر آبل ومتجرها الإلكتروني وتطبيق Apple Store في أسواق محددة، بعد نحو شهرين من الكشف عن المجموعة في أكتوبر الماضي. تشمل قائمة اليوم ملحقات…",
@@ -270,17 +336,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-16T21:08:51Z"
-    },
-    {
-      "id": "164da2f60fe71e15",
-      "title": "غوغل تطلق Gemini Live Duplex 1.. مساعد يسمع ويرى ويتكلم في اللحظة نفسها",
-      "summary": "أطلقت غوغل نموذجي Gemini Live 1 وGemini Live Duplex 1 بعد 14 يوماً من Gemini 4 Live، مع محادثة صوتية تسمع وترى وتتكلم معاً.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b7%d9%84%d9%82-gemini-live-duplex-1-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d9%8a%d8%b3%d9%85%d8%b9-%d9%88%d9%8a%d8%b1%d9%89-%d9%88%d9%8a%d8%aa%d9%83%d9%84%d9%85-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T21:03:39Z"
     },
     {
       "id": "c64ced234a59e0dc",
@@ -349,17 +404,6 @@
       "published_at": "2026-12-16T20:09:13Z"
     },
     {
-      "id": "e6ac58acfd0ca315",
-      "title": "بعد تسوية بمليار دولار.. Google تتيح للمدارس بحثاً خالياً من الذكاء الاصطناعي",
-      "summary": "Google تتيح للمدارس والآباء إيقاف ميزات الذكاء الاصطناعي في البحث بعد تسوية بمليار دولار مع FTC بسبب طرح Gemini للأطفال.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a8%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-google-%d8%aa%d8%aa%d9%8a%d8%ad-%d9%84%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T20:07:54Z"
-    },
-    {
       "id": "84570ccacb8db900",
       "title": "Alexa is coming to the Amazon Photos app",
       "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…",
@@ -369,28 +413,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-16T20:06:29Z"
-    },
-    {
-      "id": "0619294b95a2c0ae",
-      "title": "Muse يصل إلى نظارات Ray-Ban Meta وOakley Meta.. مساعد تناديه بالاسم الذي تختاره",
-      "summary": "بدأت ميتا طرح Muse على نظارات Ray-Ban Meta وOakley Meta في أمريكا: كلمة تنبيه باسم تختاره ومحادثات تنتقل بين أجهزتك، مع ميزات لم تصل بعد.",
-      "url": "https://www.arageek.com/tech/muse-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%88oakley-meta-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%aa%d9%86%d8%a7%d8%af%d9%8a%d9%87-%d8%a8%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T20:03:37Z"
-    },
-    {
-      "id": "4ee3cd00975e58f5",
-      "title": "التشفير أحد أركان الإنترنت الأساسية.. ما هو التشفير وما هي أنواعه وما هي التحدّيات القائمة في الوقت الراهن؟",
-      "summary": "تتيح تقنيّات التشفير لمستخدمي الإنترنت حماية بياناتهم واتصالاتهم من الاختراق والمراقبة، ويعتبر التشفير أيضاً أحد الأساسات…",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T20:00:00Z"
     },
     {
       "id": "6260e0470feeb504",
@@ -413,28 +435,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-16T19:45:40Z"
-    },
-    {
-      "id": "e4f1a0463eb1b0b3",
-      "title": "الشرطة الأمريكية تستعيد رقائق Nvidia بأكثر من 200 مليون دولار من شاحنتين مسروقتين",
-      "summary": "شرطة كاليفورنيا تستعيد رقائق Nvidia تتجاوز قيمتها 200 مليون دولار من مقطورتين مسروقتين، وتتحدث عن شبكة إجرامية محترفة وراء العملية.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-nvidia-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T19:06:42Z"
-    },
-    {
-      "id": "3109891757860226",
-      "title": "آبل تُصلح أكثر من 200 ثغرة أمنية في الإصدارات الأقدم من macOS",
-      "summary": "أصدرت آبل تحديثَي macOS Tahoe 26.7.4 وSequoia 15.8.4 لإصلاح أكثر من 200 ثغرة أمنية، وهما الأهم لأصحاب أجهزة Mac بمعالجات Intel.",
-      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d9%8f%d8%b5%d9%84%d8%ad-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-200-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%a3%d9%85%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d8%b5%d8%af%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T19:03:21Z"
     },
     {
       "id": "0fcceadf8785a5e8",
