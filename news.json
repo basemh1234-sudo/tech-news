@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:31:44Z",
+  "generated_at": "2026-12-17T21:30:01Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,281 @@
     }
   ],
   "items": [
+    {
+      "id": "14c26ebe91f39854",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T21:19:42Z"
+    },
+    {
+      "id": "ad0fae853e92a4c7",
+      "title": "Mercor تعترف بحادث أمني دفع عملاء بارزين إلى تجميد مشاريعهم معها",
+      "summary": "Mercor تؤكد أن حادثاً أمنياً طال أجزاء من بنيتها التحتية ودفع بعض عملائها إلى إيقاف مشاريع مؤقتاً، بعد تقارير عن تجميد Google وAnthropic عملهما معها.",
+      "url": "https://www.arageek.com/tech/mercor-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%ad%d8%a7%d8%af%d8%ab-%d8%a3%d9%85%d9%86%d9%8a-%d8%af%d9%81%d8%b9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d8%a8%d8%a7%d8%b1%d8%b2%d9%8a%d9%86-%d8%a5%d9%84%d9%89",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T21:07:51Z"
+    },
+    {
+      "id": "f1229df440f6629a",
+      "title": "Gemini Live يتيح الآن تسريع صوته حتى الضعف أو إبطاءه على Android وiOS",
+      "summary": "أضافت غوغل شريط Speed إلى Gemini Live يضبط سرعة صوت المساعد من 0.75 إلى ضعفي السرعة العادية على Android وiOS.",
+      "url": "https://www.arageek.com/tech/gemini-live-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d8%a2%d9%86-%d8%aa%d8%b3%d8%b1%d9%8a%d8%b9-%d8%b5%d9%88%d8%aa%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%b6%d8%b9%d9%81-%d8%a3%d9%88-%d8%a5%d8%a8%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T21:03:49Z"
+    },
+    {
+      "id": "f60ed10f0dc91186",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T21:03:48Z"
+    },
+    {
+      "id": "017a755f6e7254e0",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only…",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "1b4a1f6b47e4e7e4",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T20:58:38Z"
+    },
+    {
+      "id": "5956159c363735e0",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T20:52:29Z"
+    },
+    {
+      "id": "eaf935eecdbff368",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-17T20:51:14Z"
+    },
+    {
+      "id": "7f5e1a278d7612ba",
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T20:47:10Z"
+    },
+    {
+      "id": "b6c6cb3dad4f365d",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive…",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T20:15:00Z"
+    },
+    {
+      "id": "17967cb5284cdd9d",
+      "title": "Mistral تطلق نموذجين مفتوحين جديدين وتنافس DeepSeek وKimi بحجم أصغر وتكلفة أقل",
+      "summary": "أطلقت Mistral الفرنسية نموذجي Mistral Nano وMistral Flash 5 مفتوحي الأوزان بالتعاون مع Nvidia، وتقول إنهما يضاهيان أحدث النماذج الصينية.",
+      "url": "https://www.arageek.com/tech/mistral-%d8%aa%d8%b7%d9%84%d9%82-%d9%86%d9%85%d9%88%d8%b0%d8%ac%d9%8a%d9%86-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d9%8a%d9%86-%d8%ac%d8%af%d9%8a%d8%af%d9%8a%d9%86-%d9%88%d8%aa%d9%86%d8%a7%d9%81%d8%b3-deepsee",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T20:07:40Z"
+    },
+    {
+      "id": "d5dd6e196aff14ff",
+      "title": "Claude يترجم كلامك فوراً ويدعم 60 لغة في الإملاء.. تحديث صوتي جديد من أنثروبيك",
+      "summary": "أضافت أنثروبيك إلى Claude ترجمة حية للكلام وميزة Quick write للإملاء على الحاسوب، وضاعفت اللغات المدعومة في الوضع الصوتي.",
+      "url": "https://www.arageek.com/tech/claude-%d9%8a%d8%aa%d8%b1%d8%ac%d9%85-%d9%83%d9%84%d8%a7%d9%85%d9%83-%d9%81%d9%88%d8%b1%d8%a7%d9%8b-%d9%88%d9%8a%d8%af%d8%b9%d9%85-60-%d9%84%d8%ba%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T20:03:38Z"
+    },
+    {
+      "id": "7c15b92f8f920c91",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T19:55:41Z"
+    },
+    {
+      "id": "776991636bab9f07",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-17T19:51:27Z"
+    },
+    {
+      "id": "9618260363b02f87",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T19:36:49Z"
+    },
+    {
+      "id": "73e1e7dda6881f0a",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T19:30:32Z"
+    },
+    {
+      "id": "c82d37e8426a35b4",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-17T19:18:22Z"
+    },
+    {
+      "id": "1d84e3bc4b9a94b0",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook…",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T19:15:00Z"
+    },
+    {
+      "id": "1357ed090f853eb1",
+      "title": "OpenAI تستعد للبورصة بوظيفة جديدة مخصصة للمستثمرين الأفراد",
+      "summary": "إعلان وظيفة جديد في OpenAI يكشف خطتها لإشراك المستثمرين الأفراد في طرحها المتوقع في البورصة عام 2027.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%84%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%a8%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d9%84%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T19:06:46Z"
+    },
+    {
+      "id": "3cc041a97a8daefd",
+      "title": "رئيس سوني يلمّح إلى تأخر PS6: مبيعات PS5 قوية ولا حاجة للاستعجال",
+      "summary": "رئيس سوني يقول إن PS5 يبيع جيداً رغم رفع سعره، ويلمّح إلى أن PS6 لن يأتي قريباً. ما الذي يعنيه ذلك لأصحاب PlayStation؟",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%b3%d9%88%d9%86%d9%8a-%d9%8a%d9%84%d9%85%d9%91%d8%ad-%d8%a5%d9%84%d9%89-%d8%aa%d8%a3%d8%ae%d8%b1-ps6-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-ps5-%d9%82%d9%88%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T19:04:42Z"
+    },
+    {
+      "id": "644c1adbd14ba395",
+      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T19:02:36Z"
+    },
+    {
+      "id": "e721a6d3cb7ca8b8",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T19:01:29Z"
+    },
+    {
+      "id": "7a6323ace3498fb3",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T18:53:08Z"
+    },
+    {
+      "id": "c47e8a63898c7743",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-17T18:46:25Z"
+    },
+    {
+      "id": "5660c9a7e02c9584",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T18:42:51Z"
+    },
     {
       "id": "fa4fe6f1d0157298",
       "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -184,28 +459,6 @@
       "published_at": "2026-12-17T17:57:09Z"
     },
     {
-      "id": "cd3547d0f3757a04",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T17:42:57Z"
-    },
-    {
-      "id": "4a51a68157a5e17f",
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T17:30:00Z"
-    },
-    {
       "id": "0c6113175606ae55",
       "title": "Databricks تجمع 4 مليارات دولار بقيمة 236 ملياراً.. وعلي غودسي يتحدث عن الطرح العام",
       "summary": "جمعت Databricks أربعة مليارات دولار بقيمة 236 مليار دولار، وتجاوز معدل إيراداتها 8 مليارات، فيما يؤكد علي غودسي أن الشركة ستطرح أسهمها يوماً ما.",
@@ -250,39 +503,6 @@
       "published_at": "2026-12-17T17:00:00Z"
     },
     {
-      "id": "dde4be47b9437f5b",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T17:00:00Z"
-    },
-    {
-      "id": "5ec085498076502e",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T17:00:00Z"
-    },
-    {
-      "id": "1a9f5f49a5abf1fc",
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T16:57:03Z"
-    },
-    {
       "id": "16f0ab5c3f4346e8",
       "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
       "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
@@ -303,50 +523,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-17T16:32:31Z"
-    },
-    {
-      "id": "c94dfd9cf01ac86e",
-      "title": "Newsweek ترفع دعوى جماعية ضد OpenAI وتطالب بإتلاف نماذج دُربت على أعمال الناشرين",
-      "summary": "Newsweek تقاضي OpenAI في دعوى جماعية باسم ناشري الدوريات، وتطالب بتعويضات وفلتر على ChatGPT وإتلاف النماذج المدربة على أعمالهم.",
-      "url": "https://www.arageek.com/tech/newsweek-%d8%aa%d8%b1%d9%81%d8%b9-%d8%af%d8%b9%d9%88%d9%89-%d8%ac%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d8%b6%d8%af-openai-%d9%88%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d8%a5%d8%aa%d9%84%d8%a7%d9%81-%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T16:07:41Z"
-    },
-    {
-      "id": "4dbcb8cfc5e72ff9",
-      "title": "Spotify يطوّر Local Files: ملفاتك الصوتية الخاصة على كل أجهزتك ومع من تشاركهم",
-      "summary": "Spotify يحدّث ميزة Local Files لتعمل ملفاتك الصوتية المستوردة على كل أجهزتك، مع مشاركتها حتى 10 أشخاص وإضافتها إلى قوائم التشغيل.",
-      "url": "https://www.arageek.com/tech/spotify-%d9%8a%d8%b7%d9%88%d9%91%d8%b1-local-files-%d9%85%d9%84%d9%81%d8%a7%d8%aa%d9%83-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9-%d8%b9%d9%84%d9%89-%d9%83%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T16:03:34Z"
-    },
-    {
-      "id": "7cf19459dc33e07f",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T16:00:00Z"
-    },
-    {
-      "id": "452b140b6fc2d4eb",
-      "title": "أفضل هواتف للتصوير في 2026: 7 هواتف من iPhone 18 Pro Max إلى Xiaomi 17 Ultra وPixel 10a",
-      "summary": "دليل شامل لأفضل هواتف التصوير في 2026: الكاميرات والعدسات المقربة والفيديو والسعر، من آيفون وجالاكسي إلى شاومي وفيفو وأوبو وبكسل.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%84%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%81%d9%8a-2026-7-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d9%86-iphone-18-pro-max-%d8%a5%d9%84%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T15:58:51Z"
     },
     {
       "id": "cafb14e818a838d6",
@@ -382,28 +558,6 @@
       "published_at": "2026-12-17T15:25:10Z"
     },
     {
-      "id": "aefa9b6d92804901",
-      "title": "جاك كلارك من Anthropic: التفرّد التقني بدأ هذا الصيف والرياضيات تسبق البشر",
-      "summary": "جاك كلارك، الشريك المؤسس في Anthropic، يقول إن التفرّد التقني بدأ هذا الصيف، مستنداً إلى اختراقات الرياضيات، بينما يصف خبراء الفكرة بالخيال العلمي.",
-      "url": "https://www.arageek.com/tech/%d8%ac%d8%a7%d9%83-%d9%83%d9%84%d8%a7%d8%b1%d9%83-%d9%85%d9%86-anthropic-%d8%a7%d9%84%d8%aa%d9%81%d8%b1%d9%91%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d8%a8%d8%af%d8%a3-%d9%87%d8%b0%d8%a7-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T15:08:13Z"
-    },
-    {
-      "id": "f9ef6fe1c7d42f9a",
-      "title": "أفضل كاميرا من دي جي آي (DJI) في 2026: من Osmo Pocket 4P إلى Osmo Nano ودرون Mini 5 Pro",
-      "summary": "دليل لاختيار أفضل كاميرا من DJI في 2026: كاميرات الجيب بالمثبت، وكاميرات الحركة، وكاميرا 360 درجة، والدرون الصغير، ولمن يناسب كل منها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d9%86-%d8%af%d9%8a-%d8%ac%d9%8a-%d8%a2%d9%8a-dji-%d9%81%d9%8a-2026-%d9%85%d9%86-osmo-pocket-4p-%d8%a5%d9%84%d9%89-osmo-nano",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T15:03:28Z"
-    },
-    {
       "id": "1426bf3d66d1c40b",
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute…",
@@ -413,17 +567,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-17T15:00:00Z"
-    },
-    {
-      "id": "78b018c86462c7cc",
-      "title": "GTA VI had the biggest game launch in US history",
-      "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the…",
-      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T14:54:28Z"
     },
     {
       "id": "ee0802865e4a1970",
@@ -448,39 +591,6 @@
       "published_at": "2026-12-17T14:10:45Z"
     },
     {
-      "id": "ef96d9ee321d7e00",
-      "title": "هجوم إلكتروني يعزل مصفاة Orlen الكبرى ويوقف تداول الغاز في بولندا",
-      "summary": "هجوم إلكتروني على Orlen يعزل مصفاة Płock عن أنظمتها ويوقف تداول الغاز في بولندا، ويعطّل الدفع بالبطاقات في بعض المحطات.",
-      "url": "https://www.arageek.com/tech/%d9%87%d8%ac%d9%88%d9%85-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%8a%d8%b9%d8%b2%d9%84-%d9%85%d8%b5%d9%81%d8%a7%d8%a9-orlen-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d9%88%d9%8a%d9%88%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T14:07:43Z"
-    },
-    {
-      "id": "c13bc0db55293d11",
-      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
-      "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
-      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T14:06:33Z"
-    },
-    {
-      "id": "86913276449378b9",
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" -…",
-      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T14:00:00Z"
-    },
-    {
       "id": "2e9b22fc40ea37b9",
       "title": "Remedy تطلق نسخة تجريبية مجانية من لعبة CONTROL Resonant",
       "summary": "خبر صحفي- أطلقت Remedy Entertainment نسخة تجريبية مجانية من لعبة CONTROL Resonant، لتتيح للاعبي GeForce RTX وGeForce NOW وRTX Spark تجربة لعبة تقمص الأدوار والحركة التي نالت استحسان النقاد، مع تتبع مسار الضوء وتقنية…",
@@ -490,17 +600,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T14:00:00Z"
-    },
-    {
-      "id": "afdc6030a5c29c88",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users…",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T13:30:00Z"
     },
     {
       "id": "7391776c7bf1be3e",
@@ -523,17 +622,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-17T13:10:27Z"
-    },
-    {
-      "id": "f2e6d710c598b175",
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found…",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T13:07:21Z"
     },
     {
       "id": "4f7f55a9a76d8668",
@@ -569,17 +657,6 @@
       "published_at": "2026-12-17T12:15:24Z"
     },
     {
-      "id": "183fa43b1706c97e",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-17T12:00:05Z"
-    },
-    {
       "id": "c41ab21f9db8e65a",
       "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
       "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
@@ -602,147 +679,15 @@
       "published_at": "2026-12-17T11:56:55Z"
     },
     {
-      "id": "24ed9c6ededf3a53",
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:56:51Z"
-    },
-    {
       "id": "3c2d124d6780e54b",
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-17T11:45:00Z"
-    },
-    {
-      "id": "a8a5a94a1603bc7a",
-      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-      "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
-      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T11:30:00Z"
-    },
-    {
-      "id": "5cdc1b45aa599e83",
-      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
-      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
-      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T11:15:00Z"
-    },
-    {
-      "id": "2fab1551fcbc72ae",
-      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
-      "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:01:50Z"
-    },
-    {
-      "id": "16fdfc0516adb470",
-      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T11:00:00Z"
-    },
-    {
-      "id": "17182bb09bfd26d0",
-      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
-      "summary": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم.",
-      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:52:05Z"
-    },
-    {
-      "id": "3880fc41055b1b10",
-      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
-      "summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027.",
-      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:49:38Z"
-    },
-    {
-      "id": "f63d9408b3f06263",
-      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-      "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:41:11Z"
-    },
-    {
-      "id": "3416aeda6bd6a326",
-      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
-      "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.",
-      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:12:55Z"
-    },
-    {
-      "id": "a41da25ae697e501",
-      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
-      "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.",
-      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:01:24Z"
-    },
-    {
-      "id": "82c5eb68dcca79e4",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T10:00:00Z"
-    },
-    {
-      "id": "647cd2262c78dde1",
-      "title": "روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027",
-      "summary": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط.",
-      "url": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T09:46:28Z"
     },
     {
       "id": "294326aff457c6a5",
@@ -778,17 +723,6 @@
       "published_at": "2026-12-17T09:34:39Z"
     },
     {
-      "id": "27895939c2dc3627",
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-      "url": "https://www.wired.com/story/home-depot-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T06:00:00Z"
-    },
-    {
       "id": "9cb9f01d28db5620",
       "title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
       "summary": "خبر صحفي- أعلنت آبل وشركة Micron اليوم عن مجموعة اتفاقيات استراتيجية توسّع شراكتهما القائمة منذ سنوات، وتتضمن التزامات مالية مباشرة بنحو 8.5 مليار دولار لشراء منتجات ذاكرة من منشأة Micron في مانساس (Manassas) بولاية…",
@@ -798,50 +732,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-16T22:08:00Z"
-    },
-    {
-      "id": "6260e0470feeb504",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-16T19:46:55Z"
-    },
-    {
-      "id": "edf02c61e79383a2",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-16T18:47:34Z"
-    },
-    {
-      "id": "67bf134bd7d8d1f6",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-16T17:49:10Z"
-    },
-    {
-      "id": "0e1cfd68506def7e",
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-16T06:16:21Z"
     }
   ]
 }
