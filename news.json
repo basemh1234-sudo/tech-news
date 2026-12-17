@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:30:32Z",
+  "generated_at": "2026-12-17T00:42:49Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -74,6 +74,105 @@
   ],
   "items": [
     {
+      "id": "8518ed88916f0a01",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T00:21:58Z"
+    },
+    {
+      "id": "7b50924bda34698c",
+      "title": "Meta تفرض ميزانيات شهرية للذكاء الاصطناعي على موظفيها بدءاً من يناير",
+      "summary": "Meta تبدأ في يناير تطبيق ميزانيات شهرية من توكنات الذكاء الاصطناعي على موظفيها بعد قفزة في الاستهلاك الداخلي وتكاليف قد تبلغ المليارات.",
+      "url": "https://www.arageek.com/tech/meta-%d8%aa%d9%81%d8%b1%d8%b6-%d9%85%d9%8a%d8%b2%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d8%b4%d9%87%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T00:08:18Z"
+    },
+    {
+      "id": "b28a86343217c52c",
+      "title": "OpenAI تحذّر من ذكاء اصطناعي يسلب البشر قدرتهم على الحكم وتدعو لتقدم أبطأ",
+      "summary": "في ورقة سياسات جديدة، تحذّر OpenAI من أن الذكاء الاصطناعي قد يقوّض قدرة البشر على الحكم المستقل، وتقبل تقدماً أبطأ للحفاظ على الفهم.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b3%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%82%d8%af%d8%b1%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T23:07:48Z"
+    },
+    {
+      "id": "ff16246ed131edb9",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T22:40:04Z"
+    },
+    {
+      "id": "9320e06b9b19d0ff",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T22:30:49Z"
+    },
+    {
+      "id": "9cb9f01d28db5620",
+      "title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+      "summary": "خبر صحفي- أعلنت آبل وشركة Micron اليوم عن مجموعة اتفاقيات استراتيجية توسّع شراكتهما القائمة منذ سنوات، وتتضمن التزامات مالية مباشرة بنحو 8.5 مليار دولار لشراء منتجات ذاكرة من منشأة Micron في مانساس (Manassas) بولاية…",
+      "url": "https://arabhardware.net/news/apple-micron-memory-deal",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T22:08:58Z"
+    },
+    {
+      "id": "182a964393cd886f",
+      "title": "بعد أيام على وصوله: ما الذي يغيّره GPT-6.3 Astra فعلاً لمستخدمي ChatGPT؟",
+      "summary": "GPT-6.3 Astra في ChatGPT: من يحصل عليه، وكيف تسأله عن فيديو أو تسجيل صوتي، وما الذي يجب أن تنتبه إليه قبل منحه أذونات على جهازك.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a3%d9%8a%d8%a7%d9%85-%d8%b9%d9%84%d9%89-%d9%88%d8%b5%d9%88%d9%84%d9%87-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ba%d9%8a%d9%91%d8%b1%d9%87-gpt-6-3-astra-%d9%81%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-16T22:03:52Z"
+    },
+    {
+      "id": "c4216e1eab126aa1",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T22:01:11Z"
+    },
+    {
+      "id": "13f88c1d8484bf58",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-16T21:51:20Z"
+    },
+    {
       "id": "10c4f817b3091184",
       "title": "Physical Intelligence تجمع 1.5 مليار دولار وتكشف π1 لتعليم الروبوتات العمل بأيديها",
       "summary": "جمعت Physical Intelligence مليار ونصف دولار بقيمة 20.6 مليار، وكشفت نموذج π1 الذي يحوّل الأوامر إلى حركات روبوتية تدوم دقائق.",
@@ -83,6 +182,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-16T21:09:35Z"
+    },
+    {
+      "id": "137c14569ea854c5",
+      "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
+      "summary": "خبر صحفي- بدأت آبل اليوم بيع مجموعة مختارة من ملحقات Apple Home Collection في متاجر آبل ومتجرها الإلكتروني وتطبيق Apple Store في أسواق محددة، بعد نحو شهرين من الكشف عن المجموعة في أكتوبر الماضي. تشمل قائمة اليوم ملحقات…",
+      "url": "https://arabhardware.net/news/apple-home-collection-on-sale",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-16T21:08:51Z"
     },
     {
       "id": "164da2f60fe71e15",
@@ -108,7 +218,7 @@
     },
     {
       "id": "49973be872d99454",
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
       "source_id": "wired",
@@ -261,17 +371,6 @@
       "published_at": "2026-12-16T19:45:40Z"
     },
     {
-      "id": "0089c32502ed78a0",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T19:13:34Z"
-    },
-    {
       "id": "e4f1a0463eb1b0b3",
       "title": "الشرطة الأمريكية تستعيد رقائق Nvidia بأكثر من 200 مليون دولار من شاحنتين مسروقتين",
       "summary": "شرطة كاليفورنيا تستعيد رقائق Nvidia تتجاوز قيمتها 200 مليون دولار من مقطورتين مسروقتين، وتتحدث عن شبكة إجرامية محترفة وراء العملية.",
@@ -349,28 +448,6 @@
       "published_at": "2026-12-16T18:20:59Z"
     },
     {
-      "id": "862873d522e282e3",
-      "title": "Anthropic تفاوض مقرضين على 17 مليار دولار لشراء رقائق Nvidia",
-      "summary": "Anthropic تجري محادثات لاقتراض نحو 17 مليار دولار لشراء رقائق Nvidia، في أول صفقة من شراكة تمويل بقيمة 500 مليار دولار.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%81%d8%a7%d9%88%d8%b6-%d9%85%d9%82%d8%b1%d8%b6%d9%8a%d9%86-%d8%b9%d9%84%d9%89-17-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%b4%d8%b1%d8%a7%d8%a1-%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T18:07:18Z"
-    },
-    {
-      "id": "d49ac058188ccc14",
-      "title": "Photoshop يتيح إيقاف كل أدوات الذكاء الاصطناعي التوليدي بخيار واحد في الإعدادات",
-      "summary": "أضافت أدوبي إلى Photoshop وLightroom خياراً يوقف كل أدوات الذكاء الاصطناعي التوليدي دفعة واحدة، فما الذي يتوقف وما الذي يبقى؟",
-      "url": "https://www.arageek.com/tech/photoshop-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d9%83%d9%84-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T18:03:23Z"
-    },
-    {
       "id": "bddc2a82b91ebd9d",
       "title": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
       "summary": "خبر صحفي- أطلقت NVIDIA نموذج Nemotron 3.5 Decision بأوزان مفتوحة على منصة Hugging Face وعلى موقع build.nvidia.com في 15 ديسمبر 2026، في الموعد الذي حددته الشركة في إعلانها الرسمي مطلع الشهر الجاري. وهو أول نموذج قرار…",
@@ -393,28 +470,6 @@
       "published_at": "2026-12-16T18:00:00Z"
     },
     {
-      "id": "c1097af6ccd6cbae",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T18:00:00Z"
-    },
-    {
-      "id": "f725f815bff2427b",
-      "title": "أفضل هواتف للألعاب في 2026: من ريد ماجيك 12 برو إلى آيفون 18 برو ماكس",
-      "summary": "خمسة هواتف تجمع الأداء القوي والتبريد الجيد والبطارية الكبيرة، مع دليل يساعدك على اختيار هاتف الألعاب المناسب لك في 2026.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%84%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d9%81%d9%8a-2026-%d9%85%d9%86-%d8%b1%d9%8a%d8%af-%d9%85%d8%a7%d8%ac%d9%8a%d9%83-12-%d8%a8%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-16T17:57:42Z"
-    },
-    {
       "id": "67bf134bd7d8d1f6",
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
@@ -426,17 +481,6 @@
       "published_at": "2026-12-16T17:49:10Z"
     },
     {
-      "id": "c4aba7cf29e6d754",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T17:39:53Z"
-    },
-    {
       "id": "482bbbe3f0e3df8e",
       "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
       "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting…",
@@ -446,17 +490,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-16T17:26:06Z"
-    },
-    {
-      "id": "7a2e7a72798799ec",
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T17:17:57Z"
     },
     {
       "id": "4dcefec40379c5c2",
@@ -490,17 +523,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-16T16:26:08Z"
-    },
-    {
-      "id": "a7a253bc91102121",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "summary": "That can fund a lot of nuclear weapons.",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-16T16:03:47Z"
     },
     {
       "id": "0056286610e93341",
@@ -547,17 +569,6 @@
       "published_at": "2026-12-16T15:14:56Z"
     },
     {
-      "id": "92486ceabaa01adc",
-      "title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
-      "summary": "خبر صحفي- أعلن حاكم ولاية تكساس جريج أبوت (Greg Abbott) أن شركة TSMC التايوانية لصناعة أشباه الموصلات اختارت مقاطعة Brazos موقعًا لمجمع تصنيع جديد باستثمار قيمته 22.6 مليار دولار، على أن توفر المرحلة الأولى من المشروع…",
-      "url": "https://arabhardware.net/news/tsmc-brazos-county-texas",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-16T15:06:14Z"
-    },
-    {
       "id": "48cef34dd74a7812",
       "title": "Everyone's pivoting to military space—except this deep space startup",
       "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
@@ -567,17 +578,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-16T14:43:16Z"
-    },
-    {
-      "id": "6cb3ca8997c5aafd",
-      "title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
-      "summary": "عاد تسريب عنوان IP الحقيقي إلى هواتف آيفون مع تحديث iOS 27.3 الذي أطلقته آبل يوم 14 ديسمبر 2026، بعدما رصد الباحثان الأمنيان طلال حاج بكري وتومي ميسك من شركة Mysk عودة ثغرة أغلقتها الشركة في أغسطس الماضي. ويكشف الجهاز…",
-      "url": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-16T14:06:27Z"
     },
     {
       "id": "2b043efdaa894383",
@@ -690,28 +690,6 @@
       "published_at": "2026-12-16T10:45:00Z"
     },
     {
-      "id": "0e1cfd68506def7e",
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-16T06:16:21Z"
-    },
-    {
-      "id": "af7454d5dcab08b1",
-      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-      "summary": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك.",
-      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-16T06:07:36Z"
-    },
-    {
       "id": "52e1b77d0fbb370e",
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
       "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
@@ -754,94 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-15T18:00:31Z"
-    },
-    {
-      "id": "0dc7cf367ce9e732",
-      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
-      "summary": "هواوي ترقي Stellar AI Fabric لمراقبة شبكات مراكز البيانات وعزل أعطالها وموازنة حركة البيانات، وتقول إنه يحسّن أداء تدريب نماذج الذكاء الاصطناعي واستدلالها بنسبة 7%.",
-      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T13:08:10Z"
-    },
-    {
-      "id": "96f9e0408cb10013",
-      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
-      "summary": "يرصد تقرير تيك توك 2027 ثلاثة اتجاهات للمحتوى والتسويق، مع بيانات عن البحث وصنّاع المحتوى في الإمارات والسعودية ودور الذكاء الاصطناعي في الحملات.",
-      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T08:57:53Z"
-    },
-    {
-      "id": "99fe1d28fe2195ae",
-      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
-      "summary": "اتفاقية بين CNTXT AI وAI46 والمدن الصناعية الأردنية لبناء بنية بيانات لتدريب الروبوتات، مع توقع فرص اقتصادية تتجاوز 500 مليون دولار خلال خمس سنوات.",
-      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-15T06:33:58Z"
-    },
-    {
-      "id": "3a8450411dc5fa17",
-      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
-      "summary": "تعلن ArabyAds إتاحة إدارة إعلانات ChatGPT في الأسواق المدعومة، وتقول إنها تدير حملات لنحو 50 علامة تجارية و15 وكالة ضمن المرحلة التجريبية، مع دعم العربية والإنجليزية.",
-      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-14T10:39:15Z"
-    },
-    {
-      "id": "e0206459614f0ca5",
-      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-      "summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني.",
-      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T06:30:50Z"
-    },
-    {
-      "id": "88cfeb0cfabf75b3",
-      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا.",
-      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-13T03:16:02Z"
-    },
-    {
-      "id": "67bd1c066472a97a",
-      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-      "summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا…",
-      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-11T23:40:49Z"
-    },
-    {
-      "id": "b6a071dbfd125908",
-      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
-      "summary": "أطلقت نكست جين منصة GHAF للجهات الحكومية والمؤسسات في الإمارات، لربط نماذج الذكاء الاصطناعي بضوابط الحوكمة والتحقق من المصادر، مع خيارات للاستضافة المحلية وعزل البيانات.",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-10T09:56:50Z"
     }
   ]
 }
