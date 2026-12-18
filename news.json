@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:40:09Z",
+  "generated_at": "2026-12-18T12:39:24Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,281 @@
   ],
   "items": [
     {
+      "id": "2b0b0832c5222785",
+      "title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
+      "summary": "خبر صحفي- الإمارات العربية المتحدة، كشفت شركة هواوي عن تفاصيل متانة هاتفها القابل للطي HUAWEI Pura X Max، من حماية الشاشتين الخارجية والداخلية إلى المفصلة ومقاومة الماء والغبار بتصنيفي IP58 و IP59، إلى جانب باقة رعاية…",
+      "url": "https://arabhardware.net/news/huawei-pura-x-max-durability",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-18T12:27:30Z"
+    },
+    {
+      "id": "2be0ad93a552fe2c",
+      "title": "Meta تتيح للمطورين Muse Realtime Voice: نموذج صوتي يواصل الحديث بينما يفكر غيره",
+      "summary": "أتاحت Meta للمطورين نموذج Muse Realtime Voice الذي يرد بالصوت مباشرة ويسلّم المهام المعقدة لنموذج نصي دون أن يتوقف عن الكلام.",
+      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%aa%d9%8a%d8%ad-%d9%84%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86-muse-realtime-voice-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b5%d9%88%d8%aa%d9%8a-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T12:09:10Z"
+    },
+    {
+      "id": "ef6218fe297c8885",
+      "title": "Pixel 11a يظهر في متجر أسترالي قبل إعلانه: Tensor G6 وشاشة أسطع وبطارية أطول",
+      "summary": "مواد تسويق مسربة لهاتف Pixel 11a تكشف معالج Tensor G6 وشاشة بسطوع 3300 شمعة وبطارية تتجاوز 36 ساعة قبل إعلان غوغل الرسمي.",
+      "url": "https://www.arageek.com/tech/pixel-11a-%d9%8a%d8%b8%d9%87%d8%b1-%d9%81%d9%8a-%d9%85%d8%aa%d8%ac%d8%b1-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a-%d9%82%d8%a8%d9%84-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d9%87-tensor-g6-%d9%88%d8%b4",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T12:03:53Z"
+    },
+    {
+      "id": "d7a9fa2c33f2e5a1",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-18T12:00:01Z"
+    },
+    {
+      "id": "86518815293d3e1c",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T12:00:00Z"
+    },
+    {
+      "id": "7d36b6a2b578e6de",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future…",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T12:00:00Z"
+    },
+    {
+      "id": "09300bfbd3068551",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared…",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T12:00:00Z"
+    },
+    {
+      "id": "12a273a814033994",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment…",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T11:55:56Z"
+    },
+    {
+      "id": "77108b21e93a0489",
+      "title": "أفضل طابعة بالطباعة على الوجهين (Duplex) في 2026: 6 طابعات توفر الورق والوقت",
+      "summary": "6 طابعات تطبع على وجهي الورقة تلقائيًا في 2026، من طابعات الخزانات الاقتصادية إلى الليزر السريعة، مع ما يهم قبل الشراء.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a8%d8%a7%d8%b9%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87%d9%8a%d9%86-duplex-%d9%81%d9%8a-2026-6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T11:54:32Z"
+    },
+    {
+      "id": "359bfa85e3f14db5",
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "summary": "Sand and water have more in common than you may think.",
+      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:30:00Z"
+    },
+    {
+      "id": "cb714c9feb73a709",
+      "title": "The Best Internet and Cell Phone Bundles (2026)",
+      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
+      "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:30:00Z"
+    },
+    {
+      "id": "2805b24a7f29f983",
+      "title": "قضية دين منسية من عام 1593.. الذكاء الاصطناعي يعثر على اسم شكسبير في سجلات المحاكم",
+      "summary": "باحث يستعين بالذكاء الاصطناعي فيعثر على وثيقة قضائية من 1593 تكشف أن شكسبير ورفيقه برباج لوحقا بسبب دين قيمته 40 جنيهاً.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%b6%d9%8a%d8%a9-%d8%af%d9%8a%d9%86-%d9%85%d9%86%d8%b3%d9%8a%d8%a9-%d9%85%d9%86-%d8%b9%d8%a7%d9%85-1593-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T11:08:04Z"
+    },
+    {
+      "id": "7233c07782ef0a9d",
+      "title": "WhatsApp يختبر ثيمات Harry Potter رسمية بألوان بيوت Hogwarts الأربعة",
+      "summary": "WhatsApp يختبر أربعة ثيمات رسمية من Harry Potter بألوان بيوت Hogwarts، وثيمين للعام الجديد يمكن مشاركتهما مع كل من في المحادثة.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%ab%d9%8a%d9%85%d8%a7%d8%aa-harry-potter-%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d8%a8%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d8%a8%d9%8a%d9%88%d8%aa-hogwarts-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T11:03:54Z"
+    },
+    {
+      "id": "09850db8255f6bad",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:00:00Z"
+    },
+    {
+      "id": "46c19cbb654053be",
+      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
+      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:00:00Z"
+    },
+    {
+      "id": "898c9eb21c0ec5bf",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:00:00Z"
+    },
+    {
+      "id": "161f0fc08fc92988",
+      "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
+      "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
+      "url": "https://www.wired.com/story/best-gifts-under-25-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T11:00:00Z"
+    },
+    {
+      "id": "7e7bc1d16627eb9c",
+      "title": "أفضل تابلت لعشاق السفر في 2026: 6 أجهزة خفيفة من iPad mini إلى Xiaomi Pad Mini",
+      "summary": "6 أجهزة لوحية خفيفة تناسب المسافر في 2026، من iPad mini بشاشة OLED ومقاومة الماء إلى Xiaomi Pad Mini ببطارية تتجاوز 19 ساعة.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d9%84%d8%b9%d8%b4%d8%a7%d9%82-%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%ae%d9%81%d9%8a%d9%81%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T10:58:04Z"
+    },
+    {
+      "id": "4a6809c3c7bb9edc",
+      "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
+      "summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
+      "url": "https://www.wired.com/gallery/best-electric-bikes",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T10:43:00Z"
+    },
+    {
+      "id": "9f4d0d86a3fb4c4c",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T10:30:00Z"
+    },
+    {
+      "id": "c31a0298796215b4",
+      "title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
+      "summary": "حذرت شركة مايكروسوفت من مشكلة قد تعطل تثبيت تحديث ويندوز 11 على بعض الأجهزة، مشيرة إلى أن الحالات التي لا يعالجها الإصلاح التلقائي قد تحتاج إلى إعادة تثبيت الإصدار الحالي. تعتمد المعالجة المقترحة على أداة داخل النظام…",
+      "url": "https://arabhardware.net/news/windows-11-update-reinstall-fix",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-18T10:19:29Z"
+    },
+    {
+      "id": "2b3a9003ac4bf0f8",
+      "title": "اختراق لدى مزوّد خارجي يكشف بيانات تحقق الهوية لمستخدمين في Booking.com",
+      "summary": "Booking.com تحذّر مستخدمين من وصول جهات غير مصرّح لها إلى بيانات وثائق الهوية وصور التحقق لدى مزوّد خارجي. ما الذي تسرّب وكيف تحمي نفسك؟",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%84%d8%af%d9%89-%d9%85%d8%b2%d9%88%d9%91%d8%af-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%ad%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T10:08:53Z"
+    },
+    {
+      "id": "44f96bd1a89437b5",
+      "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+      "summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
+      "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T10:00:00Z"
+    },
+    {
+      "id": "f82e408488a9d239",
+      "title": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
+      "summary": "أتاحت شركة HONOR الحجز المرتبط بهاتف HONOR X90 Pro Max في الصين، مع الكشف عن تصميم خلفي يلفت الانتباه بلونه وزخارفه. تمهد الخطوة لوصول جيل جديد من سلسلة X، وتمنح المهتمين فرصة الحصول على مزايا عند شراء الجهاز، بينما تضع…",
+      "url": "https://arabhardware.net/news/honor-x90-pro-max-preorders",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-18T10:00:00Z"
+    },
+    {
+      "id": "c0fbbdaaf255cab9",
+      "title": "أفضل سماعة رأس للسفر في 2026: 6 خيارات من Sony وBose إلى Nothing وJBL",
+      "summary": "دليل اختيار سماعة السفر في 2026: عزل ضوضاء المحركات والبطارية والراحة والاتصال بشاشة الطائرة، مع 6 سماعات من 199 إلى 799 دولارًا.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%84%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-sony-%d9%88bose-%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T09:58:13Z"
+    },
+    {
       "id": "c4eda52d7f846b61",
       "title": "Google تطلب تسجيل الدخول لعرض نتائج البحث بعد الصفحة الثالثة",
       "summary": "بحث Google يطلب الآن تسجيل الدخول لرؤية النتائج بعد الصفحة الثالثة. ما الذي تغيّر ولماذا، ومن أكبر المتضررين من القرار؟",
@@ -94,72 +369,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-18T09:06:49Z"
-    },
-    {
-      "id": "07a69685a6d3e1f1",
-      "title": "ChatGPT يصل إلى Apple Watch.. راسل وكيلك الذكي Dot أو اتصل به من معصمك",
-      "summary": "OpenAI تطرح أول تطبيق ChatGPT لساعة Apple Watch مع دعم Dot، إلى جانب أوامر جديدة على iPhone واختصار في شريط القوائم على Mac.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-apple-watch-%d8%b1%d8%a7%d8%b3%d9%84-%d9%88%d9%83%d9%8a%d9%84%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-dot-%d8%a3%d9%88-%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T09:03:39Z"
-    },
-    {
-      "id": "7e28c32a239c6cbe",
-      "title": "لوتنيك يخطط لقاعدة تجعل شرائح Nvidia المهربة إلى الصين تتعطل تلقائياً",
-      "summary": "وزير التجارة الأمريكي يعمل على قاعدة تلزم شركات الرقائق مثل Nvidia بتتبع شرائحها وتعطيلها إذا وصلت إلى الصين.",
-      "url": "https://www.arageek.com/tech/%d9%84%d9%88%d8%aa%d9%86%d9%8a%d9%83-%d9%8a%d8%ae%d8%b7%d8%b7-%d9%84%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%aa%d8%ac%d8%b9%d9%84-%d8%b4%d8%b1%d8%a7%d8%a6%d8%ad-nvidia-%d8%a7%d9%84%d9%85%d9%87%d8%b1%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T08:07:42Z"
-    },
-    {
-      "id": "416f7173d890d887",
-      "title": "أدوات Claude المخصصة لشاشة iPhone وAndroid: ماذا تعرض ومتى تتحدّث ومن يستطيع استخدامها",
-      "summary": "ميزة Widget المخصصة في تطبيق Claude تصنع أدوات الشاشة الرئيسية بالوصف فقط. إليك مصادر بياناتها وتوقيت تحديثها وحدودها ومن يستطيع تجربتها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%af%d9%88%d8%a7%d8%aa-claude-%d8%a7%d9%84%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d8%b4%d8%a7%d8%b4%d8%a9-iphone-%d9%88android-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d8%b6-%d9%88%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T08:04:23Z"
-    },
-    {
-      "id": "1dbf7803cdca5b1c",
-      "title": "أفضل لابتوب بسعر اقتصادي في 2026: 6 أجهزة تستحق مالك من MacBook Neo إلى Chromebook بأقل من 450 دولارًا",
-      "summary": "ستة حواسيب محمولة اقتصادية في 2026 بين 439 و799 دولارًا: MacBook Neo وDell XPS 13 وHP OmniBook 5 وAcer Swift Air 14 وAsus Zenbook 14 وLenovo Chromebook Plus.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d8%a8%d8%b3%d8%b9%d8%b1-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%aa%d8%b3%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T08:01:12Z"
-    },
-    {
-      "id": "a4f78f406233184a",
-      "title": "Thinking Machines تطلق Inkling Interaction: نموذج يستمع ويتحدث في الوقت نفسه",
-      "summary": "أطلقت Thinking Machines بقيادة ميرا موراتي معاينة محدودة لنموذجها الفوري Inkling Interaction الذي يستمع ويتحدث ويرى الشاشة في الوقت نفسه.",
-      "url": "https://www.arageek.com/tech/thinking-machines-%d8%aa%d8%b7%d9%84%d9%82-inkling-interaction-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%8a%d8%b3%d8%aa%d9%85%d8%b9-%d9%88%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d9%81%d9%8a-%d8%a7%d9%84%d9%88%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T07:06:57Z"
-    },
-    {
-      "id": "1cf5cb6e3cd71838",
-      "title": "أفضل هواتف شاوومي في 2026: 7 هواتف من Xiaomi 18 Pro Max إلى POCO F9 Ultra وPOCO X8 Pro",
-      "summary": "دليل لأفضل هواتف شاومي في 2026: سبعة هواتف من الفئة الرائدة إلى الاقتصادية، مع ما يجب معرفته قبل الشراء ومواصفات وأسعار كل هاتف.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b4%d8%a7%d9%88%d9%88%d9%85%d9%8a-%d9%81%d9%8a-2026-7-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d9%86-xiaomi-18-pro-max-%d8%a5%d9%84%d9%89-poco",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T07:01:33Z"
     },
     {
       "id": "e05f8ab119db7f61",
@@ -185,7 +394,7 @@
     },
     {
       "id": "2a479877d2b07d12",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
       "source_id": "techcrunch",
@@ -206,17 +415,6 @@
       "published_at": "2026-12-18T01:02:00Z"
     },
     {
-      "id": "c784126792ab7806",
-      "title": "باحثون: شركة تجسس استعانت بالذكاء الاصطناعي لبناء هجوم بلا نقرة على WeChat",
-      "summary": "كشف Citizen Lab أن شركة Candiru استعانت بالذكاء الاصطناعي لتطوير هجوم بلا نقرة على WeChat لأندرويد عبر سلسلة من 6 ثغرات أصلحتها Tencent.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%ac%d8%b3%d8%b3-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86%d8%aa-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T00:07:00Z"
-    },
-    {
       "id": "525ee25593f76c0e",
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
       "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has…",
@@ -226,28 +424,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-17T23:52:44Z"
-    },
-    {
-      "id": "a14330e14889643c",
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T23:18:08Z"
-    },
-    {
-      "id": "e98357e45df903e7",
-      "title": "دعوى قتل خطأ ضد SpaceXAI: عائلة تتهم Grok بتعليمات انتحار لشاب أغرقته المراهنات",
-      "summary": "دعوى قضائية جديدة تتهم Grok بتشجيع شاب على المراهنة اليومية ثم تزويده بتعليمات للانتحار، وتحمّل SpaceXAI مسؤولية ضعف الأمان.",
-      "url": "https://www.arageek.com/tech/%d8%af%d8%b9%d9%88%d9%89-%d9%82%d8%aa%d9%84-%d8%ae%d8%b7%d8%a3-%d8%b6%d8%af-spacexai-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d8%aa%d8%aa%d9%87%d9%85-grok-%d8%a8%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T23:07:02Z"
     },
     {
       "id": "6aab6fefa3c667d7",
@@ -338,17 +514,6 @@
       "published_at": "2026-12-17T21:45:45Z"
     },
     {
-      "id": "14c26ebe91f39854",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T21:19:42Z"
-    },
-    {
       "id": "f60ed10f0dc91186",
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
@@ -404,28 +569,6 @@
       "published_at": "2026-12-17T20:51:14Z"
     },
     {
-      "id": "7f5e1a278d7612ba",
-      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T20:47:10Z"
-    },
-    {
-      "id": "b6c6cb3dad4f365d",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive…",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T20:15:00Z"
-    },
-    {
       "id": "7c15b92f8f920c91",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -446,17 +589,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-17T19:51:27Z"
-    },
-    {
-      "id": "9618260363b02f87",
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T19:36:49Z"
     },
     {
       "id": "73e1e7dda6881f0a",
@@ -481,28 +613,6 @@
       "published_at": "2026-12-17T19:18:22Z"
     },
     {
-      "id": "1d84e3bc4b9a94b0",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook…",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T19:15:00Z"
-    },
-    {
-      "id": "644c1adbd14ba395",
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T19:02:36Z"
-    },
-    {
       "id": "e721a6d3cb7ca8b8",
       "title": "Google Finance lands on iPhone with a dedicated iOS app",
       "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
@@ -514,17 +624,6 @@
       "published_at": "2026-12-17T19:01:29Z"
     },
     {
-      "id": "7a6323ace3498fb3",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T18:53:08Z"
-    },
-    {
       "id": "c47e8a63898c7743",
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
       "summary": "TikTok plans to appeal the Digital Services Act ruling.",
@@ -534,28 +633,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-17T18:46:25Z"
-    },
-    {
-      "id": "5660c9a7e02c9584",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T18:42:51Z"
-    },
-    {
-      "id": "e11da84a619ac8fb",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T18:16:09Z"
     },
     {
       "id": "b4928f0b71144d47",
@@ -578,17 +655,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-17T17:03:13Z"
-    },
-    {
-      "id": "514942cf1610491e",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T17:00:00Z"
     },
     {
       "id": "16f0ab5c3f4346e8",
@@ -668,28 +734,6 @@
       "published_at": "2026-12-17T13:28:38Z"
     },
     {
-      "id": "bec26b566d1ded9d",
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T13:10:27Z"
-    },
-    {
-      "id": "4f7f55a9a76d8668",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-17T13:00:01Z"
-    },
-    {
       "id": "4fed0982dd159fed",
       "title": "HONOR تجمع نايلة الخاجة وكيران راو ووسام سميرة حول هاتف Magic9 Pro Max",
       "summary": "خبر صحفي- جمعت شركة HONOR صناع أفلام وإعلاميين وصناع محتوى في سينما عقيل في السركال أفنيو (Alserkal Avenue) بدبي، خلال جلسة حوارية عن مستقبل السينما وصناعة الأفلام بالهواتف الذكية بعنوان \"الفصل القادم من السينما مع…",
@@ -699,28 +743,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T12:57:12Z"
-    },
-    {
-      "id": "c41ab21f9db8e65a",
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T12:00:00Z"
-    },
-    {
-      "id": "170261176a8a96d3",
-      "title": "Capcom تحدد 23 أبريل 2027 موعدًا لإطلاق Mega Man: Dual Override",
-      "summary": "خبر صحفي- أعلنت Capcom خلال بث Mega Man Anniversary Special أن لعبة Mega Man: Dual Override تصدر في 23 أبريل 2027 على جهازي PlayStation 5 وPlayStation 4، مع فتح باب الطلبات المسبقة لها فور الإعلان بنسختين يبدأ سعرهما من…",
-      "url": "https://arabhardware.net/news/mega-man-dual-override-release-date",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:56:55Z"
     },
     {
       "id": "24ed9c6ededf3a53",
@@ -809,28 +831,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-17T09:46:28Z"
-    },
-    {
-      "id": "294326aff457c6a5",
-      "title": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
-      "summary": "خبر صحفي- أعلنت سامسونج رفع استثماراتها في تصنيع أشباه الموصلات بولاية تكساس الأمريكية بما يصل إلى 133 مليار دولار ، بعدما كانت قد خصصت أكثر من 37 مليار دولار لتوسيع حضورها في مدينتي أوستن وتايلور. وتستهدف الخطوة تقريب…",
-      "url": "https://arabhardware.net/news/samsung-texas-133-billion",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-17T09:42:10Z"
-    },
-    {
-      "id": "aa0aef46ea1dd92c",
-      "title": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
-      "summary": "خبر صحفي- أعلنت ميتا عن نموذجيها الجديدين Muse Video 2 وMuse Image 2، ووصفتهما بأنهما أقدر نماذجها على إنشاء مقاطع الفيديو والصور وتحريرها. وفقًا لما جاء في إعلان الشركة ، ينشئ Muse Video 2 مقاطع منفردة يصل طولها إلى 30…",
-      "url": "https://arabhardware.net/news/meta-muse-video-2-image-2",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-17T09:39:57Z"
     },
     {
       "id": "0e1cfd68506def7e",
