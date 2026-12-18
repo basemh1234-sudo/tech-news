@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:30:01Z",
+  "generated_at": "2026-12-18T00:40:58Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,149 @@
     }
   ],
   "items": [
+    {
+      "id": "c784126792ab7806",
+      "title": "باحثون: شركة تجسس استعانت بالذكاء الاصطناعي لبناء هجوم بلا نقرة على WeChat",
+      "summary": "كشف Citizen Lab أن شركة Candiru استعانت بالذكاء الاصطناعي لتطوير هجوم بلا نقرة على WeChat لأندرويد عبر سلسلة من 6 ثغرات أصلحتها Tencent.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%ac%d8%b3%d8%b3-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86%d8%aa-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T00:07:00Z"
+    },
+    {
+      "id": "525ee25593f76c0e",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has…",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T23:52:44Z"
+    },
+    {
+      "id": "a14330e14889643c",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-17T23:18:08Z"
+    },
+    {
+      "id": "e98357e45df903e7",
+      "title": "دعوى قتل خطأ ضد SpaceXAI: عائلة تتهم Grok بتعليمات انتحار لشاب أغرقته المراهنات",
+      "summary": "دعوى قضائية جديدة تتهم Grok بتشجيع شاب على المراهنة اليومية ثم تزويده بتعليمات للانتحار، وتحمّل SpaceXAI مسؤولية ضعف الأمان.",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%b9%d9%88%d9%89-%d9%82%d8%aa%d9%84-%d8%ae%d8%b7%d8%a3-%d8%b6%d8%af-spacexai-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d8%aa%d8%aa%d9%87%d9%85-grok-%d8%a8%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T23:07:02Z"
+    },
+    {
+      "id": "6aab6fefa3c667d7",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which…",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T23:05:35Z"
+    },
+    {
+      "id": "9a378f6de5a3c88a",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part…",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T23:04:20Z"
+    },
+    {
+      "id": "534f94b5aeef65a2",
+      "title": "مراجعة لوحة المفاتيح Steel series APEX Pro TKL Gen 3",
+      "summary": "يهتم الكثير بإمكانيات الحاسوب الخاص به ولكنه يهمل الاكسسوارات مثل لوحة المفاتيح والفأرة. لكن تجربتي الشخصية، بعد سنوات من الإنكار، أثبتت أن هذه الاكسسوارات تمثل القطعة الناقصة في الأحجية، والتي تكمل جودة تجربتك أثناء…",
+      "url": "https://arabhardware.net/reviews/apex-pro-gen-3-in-cyber-color-review",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-17T22:59:00Z"
+    },
+    {
+      "id": "80cc93c197182272",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T22:55:45Z"
+    },
+    {
+      "id": "7229c1f3964c7c45",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-17T22:16:36Z"
+    },
+    {
+      "id": "8b92cac68c71c444",
+      "title": "آبل تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
+      "summary": "أصبح iPhone XS Max رسمياً من الأجهزة المتقادمة لدى آبل مع iPhone 6s Plus، فماذا يعني ذلك لمن ما زال يستخدم الهاتفين؟",
+      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d8%b6%d9%8a%d9%81-iphone-xs-max-%d9%88iphone-6s-plus-%d8%a5%d9%84%d9%89-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d9%85%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-17T22:03:37Z"
+    },
+    {
+      "id": "7c6171196efd15e1",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several…",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T22:00:03Z"
+    },
+    {
+      "id": "cc695370a2ede331",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-17T21:56:23Z"
+    },
+    {
+      "id": "fcf327afe5310e74",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-17T21:45:45Z"
+    },
     {
       "id": "14c26ebe91f39854",
       "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
@@ -382,17 +525,6 @@
       "published_at": "2026-12-17T18:12:25Z"
     },
     {
-      "id": "757892b5099b2f73",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T18:12:00Z"
-    },
-    {
       "id": "c5a093e7cb1bfb6e",
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
@@ -415,39 +547,6 @@
       "published_at": "2026-12-17T18:07:35Z"
     },
     {
-      "id": "8e5866e34b9eec39",
-      "title": "غوغل تتراجع عن إيقاف ميزة Send as في Gmail بعد آراء المستخدمين",
-      "summary": "غوغل تبقي ميزة Send as في Gmail بعد أن خططت لإيقافها في يناير 2027، لكن جلب البريد الخارجي على الويب وGmailify يتوقفان كما هو مقرر.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%b9%d9%86-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-send-as-%d9%81%d9%8a-gmail-%d8%a8%d8%b9%d8%af-%d8%a2%d8%b1%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T18:04:30Z"
-    },
-    {
-      "id": "628f07185602d7a6",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T18:00:31Z"
-    },
-    {
-      "id": "e9fa7cb4f73e6df8",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T18:00:08Z"
-    },
-    {
       "id": "b4928f0b71144d47",
       "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
       "summary": "Is it worth putting some extra power into a standard commuter bike package?",
@@ -457,28 +556,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-17T17:57:09Z"
-    },
-    {
-      "id": "0c6113175606ae55",
-      "title": "Databricks تجمع 4 مليارات دولار بقيمة 236 ملياراً.. وعلي غودسي يتحدث عن الطرح العام",
-      "summary": "جمعت Databricks أربعة مليارات دولار بقيمة 236 مليار دولار، وتجاوز معدل إيراداتها 8 مليارات، فيما يؤكد علي غودسي أن الشركة ستطرح أسهمها يوماً ما.",
-      "url": "https://www.arageek.com/tech/databricks-%d8%aa%d8%ac%d9%85%d8%b9-4-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-236-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d9%8b-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T17:08:01Z"
-    },
-    {
-      "id": "5fac29bdcb0c1e12",
-      "title": "هواتف Galaxy قديمة تعيد التشغيل عند تثبيت التطبيقات من Google Play بعد تحديث نوفمبر",
-      "summary": "مستخدمو هواتف Galaxy مثل S21 FE وA73 يشكون من إعادة تشغيل مفاجئة عند تثبيت التطبيقات من Google Play بعد تحديث نوفمبر، وهذا هو الحل المؤقت.",
-      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d8%aa%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%b9%d9%86%d8%af-%d8%aa%d8%ab%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T17:03:59Z"
     },
     {
       "id": "3a7a824fa4f6d989",
@@ -514,39 +591,6 @@
       "published_at": "2026-12-17T16:51:38Z"
     },
     {
-      "id": "9e6a8f1eb9776a5b",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker.…",
-      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T16:32:31Z"
-    },
-    {
-      "id": "cafb14e818a838d6",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that…",
-      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T15:50:56Z"
-    },
-    {
-      "id": "19219394051dda87",
-      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-      "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart…",
-      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T15:41:55Z"
-    },
-    {
       "id": "e20989fcb2da3b3d",
       "title": "CES 2027: شاشة LG UltraGear evo GX9 بسطوع 1700 شمعة ومساعد ذكي",
       "summary": "خبر صحفي- أعلنت شركة LG أنها ستكشف خلال معرض CES 2027 عن الجيل الثالث من شاشة الألعاب LG UltraGear evo GX9، طراز 45GX950C، وهي شاشة OLED بمقاس 45 بوصة ودقة 5K2K تبلغ 5120×2160 بكسل، وبسطوع يصل إلى 1700 شمعة تصفه الشركة…",
@@ -556,17 +600,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T15:25:10Z"
-    },
-    {
-      "id": "1426bf3d66d1c40b",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute…",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-17T15:00:00Z"
     },
     {
       "id": "ee0802865e4a1970",
@@ -646,17 +679,6 @@
       "published_at": "2026-12-17T12:57:12Z"
     },
     {
-      "id": "ea4230ebe49a9538",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-17T12:15:24Z"
-    },
-    {
       "id": "c41ab21f9db8e65a",
       "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
       "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
@@ -677,17 +699,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T11:56:55Z"
-    },
-    {
-      "id": "3c2d124d6780e54b",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-17T11:45:00Z"
     },
     {
       "id": "294326aff457c6a5",
@@ -721,17 +732,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T09:34:39Z"
-    },
-    {
-      "id": "9cb9f01d28db5620",
-      "title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
-      "summary": "خبر صحفي- أعلنت آبل وشركة Micron اليوم عن مجموعة اتفاقيات استراتيجية توسّع شراكتهما القائمة منذ سنوات، وتتضمن التزامات مالية مباشرة بنحو 8.5 مليار دولار لشراء منتجات ذاكرة من منشأة Micron في مانساس (Manassas) بولاية…",
-      "url": "https://arabhardware.net/news/apple-micron-memory-deal",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-16T22:08:00Z"
     }
   ]
 }
