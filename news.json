@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:38:24Z",
+  "generated_at": "2026-12-18T09:40:09Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,105 @@
     }
   ],
   "items": [
+    {
+      "id": "c4eda52d7f846b61",
+      "title": "Google تطلب تسجيل الدخول لعرض نتائج البحث بعد الصفحة الثالثة",
+      "summary": "بحث Google يطلب الآن تسجيل الدخول لرؤية النتائج بعد الصفحة الثالثة. ما الذي تغيّر ولماذا، ومن أكبر المتضررين من القرار؟",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b7%d9%84%d8%a8-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84-%d9%84%d8%b9%d8%b1%d8%b6-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%a8%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T09:07:52Z"
+    },
+    {
+      "id": "8ce70dc0778639a3",
+      "title": "أفضل كاميرا مزودة بعدسة زووم في 2026: 6 كاميرات من Sony RX10 V إلى Nikon P1100 بزوم 3000 مم",
+      "summary": "دليل لاختيار أفضل كاميرا مزودة بعدسة زووم في 2026: من Sony RX10 V بمستشعر بوصة إلى Nikon P1100 بزوم 125x وخيارات اقتصادية للمبتدئين والسفر.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d8%b9%d8%af%d8%b3%d8%a9-%d8%b2%d9%88%d9%88%d9%85-%d9%81%d9%8a-2026-6-%d9%83%d8%a7%d9%85%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T09:06:49Z"
+    },
+    {
+      "id": "07a69685a6d3e1f1",
+      "title": "ChatGPT يصل إلى Apple Watch.. راسل وكيلك الذكي Dot أو اتصل به من معصمك",
+      "summary": "OpenAI تطرح أول تطبيق ChatGPT لساعة Apple Watch مع دعم Dot، إلى جانب أوامر جديدة على iPhone واختصار في شريط القوائم على Mac.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-apple-watch-%d8%b1%d8%a7%d8%b3%d9%84-%d9%88%d9%83%d9%8a%d9%84%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-dot-%d8%a3%d9%88-%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T09:03:39Z"
+    },
+    {
+      "id": "7e28c32a239c6cbe",
+      "title": "لوتنيك يخطط لقاعدة تجعل شرائح Nvidia المهربة إلى الصين تتعطل تلقائياً",
+      "summary": "وزير التجارة الأمريكي يعمل على قاعدة تلزم شركات الرقائق مثل Nvidia بتتبع شرائحها وتعطيلها إذا وصلت إلى الصين.",
+      "url": "https://www.arageek.com/tech/%d9%84%d9%88%d8%aa%d9%86%d9%8a%d9%83-%d9%8a%d8%ae%d8%b7%d8%b7-%d9%84%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%aa%d8%ac%d8%b9%d9%84-%d8%b4%d8%b1%d8%a7%d8%a6%d8%ad-nvidia-%d8%a7%d9%84%d9%85%d9%87%d8%b1%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T08:07:42Z"
+    },
+    {
+      "id": "416f7173d890d887",
+      "title": "أدوات Claude المخصصة لشاشة iPhone وAndroid: ماذا تعرض ومتى تتحدّث ومن يستطيع استخدامها",
+      "summary": "ميزة Widget المخصصة في تطبيق Claude تصنع أدوات الشاشة الرئيسية بالوصف فقط. إليك مصادر بياناتها وتوقيت تحديثها وحدودها ومن يستطيع تجربتها.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%af%d9%88%d8%a7%d8%aa-claude-%d8%a7%d9%84%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d8%b4%d8%a7%d8%b4%d8%a9-iphone-%d9%88android-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d8%b6-%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T08:04:23Z"
+    },
+    {
+      "id": "1dbf7803cdca5b1c",
+      "title": "أفضل لابتوب بسعر اقتصادي في 2026: 6 أجهزة تستحق مالك من MacBook Neo إلى Chromebook بأقل من 450 دولارًا",
+      "summary": "ستة حواسيب محمولة اقتصادية في 2026 بين 439 و799 دولارًا: MacBook Neo وDell XPS 13 وHP OmniBook 5 وAcer Swift Air 14 وAsus Zenbook 14 وLenovo Chromebook Plus.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d8%a8%d8%b3%d8%b9%d8%b1-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%aa%d8%b3%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T08:01:12Z"
+    },
+    {
+      "id": "a4f78f406233184a",
+      "title": "Thinking Machines تطلق Inkling Interaction: نموذج يستمع ويتحدث في الوقت نفسه",
+      "summary": "أطلقت Thinking Machines بقيادة ميرا موراتي معاينة محدودة لنموذجها الفوري Inkling Interaction الذي يستمع ويتحدث ويرى الشاشة في الوقت نفسه.",
+      "url": "https://www.arageek.com/tech/thinking-machines-%d8%aa%d8%b7%d9%84%d9%82-inkling-interaction-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%8a%d8%b3%d8%aa%d9%85%d8%b9-%d9%88%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d9%81%d9%8a-%d8%a7%d9%84%d9%88%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T07:06:57Z"
+    },
+    {
+      "id": "1cf5cb6e3cd71838",
+      "title": "أفضل هواتف شاوومي في 2026: 7 هواتف من Xiaomi 18 Pro Max إلى POCO F9 Ultra وPOCO X8 Pro",
+      "summary": "دليل لأفضل هواتف شاومي في 2026: سبعة هواتف من الفئة الرائدة إلى الاقتصادية، مع ما يجب معرفته قبل الشراء ومواصفات وأسعار كل هاتف.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b4%d8%a7%d9%88%d9%88%d9%85%d9%8a-%d9%81%d9%8a-2026-7-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d9%86-xiaomi-18-pro-max-%d8%a5%d9%84%d9%89-poco",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T07:01:33Z"
+    },
+    {
+      "id": "e05f8ab119db7f61",
+      "title": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
+      "summary": "خبر صحفي- كشفت شركة CI Games عن نظام الشراسة (Aggression System) الجديد كليًا في لعبة Lords of the Fallen II، والذي يحول الشراسة من مجرد أسلوب لعب إلى مورد أساسي من موارد اللعبة. ومن المقرر إطلاق لعبة الأكشن وتقمص…",
+      "url": "https://arabhardware.net/news/lords-of-the-fallen-2-aggression-system",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-18T06:44:01Z"
+    },
     {
       "id": "1c58c246e5b9e1a0",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -206,17 +305,6 @@
       "published_at": "2026-12-17T22:16:36Z"
     },
     {
-      "id": "8b92cac68c71c444",
-      "title": "آبل تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
-      "summary": "أصبح iPhone XS Max رسمياً من الأجهزة المتقادمة لدى آبل مع iPhone 6s Plus، فماذا يعني ذلك لمن ما زال يستخدم الهاتفين؟",
-      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d8%b6%d9%8a%d9%81-iphone-xs-max-%d9%88iphone-6s-plus-%d8%a5%d9%84%d9%89-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d9%85%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T22:03:37Z"
-    },
-    {
       "id": "7c6171196efd15e1",
       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
       "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several…",
@@ -259,28 +347,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-17T21:19:42Z"
-    },
-    {
-      "id": "ad0fae853e92a4c7",
-      "title": "Mercor تعترف بحادث أمني دفع عملاء بارزين إلى تجميد مشاريعهم معها",
-      "summary": "Mercor تؤكد أن حادثاً أمنياً طال أجزاء من بنيتها التحتية ودفع بعض عملائها إلى إيقاف مشاريع مؤقتاً، بعد تقارير عن تجميد Google وAnthropic عملهما معها.",
-      "url": "https://www.arageek.com/tech/mercor-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%ad%d8%a7%d8%af%d8%ab-%d8%a3%d9%85%d9%86%d9%8a-%d8%af%d9%81%d8%b9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d8%a8%d8%a7%d8%b1%d8%b2%d9%8a%d9%86-%d8%a5%d9%84%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T21:07:51Z"
-    },
-    {
-      "id": "f1229df440f6629a",
-      "title": "Gemini Live يتيح الآن تسريع صوته حتى الضعف أو إبطاءه على Android وiOS",
-      "summary": "أضافت غوغل شريط Speed إلى Gemini Live يضبط سرعة صوت المساعد من 0.75 إلى ضعفي السرعة العادية على Android وiOS.",
-      "url": "https://www.arageek.com/tech/gemini-live-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d8%a2%d9%86-%d8%aa%d8%b3%d8%b1%d9%8a%d8%b9-%d8%b5%d9%88%d8%aa%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%b6%d8%b9%d9%81-%d8%a3%d9%88-%d8%a5%d8%a8%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T21:03:49Z"
     },
     {
       "id": "f60ed10f0dc91186",
@@ -360,28 +426,6 @@
       "published_at": "2026-12-17T20:15:00Z"
     },
     {
-      "id": "17967cb5284cdd9d",
-      "title": "Mistral تطلق نموذجين مفتوحين جديدين وتنافس DeepSeek وKimi بحجم أصغر وتكلفة أقل",
-      "summary": "أطلقت Mistral الفرنسية نموذجي Mistral Nano وMistral Flash 5 مفتوحي الأوزان بالتعاون مع Nvidia، وتقول إنهما يضاهيان أحدث النماذج الصينية.",
-      "url": "https://www.arageek.com/tech/mistral-%d8%aa%d8%b7%d9%84%d9%82-%d9%86%d9%85%d9%88%d8%b0%d8%ac%d9%8a%d9%86-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d9%8a%d9%86-%d8%ac%d8%af%d9%8a%d8%af%d9%8a%d9%86-%d9%88%d8%aa%d9%86%d8%a7%d9%81%d8%b3-deepsee",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T20:07:40Z"
-    },
-    {
-      "id": "d5dd6e196aff14ff",
-      "title": "Claude يترجم كلامك فوراً ويدعم 60 لغة في الإملاء.. تحديث صوتي جديد من أنثروبيك",
-      "summary": "أضافت أنثروبيك إلى Claude ترجمة حية للكلام وميزة Quick write للإملاء على الحاسوب، وضاعفت اللغات المدعومة في الوضع الصوتي.",
-      "url": "https://www.arageek.com/tech/claude-%d9%8a%d8%aa%d8%b1%d8%ac%d9%85-%d9%83%d9%84%d8%a7%d9%85%d9%83-%d9%81%d9%88%d8%b1%d8%a7%d9%8b-%d9%88%d9%8a%d8%af%d8%b9%d9%85-60-%d9%84%d8%ba%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T20:03:38Z"
-    },
-    {
       "id": "7c15b92f8f920c91",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -448,28 +492,6 @@
       "published_at": "2026-12-17T19:15:00Z"
     },
     {
-      "id": "1357ed090f853eb1",
-      "title": "OpenAI تستعد للبورصة بوظيفة جديدة مخصصة للمستثمرين الأفراد",
-      "summary": "إعلان وظيفة جديد في OpenAI يكشف خطتها لإشراك المستثمرين الأفراد في طرحها المتوقع في البورصة عام 2027.",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%84%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%a8%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d9%84%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T19:06:46Z"
-    },
-    {
-      "id": "3cc041a97a8daefd",
-      "title": "رئيس سوني يلمّح إلى تأخر PS6: مبيعات PS5 قوية ولا حاجة للاستعجال",
-      "summary": "رئيس سوني يقول إن PS5 يبيع جيداً رغم رفع سعره، ويلمّح إلى أن PS6 لن يأتي قريباً. ما الذي يعنيه ذلك لأصحاب PlayStation؟",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%b3%d9%88%d9%86%d9%8a-%d9%8a%d9%84%d9%85%d9%91%d8%ad-%d8%a5%d9%84%d9%89-%d8%aa%d8%a3%d8%ae%d8%b1-ps6-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-ps5-%d9%82%d9%88%d9%8a%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T19:04:42Z"
-    },
-    {
       "id": "644c1adbd14ba395",
       "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
       "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
@@ -534,17 +556,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-17T18:16:09Z"
-    },
-    {
-      "id": "402a90d982ff962c",
-      "title": "Claude ينفّذ المهام بالصوت: Anthropic تضيف Quick Write ووضع صوت أقوى",
-      "summary": "Anthropic تحدّث وضع الصوت في Claude ليصنع العروض والمستندات بأوامر صوتية، وتطلق Quick Write للكتابة بالصوت في أي تطبيق تقريباً.",
-      "url": "https://www.arageek.com/tech/claude-%d9%8a%d9%86%d9%81%d9%91%d8%b0-%d8%a7%d9%84%d9%85%d9%87%d8%a7%d9%85-%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d8%aa-anthropic-%d8%aa%d8%b6%d9%8a%d9%81-quick-write-%d9%88%d9%88%d8%b6%d8%b9-%d8%b5%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-17T18:07:35Z"
     },
     {
       "id": "b4928f0b71144d47",
@@ -820,17 +831,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-17T09:39:57Z"
-    },
-    {
-      "id": "7e9af9f776499be8",
-      "title": "جوجل تطلق Gemini Titanium | نموذج مخصص بالكامل للأمن السيبراني",
-      "summary": "خبر صحفي- أعلنت جوجل عن إطلاق نموذج Gemini Titanium المخصص للدفاع السيبراني ، وأتاحته للشركاء المعتمدين عبر مستوى جديد باسم Fairwind Beacon يشترط تدقيقًا إضافيًا وأقوى ضوابط الحماية داخل برنامج Fairwind. صُمم النموذج…",
-      "url": "https://arabhardware.net/news/gemini-titanium-cyber-defense",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-17T09:34:39Z"
     },
     {
       "id": "0e1cfd68506def7e",
