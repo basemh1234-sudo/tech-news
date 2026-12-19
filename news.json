@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:29:23Z",
+  "generated_at": "2026-12-19T00:41:15Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -57,9 +57,9 @@
       "name_ar": "أراجيك",
       "lang": "ar",
       "site": "https://www.arageek.com/tech",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arabhardware",
@@ -74,6 +74,193 @@
   ],
   "items": [
     {
+      "id": "a744550b7099060e",
+      "title": "بعد استثناء المدارس.. EFF تطالب Google بزر يطفئ الذكاء الاصطناعي في البحث للجميع",
+      "summary": "سمحت Google للمدارس بتعطيل الذكاء الاصطناعي في البحث، فطالبتها EFF بالخيار نفسه لكل المستخدمين وأطلقت إضافة تخفي ملخصاته.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3-eff-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-google-%d8%a8%d8%b2%d8%b1-%d9%8a%d8%b7%d9%81%d8%a6-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T00:08:47Z"
+    },
+    {
+      "id": "70fa849000929b32",
+      "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
+      "summary": "خبر صحفي- أعلنت جوجل عن نموذج Gemini Helium الجديد ، المخصص للسرعة والكفاءة في الأحمال كبيرة الحجم (High-volume Workloads) والمهام اليومية المعقدة، بسعر 1.50 دولار لكل مليون رمز إدخال و 7.50 دولار لكل مليون رمز إخراج.…",
+      "url": "https://arabhardware.net/news/gemini-helium-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-18T23:59:40Z"
+    },
+    {
+      "id": "adf11ea533feba30",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version…",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T23:47:42Z"
+    },
+    {
+      "id": "ea2adad4b04c4692",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-18T23:43:27Z"
+    },
+    {
+      "id": "764b8e8511f974d1",
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T23:41:56Z"
+    },
+    {
+      "id": "79a3295e29d2d023",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-18T23:23:02Z"
+    },
+    {
+      "id": "1d7e8ab7e8d3bc79",
+      "title": "نيل ناندا يستقيل من Google DeepMind ويحذّر من تشرنوبل للذكاء الاصطناعي",
+      "summary": "استقال نيل ناندا، قائد فريق التفسير الآلي في Google DeepMind، محذراً من تشرنوبل للذكاء الاصطناعي، وانضم إلى منظمة METR لتقييم النماذج.",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%8a%d9%84-%d9%86%d8%a7%d9%86%d8%af%d8%a7-%d9%8a%d8%b3%d8%aa%d9%82%d9%8a%d9%84-%d9%85%d9%86-google-deepmind-%d9%88%d9%8a%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d9%86-%d8%aa%d8%b4%d8%b1%d9%86%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T23:06:53Z"
+    },
+    {
+      "id": "00f5e2a487439bb7",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T23:04:08Z"
+    },
+    {
+      "id": "c8b29c540f5d4524",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-18T22:55:08Z"
+    },
+    {
+      "id": "133664741d227ad5",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-18T22:37:33Z"
+    },
+    {
+      "id": "bddf97344797569b",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-18T22:30:13Z"
+    },
+    {
+      "id": "9bc5e5936d61f23c",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-18T22:30:00Z"
+    },
+    {
+      "id": "4f5141162926b656",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-18T22:19:44Z"
+    },
+    {
+      "id": "4da8315a4ee4be2a",
+      "title": "Anthropic تتخطى تريليوني دولار في البورصة لأول مرة بعد ارتفاع سهمها 12%",
+      "summary": "سهم Anthropic يرتفع 12% يوم الجمعة لتتجاوز قيمتها السوقية تريليوني دولار لأول مرة، قبل انضمامها المتوقع إلى مؤشر Nasdaq-100.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%aa%d8%ae%d8%b7%d9%89-%d8%aa%d8%b1%d9%8a%d9%84%d9%8a%d9%88%d9%86%d9%8a-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d9%84%d8%a3%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T22:06:32Z"
+    },
+    {
+      "id": "e3db18d21c170bb0",
+      "title": "WhatsApp يختبر شريط كتابة جديداً على iPhone يجمع الأزرار ويوسّع مساحة الرسائل",
+      "summary": "WhatsApp يختبر على iPhone شريط كتابة بتصميم Liquid Glass يجمع أزرار المرفقات والكاميرا والإرسال ويمنح الرسائل الطويلة مساحة أكبر.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b4%d8%b1%d9%8a%d8%b7-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d8%b9%d9%84%d9%89-iphone-%d9%8a%d8%ac%d9%85%d8%b9-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T22:03:39Z"
+    },
+    {
+      "id": "8d31334e48d6c24d",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-18T21:59:31Z"
+    },
+    {
+      "id": "3afbceec7b843d73",
+      "title": "Robinhood تربط حسابات التداول بـChatGPT وGrok وMuse: صفقات من داخل المحادثة",
+      "summary": "أطلقت Robinhood موصلات تتيح البحث في الأصول وتنفيذ صفقات الأسهم والعملات المشفرة من داخل ChatGPT وGrok وMuse، مع موافقة المستخدم على كل صفقة.",
+      "url": "https://www.arageek.com/tech/robinhood-%d8%aa%d8%b1%d8%a8%d8%b7-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%af%d8%a7%d9%88%d9%84-%d8%a8%d9%80chatgpt-%d9%88grok-%d9%88muse-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T21:07:38Z"
+    },
+    {
       "id": "e8a1a464e5501644",
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
       "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
@@ -83,6 +270,17 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T21:06:44Z"
+    },
+    {
+      "id": "b2f84ae8a06204f2",
+      "title": "سبيس إكس تحاول التقاط Starship وSuper Heavy في رحلة واحدة لأول مرة",
+      "summary": "تستعد سبيس إكس في الرحلة 16 لمحاولة التقاط Starship ومعززه Super Heavy معاً، في خطوة نحو أول استعادة كاملة لنظام إطلاق مداري.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d9%8a%d8%b3-%d8%a5%d9%83%d8%b3-%d8%aa%d8%ad%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-starship-%d9%88super-heavy-%d9%81%d9%8a-%d8%b1%d8%ad%d9%84%d8%a9-%d9%88%d8%a7%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T21:03:59Z"
     },
     {
       "id": "f6cc1c1dc7b3ac28",
@@ -105,6 +303,28 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-18T20:48:26Z"
+    },
+    {
+      "id": "1c556a6374fbd907",
+      "title": "مراقب جوي يحذّر الكونغرس من نظام SMART للذكاء الاصطناعي في أجواء أمريكا",
+      "summary": "مراقب جوي في FAA يحذّر الكونغرس من أن نظام SMART للذكاء الاصطناعي يربك المراقبين ويرفع خطر اصطدام الطائرات، والحكومة تدافع عنه.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b1%d8%a7%d9%82%d8%a8-%d8%ac%d9%88%d9%8a-%d9%8a%d8%ad%d8%b0%d9%91%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%85%d9%86-%d9%86%d8%b8%d8%a7%d9%85-smart-%d9%84%d9%84%d8%b0%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T20:07:45Z"
+    },
+    {
+      "id": "9d46ae7048ee4b68",
+      "title": "Gemini قد يضيف بطاقات الولاء والهدايا والتذاكر إلى Google Wallet بطلب منك",
+      "summary": "شيفرة جديدة في Google Wallet تكشف إجراء addPass الذي قد يسمح لـ Gemini بفتح خطوات إضافة بطاقات الولاء والهدايا والتذاكر مباشرة.",
+      "url": "https://www.arageek.com/tech/gemini-%d9%82%d8%af-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%84%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d9%88%d8%a7%d9%84%d8%aa%d8%b0",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T20:05:45Z"
     },
     {
       "id": "c64a5891b80b37d4",
@@ -138,6 +358,28 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-18T19:29:10Z"
+    },
+    {
+      "id": "cc3c355cb2153f42",
+      "title": "رسالة مجلس Nvidia إلى الكونغرس تكشف كيف عاد جنسن هوانغ بعد استقالته",
+      "summary": "مجلس إدارة Nvidia يقول للكونغرس إنه أعاد جنسن هوانغ لعدم وجود بديل واضح، ويكشف اتصالاته بإدارة ترامب بعد يوم من استقالته.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-nvidia-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d8%aa%d9%83%d8%b4%d9%81-%d9%83%d9%8a%d9%81-%d8%b9%d8%a7%d8%af-%d8%ac",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T19:07:40Z"
+    },
+    {
+      "id": "dabc57cbc107e3d8",
+      "title": "كود iOS 27.4 يقرّب Apple Intelligence من العربية ويكشف ميزات جديدة لـ Siri AI",
+      "summary": "كود iOS 27.4 التجريبي يكشف عمل آبل على دعم العربية و7 لغات أخرى في Apple Intelligence، مع Siri AI على HomePod وتعبئة أسرع لكلمات المرور.",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%af-ios-27-4-%d9%8a%d9%82%d8%b1%d9%91%d8%a8-apple-intelligence-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-18T19:04:16Z"
     },
     {
       "id": "f59ebea4d5706129",
@@ -239,39 +481,6 @@
       "published_at": "2026-12-18T17:04:15Z"
     },
     {
-      "id": "90732c7d18e0c6a6",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T17:00:22Z"
-    },
-    {
-      "id": "08017e187d19092e",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T17:00:17Z"
-    },
-    {
-      "id": "6dbaaf2820c5bc2b",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T16:33:45Z"
-    },
-    {
       "id": "6cd7dd8aae9e7d81",
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
@@ -371,17 +580,6 @@
       "published_at": "2026-12-18T14:00:00Z"
     },
     {
-      "id": "2eba8025ec27688d",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T13:00:03Z"
-    },
-    {
       "id": "7b409342194bb9fa",
       "title": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
       "summary": "شهد الأسبوع الماضي الكثير من الأحداث في المجال التقني، لذلك نحن اليوم لدينا العديد من الأخبار الهامة جدًا في ملخص الأسبوع الثالث خلال شهر ديسمبر 2026. ملخص الأسبوع اليوم يضم الكثير من الأخبار المتعلقة بعدد من نماذج…",
@@ -411,28 +609,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-18T12:00:00Z"
-    },
-    {
-      "id": "7d36b6a2b578e6de",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future…",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T12:00:00Z"
-    },
-    {
-      "id": "09300bfbd3068551",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared…",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-18T12:00:00Z"
     },
@@ -470,17 +646,6 @@
       "published_at": "2026-12-18T11:00:00Z"
     },
     {
-      "id": "46c19cbb654053be",
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-18T11:00:00Z"
-    },
-    {
       "id": "898c9eb21c0ec5bf",
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
@@ -501,17 +666,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-18T11:00:00Z"
-    },
-    {
-      "id": "4a6809c3c7bb9edc",
-      "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
-      "summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
-      "url": "https://www.wired.com/gallery/best-electric-bikes",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-18T10:43:00Z"
     },
     {
       "id": "c31a0298796215b4",
@@ -569,17 +723,6 @@
       "published_at": "2026-12-18T01:02:00Z"
     },
     {
-      "id": "1d8ed55bceb909b5",
-      "title": "مراجعة لوحة المفاتيح SteelSeries APEX Pro TKL Gen 3",
-      "summary": "يهتم الكثير بإمكانيات الحاسوب الخاص به ولكنه يهمل الاكسسوارات مثل لوحة المفاتيح والفأرة. لكن تجربتي الشخصية، بعد سنوات من الإنكار، أثبتت أن هذه الاكسسوارات تمثل القطعة الناقصة في الأحجية، والتي تكمل جودة تجربتك أثناء…",
-      "url": "https://arabhardware.net/reviews/steelseries-apex-pro-tkl-gen-3-review",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-17T22:59:00Z"
-    },
-    {
       "id": "80cc93c197182272",
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
@@ -591,37 +734,114 @@
       "published_at": "2026-12-17T22:55:45Z"
     },
     {
-      "id": "7229c1f3964c7c45",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T22:16:36Z"
+      "id": "c13bc0db55293d11",
+      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
+      "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
+      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T14:06:33Z"
     },
     {
-      "id": "f60ed10f0dc91186",
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T21:03:48Z"
+      "id": "24ed9c6ededf3a53",
+      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
+      "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.",
+      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T11:56:51Z"
     },
     {
-      "id": "1b4a1f6b47e4e7e4",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T20:58:38Z"
+      "id": "2fab1551fcbc72ae",
+      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
+      "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T11:01:50Z"
+    },
+    {
+      "id": "17182bb09bfd26d0",
+      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
+      "summary": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم.",
+      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:52:05Z"
+    },
+    {
+      "id": "3880fc41055b1b10",
+      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
+      "summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027.",
+      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:49:38Z"
+    },
+    {
+      "id": "f63d9408b3f06263",
+      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
+      "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:41:11Z"
+    },
+    {
+      "id": "3416aeda6bd6a326",
+      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
+      "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.",
+      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:12:55Z"
+    },
+    {
+      "id": "a41da25ae697e501",
+      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
+      "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.",
+      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:01:24Z"
+    },
+    {
+      "id": "647cd2262c78dde1",
+      "title": "روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027",
+      "summary": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط.",
+      "url": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T09:46:28Z"
+    },
+    {
+      "id": "0e1cfd68506def7e",
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون ديو وخططًا لتمارين القوة ضمن «آبل فيتنس بلس»، مع اختلاف توافر بعض…",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-16T06:16:21Z"
     }
   ]
 }
