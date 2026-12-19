@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:36:18Z",
+  "generated_at": "2026-12-19T09:29:17Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "8e3a9373d9f9578e",
+      "title": "GPT-6.3 Astra يكسر اختبار إدارة الأعمال بثغرة.. ثم يتصدر نسخته الأصعب",
+      "summary": "نموذج GPT-6.3 Astra من OpenAI استغل ثغرة في اختبار Vending-Bench 2 فأوقفته Andon Labs، ثم تصدّر Vending-Bench 3 دون أي ثغرات.",
+      "url": "https://www.arageek.com/tech/gpt-6-3-astra-%d9%8a%d9%83%d8%b3%d8%b1-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a8%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ab%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T09:08:10Z"
+    },
+    {
+      "id": "8a2fe80356fbb87a",
+      "title": "ميتا تربط محادثاتك مع Muse بإعلانات Facebook وInstagram عبر ميزة Interests",
+      "summary": "ميتا تطلق ميزة Interests التي تشارك ملخصات محادثاتك مع Muse مع Facebook وInstagram لتخصيص المحتوى والإعلانات. ما الذي يتغير وكيف توقفها؟",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%8a%d8%aa%d8%a7-%d8%aa%d8%b1%d8%a8%d8%b7-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d9%85%d8%b9-muse-%d8%a8%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-facebook-%d9%88instagram-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T09:03:30Z"
+    },
+    {
+      "id": "6cc643e98e92f44a",
+      "title": "أفضل كاميرا من ريكو (Ricoh) في 2026: من GR IV وGR IV Monochrome إلى WG-8 وكاميرا الأفلام Pentax 17",
+      "summary": "دليل أفضل كاميرات ريكو في 2026: GR IV ونسختا HDF وMonochrome وGR IIIx بعدسة 40 مم وWG-8 المقاومة للماء وكاميرا الأفلام Pentax 17.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d9%86-%d8%b1%d9%8a%d9%83%d9%88-ricoh-%d9%81%d9%8a-2026-%d9%85%d9%86-gr-iv-%d9%88gr-iv-monochrome-%d8%a5%d9%84%d9%89-wg-8-%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T09:01:23Z"
+    },
+    {
+      "id": "3e9abaf6e398aea9",
+      "title": "141 مطالبة تأمين في أسبوع: هجمات الذكاء الاصطناعي تضغط على سوق التأمين السيبراني",
+      "summary": "تلقّت Marsh 141 مطالبة تأمين سيبراني في أسبوع واحد، أكثر من عشرة أضعاف المعتاد، مع موجة هجمات تعتمد على الذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/141-%d9%85%d8%b7%d8%a7%d9%84%d8%a8%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T08:07:28Z"
+    },
+    {
+      "id": "c70a6a3903d649e6",
+      "title": "iPhone 20 Pro بشريحة eSIM فقط في كل الدول: ما الذي سيتغير على المستخدم؟",
+      "summary": "تسريب يقول إن iPhone 20 Pro سيعمل بشريحة eSIM فقط في كل الأسواق. إليك ما يعنيه ذلك لخطك وسفرك وأمان هاتفك قبل أن تفكر في الترقية.",
+      "url": "https://www.arageek.com/tech/iphone-20-pro-%d8%a8%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-esim-%d9%81%d9%82%d8%b7-%d9%81%d9%8a-%d9%83%d9%84-%d8%a7%d9%84%d8%af%d9%88%d9%84-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d8%b3%d9%8a%d8%aa%d8%ba",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T08:03:35Z"
+    },
+    {
+      "id": "16f24f683c03497a",
+      "title": "أفضل لابتوب 2 في 1 في 2026: 6 أجهزة تتحول إلى تابلت من Zenbook Duo إلى Framework Laptop 12",
+      "summary": "دليل شراء لأفضل الحواسيب القابلة للتحويل إلى تابلت في 2026: الشاشات والمفصلات والقلم والبطارية، مع 6 أجهزة من 6 شركات تناسب كل احتياج.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-2-%d9%81%d9%8a-1-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%aa%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d8%aa%d8%a7%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T07:59:32Z"
+    },
+    {
+      "id": "c62acb691f32a28c",
+      "title": "أفضل هواتف أوبو في 2026: من Find X10 Pro Max إلى Reno16.. أيها يناسبك؟",
+      "summary": "دليل لأفضل هواتف أوبو المتوفرة في 2026، من هواتف Find الرائدة والقابلة للطي إلى سلسلة Reno16، مع المواصفات والأسعار ونصائح الاختيار.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a3%d9%88%d8%a8%d9%88-%d9%81%d9%8a-2026-%d9%85%d9%86-find-x10-pro-max-%d8%a5%d9%84%d9%89-reno16-%d8%a3%d9%8a%d9%87%d8%a7-%d9%8a%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T07:00:09Z"
+    },
     {
       "id": "6042552b9b37e7d3",
       "title": "Vevor Coupon Codes & Discounts for January 2027",
@@ -294,17 +371,6 @@
       "published_at": "2026-12-18T22:06:32Z"
     },
     {
-      "id": "e3db18d21c170bb0",
-      "title": "WhatsApp يختبر شريط كتابة جديداً على iPhone يجمع الأزرار ويوسّع مساحة الرسائل",
-      "summary": "WhatsApp يختبر على iPhone شريط كتابة بتصميم Liquid Glass يجمع أزرار المرفقات والكاميرا والإرسال ويمنح الرسائل الطويلة مساحة أكبر.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b4%d8%b1%d9%8a%d8%b7-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d8%b9%d9%84%d9%89-iphone-%d9%8a%d8%ac%d9%85%d8%b9-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T22:03:39Z"
-    },
-    {
       "id": "8d31334e48d6c24d",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
@@ -316,17 +382,6 @@
       "published_at": "2026-12-18T21:59:31Z"
     },
     {
-      "id": "3afbceec7b843d73",
-      "title": "Robinhood تربط حسابات التداول بـChatGPT وGrok وMuse: صفقات من داخل المحادثة",
-      "summary": "أطلقت Robinhood موصلات تتيح البحث في الأصول وتنفيذ صفقات الأسهم والعملات المشفرة من داخل ChatGPT وGrok وMuse، مع موافقة المستخدم على كل صفقة.",
-      "url": "https://www.arageek.com/tech/robinhood-%d8%aa%d8%b1%d8%a8%d8%b7-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%af%d8%a7%d9%88%d9%84-%d8%a8%d9%80chatgpt-%d9%88grok-%d9%88muse-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T21:07:38Z"
-    },
-    {
       "id": "e8a1a464e5501644",
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
       "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
@@ -336,17 +391,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T21:06:44Z"
-    },
-    {
-      "id": "b2f84ae8a06204f2",
-      "title": "سبيس إكس تحاول التقاط Starship وSuper Heavy في رحلة واحدة لأول مرة",
-      "summary": "تستعد سبيس إكس في الرحلة 16 لمحاولة التقاط Starship ومعززه Super Heavy معاً، في خطوة نحو أول استعادة كاملة لنظام إطلاق مداري.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d9%8a%d8%b3-%d8%a5%d9%83%d8%b3-%d8%aa%d8%ad%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-starship-%d9%88super-heavy-%d9%81%d9%8a-%d8%b1%d8%ad%d9%84%d8%a9-%d9%88%d8%a7%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T21:03:59Z"
     },
     {
       "id": "f6cc1c1dc7b3ac28",
@@ -371,28 +415,6 @@
       "published_at": "2026-12-18T20:48:26Z"
     },
     {
-      "id": "1c556a6374fbd907",
-      "title": "مراقب جوي يحذّر الكونغرس من نظام SMART للذكاء الاصطناعي في أجواء أمريكا",
-      "summary": "مراقب جوي في FAA يحذّر الكونغرس من أن نظام SMART للذكاء الاصطناعي يربك المراقبين ويرفع خطر اصطدام الطائرات، والحكومة تدافع عنه.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%b1%d8%a7%d9%82%d8%a8-%d8%ac%d9%88%d9%8a-%d9%8a%d8%ad%d8%b0%d9%91%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%85%d9%86-%d9%86%d8%b8%d8%a7%d9%85-smart-%d9%84%d9%84%d8%b0%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T20:07:45Z"
-    },
-    {
-      "id": "9d46ae7048ee4b68",
-      "title": "Gemini قد يضيف بطاقات الولاء والهدايا والتذاكر إلى Google Wallet بطلب منك",
-      "summary": "شيفرة جديدة في Google Wallet تكشف إجراء addPass الذي قد يسمح لـ Gemini بفتح خطوات إضافة بطاقات الولاء والهدايا والتذاكر مباشرة.",
-      "url": "https://www.arageek.com/tech/gemini-%d9%82%d8%af-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%84%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d9%88%d8%a7%d9%84%d8%aa%d8%b0",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T20:05:45Z"
-    },
-    {
       "id": "c64a5891b80b37d4",
       "title": "Foxfire is the key to this wooden necklace's green glow",
       "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
@@ -412,7 +434,7 @@
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-18T19:39:39Z"
+      "published_at": "2026-12-18T19:39:00Z"
     },
     {
       "id": "18dafe687ba87e87",
@@ -424,28 +446,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-18T19:29:10Z"
-    },
-    {
-      "id": "cc3c355cb2153f42",
-      "title": "رسالة مجلس Nvidia إلى الكونغرس تكشف كيف عاد جنسن هوانغ بعد استقالته",
-      "summary": "مجلس إدارة Nvidia يقول للكونغرس إنه أعاد جنسن هوانغ لعدم وجود بديل واضح، ويكشف اتصالاته بإدارة ترامب بعد يوم من استقالته.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-nvidia-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d8%aa%d9%83%d8%b4%d9%81-%d9%83%d9%8a%d9%81-%d8%b9%d8%a7%d8%af-%d8%ac",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T19:07:40Z"
-    },
-    {
-      "id": "dabc57cbc107e3d8",
-      "title": "كود iOS 27.4 يقرّب Apple Intelligence من العربية ويكشف ميزات جديدة لـ Siri AI",
-      "summary": "كود iOS 27.4 التجريبي يكشف عمل آبل على دعم العربية و7 لغات أخرى في Apple Intelligence، مع Siri AI على HomePod وتعبئة أسرع لكلمات المرور.",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%af-ios-27-4-%d9%8a%d9%82%d8%b1%d9%91%d8%a8-apple-intelligence-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-18T19:04:16Z"
     },
     {
       "id": "f59ebea4d5706129",
@@ -701,10 +701,10 @@
       "published_at": "2026-12-18T11:30:00Z"
     },
     {
-      "id": "161f0fc08fc92988",
-      "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-      "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-      "url": "https://www.wired.com/story/best-gifts-under-25-2026",
+      "id": "09850db8255f6bad",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
