@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:28:12Z",
+  "generated_at": "2026-12-19T21:23:40Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "ce32bae0f547a516",
+      "title": "روبوتات المحادثة توجّه المتسوقين أحياناً إلى متاجر مزيفة.. ماذا تقول التقارير؟",
+      "summary": "تقريران يكشفان أن روبوتات المحادثة مثل ChatGPT وGemini وPerplexity توجّه المتسوقين أحياناً إلى متاجر احتيالية دون تحذير.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a9-%d8%aa%d9%88%d8%ac%d9%91%d9%87-%d8%a7%d9%84%d9%85%d8%aa%d8%b3%d9%88%d9%82%d9%8a%d9%86-%d8%a3%d8%ad%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T21:06:37Z"
+    },
+    {
+      "id": "b847877deb4cc753",
+      "title": "Android 18 يعمل على تنظيم تطبيقات النظام الغامضة في مجموعات واضحة",
+      "summary": "اكتشف Android Authority في Android 18 Beta 2 قسماً جديداً يجمع تطبيقات النظام بحسب الخدمة التي تقدمها، مع أثر محتمل على شاشات البطارية والإشعارات.",
+      "url": "https://www.arageek.com/tech/android-18-%d9%8a%d8%b9%d9%85%d9%84-%d8%b9%d9%84%d9%89-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%ba%d8%a7%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T21:04:20Z"
+    },
+    {
+      "id": "ab0fb5c294ff6c65",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-19T20:43:28Z"
+    },
+    {
+      "id": "f2ada9eb10b9ddf1",
+      "title": "FAA تدرس منح الذكاء الاصطناعي إدارة حركة الطيران وترك البشر للاستثناءات",
+      "summary": "تقرير: إدارة الطيران الفيدرالية FAA تدفع نحو ذكاء اصطناعي يدير الطيران على الارتفاعات العالية، ومراقب جوي يحذر من نظام SMART الحالي.",
+      "url": "https://www.arageek.com/tech/faa-%d8%aa%d8%af%d8%b1%d8%b3-%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%ad%d8%b1%d9%83%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T20:07:47Z"
+    },
+    {
+      "id": "0a7cb7050698551f",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-19T20:05:57Z"
+    },
+    {
+      "id": "1503c7758f14e6e1",
+      "title": "تسريب: سلسلة Galaxy S27 كاملة قد تبقى على ذاكرة LPDDR5X وتخزين UFS 4",
+      "summary": "تسريب جديد يشير إلى أن سلسلة Galaxy S27 من سامسونغ، ومعها S27 Ultra، لن تحصل على ذاكرة LPDDR6 وتخزين UFS 5.0. ما السبب وماذا يعني ذلك؟",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-galaxy-s27-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%82%d8%af-%d8%aa%d8%a8%d9%82%d9%89-%d8%b9%d9%84%d9%89-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-lpddr5x",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T20:03:35Z"
+    },
+    {
+      "id": "330f52e6f8a613e2",
+      "title": "دراسة من OpenAI: وكيل Codex يتخذ قرارات بحثية لا يعرفها الباحثون دائماً",
+      "summary": "دراسة داخلية من OpenAI تكشف أن وكيل Codex بات يتخذ قرارات بحثية أكثر بـ16 ضعفاً، وأن الباحثين لا يتابعون كثيراً منها.",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%86-openai-%d9%88%d9%83%d9%8a%d9%84-codex-%d9%8a%d8%aa%d8%ae%d8%b0-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d8%ad%d8%ab%d9%8a%d8%a9-%d9%84%d8%a7-%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T19:07:23Z"
+    },
+    {
+      "id": "4dc2006a8549c957",
+      "title": "Epic Games تسحب Palworld من متجرها بعد 3 أيام وتعيد أموال المشترين مع نسخة مجانية",
+      "summary": "سحبت Epic Games لعبة Palworld من متجرها وألغت تعاون Fortnite، مع استرداد كامل للمشترين وإبقاء اللعبة لديهم هدية مجانية.",
+      "url": "https://www.arageek.com/tech/epic-games-%d8%aa%d8%b3%d8%ad%d8%a8-palworld-%d9%85%d9%86-%d9%85%d8%aa%d8%ac%d8%b1%d9%87%d8%a7-%d8%a8%d8%b9%d8%af-3-%d8%a3%d9%8a%d8%a7%d9%85-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%a3%d9%85%d9%88%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T19:03:58Z"
+    },
     {
       "id": "fb338b363012340f",
       "title": "اختراق متجر Konami في اليابان قد يكشف بيانات 2.24 مليون حساب منذ 2003",
@@ -151,61 +239,6 @@
       "published_at": "2026-12-19T17:03:54Z"
     },
     {
-      "id": "6fbee39d9dec0db9",
-      "title": "سرقات العملات المشفرة تتجاوز 10 مليارات دولار في 2026.. رقم قياسي تقوده ضربة Binance",
-      "summary": "سرقات العملات المشفرة تحطم الرقم القياسي بأكثر من 10 مليارات دولار في 2026 بحسب Chainalysis، والذكاء الاصطناعي قد يجعل ذلك هو المعتاد.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%b1%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T16:08:42Z"
-    },
-    {
-      "id": "0f5841be80d22ef7",
-      "title": "ثغرات في تطبيق Govee كانت تسمح بالسيطرة على 37 مليون جهاز منزلي ذكي",
-      "summary": "باحث أمني اكتشف ثغرات في تطبيق Govee سمحت له بالتحكم في أضواء وغلّايات منازل الآخرين ومعرفة مواقعها. ماذا أصلحت الشركة وماذا تفعل الآن؟",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-govee-%d9%83%d8%a7%d9%86%d8%aa-%d8%aa%d8%b3%d9%85%d8%ad-%d8%a8%d8%a7%d9%84%d8%b3%d9%8a%d8%b7%d8%b1%d8%a9-%d8%b9%d9%84%d9%89-3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T16:04:52Z"
-    },
-    {
-      "id": "1dee6419a28a4937",
-      "title": "أفضل هواتف للأطفال في 2026: 5 خيارات آمنة من Pixel 10a وiPhone 17e إلى Galaxy A17 5G",
-      "summary": "أفضل هواتف للأطفال في 2026: خمسة هواتف حديثة بأدوات رقابة أبوية وتحديثات طويلة وأسعار تبدأ من 200 دولار، مع دليل لاختيار الهاتف الأول لطفلك.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-2026-5-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a2%d9%85%d9%86%d8%a9-%d9%85%d9%86-pixel",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T15:56:46Z"
-    },
-    {
-      "id": "e58322a54f55db9c",
-      "title": "Anthropic تحجب أبحاث التدريب المسبق عن مستخدمي Claude وتستثني مختبراتها الداخلية",
-      "summary": "Anthropic ستمنع Claude بدءاً من نموذج Opus القادم من المساعدة في أبحاث التدريب المسبق للنماذج اللغوية، مع استثناء أبحاثها الداخلية.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%ac%d8%a8-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82-%d8%b9%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T15:07:12Z"
-    },
-    {
-      "id": "27137bde5f170d4e",
-      "title": "أفضل كاميرا للتصوير السريع (Action Camera) في 2026: أيها تناسب مغامرتك القادمة؟",
-      "summary": "دليل شامل لأفضل كاميرات الحركة في 2026 من DJI وGoPro وInsta360 وAkaso، مع نصائح الشراء وأهم المواصفات والأسعار.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9-action-camera-%d9%81%d9%8a-2026-%d8%a3%d9%8a%d9%87",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T15:00:26Z"
-    },
-    {
       "id": "9052a0a184a38245",
       "title": "The year AI got better, and the backlash got worse",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
@@ -226,17 +259,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-19T15:00:00Z"
-    },
-    {
-      "id": "e4e37bacb98bf260",
-      "title": "مارتن كاسادو: الذكاء الاصطناعي يصنع أفضل المخترقين وأفضل المدافعين معاً",
-      "summary": "مارتن كاسادو من Andreessen Horowitz يرى أن الأمن السيبراني في عصر الذكاء الاصطناعي خطر منخفض، ويشبّه موجة الهجمات الحالية بأزمة Y2K.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b1%d8%aa%d9%86-%d9%83%d8%a7%d8%b3%d8%a7%d8%af%d9%88-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b5%d9%86%d8%b9-%d8%a3%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T14:09:35Z"
     },
     {
       "id": "6da64ef28622290e",
@@ -635,17 +657,6 @@
       "published_at": "2026-12-18T19:39:00Z"
     },
     {
-      "id": "18dafe687ba87e87",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T19:29:10Z"
-    },
-    {
       "id": "f59ebea4d5706129",
       "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
       "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM…",
@@ -721,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T17:45:32Z"
-    },
-    {
-      "id": "8aba922f1f88c8e1",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T17:04:15Z"
     },
     {
       "id": "c13bc0db55293d11",
