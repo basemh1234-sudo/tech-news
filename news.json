@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:41:15Z",
+  "generated_at": "2026-12-19T03:31:11Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,50 @@
     }
   ],
   "items": [
+    {
+      "id": "167c705623fc5bd0",
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-19T02:45:00Z"
+    },
+    {
+      "id": "98becbb2c43e6820",
+      "title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
+      "summary": "خبر صحفي- كشفت PowerColor عن نسخة خاصة من كارت الشاشة Radeon RX 9070 XT Red Devil تحمل اسم Relics Edition، وتعتمد على لوحة خلفية منقوشة بكتابات مستوحاة من الهيروغليفية لا تظهر تفاصيلها الكاملة إلا تحت الأشعة فوق…",
+      "url": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-19T02:00:11Z"
+    },
+    {
+      "id": "5847de9b28c5f81e",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "summary": "The dire wolf story is coming apart.",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-19T01:10:18Z"
+    },
+    {
+      "id": "a6ad1947f41fe67c",
+      "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+      "summary": "خبر صحفي- كشفت مدونة PlayStation الرسمية عن نتائج جوائز لعبة العام 2026 التي يختار اللاعبون فائزيها بأصواتهم، وتصدرت Grand Theft Auto VI القائمة بعدما حصدت الكأس البلاتينية (Platinum Trophy) في 8 فئات من أصل 19. فُتح…",
+      "url": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-19T00:59:48Z"
+    },
     {
       "id": "a744550b7099060e",
       "title": "بعد استثناء المدارس.. EFF تطالب Google بزر يطفئ الذكاء الاصطناعي في البحث للجميع",
@@ -679,28 +723,6 @@
       "published_at": "2026-12-18T10:19:29Z"
     },
     {
-      "id": "f82e408488a9d239",
-      "title": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
-      "summary": "أتاحت شركة HONOR الحجز المرتبط بهاتف HONOR X90 Pro Max في الصين، مع الكشف عن تصميم خلفي يلفت الانتباه بلونه وزخارفه. تمهد الخطوة لوصول جيل جديد من سلسلة X، وتمنح المهتمين فرصة الحصول على مزايا عند شراء الجهاز، بينما تضع…",
-      "url": "https://arabhardware.net/news/honor-x90-pro-max-preorders",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-18T10:00:00Z"
-    },
-    {
-      "id": "e05f8ab119db7f61",
-      "title": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
-      "summary": "خبر صحفي- كشفت شركة CI Games عن نظام الشراسة (Aggression System) الجديد كليًا في لعبة Lords of the Fallen II، والذي يحول الشراسة من مجرد أسلوب لعب إلى مورد أساسي من موارد اللعبة. ومن المقرر إطلاق لعبة الأكشن وتقمص…",
-      "url": "https://arabhardware.net/news/lords-of-the-fallen-2-aggression-system",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-18T06:44:01Z"
-    },
-    {
       "id": "2a479877d2b07d12",
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
@@ -710,28 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-18T01:32:25Z"
-    },
-    {
-      "id": "019c9b4a2a8a02e5",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T01:02:00Z"
-    },
-    {
-      "id": "80cc93c197182272",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-17T22:55:45Z"
     },
     {
       "id": "c13bc0db55293d11",
