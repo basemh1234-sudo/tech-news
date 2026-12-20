@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:35:00Z",
+  "generated_at": "2026-12-20T15:29:43Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,116 @@
     }
   ],
   "items": [
+    {
+      "id": "154df2cdee449c60",
+      "title": "نماذج OpenAI تكتب كوداً لرقاقة Etched التي لم تعرفها من قبل في 28 ساعة",
+      "summary": "OpenAI تقول إن نماذجها كتبت كوداً لرقاقة Etched لم تتدرب عليها، فبلغ 97% من سقف الأداء المقدّر في 28 ساعة. ماذا يعني ذلك لتطوير الذكاء الاصطناعي؟",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d8%a7%d8%b0%d8%ac-openai-%d8%aa%d9%83%d8%aa%d8%a8-%d9%83%d9%88%d8%af%d8%a7%d9%8b-%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a9-etched-%d8%a7%d9%84%d8%aa%d9%8a-%d9%84%d9%85-%d8%aa%d8%b9%d8%b1%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T15:08:09Z"
+    },
+    {
+      "id": "fd390c0b0a88e555",
+      "title": "أفضل برامج كاسبرسكي (Kaspersky) في 2026: أي باقة أو تطبيق يناسب أجهزتك وعائلتك؟",
+      "summary": "دليل إلى أفضل برامج كاسبرسكي في 2026: الباقات Standard وPlus وPremium، وتطبيقات VPN وكلمات المرور ورقابة الأطفال، مع الأسعار ولمن يناسب كل منها.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-kaspersky-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d8%a8%d8%a7%d9%82%d8%a9-%d8%a3%d9%88-%d8%aa%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:55:32Z"
+    },
+    {
+      "id": "6121e663b20f7dab",
+      "title": "Meta تربط Muse بحساباتك على Instagram وFacebook.. ومحادثاتك تتحول إلى إعلانات",
+      "summary": "ميزة Interests الجديدة من Meta تلخّص محادثاتك مع Muse وترسلها إلى Instagram وFacebook لتخصيص المحتوى والإعلانات، وهي مفعّلة تلقائياً للمستخدمين الجدد.",
+      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%b1%d8%a8%d8%b7-muse-%d8%a8%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa%d9%83-%d8%b9%d9%84%d9%89-instagram-%d9%88facebook-%d9%88%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%aa%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:17:26Z"
+    },
+    {
+      "id": "8a0f02ec7d7e5433",
+      "title": "تسريب: معالجات Snapdragon 8 Elite Gen 6 أغلى بـ 40 دولاراً.. وهواتف Android 2027 قد ترتفع",
+      "summary": "تسريب كوري يكشف أن سعر معالج Snapdragon 8 Elite Gen 6 يصل إلى 350 دولاراً للقطعة، ما قد يرفع أسعار هواتف Android الرائدة في 2027.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-snapdragon-8-elite-gen-6-%d8%a3%d8%ba%d9%84%d9%89-%d8%a8%d9%80-40-%d8%af%d9%88%d9%84%d8%a7%d8%b1%d8%a7%d9%8b-%d9%88%d9%87",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:04:02Z"
+    },
+    {
+      "id": "b9782efd2490002d",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from…",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-20T14:00:00Z"
+    },
+    {
+      "id": "0aaf75bbc7b14a4e",
+      "title": "أفضل برنامج لإنشاء العروض التقديمية في 2026: من PowerPoint إلى Gamma.. أيها يناسبك؟",
+      "summary": "دليل عملي لأفضل برامج العروض التقديمية في 2026: PowerPoint وGoogle Slides وCanva وKeynote وGamma وPrezi، مع الأسعار والخطط المجانية ونقاط القوة والضعف.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85%d9%8a%d8%a9-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T13:55:16Z"
+    },
+    {
+      "id": "f27d0f52194d7c18",
+      "title": "هاتف Google Pixel 11a يظهر بمتجر أسترالي قبل إطلاقه المتوقع",
+      "summary": "كشف ظهور مبكر لهاتف Google Pixel 11a داخل متجر إلكترونيات أسترالي عن ملامح الترقية التي تستعد شركة جوجل لتقديمها في فئتها المتوسطة. أظهرت صورة لشاشة مقارنة داخل المتجر مواد ترويجية للهاتف المرتقب، ما أعاد الاهتمام…",
+      "url": "https://arabhardware.net/news/google-pixel-11a-australian-leak",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T13:51:20Z"
+    },
+    {
+      "id": "4c8089d5a04e8991",
+      "title": "أفضل طابعة أحادية اللون في 2026: 5 طابعات للمستندات بين الليزر وخزانات الحبر",
+      "summary": "دليل لاختيار أفضل طابعة أحادية اللون في 2026: خمس طابعات من براذر وليكسمارك وHP وإبسون للبيت والمكتب الصغير والشركات كثيفة الطباعة.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d9%88%d9%86-%d9%81%d9%8a-2026-5-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a7%d8%aa-%d9%84%d9%84%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T13:12:23Z"
+    },
+    {
+      "id": "baf57f6b271df361",
+      "title": "نيل لورانس: الآلة تجاوزت البشر في التفكير المجرد.. والذكاء الاجتماعي هو الامتحان القادم",
+      "summary": "نيل لورانس من جامعة كامبريدج يرى أن الذكاء الاصطناعي صار يؤدي معظم التفكير الاستنتاجي المجرد، ويطالب بتوجيهه إلى الصحة والتعليم.",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%8a%d9%84-%d9%84%d9%88%d8%b1%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d8%a2%d9%84%d8%a9-%d8%aa%d8%ac%d8%a7%d9%88%d8%b2%d8%aa-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%81%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T13:06:27Z"
+    },
+    {
+      "id": "5a18b2ba6a671f4a",
+      "title": "The US is supercharging car dependency",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on…",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-20T13:00:00Z"
+    },
     {
       "id": "cb5890817943cb49",
       "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
@@ -173,17 +283,6 @@
       "published_at": "2026-12-20T11:15:00Z"
     },
     {
-      "id": "c15795d63b1da03f",
-      "title": "WAICO تبدأ عملها من شنغهاي.. الصين تقدّم بديلاً لمبادرات الذكاء الاصطناعي الغربية",
-      "summary": "بدأت منظمة WAICO للتعاون في الذكاء الاصطناعي عملها رسمياً في شنغهاي، مع وعود صينية بتمويل وتدريب ونماذج لغوية للدول الأعضاء.",
-      "url": "https://www.arageek.com/tech/waico-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d9%86-%d8%b4%d9%86%d8%ba%d9%87%d8%a7%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d8%a8%d8%af%d9%8a%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T11:07:33Z"
-    },
-    {
       "id": "a5d8baa9dfb2806c",
       "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
       "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
@@ -195,28 +294,6 @@
       "published_at": "2026-12-20T11:06:00Z"
     },
     {
-      "id": "2f7045d5db7c0073",
-      "title": "دراسة من ستانفورد: Galaxy Watch يرصد 94% من حالات انقطاع النفس المتوسطة والشديدة",
-      "summary": "دراسة بقيادة ستانفورد تكشف أن ميزة Galaxy Watch لرصد انقطاع النفس أثناء النوم التقطت 94.1% من الحالات المتوسطة والشديدة، فما حدودها؟",
-      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%86-%d8%b3%d8%aa%d8%a7%d9%86%d9%81%d9%88%d8%b1%d8%af-galaxy-watch-%d9%8a%d8%b1%d8%b5%d8%af-94-%d9%85%d9%86-%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T11:03:58Z"
-    },
-    {
-      "id": "c2d0f2b2aed0f7db",
-      "title": "أفضل سماعة رأس مزودة بتقنية Bluetooth في 2026: 6 خيارات من Sony وBose إلى Sennheiser وApple",
-      "summary": "دليل شراء لأفضل سماعات الرأس اللاسلكية بتقنية Bluetooth في 2026: ما الذي يهم فعلًا، و6 خيارات مرتبة من Sony وBose وSennheiser وApple وJBL.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d8%aa%d9%82%d9%86%d9%8a%d8%a9-bluetooth-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T10:56:01Z"
-    },
-    {
       "id": "d1841857a78de248",
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
@@ -226,50 +303,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-20T10:30:00Z"
-    },
-    {
-      "id": "0752830d6694c19e",
-      "title": "حلول مزيفة في بلاغات Codex وClaude Code على GitHub تنشر برمجيات خبيثة",
-      "summary": "مهاجمون يردّون على بلاغات الأخطاء في GitHub، ومنها صفحات Codex وClaude Code، بحلول مزيفة تدفع المطورين لتشغيل أمر PowerShell يثبّت برمجية خبيثة.",
-      "url": "https://www.arageek.com/tech/%d8%ad%d9%84%d9%88%d9%84-%d9%85%d8%b2%d9%8a%d9%81%d8%a9-%d9%81%d9%8a-%d8%a8%d9%84%d8%a7%d8%ba%d8%a7%d8%aa-codex-%d9%88claude-code-%d8%b9%d9%84%d9%89-github-%d8%aa%d9%86%d8%b4%d8%b1-%d8%a8%d8%b1%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T10:15:36Z"
-    },
-    {
-      "id": "c49cdad2fd6febd3",
-      "title": "أفضل كاميرا لتصوير الأفلام السينمائية في 2026: 5 خيارات من Canon EOS C50 إلى Nikon ZR",
-      "summary": "دليل لاختيار كاميرا سينمائية في 2026: ما المهم في المستشعر وتسجيل RAW والصوت والتبريد، وأفضل 5 كاميرات من كانون ونيكون وBlackmagic وسوني وباناسونيك.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T09:57:45Z"
-    },
-    {
-      "id": "cb464f0df711e93e",
-      "title": "Turntag: سلاح سيبراني من 400 سطر عبث بإعدادات محطات مياه أمريكية",
-      "summary": "كشفت Dragos عن Turntag، عاشر برمجية خبيثة تستهدف أنظمة التحكم الصناعي، واستُخدمت في هجمات على مرافق مياه أمريكية خلال يوليو 2026.",
-      "url": "https://www.arageek.com/tech/turntag-%d8%b3%d9%84%d8%a7%d8%ad-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a-%d9%85%d9%86-400-%d8%b3%d8%b7%d8%b1-%d8%b9%d8%a8%d8%ab-%d8%a8%d8%a5%d8%b9%d8%af%d8%a7%d8%af%d8%a7%d8%aa-%d9%85%d8%ad%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T09:07:27Z"
-    },
-    {
-      "id": "165a9b97960916c0",
-      "title": "WhatsApp يختبر ميزة Zap: صور وفيديوهات من الكاميرا تختفي بعد 24 ساعة",
-      "summary": "ميزة Zap الجديدة في WhatsApp تتيح إرسال صور وفيديوهات قصيرة تختفي بعد 24 ساعة مع منع لقطات الشاشة. إليك طريقة عملها وموعد وصولها.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d9%85%d9%8a%d8%b2%d8%a9-zap-%d8%b5%d9%88%d8%b1-%d9%88%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%8a%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T09:03:31Z"
     },
     {
       "id": "7b04db13e8b339cc",
@@ -624,17 +657,6 @@
       "published_at": "2026-12-18T23:23:02Z"
     },
     {
-      "id": "00f5e2a487439bb7",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T23:04:08Z"
-    },
-    {
       "id": "c8b29c540f5d4524",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
@@ -644,17 +666,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T22:55:08Z"
-    },
-    {
-      "id": "133664741d227ad5",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T22:37:33Z"
     },
     {
       "id": "bddf97344797569b",
@@ -721,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T19:40:03Z"
-    },
-    {
-      "id": "1025fb82155ac0b6",
-      "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
-      "summary": "على الرغم من التطور الذي شهدته حلول التبريد المائي خلال السنوات الأخيرة، لا يزال التبريد الهوائي خيارًا مُنافسًا في تجميعات الحاسوب عالية الأداء. ولم تعد المنافسة بين الشركات تقتصر على حجم المُشتّت أو عدد الأنابيب…",
-      "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-18T19:39:00Z"
     },
     {
       "id": "534bc88362a16a2f",
