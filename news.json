@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:23:40Z",
+  "generated_at": "2026-12-20T00:32:11Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,72 @@
     }
   ],
   "items": [
+    {
+      "id": "0eb36feacf28fd14",
+      "title": "اختراق Quest Diagnostics: بيانات طبية لـ2.45 مليون شخص ربما وقعت في يد متسلل",
+      "summary": "Quest Diagnostics تكشف أن اختراقاً لنظام Quanum ربما كشف أرقام الضمان الاجتماعي ونتائج تحاليل 2.45 مليون شخص.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-quest-diagnostics-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%84%d9%802-45-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d8%b1%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T00:08:35Z"
+    },
+    {
+      "id": "aa11e0ffa546e242",
+      "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
+      "summary": "حسم اللاعب الأردني سيف الدين الدبابنة، المعروف باسم ALHACKER55، ذهبية منافسات eFootball في بطولة العالم للرياضات الإلكترونية WEC26 بإندونيسيا، بعد فوزه على لاعب تايلاند Sirawut Rungratkasikul بنتيجة 3-2 في المباراة…",
+      "url": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-19T23:13:44Z"
+    },
+    {
+      "id": "7b5dc11aab4e2f44",
+      "title": "Anthropic تطلق Rattle: لغة برمجة تثبت صحة الكود رياضياً في زمن الذكاء الاصطناعي",
+      "summary": "أطلقت Anthropic لغة Rattle المستوحاة من Rust للتحقق رياضياً من صحة الكود حتى كود الآلة، كنسخة بحثية تجريبية لا تصلح للإنتاج بعد.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b7%d9%84%d9%82-rattle-%d9%84%d8%ba%d8%a9-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%aa%d8%ab%d8%a8%d8%aa-%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d8%af-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T23:09:12Z"
+    },
+    {
+      "id": "d331644e73cd469d",
+      "title": "سامسونغ تطوّر نظارة ذكية بشاشة ملونة داخل العدسات وموعد محتمل في أكتوبر 2027",
+      "summary": "تقرير كوري: سامسونغ تطوّر نظارة Android XR بشاشة ملونة تعرض الإشعارات والنصوص، وسعرها بين نظاراتها الحالية ونظارة Galaxy XR.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%b7%d9%88%d9%91%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-%d9%85%d9%84%d9%88%d9%86%d8%a9-%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-19T22:03:45Z"
+    },
+    {
+      "id": "0d9bdfd8504f4396",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-19T21:46:30Z"
+    },
+    {
+      "id": "1597f496f4566aad",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-19T21:26:42Z"
+    },
     {
       "id": "ce32bae0f547a516",
       "title": "روبوتات المحادثة توجّه المتسوقين أحياناً إلى متاجر مزيفة.. ماذا تقول التقارير؟",
@@ -173,17 +239,6 @@
       "published_at": "2026-12-19T18:07:27Z"
     },
     {
-      "id": "4d68dfb711c714bd",
-      "title": "تسريب يكشف مواصفات OnePlus 16R: كاميرا 200 ميغابكسل وبطارية 8700 ملي أمبير",
-      "summary": "تسريب من برمجيات OnePlus يكشف مواصفات OnePlus 16R العالمي: شاشة 185 هرتز وكاميرا 200 ميغابكسل وبطارية أصغر قليلاً من نسخة الصين.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa-oneplus-16r-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-200-%d9%85%d9%8a%d8%ba%d8%a7%d8%a8%d9%83%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T18:03:53Z"
-    },
-    {
       "id": "482bbbe3f0e3df8e",
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
       "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting…",
@@ -215,28 +270,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-19T17:23:18Z"
-    },
-    {
-      "id": "b4341b93d74b950d",
-      "title": "Amazon تستعين بدرونات Zipline لتوصيل طلبات Amazon Now خلال 30 دقيقة بدءاً من 2027",
-      "summary": "اتفاق بين Amazon وZipline لتوصيل بعض الطلبات بالدرون من 2027، في أول مرة تعتمد فيها Amazon على طائرات شركة أخرى بدل أسطولها Prime Air.",
-      "url": "https://www.arageek.com/tech/amazon-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d8%af%d8%b1%d9%88%d9%86%d8%a7%d8%aa-zipline-%d9%84%d8%aa%d9%88%d8%b5%d9%8a%d9%84-%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-amazon-now-%d8%ae%d9%84%d8%a7%d9%84-3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T17:09:36Z"
-    },
-    {
-      "id": "5e740fa75007ece8",
-      "title": "ميزة Call Context في iOS 27 تذكّرك بعيد الميلاد ورقم الحجز أثناء المكالمة",
-      "summary": "تعرض ميزة Call Context في iOS 27 معلومات من البريد والتقويم والرسائل أثناء الاتصال، من رقم حجز الطيران إلى تذكير بعيد ميلاد من تتصل به.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%8a%d8%b2%d8%a9-call-context-%d9%81%d9%8a-ios-27-%d8%aa%d8%b0%d9%83%d9%91%d8%b1%d9%83-%d8%a8%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%88%d8%b1%d9%82%d9%85-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T17:03:54Z"
     },
     {
       "id": "9052a0a184a38245",
@@ -624,17 +657,6 @@
       "published_at": "2026-12-18T20:48:59Z"
     },
     {
-      "id": "fa60cc525b0186ad",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T20:48:26Z"
-    },
-    {
       "id": "c64a5891b80b37d4",
       "title": "Foxfire is the key to this wooden necklace's green glow",
       "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
@@ -701,17 +723,6 @@
       "published_at": "2026-12-18T18:11:54Z"
     },
     {
-      "id": "3e581e9805d3db28",
-      "title": "مراجعة كاميرا Reolink Argus MagiCam: مراقبة ذكية دون تعقيدات",
-      "summary": "قضم كلب جهاز باور بانك داخل منزل في مدينة تولسا الأمريكية، فانطلقت منه شرارة أشعلت المكان، بينما سجلت كاميرا المراقبة كيف تحولت غرفة هادئة إلى موقع حريق. نشرت فرق الإطفاء التسجيل عام 2024 ، وأظهرت اللقطات وجود كلب آخر…",
-      "url": "https://arabhardware.net/reviews/reolink-argus-magicam-camera-review",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-18T18:01:00Z"
-    },
-    {
       "id": "e5289e3843955dea",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
@@ -721,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T17:59:32Z"
-    },
-    {
-      "id": "f4280ccfb6c9171a",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T17:45:32Z"
     },
     {
       "id": "c13bc0db55293d11",
