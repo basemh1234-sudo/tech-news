@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:29:43Z",
+  "generated_at": "2026-12-20T18:39:47Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,149 @@
   ],
   "items": [
     {
+      "id": "d0a9a93edb0de0a7",
+      "title": "The underrated pleasures of an internet radio",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T18:34:00Z"
+    },
+    {
+      "id": "a20e9254baa55c0b",
+      "title": "تيموثي شالاميه يختم SNL بنداء غير متوقع: ضعوا حواجز للذكاء الاصطناعي",
+      "summary": "في ختام حلقته على SNL، خرج تيموثي شالاميه عن النص ووجّه نداءً مباشراً لصناع الذكاء الاصطناعي: نحتاج إلى حواجز أمان.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%8a%d9%85%d9%88%d8%ab%d9%8a-%d8%b4%d8%a7%d9%84%d8%a7%d9%85%d9%8a%d9%87-%d9%8a%d8%ae%d8%aa%d9%85-snl-%d8%a8%d9%86%d8%af%d8%a7%d8%a1-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9-%d8%b6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T18:06:33Z"
+    },
+    {
+      "id": "0f8398da80a3b9a0",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "030052648d12f39b",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T17:26:34Z"
+    },
+    {
+      "id": "ef4f887735f6bdad",
+      "title": "ليتوانيا تتوج بلقب بطل العالم في Counter-Strike 2 ببطولة WEC26!",
+      "summary": "توج منتخب ليتوانيا بلقب بطل العالم في لعبة Counter-Strike 2 ضمن بطولة العالم للرياضات الإلكترونية (WEC26)، بعد فوزه على منتخب كازاخستان 2-0 في المباراة النهائية التي أقيمت اليوم الأحد 20 ديسمبر 2026 في مركز ICE BSD City…",
+      "url": "https://arabhardware.net/news/lithuania-cs2-wec26-world-champion",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T17:13:24Z"
+    },
+    {
+      "id": "80c26d4945b33d4e",
+      "title": "المقرضون يشددون شروطهم على OpenAI: قروض لثلاث سنوات بدلاً من خمس",
+      "summary": "تقرير لـ Financial Times: مقرضو OpenAI يطلبون سداد القروض الجديدة خلال 3 سنوات بدل 5، وسط شكوك في جدارتها الائتمانية قبل طرحها العام.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%85%d9%82%d8%b1%d8%b6%d9%88%d9%86-%d9%8a%d8%b4%d8%af%d8%af%d9%88%d9%86-%d8%b4%d8%b1%d9%88%d8%b7%d9%87%d9%85-%d8%b9%d9%84%d9%89-openai-%d9%82%d8%b1%d9%88%d8%b6-%d9%84%d8%ab%d9%84%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T17:06:56Z"
+    },
+    {
+      "id": "d8fb209aed716d4b",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T17:05:00Z"
+    },
+    {
+      "id": "68ee7e93829086e7",
+      "title": "تحديث One UI 9 عطّل Android Auto على هواتف Galaxy.. وغوغل تبدأ إرسال الإصلاح",
+      "summary": "خلل في Android Auto ظهر على هواتف Galaxy بعد تحديث One UI 9، وغوغل بدأت إرسال إصلاح له. إليك الهواتف المتأثرة وما يمكنك فعله الآن.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-%d8%b9%d8%b7%d9%91%d9%84-android-auto-%d8%b9%d9%84%d9%89-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-%d9%88%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T17:03:22Z"
+    },
+    {
+      "id": "a679731d1e7e5ef9",
+      "title": "أفضل الهواتف المزودة بقلم إلكتروني في 2026: من S Pen المدمج إلى أقلام الهواتف القابلة للطي",
+      "summary": "خمسة هواتف تدعم القلم الإلكتروني في 2026، من جالاكسي S26 ألترا بقلمه المدمج إلى موتو جي ستايلس الاقتصادي وأحدث الهواتف القابلة للطي.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d9%82%d9%84%d9%85-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%81%d9%8a-20",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T16:55:11Z"
+    },
+    {
+      "id": "9fbc684402e29424",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T16:10:00Z"
+    },
+    {
+      "id": "89a70b83adb3ef26",
+      "title": "Anthropic تحجب أبحاث تدريب النماذج عن Claude.. قرار أمان أم ضربة للمنافسين؟",
+      "summary": "Anthropic تعلن أن الإصدار القادم من Claude Opus سيحجب أبحاث التدريب المسبق للنماذج، وموجة انتقادات تتهمها بإقصاء المنافسين.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%ac%d8%a8-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d9%86-claude-%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T16:07:48Z"
+    },
+    {
+      "id": "be8e77dfd5ebebf0",
+      "title": "إعلان وظيفة يكشف خطة آبل: Siri يتحول إلى وكيل ينجز المهام على iPhone",
+      "summary": "إعلان وظيفة جديد لفريق Siri يكشف أن آبل تبني الجيل القادم من وكلاء الذكاء الاصطناعي ليعملوا على iPhone مباشرة لمليار مستخدم.",
+      "url": "https://www.arageek.com/tech/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d8%ae%d8%b7%d8%a9-%d8%a2%d8%a8%d9%84-siri-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%88%d9%83%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T16:03:50Z"
+    },
+    {
+      "id": "959c5cc394d93451",
+      "title": "أفضل سماعة رأس بسعر اقتصادي في 2026: 6 خيارات من CMF وSoundcore إلى Sony وMarshall",
+      "summary": "6 سماعات رأس اقتصادية حديثة في 2026 بأسعار بين 70 و180 دولارًا تقريبًا، مع إلغاء ضوضاء وبطاريات طويلة، ودليل يساعدك على اختيار الأنسب لك.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a8%d8%b3%d8%b9%d8%b1-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T15:58:13Z"
+    },
+    {
       "id": "154df2cdee449c60",
       "title": "نماذج OpenAI تكتب كوداً لرقاقة Etched التي لم تعرفها من قبل في 28 ساعة",
       "summary": "OpenAI تقول إن نماذجها كتبت كوداً لرقاقة Etched لم تتدرب عليها، فبلغ 97% من سقف الأداء المقدّر في 28 ساعة. ماذا يعني ذلك لتطوير الذكاء الاصطناعي؟",
@@ -96,6 +239,39 @@
       "published_at": "2026-12-20T14:55:32Z"
     },
     {
+      "id": "9fa396dcc6cd6533",
+      "title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
+      "summary": "بدأت جوجل طرح Gemini Helium عالميًا، بما في ذلك للحسابات المجانية في تطبيق Gemini. لكن إذا فتحت محادثة جديدة ولم تجد اسم النموذج في قائمة الخيارات، فلا يعني ذلك أن عليك الاشتراك لتجربته. بحسب إعلان جوجل ، يختار التطبيق…",
+      "url": "https://arabhardware.net/news/gemini-helium-free-access",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:48:43Z"
+    },
+    {
+      "id": "a3577ded902789c5",
+      "title": "دعوى ضد xAI وإيلون ماسك تتهم Grok بتشجيع المراهنات وتجاهل مؤشرات الخطر",
+      "summary": "رفعت أسرة ريتشارد ويب دعوى ضد xAI وإيلون ماسك وآخرين أمام محكمة فيدرالية في شمال تكساس يوم 17 ديسمبر. تتهم الأسرة روبوت المحادثة Grok بتشجيع ويب على مواصلة المراهنات الرياضية وتقديم ردود خطرة قبل وفاته منتحرًا عن عمر 27…",
+      "url": "https://arabhardware.net/news/grok-webb-lawsuit",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:34:30Z"
+    },
+    {
+      "id": "149bc303c5184be3",
+      "title": "جهاز HONOR X10 Note يجمع بين الهاتف والتابلت ببطارية ضخمة",
+      "summary": "كشفت شركة HONOR تفاصيل جديدة عن جهازها اللوحي HONOR X10 Note، الذي تقدمه بوصفه جهازًا يجمع بين التابلت الصغير والهاتف ذي الشاشة الواسعة. تركز المواد الرسمية للجهاز على الاستخدام اليومي وسهولة التعامل معه، مع مزايا…",
+      "url": "https://arabhardware.net/news/honor-x10-note-tablet-details",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T14:17:55Z"
+    },
+    {
       "id": "6121e663b20f7dab",
       "title": "Meta تربط Muse بحساباتك على Instagram وFacebook.. ومحادثاتك تتحول إلى إعلانات",
       "summary": "ميزة Interests الجديدة من Meta تلخّص محادثاتك مع Muse وترسلها إلى Instagram وFacebook لتخصيص المحتوى والإعلانات، وهي مفعّلة تلقائياً للمستخدمين الجدد.",
@@ -105,17 +281,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-20T14:17:26Z"
-    },
-    {
-      "id": "8a0f02ec7d7e5433",
-      "title": "تسريب: معالجات Snapdragon 8 Elite Gen 6 أغلى بـ 40 دولاراً.. وهواتف Android 2027 قد ترتفع",
-      "summary": "تسريب كوري يكشف أن سعر معالج Snapdragon 8 Elite Gen 6 يصل إلى 350 دولاراً للقطعة، ما قد يرفع أسعار هواتف Android الرائدة في 2027.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-snapdragon-8-elite-gen-6-%d8%a3%d8%ba%d9%84%d9%89-%d8%a8%d9%80-40-%d8%af%d9%88%d9%84%d8%a7%d8%b1%d8%a7%d9%8b-%d9%88%d9%87",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T14:04:02Z"
     },
     {
       "id": "b9782efd2490002d",
@@ -129,17 +294,6 @@
       "published_at": "2026-12-20T14:00:00Z"
     },
     {
-      "id": "0aaf75bbc7b14a4e",
-      "title": "أفضل برنامج لإنشاء العروض التقديمية في 2026: من PowerPoint إلى Gamma.. أيها يناسبك؟",
-      "summary": "دليل عملي لأفضل برامج العروض التقديمية في 2026: PowerPoint وGoogle Slides وCanva وKeynote وGamma وPrezi، مع الأسعار والخطط المجانية ونقاط القوة والضعف.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%84%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85%d9%8a%d8%a9-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T13:55:16Z"
-    },
-    {
       "id": "f27d0f52194d7c18",
       "title": "هاتف Google Pixel 11a يظهر بمتجر أسترالي قبل إطلاقه المتوقع",
       "summary": "كشف ظهور مبكر لهاتف Google Pixel 11a داخل متجر إلكترونيات أسترالي عن ملامح الترقية التي تستعد شركة جوجل لتقديمها في فئتها المتوسطة. أظهرت صورة لشاشة مقارنة داخل المتجر مواد ترويجية للهاتف المرتقب، ما أعاد الاهتمام…",
@@ -149,28 +303,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-20T13:51:20Z"
-    },
-    {
-      "id": "4c8089d5a04e8991",
-      "title": "أفضل طابعة أحادية اللون في 2026: 5 طابعات للمستندات بين الليزر وخزانات الحبر",
-      "summary": "دليل لاختيار أفضل طابعة أحادية اللون في 2026: خمس طابعات من براذر وليكسمارك وHP وإبسون للبيت والمكتب الصغير والشركات كثيفة الطباعة.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d9%88%d9%86-%d9%81%d9%8a-2026-5-%d8%b7%d8%a7%d8%a8%d8%b9%d8%a7%d8%aa-%d9%84%d9%84%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T13:12:23Z"
-    },
-    {
-      "id": "baf57f6b271df361",
-      "title": "نيل لورانس: الآلة تجاوزت البشر في التفكير المجرد.. والذكاء الاجتماعي هو الامتحان القادم",
-      "summary": "نيل لورانس من جامعة كامبريدج يرى أن الذكاء الاصطناعي صار يؤدي معظم التفكير الاستنتاجي المجرد، ويطالب بتوجيهه إلى الصحة والتعليم.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%8a%d9%84-%d9%84%d9%88%d8%b1%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d8%a2%d9%84%d8%a9-%d8%aa%d8%ac%d8%a7%d9%88%d8%b2%d8%aa-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%81%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T13:06:27Z"
     },
     {
       "id": "5a18b2ba6a671f4a",
@@ -195,17 +327,6 @@
       "published_at": "2026-12-20T12:30:00Z"
     },
     {
-      "id": "c2f2a63ad30f2977",
-      "title": "OpenAI تعلن برهاناً لحدسية بيرش وسوينرتون-داير.. والكلمة الأخيرة لعلماء الرياضيات",
-      "summary": "OpenAI تقول إن نموذجاً داخلياً لديها برهن الصيغة الضعيفة لحدسية بيرش وسوينرتون-داير، إحدى مسائل الألفية. فهل يصمد البرهان أمام المراجعة؟",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b9%d9%84%d9%86-%d8%a8%d8%b1%d9%87%d8%a7%d9%86%d8%a7%d9%8b-%d9%84%d8%ad%d8%af%d8%b3%d9%8a%d8%a9-%d8%a8%d9%8a%d8%b1%d8%b4-%d9%88%d8%b3%d9%88%d9%8a%d9%86%d8%b1%d8%aa%d9%88%d9%86-%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T12:08:47Z"
-    },
-    {
       "id": "784ec433b8e4727b",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
@@ -215,17 +336,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-20T12:05:36Z"
-    },
-    {
-      "id": "16d69acc1a3360b9",
-      "title": "ChatGPT Skydive يرى شاشتك كاملة ويتصرف باسمك.. ماذا كشف اختبار Axios؟",
-      "summary": "تحقيق Axios يكشف أن وكيل ChatGPT Skydive يتجاوز فحوص البنوك والمتاجر لأنه يعمل باسمك، ويرى كل نافذة مفتوحة على شاشتك.",
-      "url": "https://www.arageek.com/tech/chatgpt-skydive-%d9%8a%d8%b1%d9%89-%d8%b4%d8%a7%d8%b4%d8%aa%d9%83-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%88%d9%8a%d8%aa%d8%b5%d8%b1%d9%81-%d8%a8%d8%a7%d8%b3%d9%85%d9%83-%d9%85%d8%a7%d8%b0%d8%a7-%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T12:03:35Z"
     },
     {
       "id": "4677ffd90bd51000",
@@ -248,17 +358,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-20T11:59:15Z"
-    },
-    {
-      "id": "b20c6bf67c756cab",
-      "title": "أفضل تابلت للطلاب في 2026: 7 أجهزة للمحاضرات والمذاكرة من iPad A16 إلى Surface Pro",
-      "summary": "دليل شراء لأفضل تابلت للطلاب في 2026: سبعة أجهزة من أبل وسامسونج وشاومي ولينوفو وهونر ومايكروسوفت، مع ما يهم فعلًا قبل الشراء.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d9%84%d9%84%d8%b7%d9%84%d8%a7%d8%a8-%d9%81%d9%8a-2026-7-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d8%b6%d8%b1%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T11:55:50Z"
     },
     {
       "id": "6b3cc72bb1ca13e7",
@@ -558,17 +657,6 @@
       "published_at": "2026-12-19T11:30:00Z"
     },
     {
-      "id": "2c124028b11bac72",
-      "title": "OpenAI تطلق GPT-Live-1.2 | ChatGPT يرى بالكاميرا ويتحدث في الوقت نفسه",
-      "summary": "خبر صحفي- أطلقت OpenAI نموذجها الصوتي الجديد GPT-Live-1.2 بدعم أصلي للفيديو ثنائي الاتجاه (Full-Duplex)، ليصبح بإمكان ChatGPT أن يسمع ويتحدث ويرى في الوقت نفسه، بدلًا من أسلوب تبادل الأدوار المعتاد في المحادثات الصوتية.…",
-      "url": "https://arabhardware.net/news/openai-gpt-live-1-2",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-19T11:20:11Z"
-    },
-    {
       "id": "167c705623fc5bd0",
       "title": "Cybersecurity leaders are not alright",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
@@ -578,72 +666,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-19T02:45:00Z"
-    },
-    {
-      "id": "98becbb2c43e6820",
-      "title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
-      "summary": "خبر صحفي- كشفت PowerColor عن نسخة خاصة من كارت الشاشة Radeon RX 9070 XT Red Devil تحمل اسم Relics Edition، وتعتمد على لوحة خلفية منقوشة بكتابات مستوحاة من الهيروغليفية لا تظهر تفاصيلها الكاملة إلا تحت الأشعة فوق…",
-      "url": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-19T02:00:11Z"
-    },
-    {
-      "id": "5847de9b28c5f81e",
-      "title": "What Colossal didn’t say about its dire wolves",
-      "summary": "The dire wolf story is coming apart.",
-      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-19T01:10:18Z"
-    },
-    {
-      "id": "a6ad1947f41fe67c",
-      "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
-      "summary": "خبر صحفي- كشفت مدونة PlayStation الرسمية عن نتائج جوائز لعبة العام 2026 التي يختار اللاعبون فائزيها بأصواتهم، وتصدرت Grand Theft Auto VI القائمة بعدما حصدت الكأس البلاتينية (Platinum Trophy) في 9 فئات من أصل 19. فُتح…",
-      "url": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-19T00:59:48Z"
-    },
-    {
-      "id": "70fa849000929b32",
-      "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
-      "summary": "خبر صحفي- أعلنت جوجل عن نموذج Gemini Helium الجديد ، المخصص للسرعة والكفاءة في الأحمال كبيرة الحجم (High-volume Workloads) والمهام اليومية المعقدة، بسعر 1.50 دولار لكل مليون رمز إدخال و 7.50 دولار لكل مليون رمز إخراج.…",
-      "url": "https://arabhardware.net/news/gemini-helium-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-18T23:59:40Z"
-    },
-    {
-      "id": "adf11ea533feba30",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version…",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T23:47:42Z"
-    },
-    {
-      "id": "ea2adad4b04c4692",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T23:43:27Z"
     },
     {
       "id": "79a3295e29d2d023",
@@ -666,28 +688,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T22:55:08Z"
-    },
-    {
-      "id": "bddf97344797569b",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T22:30:13Z"
-    },
-    {
-      "id": "4f5141162926b656",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-18T22:19:44Z"
     },
     {
       "id": "8d31334e48d6c24d",
