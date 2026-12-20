@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:29:00Z",
+  "generated_at": "2026-12-20T12:35:00Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "cb5890817943cb49",
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T12:30:00Z"
+    },
+    {
+      "id": "c2f2a63ad30f2977",
+      "title": "OpenAI تعلن برهاناً لحدسية بيرش وسوينرتون-داير.. والكلمة الأخيرة لعلماء الرياضيات",
+      "summary": "OpenAI تقول إن نموذجاً داخلياً لديها برهن الصيغة الضعيفة لحدسية بيرش وسوينرتون-داير، إحدى مسائل الألفية. فهل يصمد البرهان أمام المراجعة؟",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b9%d9%84%d9%86-%d8%a8%d8%b1%d9%87%d8%a7%d9%86%d8%a7%d9%8b-%d9%84%d8%ad%d8%af%d8%b3%d9%8a%d8%a9-%d8%a8%d9%8a%d8%b1%d8%b4-%d9%88%d8%b3%d9%88%d9%8a%d9%86%d8%b1%d8%aa%d9%88%d9%86-%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T12:08:47Z"
+    },
+    {
+      "id": "784ec433b8e4727b",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-20T12:05:36Z"
+    },
+    {
+      "id": "16d69acc1a3360b9",
+      "title": "ChatGPT Skydive يرى شاشتك كاملة ويتصرف باسمك.. ماذا كشف اختبار Axios؟",
+      "summary": "تحقيق Axios يكشف أن وكيل ChatGPT Skydive يتجاوز فحوص البنوك والمتاجر لأنه يعمل باسمك، ويرى كل نافذة مفتوحة على شاشتك.",
+      "url": "https://www.arageek.com/tech/chatgpt-skydive-%d9%8a%d8%b1%d9%89-%d8%b4%d8%a7%d8%b4%d8%aa%d9%83-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%88%d9%8a%d8%aa%d8%b5%d8%b1%d9%81-%d8%a8%d8%a7%d8%b3%d9%85%d9%83-%d9%85%d8%a7%d8%b0%d8%a7-%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T12:03:35Z"
+    },
+    {
+      "id": "4677ffd90bd51000",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T12:00:00Z"
+    },
+    {
+      "id": "d6e8e5b2376a357c",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-20T11:59:15Z"
+    },
+    {
+      "id": "b20c6bf67c756cab",
+      "title": "أفضل تابلت للطلاب في 2026: 7 أجهزة للمحاضرات والمذاكرة من iPad A16 إلى Surface Pro",
+      "summary": "دليل شراء لأفضل تابلت للطلاب في 2026: سبعة أجهزة من أبل وسامسونج وشاومي ولينوفو وهونر ومايكروسوفت، مع ما يهم فعلًا قبل الشراء.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d9%84%d9%84%d8%b7%d9%84%d8%a7%d8%a8-%d9%81%d9%8a-2026-7-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d8%b6%d8%b1%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T11:55:50Z"
+    },
+    {
+      "id": "6b3cc72bb1ca13e7",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T11:30:00Z"
+    },
+    {
+      "id": "b336656db6b23219",
+      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "url": "https://www.wired.com/story/best-aer-deals-december-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T11:15:00Z"
+    },
+    {
+      "id": "c15795d63b1da03f",
+      "title": "WAICO تبدأ عملها من شنغهاي.. الصين تقدّم بديلاً لمبادرات الذكاء الاصطناعي الغربية",
+      "summary": "بدأت منظمة WAICO للتعاون في الذكاء الاصطناعي عملها رسمياً في شنغهاي، مع وعود صينية بتمويل وتدريب ونماذج لغوية للدول الأعضاء.",
+      "url": "https://www.arageek.com/tech/waico-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d9%86-%d8%b4%d9%86%d8%ba%d9%87%d8%a7%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d8%a8%d8%af%d9%8a%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T11:07:33Z"
+    },
+    {
+      "id": "a5d8baa9dfb2806c",
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "url": "https://www.wired.com/story/best-coffee-subscription",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T11:06:00Z"
+    },
+    {
+      "id": "2f7045d5db7c0073",
+      "title": "دراسة من ستانفورد: Galaxy Watch يرصد 94% من حالات انقطاع النفس المتوسطة والشديدة",
+      "summary": "دراسة بقيادة ستانفورد تكشف أن ميزة Galaxy Watch لرصد انقطاع النفس أثناء النوم التقطت 94.1% من الحالات المتوسطة والشديدة، فما حدودها؟",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%86-%d8%b3%d8%aa%d8%a7%d9%86%d9%81%d9%88%d8%b1%d8%af-galaxy-watch-%d9%8a%d8%b1%d8%b5%d8%af-94-%d9%85%d9%86-%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T11:03:58Z"
+    },
+    {
+      "id": "c2d0f2b2aed0f7db",
+      "title": "أفضل سماعة رأس مزودة بتقنية Bluetooth في 2026: 6 خيارات من Sony وBose إلى Sennheiser وApple",
+      "summary": "دليل شراء لأفضل سماعات الرأس اللاسلكية بتقنية Bluetooth في 2026: ما الذي يهم فعلًا، و6 خيارات مرتبة من Sony وBose وSennheiser وApple وJBL.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d8%aa%d9%82%d9%86%d9%8a%d8%a9-bluetooth-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T10:56:01Z"
+    },
+    {
+      "id": "d1841857a78de248",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-20T10:30:00Z"
+    },
+    {
+      "id": "0752830d6694c19e",
+      "title": "حلول مزيفة في بلاغات Codex وClaude Code على GitHub تنشر برمجيات خبيثة",
+      "summary": "مهاجمون يردّون على بلاغات الأخطاء في GitHub، ومنها صفحات Codex وClaude Code، بحلول مزيفة تدفع المطورين لتشغيل أمر PowerShell يثبّت برمجية خبيثة.",
+      "url": "https://www.arageek.com/tech/%d8%ad%d9%84%d9%88%d9%84-%d9%85%d8%b2%d9%8a%d9%81%d8%a9-%d9%81%d9%8a-%d8%a8%d9%84%d8%a7%d8%ba%d8%a7%d8%aa-codex-%d9%88claude-code-%d8%b9%d9%84%d9%89-github-%d8%aa%d9%86%d8%b4%d8%b1-%d8%a8%d8%b1%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T10:15:36Z"
+    },
+    {
+      "id": "c49cdad2fd6febd3",
+      "title": "أفضل كاميرا لتصوير الأفلام السينمائية في 2026: 5 خيارات من Canon EOS C50 إلى Nikon ZR",
+      "summary": "دليل لاختيار كاميرا سينمائية في 2026: ما المهم في المستشعر وتسجيل RAW والصوت والتبريد، وأفضل 5 كاميرات من كانون ونيكون وBlackmagic وسوني وباناسونيك.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T09:57:45Z"
+    },
+    {
       "id": "cb464f0df711e93e",
       "title": "Turntag: سلاح سيبراني من 400 سطر عبث بإعدادات محطات مياه أمريكية",
       "summary": "كشفت Dragos عن Turntag، عاشر برمجية خبيثة تستهدف أنظمة التحكم الصناعي، واستُخدمت في هجمات على مرافق مياه أمريكية خلال يوليو 2026.",
@@ -96,48 +272,15 @@
       "published_at": "2026-12-20T09:03:31Z"
     },
     {
-      "id": "8df11567a77e6f02",
-      "title": "Noetra تكشف أول نماذجها: اليابان تبني ذكاءً اصطناعياً سيادياً بدعم Sony وSoftBank وHonda",
-      "summary": "Noetra اليابانية تطلق أول نموذجين لغويين من مشروع FRONTia الحكومي، بدعم 44 جهة بينها Sony وSoftBank وHonda، تمهيداً لذكاء اصطناعي للروبوتات.",
-      "url": "https://www.arageek.com/tech/noetra-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d9%88%d9%84-%d9%86%d9%85%d8%a7%d8%b0%d8%ac%d9%87%d8%a7-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d8%a8%d9%86%d9%8a-%d8%b0%d9%83%d8%a7%d8%a1%d9%8b-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T08:07:50Z"
-    },
-    {
-      "id": "0625036de7ab1ac7",
-      "title": "سرقة حساب PlayStation رغم التحقق بخطوتين ومفتاح المرور.. وسوني تحقق في تسريب من الدعم",
-      "summary": "اخترق مجهول حساب PlayStation ليوتيوبر بريطاني رغم التحقق بخطوتين، وسوني تقر بأن التسريب ربما جاء من أحد موظفي الدعم وتحقق في الأمر.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%b1%d9%82%d8%a9-%d8%ad%d8%b3%d8%a7%d8%a8-playstation-%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%82-%d8%a8%d8%ae%d8%b7%d9%88%d8%aa%d9%8a%d9%86-%d9%88%d9%85%d9%81%d8%aa%d8%a7%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T08:03:51Z"
-    },
-    {
-      "id": "cdf13ad9cf2f40eb",
-      "title": "أفضل لابتوب لعشاق الألعاب الإلكترونية المحمولة في 2026: 6 أجهزة نحيفة من Zephyrus G14 إلى Legion 7a",
-      "summary": "دليل 2026 لأفضل حواسيب الألعاب النحيفة والخفيفة: 6 أجهزة بشاشات OLED وبطاقات RTX 50 تجمع قوة اللعب وسهولة الحمل.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%84%d8%b9%d8%b4%d8%a7%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T07:59:22Z"
-    },
-    {
       "id": "7b04db13e8b339cc",
       "title": "هواوي تستعرض دروس 2026 من مجتمع الألعاب في السعودية",
-      "summary": "خبر صحفي- استعرض ويليام هو، المدير العام لخدمات الحوسبة السحابية في مجموعة هواوي لأعمال المستهلكين، مركز تطوير وتشغيل المنظومة في الشرق الأوسط وأفريقيا، في مقال دروس عام 2026 عن مجتمع الألعاب في السعودية، ويرى أن…",
+      "summary": "خبر صحفي- استعرض ويليام هو، المدير العام لخدمات الحوسبة السحابية في مجموعة هواوي لأعمال المستهلكين، مركز تطوير وتشغيل المنظومة في الشرق الأوسط وأفريقيا، في مقال \"دروس عام 2026 عن مجتمع الألعاب في السعودية\" ، ويرى أن…",
       "url": "https://arabhardware.net/news/huawei-saudi-gaming-community-2026",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-20T07:55:10Z"
+      "published_at": "2026-12-20T07:55:00Z"
     },
     {
       "id": "07ef59c800123239",
@@ -151,28 +294,6 @@
       "published_at": "2026-12-20T07:51:22Z"
     },
     {
-      "id": "fa4deb47dcba170a",
-      "title": "واشنطن تضيف 47 جهة إلى قائمتها السوداء بتهمة تحويل رقائق الذكاء الاصطناعي",
-      "summary": "وزارة التجارة الأمريكية تضيف 47 جهة إلى القائمة السوداء، بينها وحدة Megaspeed الإندونيسية، بتهمة تحويل رقائق متقدمة لتطوير الذكاء الخارق.",
-      "url": "https://www.arageek.com/tech/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%b6%d9%8a%d9%81-47-%d8%ac%d9%87%d8%a9-%d8%a5%d9%84%d9%89-%d9%82%d8%a7%d8%a6%d9%85%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d8%a1-%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T07:07:52Z"
-    },
-    {
-      "id": "12dbfa4226bd0cd6",
-      "title": "أفضل هواتف فيفو في 2026: من X500 برو ماكس إلى V80.. أيها يناسبك؟",
-      "summary": "دليل شراء لأحدث هواتف فيفو في 2026: الهاتف الأفضل للتصوير، والأصغر حجمًا، والقابل للطي، وأفضل خيار متوسط السعر ببطارية ضخمة.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%81%d9%8a%d9%81%d9%88-%d9%81%d9%8a-2026-%d9%85%d9%86-x500-%d8%a8%d8%b1%d9%88-%d9%85%d8%a7%d9%83%d8%b3-%d8%a5%d9%84%d9%89-v80-%d8%a3%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T07:03:29Z"
-    },
-    {
       "id": "65f9cd9468fbcd79",
       "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
       "summary": "توسع إيبوري عملياتها في الشرق الأوسط وأفريقيا مع انتقالها إلى مقر جديد في مركز دبي المالي العالمي وتعيين قيادة إقليمية جديدة.",
@@ -184,17 +305,6 @@
       "published_at": "2026-12-20T06:54:28Z"
     },
     {
-      "id": "0eb36feacf28fd14",
-      "title": "اختراق Quest Diagnostics: بيانات طبية لـ2.45 مليون شخص ربما وقعت في يد متسلل",
-      "summary": "Quest Diagnostics تكشف أن اختراقاً لنظام Quanum ربما كشف أرقام الضمان الاجتماعي ونتائج تحاليل 2.45 مليون شخص.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-quest-diagnostics-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%84%d9%802-45-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d8%b1%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T00:08:35Z"
-    },
-    {
       "id": "aa11e0ffa546e242",
       "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
       "summary": "حسم اللاعب الأردني سيف الدين الدبابنة، المعروف باسم ALHACKER55، ذهبية منافسات eFootball في بطولة العالم للرياضات الإلكترونية WEC26 بإندونيسيا، بعد فوزه على لاعب تايلاند Sirawut Rungratkasikul بنتيجة 3-2 في المباراة…",
@@ -204,28 +314,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-19T23:13:44Z"
-    },
-    {
-      "id": "7b5dc11aab4e2f44",
-      "title": "Anthropic تطلق Rattle: لغة برمجة تثبت صحة الكود رياضياً في زمن الذكاء الاصطناعي",
-      "summary": "أطلقت Anthropic لغة Rattle المستوحاة من Rust للتحقق رياضياً من صحة الكود حتى كود الآلة، كنسخة بحثية تجريبية لا تصلح للإنتاج بعد.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b7%d9%84%d9%82-rattle-%d9%84%d8%ba%d8%a9-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%aa%d8%ab%d8%a8%d8%aa-%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d8%af-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T23:09:12Z"
-    },
-    {
-      "id": "d331644e73cd469d",
-      "title": "سامسونغ تطوّر نظارة ذكية بشاشة ملونة داخل العدسات وموعد محتمل في أكتوبر 2027",
-      "summary": "تقرير كوري: سامسونغ تطوّر نظارة Android XR بشاشة ملونة تعرض الإشعارات والنصوص، وسعرها بين نظاراتها الحالية ونظارة Galaxy XR.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%b7%d9%88%d9%91%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-%d9%85%d9%84%d9%88%d9%86%d8%a9-%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-19T22:03:45Z"
     },
     {
       "id": "0d9bdfd8504f4396",
@@ -448,72 +536,6 @@
       "published_at": "2026-12-19T11:20:11Z"
     },
     {
-      "id": "e7f3ea23f18672b4",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T11:00:00Z"
-    },
-    {
-      "id": "c09d9de11fba94b9",
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-      "url": "https://www.wired.com/story/best-sonos-deals-december-2026",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T11:00:00Z"
-    },
-    {
-      "id": "6c0d242044633208",
-      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T10:00:00Z"
-    },
-    {
-      "id": "79bc63b9ac4c3cbf",
-      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-      "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-      "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T10:00:00Z"
-    },
-    {
-      "id": "6042552b9b37e7d3",
-      "title": "Vevor Coupon Codes & Discounts for January 2027",
-      "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-      "url": "https://www.wired.com/story/vevor-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T06:00:00Z"
-    },
-    {
-      "id": "e9297804b129022c",
-      "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-      "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-      "url": "https://www.wired.com/story/dazn-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T06:00:00Z"
-    },
-    {
       "id": "167c705623fc5bd0",
       "title": "Cybersecurity leaders are not alright",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
@@ -712,17 +734,6 @@
       "published_at": "2026-12-18T19:39:00Z"
     },
     {
-      "id": "f59ebea4d5706129",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM…",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-18T19:01:12Z"
-    },
-    {
       "id": "534bc88362a16a2f",
       "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
       "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
@@ -732,17 +743,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T18:41:54Z"
-    },
-    {
-      "id": "e5289e3843955dea",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T17:59:32Z"
     },
     {
       "id": "c13bc0db55293d11",
