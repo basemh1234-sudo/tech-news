@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:39:47Z",
+  "generated_at": "2026-12-20T21:37:01Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,72 @@
     }
   ],
   "items": [
+    {
+      "id": "f457784c19d361b1",
+      "title": "حصة Grok تتراجع داخل Grok Build من 39% إلى 19% والمطورون يختارون Claude",
+      "summary": "بيانات Jellyfish: حصة Grok داخل Grok Build هبطت من نحو 39% إلى 19% خلال ثلاثة أشهر، والمطورون يتجهون إلى Claude حين يملكون الاختيار.",
+      "url": "https://www.arageek.com/tech/%d8%ad%d8%b5%d8%a9-grok-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%af%d8%a7%d8%ae%d9%84-grok-build-%d9%85%d9%86-39-%d8%a5%d9%84%d9%89-19-%d9%88%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%88%d9%86-%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T21:11:15Z"
+    },
+    {
+      "id": "998e9911033b9622",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T21:05:06Z"
+    },
+    {
+      "id": "c4f3660bcbb9f268",
+      "title": "قائمة رمادية مخفية في iOS تمنع iPhone من اقتراح آلاف الكلمات والعبارات",
+      "summary": "باحث مستقل يكشف قائمة مخفية في iOS تضم نحو 100 ألف كلمة وعبارة لا يقترحها iPhone في التوقّع. ما الذي فيها وكيف توقف الميزة؟",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%b1%d9%85%d8%a7%d8%af%d9%8a%d8%a9-%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-ios-%d8%aa%d9%85%d9%86%d8%b9-iphone-%d9%85%d9%86-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T21:03:27Z"
+    },
+    {
+      "id": "8f46c8cfc8a721b7",
+      "title": "أوراق ممزقة وخط يد من حركة القلم: مقاطع GPT-6.3 Astra تفتح ملف الخصوصية",
+      "summary": "مقاطع منتشرة تُظهر GPT-6.3 Astra يقرأ خط اليد من حركة القلم ويعيد بناء أوراق ممزقة، واختبارات The Verge تؤكد بعضها.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d9%85%d9%85%d8%b2%d9%82%d8%a9-%d9%88%d8%ae%d8%b7-%d9%8a%d8%af-%d9%85%d9%86-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%82%d8%a7%d8%b7%d8%b9-gpt-6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T20:07:13Z"
+    },
+    {
+      "id": "f21c4d57eff418e8",
+      "title": "مجلس الشيوخ يقر بالإجماع قيوداً جديدة على تصدير رقائق الذكاء الاصطناعي إلى الصين",
+      "summary": "أقر مجلس الشيوخ الأمريكي بالإجماع قيوداً على تصدير رقائق الذكاء الاصطناعي إلى الصين، وسط ضجة Nvidia، والقرار الآن بيد مجلس النواب.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%8a%d9%82%d8%b1-%d8%a8%d8%a7%d9%84%d8%a5%d8%ac%d9%85%d8%a7%d8%b9-%d9%82%d9%8a%d9%88%d8%af%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T19:07:22Z"
+    },
+    {
+      "id": "11bbde9accf49edf",
+      "title": "ChatGPT يرى بعينيك الآن.. نموذج GPT-Live-1.2 يضيف الفيديو المباشر للمحادثة الصوتية",
+      "summary": "نموذج GPT-Live-1.2 من OpenAI يتيح لـ ChatGPT رؤية كاميرا هاتفك أو شاشته أثناء المحادثة الصوتية، مع 15 صوتاً جديداً بينها اللهجة المصرية.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b1%d9%89-%d8%a8%d8%b9%d9%8a%d9%86%d9%8a%d9%83-%d8%a7%d9%84%d8%a2%d9%86-%d9%86%d9%85%d9%88%d8%b0%d8%ac-gpt-live-1-2-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T19:03:41Z"
+    },
     {
       "id": "d0a9a93edb0de0a7",
       "title": "The underrated pleasures of an internet radio",
@@ -195,50 +261,6 @@
       "published_at": "2026-12-20T16:07:48Z"
     },
     {
-      "id": "be8e77dfd5ebebf0",
-      "title": "إعلان وظيفة يكشف خطة آبل: Siri يتحول إلى وكيل ينجز المهام على iPhone",
-      "summary": "إعلان وظيفة جديد لفريق Siri يكشف أن آبل تبني الجيل القادم من وكلاء الذكاء الاصطناعي ليعملوا على iPhone مباشرة لمليار مستخدم.",
-      "url": "https://www.arageek.com/tech/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d8%ae%d8%b7%d8%a9-%d8%a2%d8%a8%d9%84-siri-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%88%d9%83%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T16:03:50Z"
-    },
-    {
-      "id": "959c5cc394d93451",
-      "title": "أفضل سماعة رأس بسعر اقتصادي في 2026: 6 خيارات من CMF وSoundcore إلى Sony وMarshall",
-      "summary": "6 سماعات رأس اقتصادية حديثة في 2026 بأسعار بين 70 و180 دولارًا تقريبًا، مع إلغاء ضوضاء وبطاريات طويلة، ودليل يساعدك على اختيار الأنسب لك.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a8%d8%b3%d8%b9%d8%b1-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T15:58:13Z"
-    },
-    {
-      "id": "154df2cdee449c60",
-      "title": "نماذج OpenAI تكتب كوداً لرقاقة Etched التي لم تعرفها من قبل في 28 ساعة",
-      "summary": "OpenAI تقول إن نماذجها كتبت كوداً لرقاقة Etched لم تتدرب عليها، فبلغ 97% من سقف الأداء المقدّر في 28 ساعة. ماذا يعني ذلك لتطوير الذكاء الاصطناعي؟",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d8%a7%d8%b0%d8%ac-openai-%d8%aa%d9%83%d8%aa%d8%a8-%d9%83%d9%88%d8%af%d8%a7%d9%8b-%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a9-etched-%d8%a7%d9%84%d8%aa%d9%8a-%d9%84%d9%85-%d8%aa%d8%b9%d8%b1%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T15:08:09Z"
-    },
-    {
-      "id": "fd390c0b0a88e555",
-      "title": "أفضل برامج كاسبرسكي (Kaspersky) في 2026: أي باقة أو تطبيق يناسب أجهزتك وعائلتك؟",
-      "summary": "دليل إلى أفضل برامج كاسبرسكي في 2026: الباقات Standard وPlus وPremium، وتطبيقات VPN وكلمات المرور ورقابة الأطفال، مع الأسعار ولمن يناسب كل منها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-kaspersky-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d8%a8%d8%a7%d9%82%d8%a9-%d8%a3%d9%88-%d8%aa%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T14:55:32Z"
-    },
-    {
       "id": "9fa396dcc6cd6533",
       "title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
       "summary": "بدأت جوجل طرح Gemini Helium عالميًا، بما في ذلك للحسابات المجانية في تطبيق Gemini. لكن إذا فتحت محادثة جديدة ولم تجد اسم النموذج في قائمة الخيارات، فلا يعني ذلك أن عليك الاشتراك لتجربته. بحسب إعلان جوجل ، يختار التطبيق…",
@@ -270,17 +292,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-20T14:17:55Z"
-    },
-    {
-      "id": "6121e663b20f7dab",
-      "title": "Meta تربط Muse بحساباتك على Instagram وFacebook.. ومحادثاتك تتحول إلى إعلانات",
-      "summary": "ميزة Interests الجديدة من Meta تلخّص محادثاتك مع Muse وترسلها إلى Instagram وFacebook لتخصيص المحتوى والإعلانات، وهي مفعّلة تلقائياً للمستخدمين الجدد.",
-      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%b1%d8%a8%d8%b7-muse-%d8%a8%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa%d9%83-%d8%b9%d9%84%d9%89-instagram-%d9%88facebook-%d9%88%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%aa%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T14:17:26Z"
     },
     {
       "id": "b9782efd2490002d",
@@ -329,7 +340,7 @@
     {
       "id": "784ec433b8e4727b",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
       "source_id": "arstechnica",
       "source": "Ars Technica",
@@ -424,17 +435,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-20T07:51:22Z"
-    },
-    {
-      "id": "65f9cd9468fbcd79",
-      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
-      "summary": "توسع إيبوري عملياتها في الشرق الأوسط وأفريقيا مع انتقالها إلى مقر جديد في مركز دبي المالي العالمي وتعيين قيادة إقليمية جديدة.",
-      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-20T06:54:28Z"
     },
     {
       "id": "aa11e0ffa546e242",
@@ -657,17 +657,6 @@
       "published_at": "2026-12-19T11:30:00Z"
     },
     {
-      "id": "167c705623fc5bd0",
-      "title": "Cybersecurity leaders are not alright",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-19T02:45:00Z"
-    },
-    {
       "id": "79a3295e29d2d023",
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
@@ -743,105 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T18:41:54Z"
-    },
-    {
-      "id": "c13bc0db55293d11",
-      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
-      "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
-      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T14:06:33Z"
-    },
-    {
-      "id": "24ed9c6ededf3a53",
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:56:51Z"
-    },
-    {
-      "id": "2fab1551fcbc72ae",
-      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
-      "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:01:50Z"
-    },
-    {
-      "id": "17182bb09bfd26d0",
-      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
-      "summary": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم.",
-      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:52:05Z"
-    },
-    {
-      "id": "3880fc41055b1b10",
-      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
-      "summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027.",
-      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:49:38Z"
-    },
-    {
-      "id": "f63d9408b3f06263",
-      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-      "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:41:11Z"
-    },
-    {
-      "id": "3416aeda6bd6a326",
-      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
-      "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.",
-      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:12:55Z"
-    },
-    {
-      "id": "a41da25ae697e501",
-      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
-      "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.",
-      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:01:24Z"
-    },
-    {
-      "id": "647cd2262c78dde1",
-      "title": "روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027",
-      "summary": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط.",
-      "url": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T09:46:28Z"
     }
   ]
 }
