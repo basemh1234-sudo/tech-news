@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:37:01Z",
+  "generated_at": "2026-12-21T01:00:17Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "e00eacb4ec4bbe96",
+      "title": "Artex: أداة صنعها باحث صيني لحماية الشبكات فحوّلها القراصنة إلى سلاح ضد البنوك",
+      "summary": "أداة Artex صُممت لكشف ثغرات الشبكات، لكنها صارت وراء موجة هجمات بالذكاء الاصطناعي على البنوك والشركات. هذه قصتها وأرقامها.",
+      "url": "https://www.arageek.com/tech/artex-%d8%a3%d8%af%d8%a7%d8%a9-%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a8%d8%a7%d8%ad%d8%ab-%d8%b5%d9%8a%d9%86%d9%8a-%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T00:07:30Z"
+    },
+    {
+      "id": "9ec4d816e03a60de",
+      "title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
+      "summary": "خبر صحفي- أعلنت HONOR وفريق Falcons السعودي، بطل كأس العالم للرياضات الإلكترونية للأندية لعامي 2024 و 2025، عن شراكة لإطلاق بطولة HONOR Pro Challenge للعبة PUBG MOBILE في السعودية. وتُختتم البطولة بنهائيات حضورية في…",
+      "url": "https://arabhardware.net/news/honor-falcons-pubg-mobile-tournament",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T23:13:39Z"
+    },
+    {
+      "id": "6746540a9a21e55a",
+      "title": "ساتيا ناديلا يحذّر: الذكاء الاصطناعي يمنح المهاجمين قدرات كانت حكراً على الدول",
+      "summary": "ساتيا ناديلا يحذّر من فيزياء جديدة للأمن السيبراني تميل لصالح المهاجمين، ويطالب مختبرات الذكاء الاصطناعي بالتركيز على الدفاع.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d8%aa%d9%8a%d8%a7-%d9%86%d8%a7%d8%af%d9%8a%d9%84%d8%a7-%d9%8a%d8%ad%d8%b0%d9%91%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T23:07:03Z"
+    },
+    {
+      "id": "8ac4781a208f4852",
+      "title": "دوني فيلنوف: لا ذكاء اصطناعي في Dune Part Three.. والمشكلة حين يحل محل الإبداع",
+      "summary": "مخرج Dune Part Three دوني فيلنوف يؤكد أن فيلمه خالٍ من الذكاء الاصطناعي، ويشرح متى يصبح استخدام هذه التقنية في السينما مشكلة.",
+      "url": "https://www.arageek.com/tech/%d8%af%d9%88%d9%86%d9%8a-%d9%81%d9%8a%d9%84%d9%86%d9%88%d9%81-%d9%84%d8%a7-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-dune-part-three-%d9%88%d8%a7%d9%84%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T22:07:00Z"
+    },
+    {
+      "id": "89757fc7cf53939a",
+      "title": "AV2 يقترب من الشاشات: ضغط فيديو أفضل بنحو 30% وYouTube يستعد له في 2027",
+      "summary": "تقنية AV2 لضغط الفيديو تعد بجودة مماثلة باستهلاك أقل للإنترنت بنحو 30% مقارنة بـ AV1، وYouTube يخطط لدعمها على الويب في 2027.",
+      "url": "https://www.arageek.com/tech/av2-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b6%d8%ba%d8%b7-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d9%86%d8%ad%d9%88-30",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-20T22:04:10Z"
+    },
+    {
+      "id": "e6e94c12ae9a719c",
+      "title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
+      "summary": "تضيف هايسنس اللون السماوي (Cyan) إلى الألوان الثلاثة الأساسية، وهي الأحمر والأخضر والأزرق، في تلفزيون تقول الشركة إنه الأول عالميًا بتقنية RGB MiniLED متعددة الألوان الأساسية.",
+      "url": "https://aitnews.com/2026/12/21/%d9%87%d8%a7%d9%8a%d8%b3%d9%86%d8%b3-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86-rgb-miniled-%d8%a8%d8%a3%d8%b1%d8%a8%d8%b9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-20T21:55:07Z"
+    },
+    {
+      "id": "0862516e6ecb2380",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-20T21:48:42Z"
+    },
     {
       "id": "f457784c19d361b1",
       "title": "حصة Grok تتراجع داخل Grok Build من 39% إلى 19% والمطورون يختارون Claude",
@@ -105,6 +182,28 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-20T21:03:27Z"
+    },
+    {
+      "id": "f836d3b272d16495",
+      "title": "تعريف AMD Adrenalin 26.12.1 يسبب تقطيع الفيديو على كروت RX 7000!",
+      "summary": "بعد أيام قليلة من طرح AMD تعريف Adrenalin 26.12.1 يوم 16 ديسمبر 2026، بدأ ملاك كروت شاشة Radeon في رصد تقطيع عشوائي أثناء تشغيل الفيديو وتكرار المقطع نفسه لثانية أو ثانيتين، بينما يستمر الصوت طبيعيًا دون أي تأثر. انطلقت…",
+      "url": "https://arabhardware.net/news/amd-adrenalin-26-12-1-bug",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T20:45:00Z"
+    },
+    {
+      "id": "8b0c8fd38471120c",
+      "title": "OpenAI تزعم إثبات جزء الرتبة من تخمين BSD الرياضي | الصيغة الكاملة لم تُحسم",
+      "summary": "نشرت OpenAI يوم 19 ديسمبر 2026 ورقة بحثية من 896 صفحة تزعم فيها إثبات جزء الرتبة من تخمين بيرش وسوينرتون-داير ، إحدى مسائل الألفية السبع التي يرصد معهد كلاي للرياضيات مليون دولار لحل كل واحدة منها. ما الذي تزعم الورقة…",
+      "url": "https://arabhardware.net/news/openai-bsd-conjecture-proof-claim",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-20T20:10:19Z"
     },
     {
       "id": "8f46c8cfc8a721b7",
@@ -195,17 +294,6 @@
       "published_at": "2026-12-20T17:13:24Z"
     },
     {
-      "id": "80c26d4945b33d4e",
-      "title": "المقرضون يشددون شروطهم على OpenAI: قروض لثلاث سنوات بدلاً من خمس",
-      "summary": "تقرير لـ Financial Times: مقرضو OpenAI يطلبون سداد القروض الجديدة خلال 3 سنوات بدل 5، وسط شكوك في جدارتها الائتمانية قبل طرحها العام.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%85%d9%82%d8%b1%d8%b6%d9%88%d9%86-%d9%8a%d8%b4%d8%af%d8%af%d9%88%d9%86-%d8%b4%d8%b1%d9%88%d8%b7%d9%87%d9%85-%d8%b9%d9%84%d9%89-openai-%d9%82%d8%b1%d9%88%d8%b6-%d9%84%d8%ab%d9%84%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T17:06:56Z"
-    },
-    {
       "id": "d8fb209aed716d4b",
       "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
       "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
@@ -217,28 +305,6 @@
       "published_at": "2026-12-20T17:05:00Z"
     },
     {
-      "id": "68ee7e93829086e7",
-      "title": "تحديث One UI 9 عطّل Android Auto على هواتف Galaxy.. وغوغل تبدأ إرسال الإصلاح",
-      "summary": "خلل في Android Auto ظهر على هواتف Galaxy بعد تحديث One UI 9، وغوغل بدأت إرسال إصلاح له. إليك الهواتف المتأثرة وما يمكنك فعله الآن.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-%d8%b9%d8%b7%d9%91%d9%84-android-auto-%d8%b9%d9%84%d9%89-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-%d9%88%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T17:03:22Z"
-    },
-    {
-      "id": "a679731d1e7e5ef9",
-      "title": "أفضل الهواتف المزودة بقلم إلكتروني في 2026: من S Pen المدمج إلى أقلام الهواتف القابلة للطي",
-      "summary": "خمسة هواتف تدعم القلم الإلكتروني في 2026، من جالاكسي S26 ألترا بقلمه المدمج إلى موتو جي ستايلس الاقتصادي وأحدث الهواتف القابلة للطي.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d9%82%d9%84%d9%85-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%81%d9%8a-20",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T16:55:11Z"
-    },
-    {
       "id": "9fbc684402e29424",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
@@ -248,17 +314,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-20T16:10:00Z"
-    },
-    {
-      "id": "89a70b83adb3ef26",
-      "title": "Anthropic تحجب أبحاث تدريب النماذج عن Claude.. قرار أمان أم ضربة للمنافسين؟",
-      "summary": "Anthropic تعلن أن الإصدار القادم من Claude Opus سيحجب أبحاث التدريب المسبق للنماذج، وموجة انتقادات تتهمها بإقصاء المنافسين.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%ac%d8%a8-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d9%86-claude-%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T16:07:48Z"
     },
     {
       "id": "9fa396dcc6cd6533",
@@ -437,15 +492,15 @@
       "published_at": "2026-12-20T07:51:22Z"
     },
     {
-      "id": "aa11e0ffa546e242",
-      "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
-      "summary": "حسم اللاعب الأردني سيف الدين الدبابنة، المعروف باسم ALHACKER55، ذهبية منافسات eFootball في بطولة العالم للرياضات الإلكترونية WEC26 بإندونيسيا، بعد فوزه على لاعب تايلاند Sirawut Rungratkasikul بنتيجة 3-2 في المباراة…",
-      "url": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
+      "id": "65f9cd9468fbcd79",
+      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
+      "summary": "توسع إيبوري عملياتها في الشرق الأوسط وأفريقيا مع انتقالها إلى مقر جديد في مركز دبي المالي العالمي وتعيين قيادة إقليمية جديدة.",
+      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
       "lang": "ar",
-      "published_at": "2026-12-19T23:13:44Z"
+      "published_at": "2026-12-20T06:54:28Z"
     },
     {
       "id": "0d9bdfd8504f4396",
@@ -514,17 +569,6 @@
       "published_at": "2026-12-19T18:00:00Z"
     },
     {
-      "id": "742810aacef37802",
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-19T17:23:18Z"
-    },
-    {
       "id": "9052a0a184a38245",
       "title": "The year AI got better, and the backlash got worse",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
@@ -569,17 +613,6 @@
       "published_at": "2026-12-19T14:00:00Z"
     },
     {
-      "id": "ba31d20999ad3bc0",
-      "title": "مايكروسوفت تقدّم موعدها للتشفير المقاوم للحوسبة الكمية إلى نهاية 2027",
-      "summary": "خبر صحفي- أعلنت مايكروسوفت تقديم موعدها المستهدف لنقل منتجاتها وخدماتها الحرجة إلى التشفير الهجين (Hybrid Cryptography) من عام 2029 إلى نهاية عام 2027، بعد اكتشافات حديثة لمختبرات ذكاء اصطناعي متقدمة تظهر قدرة الذكاء…",
-      "url": "https://arabhardware.net/news/microsoft-post-quantum-cryptography-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-19T13:20:02Z"
-    },
-    {
       "id": "85502e85a66a3992",
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -611,17 +644,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-19T12:30:00Z"
-    },
-    {
-      "id": "657261b540b343f0",
-      "title": "Xbox وSkydance تحولان Halo إلى فيلم سينمائي وWarcraft إلى مسلسل",
-      "summary": "خبر صحفي- أعلنت Xbox توسيع شراكتها مع شركة Skydance لنقل اثنتين من أشهر سلاسلها إلى الشاشة، فتتحول Halo إلى أول فيلم سينمائي في تاريخ السلسلة، بينما يتحول عالم Warcraft إلى مسلسل تلفزيوني. يتولى الإنتاج التنفيذي لمسلسل…",
-      "url": "https://arabhardware.net/news/xbox-skydance-halo-film-warcraft-series",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-19T12:20:30Z"
     },
     {
       "id": "efedc35c3ef552af",
@@ -732,6 +754,94 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-18T18:41:54Z"
+    },
+    {
+      "id": "c13bc0db55293d11",
+      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
+      "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
+      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T14:06:33Z"
+    },
+    {
+      "id": "24ed9c6ededf3a53",
+      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
+      "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.",
+      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T11:56:51Z"
+    },
+    {
+      "id": "2fab1551fcbc72ae",
+      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
+      "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T11:01:50Z"
+    },
+    {
+      "id": "17182bb09bfd26d0",
+      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
+      "summary": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم.",
+      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:52:05Z"
+    },
+    {
+      "id": "3880fc41055b1b10",
+      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
+      "summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027.",
+      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:49:38Z"
+    },
+    {
+      "id": "f63d9408b3f06263",
+      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
+      "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:41:11Z"
+    },
+    {
+      "id": "3416aeda6bd6a326",
+      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
+      "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.",
+      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:12:55Z"
+    },
+    {
+      "id": "a41da25ae697e501",
+      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
+      "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.",
+      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-17T10:01:24Z"
     }
   ]
 }
