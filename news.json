@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:00:17Z",
+  "generated_at": "2026-12-21T03:47:45Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,50 @@
     }
   ],
   "items": [
+    {
+      "id": "69efbaa0ce283195",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T02:03:04Z"
+    },
+    {
+      "id": "c3817ee01e0d9077",
+      "title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
+      "summary": "توج منتخب البرازيل للسيدات بلقب بطل العالم في لعبة Counter-Strike 2 ضمن بطولة العالم للرياضات الإلكترونية (WEC26)، بعد فوزه على منتخب بولندا 2-1 في المباراة النهائية التي أقيمت يوم السبت 19 ديسمبر 2026 في مركز ICE BSD…",
+      "url": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-21T01:13:53Z"
+    },
+    {
+      "id": "6533b85e72a4e380",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T01:00:00Z"
+    },
+    {
+      "id": "f3f74b03f46586d7",
+      "title": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
+      "summary": "أقر مجلس الشيوخ الأمريكي بالإجماع خلال الليل حزمة من مشروعات القوانين التي تشدد القيود على تصدير أقوى رقائق الذكاء الاصطناعي، وسط فضيحة NVIDIA التي ما زالت تشغل واشنطن. جاءت الموافقة بعد إخفاق مشروع قانون الدفاع السنوي…",
+      "url": "https://arabhardware.net/news/senate-chip-export-control-bills",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-21T00:13:27Z"
+    },
     {
       "id": "e00eacb4ec4bbe96",
       "title": "Artex: أداة صنعها باحث صيني لحماية الشبكات فحوّلها القراصنة إلى سلاح ضد البنوك",
@@ -470,28 +514,6 @@
       "published_at": "2026-12-20T10:30:00Z"
     },
     {
-      "id": "7b04db13e8b339cc",
-      "title": "هواوي تستعرض دروس 2026 من مجتمع الألعاب في السعودية",
-      "summary": "خبر صحفي- استعرض ويليام هو، المدير العام لخدمات الحوسبة السحابية في مجموعة هواوي لأعمال المستهلكين، مركز تطوير وتشغيل المنظومة في الشرق الأوسط وأفريقيا، في مقال \"دروس عام 2026 عن مجتمع الألعاب في السعودية\" ، ويرى أن…",
-      "url": "https://arabhardware.net/news/huawei-saudi-gaming-community-2026",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-20T07:55:00Z"
-    },
-    {
-      "id": "07ef59c800123239",
-      "title": "Kingston تحافظ على صدارة سوق وحدات SSD لمتاجر التجزئة في 2025",
-      "summary": "خبر صحفي- دبي، الإمارات العربية المتحدة، أعلنت شركة Kingston Digital Europe، التابعة لشركة Kingston Technology والمتخصصة في ذاكرة الفلاش، أنها حافظت على مركزها كأول مورد لوحدات SSD في متاجر التجزئة حول العالم، بحصة…",
-      "url": "https://arabhardware.net/news/kingston-retail-ssd-market-share-2025",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-20T07:51:22Z"
-    },
-    {
       "id": "65f9cd9468fbcd79",
       "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
       "summary": "توسع إيبوري عملياتها في الشرق الأوسط وأفريقيا مع انتقالها إلى مقر جديد في مركز دبي المالي العالمي وتعيين قيادة إقليمية جديدة.",
@@ -558,17 +580,6 @@
       "published_at": "2026-12-19T18:00:00Z"
     },
     {
-      "id": "090e4bd968018f92",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-19T18:00:00Z"
-    },
-    {
       "id": "9052a0a184a38245",
       "title": "The year AI got better, and the backlash got worse",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
@@ -620,17 +631,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-19T13:00:00Z"
-    },
-    {
-      "id": "badef38f512a4c2c",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-19T13:00:00Z"
     },
