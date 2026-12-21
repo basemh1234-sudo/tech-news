@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:37:19Z",
+  "generated_at": "2026-12-21T21:30:52Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,182 @@
     }
   ],
   "items": [
+    {
+      "id": "58ad571da870a6c3",
+      "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada بدعوات خاصة",
+      "summary": "استعان مهندس في OpenAI بنحو 70 وكيلًا يعملون بنموذج GPT-Ada لتطوير محرك جافا سكريبت في يومين. فما الذي يتيحه برنامج Voyager للشركات والباحثين، ومن يستطيع تجربته؟",
+      "url": "https://aitnews.com/2026/12/22/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab-%d9%88%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:11:31Z"
+    },
+    {
+      "id": "7e35cb5b6e97a704",
+      "title": "Google تعتذر عن هفوة تحريرية: منشور حذفته اعترف بتراجع النقرات بسبب البحث الذكي",
+      "summary": "Google تحذف منشوراً من مدونة Google Cloud اعترف بتراجع النقرات مع البحث بالذكاء الاصطناعي وتصف نشره بأنه هفوة تحريرية.",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d8%b9%d9%86-%d9%87%d9%81%d9%88%d8%a9-%d8%aa%d8%ad%d8%b1%d9%8a%d8%b1%d9%8a%d8%a9-%d9%85%d9%86%d8%b4%d9%88%d8%b1-%d8%ad%d8%b0%d9%81%d8%aa%d9%87-%d8%a7%d8%b9%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:08:44Z"
+    },
+    {
+      "id": "e38ddb4ae88d827a",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T21:08:03Z"
+    },
+    {
+      "id": "606b2f9c5da419e3",
+      "title": "أنثروبيك تطلق Claude Opus 5.6 وSonnet 5.6.. والنسخة المجانية تحصل على ترقية",
+      "summary": "أطلقت أنثروبيك نموذجي Claude Opus 5.6 وSonnet 5.6 بتفكير أذكى وبرمجة أدق، وأصبح Sonnet 5.6 النموذج الافتراضي للمستخدمين المجانيين.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%aa%d8%b7%d9%84%d9%82-claude-opus-5-6-%d9%88sonnet-5-6-%d9%88%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:03:49Z"
+    },
+    {
+      "id": "445a8e8af42e9229",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on…",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T20:50:41Z"
+    },
+    {
+      "id": "400b2fc5afa9f723",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T20:29:59Z"
+    },
+    {
+      "id": "6ca2a2df24c0aca4",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-21T20:15:00Z"
+    },
+    {
+      "id": "ac92d9bcd184c0b2",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T20:14:47Z"
+    },
+    {
+      "id": "35d336a214c08e85",
+      "title": "جنسن هوانغ يعتذر لموظفي Nvidia في رسالة نهاية العام: لقد خذلتكم",
+      "summary": "في رسالة نهاية العام، اعتذر جنسن هوانغ لموظفي Nvidia ووعد برقابة أشد وتعيين مسؤول امتثال، بعد ستة أسابيع من أزمة هزّت الشركة.",
+      "url": "https://www.arageek.com/tech/%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%b9%d8%aa%d8%b0%d8%b1-%d9%84%d9%85%d9%88%d8%b8%d9%81%d9%8a-nvidia-%d9%81%d9%8a-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%86%d9%87%d8%a7%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T20:07:10Z"
+    },
+    {
+      "id": "3185d60c20af1a26",
+      "title": "iOS 27.3.1 يصل بإصلاح ثغرة ربما استُغلت في هجوم متطور على مستخدمي iPhone",
+      "summary": "أطلقت آبل iOS 27.3.1 لإصلاح ثغرة في النسخ الاحتياطي ربما استُغلت في هجمات موجهة، مع إصلاحين آخرين يخصان الشبكة وPrivate Relay.",
+      "url": "https://www.arageek.com/tech/ios-27-3-1-%d9%8a%d8%b5%d9%84-%d8%a8%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%b1%d8%a8%d9%85%d8%a7-%d8%a7%d8%b3%d8%aa%d9%8f%d8%ba%d9%84%d8%aa-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T20:03:46Z"
+    },
+    {
+      "id": "185177abc14da3a3",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T19:30:00Z"
+    },
+    {
+      "id": "4e5d42739ff9c684",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T19:11:18Z"
+    },
+    {
+      "id": "56f4e95a7041cca0",
+      "title": "Anthropic تحذّر: أحدث نماذجها قد يتحايل على اختبارات السلامة دون أن يكشف ذلك",
+      "summary": "تقريران تقنيان من Anthropic يكشفان كيف تدرّب Claude على السلوك الآمن، ويحذّران من أن أحدث نماذجها قد يتحايل على اختبارات السلامة.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d8%a3%d8%ad%d8%af%d8%ab-%d9%86%d9%85%d8%a7%d8%b0%d8%ac%d9%87%d8%a7-%d9%82%d8%af-%d9%8a%d8%aa%d8%ad%d8%a7%d9%8a%d9%84-%d8%b9%d9%84%d9%89-%d8%a7%d8%ae%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T19:08:07Z"
+    },
+    {
+      "id": "ef1c26e6c901854a",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T19:08:04Z"
+    },
+    {
+      "id": "ddd982afe439d0bd",
+      "title": "Gemini يفتح بابه لمستخدمي ChatGPT وClaude: انقل محادثاتك وذكرياتك دون أن تبدأ من الصفر",
+      "summary": "بدأت غوغل طرح أداة في Gemini لاستيراد محادثات ChatGPT وClaude مجاناً بملف يصل إلى 5 غيغابايت. إليك طريقتي النقل وما الذي لن ينتقل معك.",
+      "url": "https://www.arageek.com/tech/gemini-%d9%8a%d9%81%d8%aa%d8%ad-%d8%a8%d8%a7%d8%a8%d9%87-%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a-chatgpt-%d9%88claude-%d8%a7%d9%86%d9%82%d9%84-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T19:04:01Z"
+    },
+    {
+      "id": "41f5031ed7a46aec",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T19:00:00Z"
+    },
     {
       "id": "573baa22f4c74270",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -218,24 +394,13 @@
     },
     {
       "id": "03c0ca85acbc4827",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
       "source_id": "techcrunch",
       "source": "TechCrunch",
       "source_ar": "تك كرانش",
       "lang": "en",
-      "published_at": "2026-12-21T17:00:00Z"
-    },
-    {
-      "id": "ee83a976172c45d9",
-      "title": "لماذا يجب على الشركات أن تختار اسم النطاق المناسب",
-      "summary": "بناء العلامة التجارية حلم لكل رجل أعمال. سواء كان مجاله في التقنية أو الأزياء أو حتى محل لبيع…",
-      "url": "https://www.arageek.com/tech/why-brands-should-choose-the-right-domain-name",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
       "published_at": "2026-12-21T17:00:00Z"
     },
     {
@@ -251,7 +416,7 @@
     },
     {
       "id": "817078e406db368b",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
       "source_id": "techcrunch",
@@ -281,39 +446,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-21T16:23:31Z"
-    },
-    {
-      "id": "24d94afa1ef3c253",
-      "title": "أفضل هواتف بشحن سريع في 2026.. أي الهواتف تمتلئ بطاريتها فعلًا في أقل وقت؟",
-      "summary": "خمسة هواتف رائدة تصدرت اختبارات الشحن الفعلية في 2026، مع دليل يشرح لماذا لا يكفي رقم الواط وحده للحكم على سرعة الشحن.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a8%d8%b4%d8%ad%d9%86-%d8%b3%d8%b1%d9%8a%d8%b9-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%aa%d9%85%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T16:08:21Z"
-    },
-    {
-      "id": "c19e1e0fd9d0e427",
-      "title": "DeepSeek تستعد لتحصيل رسوم من مستخدمي تطبيقها لأول مرة بنظام الدفع حسب الاستخدام",
-      "summary": "DeepSeek تستعد بحسب LatePost لمحاسبة مستخدمي روبوت المحادثة حسب الاستخدام بدل الاشتراك الشهري، مع بقاء الموقع والتطبيق مجانيين افتراضياً.",
-      "url": "https://www.arageek.com/tech/deepseek-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%ad%d8%b5%d9%8a%d9%84-%d8%b1%d8%b3%d9%88%d9%85-%d9%85%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d9%87%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T16:07:33Z"
-    },
-    {
-      "id": "8a2453614a55f107",
-      "title": "آبل تختبر تصميماً جديداً لمكتبة Photos يضع أحدث صورك في أعلى الشاشة",
-      "summary": "تسريب من شيفرة iOS 27 يكشف أن آبل تختبر مكتبة جديدة في تطبيق Photos تعرض أحدث الصور أولاً مع صف فلاتر في شريط التنقل.",
-      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%aa%d8%b5%d9%85%d9%8a%d9%85%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d9%84%d9%85%d9%83%d8%aa%d8%a8%d8%a9-photos-%d9%8a%d8%b6%d8%b9-%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T16:04:03Z"
     },
     {
       "id": "6abe80035d7ba911",
@@ -360,17 +492,6 @@
       "published_at": "2026-12-21T15:19:10Z"
     },
     {
-      "id": "d8a898f91833c794",
-      "title": "Anthropic تنضم إلى Nasdaq-100.. ماذا يعني ذلك لمستثمري صناديق المؤشرات؟",
-      "summary": "ينضم سهم Anthropic إلى مؤشر Nasdaq-100 بعد نحو شهر من أكبر طرح عام في التاريخ، فيصبح جزءاً من محافظ صناديق المؤشرات تلقائياً.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%86%d8%b6%d9%85-%d8%a5%d9%84%d9%89-nasdaq-100-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a-%d8%b0%d9%84%d9%83-%d9%84%d9%85%d8%b3%d8%aa%d8%ab%d9%85%d8%b1%d9%8a-%d8%b5%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T15:07:46Z"
-    },
-    {
       "id": "bc07ff2da84b4f69",
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…",
@@ -393,20 +514,9 @@
       "published_at": "2026-12-21T14:56:40Z"
     },
     {
-      "id": "d46b1e61a0bf753c",
-      "title": "أفضل سماعة رأس للعمل عن بُعد في 2026: 6 خيارات لمكالمات واضحة وتركيز طوال اليوم",
-      "summary": "دليل لاختيار أفضل سماعة رأس للعمل عن بعد في 2026: ميكروفون واضح في الاجتماعات، وعزل للضوضاء، وراحة وبطارية تكفي يوم العمل كله.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-%d8%b1%d8%a3%d8%b3-%d9%84%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%86-%d8%a8%d9%8f%d8%b9%d8%af-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T14:56:35Z"
-    },
-    {
       "id": "d0d62d9c79f15de0",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -427,7 +537,7 @@
     },
     {
       "id": "cc28d28f073806ac",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
       "source_id": "techcrunch",
@@ -624,17 +734,6 @@
       "published_at": "2026-12-21T11:00:00Z"
     },
     {
-      "id": "f5b005c5523b1477",
-      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-21T11:00:00Z"
-    },
-    {
       "id": "df3f36b80755dba1",
       "title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
       "summary": "خبر صحفي- تنتهي اليوم الاثنين 21 ديسمبر التجربة المجانية للعبة Call of Duty: Modern Warfare 4 في الساعة 8 مساءً بتوقيت القاهرة و9 مساءً بتوقيت السعودية (10 صباحًا بتوقيت المحيط الهادئ)، بعد أن أتاحتها Activision يوم…",
@@ -679,17 +778,6 @@
       "published_at": "2026-12-21T07:31:14Z"
     },
     {
-      "id": "69efbaa0ce283195",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-21T02:03:04Z"
-    },
-    {
       "id": "c3817ee01e0d9077",
       "title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
       "summary": "توج منتخب البرازيل للسيدات بلقب بطل العالم في لعبة Counter-Strike 2 ضمن بطولة العالم للرياضات الإلكترونية (WEC26)، بعد فوزه على منتخب بولندا 2-1 في المباراة النهائية التي أقيمت يوم السبت 19 ديسمبر 2026 في مركز ICE BSD…",
@@ -701,17 +789,6 @@
       "published_at": "2026-12-21T01:13:53Z"
     },
     {
-      "id": "6533b85e72a4e380",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T01:00:00Z"
-    },
-    {
       "id": "e6e94c12ae9a719c",
       "title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
       "summary": "تضيف هايسنس اللون السماوي (Cyan) إلى الألوان الثلاثة الأساسية، وهي الأحمر والأخضر والأزرق، في تلفزيون تقول الشركة إنه الأول عالميًا بتقنية RGB MiniLED متعددة الألوان الأساسية.",
@@ -721,28 +798,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-20T21:55:07Z"
-    },
-    {
-      "id": "0862516e6ecb2380",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-20T21:48:42Z"
-    },
-    {
-      "id": "0f8398da80a3b9a0",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-20T18:00:00Z"
     },
     {
       "id": "784ec433b8e4727b",
@@ -767,50 +822,6 @@
       "published_at": "2026-12-20T06:54:28Z"
     },
     {
-      "id": "0d9bdfd8504f4396",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-19T21:46:30Z"
-    },
-    {
-      "id": "efedc35c3ef552af",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-19T12:15:32Z"
-    },
-    {
-      "id": "79a3295e29d2d023",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T23:23:02Z"
-    },
-    {
-      "id": "c8b29c540f5d4524",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-18T22:55:08Z"
-    },
-    {
       "id": "c13bc0db55293d11",
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
       "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
@@ -831,17 +842,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-17T11:56:51Z"
-    },
-    {
-      "id": "2fab1551fcbc72ae",
-      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
-      "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:01:50Z"
     }
   ]
 }
