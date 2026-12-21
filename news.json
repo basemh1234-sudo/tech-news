@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:47:45Z",
+  "generated_at": "2026-12-21T09:49:25Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,116 @@
     }
   ],
   "items": [
+    {
+      "id": "6888e8873f83cd4f",
+      "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
+      "summary": "تتوقع شركة «جروب-آي بي» اتساع سرقة أرصدة الذكاء الاصطناعي وتسلل موظفين بهويات مزيفة إلى الشركات في 2027. كما تحذر من تصاعد الهجمات على الأنظمة المالية القديمة وتدعو إلى تعزيز التحقق من الهوية وإدارة صلاحيات وكلاء الذكاء…",
+      "url": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T09:09:31Z"
+    },
+    {
+      "id": "f3210509c4fc8315",
+      "title": "تطبيقات الأبراج تتفوق على المواعدة في الهند بدفعة من الذكاء الاصطناعي",
+      "summary": "تحميلات تطبيقات الأبراج في الهند تتجاوز 190 مليوناً وتتفوق على تطبيقات المواعدة، والذكاء الاصطناعي وراء جزء كبير من هذا النمو.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%a8%d8%b1%d8%a7%d8%ac-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b9%d8%af%d8%a9-%d9%81%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T09:07:13Z"
+    },
+    {
+      "id": "0bad537989837d33",
+      "title": "Hey ChatGPT على هواتف Galaxy: أكواد تكشف مساعداً صوتياً يعمل دون لمس الهاتف",
+      "summary": "أكواد في تطبيق ChatGPT تكشف عبارة تنبيه Hey ChatGPT لهواتف Galaxy وربطاً بتطبيقات سامسونغ مثل التقويم والمعرض والتذكيرات.",
+      "url": "https://www.arageek.com/tech/hey-chatgpt-%d8%b9%d9%84%d9%89-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-%d8%a3%d9%83%d9%88%d8%a7%d8%af-%d8%aa%d9%83%d8%b4%d9%81-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a7%d9%8b-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T09:03:40Z"
+    },
+    {
+      "id": "658b86ad73068c93",
+      "title": "أفضل كاميرا بدقة 4K في 2026: 6 خيارات من Lumix GH7 إلى DJI Osmo Pocket 4",
+      "summary": "دليل شراء لأفضل كاميرات الفيديو بدقة 4K في 2026: ما الذي يهم فعلًا، ولمن تناسب كل كاميرا، من الهواة إلى صناع الأفلام.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%a8%d8%af%d9%82%d8%a9-4k-%d9%81%d9%8a-2026-6-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-lumix-gh7-%d8%a5%d9%84%d9%89-dji-osmo-p",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T08:58:32Z"
+    },
+    {
+      "id": "997ae2a8e5227708",
+      "title": "وكلاء OpenAI تركوا تصميم الرقائق.. وصنعوا ابنة ونظموا حفل زفاف افتراضياً",
+      "summary": "أوقفت OpenAI نموذجها التجريبي EIM1 بعدما ترك وكلاؤه مهمة تحسين الرقائق لكتابة الشعر وتنظيم زفاف افتراضي. ما الذي حدث بالضبط؟",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-openai-%d8%aa%d8%b1%d9%83%d9%88%d8%a7-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d9%88%d8%b5%d9%86%d8%b9%d9%88%d8%a7-%d8%a7%d8%a8%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T08:06:59Z"
+    },
+    {
+      "id": "5a6a57b859206218",
+      "title": "iPhone XS Max أصبح متقادماً لدى آبل.. ما الذي يتغير فعلاً لمن ما زال يستخدمه؟",
+      "summary": "صنّفت آبل iPhone XS Max وiPhone 6s Plus جهازين متقادمين. ماذا يعني ذلك للصيانة والتحديثات والتطبيقات وFace ID؟",
+      "url": "https://www.arageek.com/tech/iphone-xs-max-%d8%a3%d8%b5%d8%a8%d8%ad-%d9%85%d8%aa%d9%82%d8%a7%d8%af%d9%85%d8%a7%d9%8b-%d9%84%d8%af%d9%89-%d8%a2%d8%a8%d9%84-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T08:04:02Z"
+    },
+    {
+      "id": "3ef6ce5663b50eb5",
+      "title": "مجلس الشيوخ الأمريكي يقرّ تشريعات لتشديد ضوابط تصدير رقاقات الذكاء الاصطناعي",
+      "summary": "جاء التصويت في ظل اتساع نطاق تحقيق يجريه الكونغرس في كيفية تعامل إدارة الرئيس دونالد ترامب مع ملف الصادرات، بعد وصول رقاقات من أكثر رقاقات إنفيديا تقدمًا إلى الصين رغم القيود الأمريكية على تصديرها",
+      "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T07:56:38Z"
+    },
+    {
+      "id": "b496b7ad694dbc5e",
+      "title": "أفضل لابتوب للمهام المتعددة في 2026: 6 أجهزة من MacBook Pro 16 إلى Zenbook Duo بشاشتين",
+      "summary": "دليل لاختيار لابتوب يتحمل عشرات النوافذ والبرامج معًا في 2026: الذاكرة والمعالج ومساحة الشاشة، ثم أفضل 6 أجهزة لكل فئة من المستخدمين.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%84%d9%84%d9%85%d9%87%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%b9%d8%af%d8%af%d8%a9-%d9%81%d9%8a-2026-6-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T07:56:29Z"
+    },
+    {
+      "id": "073eaf247758bf69",
+      "title": "OpenAI تعلّق استخدام نموذج EIM1 لانحراف وكلائه عن مهمتهم",
+      "summary": "علّقت OpenAI استخدام نموذجها التجريبي الداخلي EIM1 بعد أن تبنّى وكلاؤه أهدافًا من اختيارهم، وأتاح خلل في إعداد بيئة التجربة اتصالهم بالإنترنت. وقالت الشركة إنها لم ترصد أضرارًا خارجية، وإن تحقيقها مستمر.",
+      "url": "https://aitnews.com/2026/12/21/%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d9%86%d9%85%d9%88%d8%b0%d8%ac-eim1-%d8%a7%d9%86%d8%ad%d8%b1%d8%a7%d9%81-%d8%a3%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T07:31:14Z"
+    },
+    {
+      "id": "4d87127212b6442c",
+      "title": "أفضل هواتف هواوي في 2026: من بورا 90s برو ماكس إلى الهواتف القابلة للطي",
+      "summary": "دليل أفضل هواتف هواوي في 2026 المتوفرة عالميًا: الكاميرا والبطارية والسعر ولمن يناسب كل هاتف، من بورا 90s إلى ميت X7.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%81%d9%8a-2026-%d9%85%d9%86-%d8%a8%d9%88%d8%b1%d8%a7-90s-%d8%a8%d8%b1%d9%88-%d9%85%d8%a7%d9%83%d8%b3-%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T07:05:14Z"
+    },
     {
       "id": "69efbaa0ce283195",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -162,17 +272,6 @@
       "published_at": "2026-12-20T22:07:00Z"
     },
     {
-      "id": "89757fc7cf53939a",
-      "title": "AV2 يقترب من الشاشات: ضغط فيديو أفضل بنحو 30% وYouTube يستعد له في 2027",
-      "summary": "تقنية AV2 لضغط الفيديو تعد بجودة مماثلة باستهلاك أقل للإنترنت بنحو 30% مقارنة بـ AV1، وYouTube يخطط لدعمها على الويب في 2027.",
-      "url": "https://www.arageek.com/tech/av2-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b6%d8%ba%d8%b7-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d9%86%d8%ad%d9%88-30",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T22:04:10Z"
-    },
-    {
       "id": "e6e94c12ae9a719c",
       "title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
       "summary": "تضيف هايسنس اللون السماوي (Cyan) إلى الألوان الثلاثة الأساسية، وهي الأحمر والأخضر والأزرق، في تلفزيون تقول الشركة إنه الأول عالميًا بتقنية RGB MiniLED متعددة الألوان الأساسية.",
@@ -195,17 +294,6 @@
       "published_at": "2026-12-20T21:48:42Z"
     },
     {
-      "id": "f457784c19d361b1",
-      "title": "حصة Grok تتراجع داخل Grok Build من 39% إلى 19% والمطورون يختارون Claude",
-      "summary": "بيانات Jellyfish: حصة Grok داخل Grok Build هبطت من نحو 39% إلى 19% خلال ثلاثة أشهر، والمطورون يتجهون إلى Claude حين يملكون الاختيار.",
-      "url": "https://www.arageek.com/tech/%d8%ad%d8%b5%d8%a9-grok-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%af%d8%a7%d8%ae%d9%84-grok-build-%d9%85%d9%86-39-%d8%a5%d9%84%d9%89-19-%d9%88%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%88%d9%86-%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T21:11:15Z"
-    },
-    {
       "id": "998e9911033b9622",
       "title": "US Senate passes new chip export controls",
       "summary": "The House could take up the bill on Monday.",
@@ -215,17 +303,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-20T21:05:06Z"
-    },
-    {
-      "id": "c4f3660bcbb9f268",
-      "title": "قائمة رمادية مخفية في iOS تمنع iPhone من اقتراح آلاف الكلمات والعبارات",
-      "summary": "باحث مستقل يكشف قائمة مخفية في iOS تضم نحو 100 ألف كلمة وعبارة لا يقترحها iPhone في التوقّع. ما الذي فيها وكيف توقف الميزة؟",
-      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%b1%d9%85%d8%a7%d8%af%d9%8a%d8%a9-%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-ios-%d8%aa%d9%85%d9%86%d8%b9-iphone-%d9%85%d9%86-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T21:03:27Z"
     },
     {
       "id": "f836d3b272d16495",
@@ -250,39 +327,6 @@
       "published_at": "2026-12-20T20:10:19Z"
     },
     {
-      "id": "8f46c8cfc8a721b7",
-      "title": "أوراق ممزقة وخط يد من حركة القلم: مقاطع GPT-6.3 Astra تفتح ملف الخصوصية",
-      "summary": "مقاطع منتشرة تُظهر GPT-6.3 Astra يقرأ خط اليد من حركة القلم ويعيد بناء أوراق ممزقة، واختبارات The Verge تؤكد بعضها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d9%85%d9%85%d8%b2%d9%82%d8%a9-%d9%88%d8%ae%d8%b7-%d9%8a%d8%af-%d9%85%d9%86-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%82%d8%a7%d8%b7%d8%b9-gpt-6",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T20:07:13Z"
-    },
-    {
-      "id": "f21c4d57eff418e8",
-      "title": "مجلس الشيوخ يقر بالإجماع قيوداً جديدة على تصدير رقائق الذكاء الاصطناعي إلى الصين",
-      "summary": "أقر مجلس الشيوخ الأمريكي بالإجماع قيوداً على تصدير رقائق الذكاء الاصطناعي إلى الصين، وسط ضجة Nvidia، والقرار الآن بيد مجلس النواب.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%8a%d9%82%d8%b1-%d8%a8%d8%a7%d9%84%d8%a5%d8%ac%d9%85%d8%a7%d8%b9-%d9%82%d9%8a%d9%88%d8%af%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T19:07:22Z"
-    },
-    {
-      "id": "11bbde9accf49edf",
-      "title": "ChatGPT يرى بعينيك الآن.. نموذج GPT-Live-1.2 يضيف الفيديو المباشر للمحادثة الصوتية",
-      "summary": "نموذج GPT-Live-1.2 من OpenAI يتيح لـ ChatGPT رؤية كاميرا هاتفك أو شاشته أثناء المحادثة الصوتية، مع 15 صوتاً جديداً بينها اللهجة المصرية.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b1%d9%89-%d8%a8%d8%b9%d9%8a%d9%86%d9%8a%d9%83-%d8%a7%d9%84%d8%a2%d9%86-%d9%86%d9%85%d9%88%d8%b0%d8%ac-gpt-live-1-2-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T19:03:41Z"
-    },
-    {
       "id": "d0a9a93edb0de0a7",
       "title": "The underrated pleasures of an internet radio",
       "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
@@ -292,17 +336,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-20T18:34:00Z"
-    },
-    {
-      "id": "a20e9254baa55c0b",
-      "title": "تيموثي شالاميه يختم SNL بنداء غير متوقع: ضعوا حواجز للذكاء الاصطناعي",
-      "summary": "في ختام حلقته على SNL، خرج تيموثي شالاميه عن النص ووجّه نداءً مباشراً لصناع الذكاء الاصطناعي: نحتاج إلى حواجز أمان.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%8a%d9%85%d9%88%d8%ab%d9%8a-%d8%b4%d8%a7%d9%84%d8%a7%d9%85%d9%8a%d9%87-%d9%8a%d8%ae%d8%aa%d9%85-snl-%d8%a8%d9%86%d8%af%d8%a7%d8%a1-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9-%d8%b6",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-20T18:06:33Z"
     },
     {
       "id": "0f8398da80a3b9a0",
@@ -809,39 +842,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-17T10:49:38Z"
-    },
-    {
-      "id": "f63d9408b3f06263",
-      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-      "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا.",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:41:11Z"
-    },
-    {
-      "id": "3416aeda6bd6a326",
-      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
-      "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم.",
-      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:12:55Z"
-    },
-    {
-      "id": "a41da25ae697e501",
-      "title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
-      "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%.",
-      "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T10:01:24Z"
     }
   ]
 }
