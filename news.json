@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:42:24Z",
+  "generated_at": "2026-12-22T06:50:15Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,39 @@
     }
   ],
   "items": [
+    {
+      "id": "bb4d9e39c61c3405",
+      "title": "نصائح وأفكار لترسل رسائل بريد إلكتروني ناجحة",
+      "summary": "نصائح وتلميحات وخطوات عملية بسيطة تساعدك على كتابة رسائل بريد إلكتروني ناجحة ومفيدة",
+      "url": "https://www.arageek.com/tech/advices-for-a-successful-email",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T06:30:00Z"
+    },
+    {
+      "id": "4192d5df7a24c816",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T03:49:39Z"
+    },
+    {
+      "id": "371dc5681d3fcf97",
+      "title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
+      "summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد التنفيذ.",
+      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-22T03:44:10Z"
+    },
     {
       "id": "92ce00ccc36afe53",
       "title": "200 أمر بالصينية ووكلاء ذكاء اصطناعي: حملة ARTEX استهدفت نحو 290 مؤسسة",
@@ -107,6 +140,17 @@
       "published_at": "2026-12-21T23:09:07Z"
     },
     {
+      "id": "f584176f5abef732",
+      "title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
+      "summary": "التقطت سبيس إكس معزّز «سوبر هيفي» من الجيل الثالث لأول مرة، وأكملت «ستارشيب» نشر 24 قمرًا لشبكة «ستارلينك» واجتازت أول فحص في المدار.",
+      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T23:05:56Z"
+    },
+    {
       "id": "8334a49acde70223",
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
@@ -116,6 +160,28 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-21T23:05:26Z"
+    },
+    {
+      "id": "64c80248fa59a06f",
+      "title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
+      "summary": "تشترط OpenAI موافقة إضافية لاستخدام GPT-6.2 Cyber حتى للمؤسسات المنضمّة إلى برنامجها الأمني. وتقول إن النموذج يستطيع اختبار الإصلاحات دون الحاجة إلى الشيفرة المصدرية.",
+      "url": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T23:04:54Z"
+    },
+    {
+      "id": "daf72b5810d0fdc0",
+      "title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
+      "summary": "وافق مجلس النواب الأمريكي بأغلبية 331 صوتًا مقابل صفر على مشروع يقيّد شحنات الرقاقات إلى الصين ويمتد إلى استخدام قدراتها عبر السحابة. وينتظر المشروع توقيع ترامب.",
+      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T23:03:36Z"
     },
     {
       "id": "105f1e9d9b3157f1",
@@ -195,6 +261,28 @@
       "published_at": "2026-12-21T21:52:38Z"
     },
     {
+      "id": "e553c8ecc2585504",
+      "title": "أنثروبيك تطلق «كلود 5.6» وتتيح تصميم مجسّمات قابلة للطباعة",
+      "summary": "اعتمدت أنثروبيك «سونِت 5.6» نموذجًا افتراضيًا للخطة المجانية، وأتاحت لمشتركي ثلاث خطط مدفوعة تحويل الرسوم والأوصاف إلى مجسّمات قابلة للتعديل والطباعة.",
+      "url": "https://aitnews.com/2026/12/22/%d9%83%d9%84%d9%88%d8%af-5-6-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%a7%d9%84%d8%a3%d8%a8%d8%b9%d8%a7%d8%af",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:48:38Z"
+    },
+    {
+      "id": "cd1530a419611d30",
+      "title": "أنثروبيك تعدّل «دستور كلود» لضبط صلاحيات وكلاء الذكاء الاصطناعي",
+      "summary": "توصي النسخة الثانية من «دستور كلود» بالتحقق من الموافقات التي ينقلها وكلاء آخرون قبل تنفيذ إجراءات حساسة، وتوضح متى ينبغي الرجوع إلى المستخدم.",
+      "url": "https://aitnews.com/2026/12/22/%d8%af%d8%b3%d8%aa%d9%88%d8%b1-%d9%83%d9%84%d9%88%d8%af-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:46:04Z"
+    },
+    {
       "id": "35c705f1482f1c7e",
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
@@ -206,6 +294,17 @@
       "published_at": "2026-12-21T21:46:02Z"
     },
     {
+      "id": "73869c15561f2096",
+      "title": "جوجل تطلق Antigravity لهواتف آيفون وأندرويد لإدارة وكلاء البرمجة",
+      "summary": "يتيح تطبيق Antigravity لمستخدمي آيفون وأندرويد تشغيل مهام البرمجة سحابيًا ومراجعة تعديلات الشيفرة ونتائج الاختبارات والموافقة على الأوامر من الهاتف.",
+      "url": "https://aitnews.com/2026/12/22/%d8%ac%d9%88%d8%ac%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:45:07Z"
+    },
+    {
       "id": "f680862713cb64f8",
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "summary": "Developers are turning free data export into shareable cards.",
@@ -215,6 +314,17 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-21T21:44:38Z"
+    },
+    {
+      "id": "bc793300dfc78f1b",
+      "title": "واتساب يبدأ تعزيز تشفير الرسائل الفردية لمواجهة مخاطر الحوسبة الكمّية",
+      "summary": "بدأت ميتا تعزيز التشفير التام بين الطرفين في رسائل واتساب الفردية على الهواتف والويب، وتعتزم توسيع نطاق الحماية في النصف الأول من 2027.",
+      "url": "https://aitnews.com/2026/12/22/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%81%d8%b1%d8%af%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:43:19Z"
     },
     {
       "id": "f74e8ac60966cbc1",
@@ -237,6 +347,17 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-21T21:41:00Z"
+    },
+    {
+      "id": "a1347da35c792364",
+      "title": "آبل تسدّ ثغرة في آيفون قد تكون استُغلّت في هجوم موجّه",
+      "summary": "أصلحت آبل ثلاث ثغرات في آيفون وآيباد، بينها خلل في النسخ الاحتياطي ورد بلاغ عن احتمال استغلاله في هجوم استهدف أفرادًا بعينهم على إصدارات أقدم من iOS 27.3.",
+      "url": "https://aitnews.com/2026/12/22/%d8%a2%d8%a8%d9%84-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%b3%d8%ae-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d8%b7%d9%8a-%d8%a2%d9%8a%d9%81%d9%88%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:40:42Z"
     },
     {
       "id": "84fa61836dd1ca8c",
@@ -270,6 +391,17 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-21T21:31:05Z"
+    },
+    {
+      "id": "58ad571da870a6c3",
+      "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada بدعوات خاصة",
+      "summary": "استعان مهندس في OpenAI بنحو 70 وكيلًا يعملون بنموذج GPT-Ada لتطوير محرك جافا سكريبت في يومين. فما الذي يتيحه برنامج Voyager للشركات والباحثين، ومن يستطيع تجربته؟",
+      "url": "https://aitnews.com/2026/12/22/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab-%d9%88%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-21T21:11:31Z"
     },
     {
       "id": "7e35cb5b6e97a704",
@@ -413,17 +545,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-21T19:08:04Z"
-    },
-    {
-      "id": "ddd982afe439d0bd",
-      "title": "Gemini يفتح بابه لمستخدمي ChatGPT وClaude: انقل محادثاتك وذكرياتك دون أن تبدأ من الصفر",
-      "summary": "بدأت غوغل طرح أداة في Gemini لاستيراد محادثات ChatGPT وClaude مجاناً بملف يصل إلى 5 غيغابايت. إليك طريقتي النقل وما الذي لن ينتقل معك.",
-      "url": "https://www.arageek.com/tech/gemini-%d9%8a%d9%81%d8%aa%d8%ad-%d8%a8%d8%a7%d8%a8%d9%87-%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a-chatgpt-%d9%88claude-%d8%a7%d9%86%d9%82%d9%84-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T19:04:01Z"
     },
     {
       "id": "41f5031ed7a46aec",
@@ -602,17 +723,6 @@
       "published_at": "2026-12-21T15:42:24Z"
     },
     {
-      "id": "6a3c5b12b96baa8c",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T15:19:10Z"
-    },
-    {
       "id": "bc07ff2da84b4f69",
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…",
@@ -701,10 +811,10 @@
       "published_at": "2026-12-21T11:30:00Z"
     },
     {
-      "id": "9c3a4cefecf4efd3",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "id": "ee1d9a0617b2126c",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
