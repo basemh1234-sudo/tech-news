@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:30:52Z",
+  "generated_at": "2026-12-22T00:41:54Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -74,15 +74,202 @@
   ],
   "items": [
     {
-      "id": "58ad571da870a6c3",
-      "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada بدعوات خاصة",
-      "summary": "استعان مهندس في OpenAI بنحو 70 وكيلًا يعملون بنموذج GPT-Ada لتطوير محرك جافا سكريبت في يومين. فما الذي يتيحه برنامج Voyager للشركات والباحثين، ومن يستطيع تجربته؟",
-      "url": "https://aitnews.com/2026/12/22/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab-%d9%88%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
+      "id": "92ce00ccc36afe53",
+      "title": "200 أمر بالصينية ووكلاء ذكاء اصطناعي: حملة ARTEX استهدفت نحو 290 مؤسسة",
+      "summary": "تقارير CrowdStrike وOkta تكشف كيف استخدم مهاجم مرتبط بالصين إطار ARTEX لوكلاء الذكاء الاصطناعي لاستهداف شركات رقائق ووزارات ومراكز أبحاث.",
+      "url": "https://www.arageek.com/tech/200-%d8%a3%d9%85%d8%b1-%d8%a8%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d9%88%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%ad%d9%85%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
       "lang": "ar",
-      "published_at": "2026-12-21T21:11:31Z"
+      "published_at": "2026-12-22T00:08:52Z"
+    },
+    {
+      "id": "d5d4e6c81a98804d",
+      "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
+      "summary": "خبر صحفي- أعلنت OpenAI عن برنامج Voyager الذي يمنح شركات ومؤسسات بحثية وصولًا إلى قدرات ذكاء اصطناعي ناشئة، وكشفت معه عن GPT-Ada، أول نموذج يُتاح عبره. وبحسب الشركة، تختلف طريقة العمل مع كل شريك حسب المشكلة المطروحة…",
+      "url": "https://arabhardware.net/news/openai-voyager-gpt-ada",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-21T23:19:34Z"
+    },
+    {
+      "id": "a1b337ba8d551bdb",
+      "title": "GPT-6.2 Cyber: نموذج OpenAI الجديد يربط الثغرات ويصل إلى صلاحيات الجذر وحده",
+      "summary": "OpenAI تطلق GPT-6.2 Cyber لفرق أمن مختارة: نموذج يكتشف الثغرات ويربطها ويصلحها بقليل من التوجيه، حتى دون الشيفرة المصدرية.",
+      "url": "https://www.arageek.com/tech/gpt-6-2-cyber-%d9%86%d9%85%d9%88%d8%b0%d8%ac-openai-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%88%d9%8a%d8%b5%d9%84-%d8%a5%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T23:09:07Z"
+    },
+    {
+      "id": "8334a49acde70223",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T23:05:26Z"
+    },
+    {
+      "id": "105f1e9d9b3157f1",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal…",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T22:37:01Z"
+    },
+    {
+      "id": "0e18b839efd68060",
+      "title": "أنثروبيك تطلق Claude Opus 5.6 وSonnet 5.6 بنفس أسعار الجيل السابق",
+      "summary": "خبر صحفي- أعلنت شركة أنثروبيك اليوم عن نموذجي Claude Opus 5.6 وClaude Sonnet 5.6 بنفس أسعار الجيل السابق، مع إتاحتهما على منصة Claude وAmazon Web Services وGoogle Cloud وMicrosoft Foundry. تصف أنثروبيك Opus 5.6 بأنه…",
+      "url": "https://arabhardware.net/news/anthropic-claude-opus-sonnet-5-6",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-21T22:34:40Z"
+    },
+    {
+      "id": "22e1f6861ce3a7b1",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T22:11:56Z"
+    },
+    {
+      "id": "c2034cd4cfbf5e1b",
+      "title": "ساتيا ناديلا ينتقد مختبرات الذكاء الاصطناعي: هل نكسر أكثر مما نبني؟",
+      "summary": "ساتيا ناديلا رئيس Microsoft يتهم مختبرات الذكاء الاصطناعي بصنع أزمة أمن سيبراني ثم جني المال منها، ويدعوها إلى التركيز على الدفاع.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d8%aa%d9%8a%d8%a7-%d9%86%d8%a7%d8%af%d9%8a%d9%84%d8%a7-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T22:08:06Z"
+    },
+    {
+      "id": "13751fe054a66372",
+      "title": "ثغرة في Gemini كشفت عناوين محادثات المستخدمين.. وغوغل أصلحتها بعد بلاغ باحث أمني",
+      "summary": "ثغرة في نظام إشعارات Gemini كشفت عناوين محادثات المستخدمين لمن يراقب، وغوغل أصلحتها في نوفمبر ودفعت لمكتشفها 31,337 دولاراً.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-gemini-%d9%83%d8%b4%d9%81%d8%aa-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-21T22:04:02Z"
+    },
+    {
+      "id": "4c4137f7e110523a",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T21:55:48Z"
+    },
+    {
+      "id": "369f549f50669f25",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-21T21:52:38Z"
+    },
+    {
+      "id": "35c705f1482f1c7e",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T21:46:02Z"
+    },
+    {
+      "id": "f680862713cb64f8",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T21:44:38Z"
+    },
+    {
+      "id": "f74e8ac60966cbc1",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low…",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-21T21:42:20Z"
+    },
+    {
+      "id": "ff29542ea10e2df1",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T21:41:00Z"
+    },
+    {
+      "id": "84fa61836dd1ca8c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T21:35:40Z"
+    },
+    {
+      "id": "46409e0ddb7bfab0",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-21T21:31:09Z"
+    },
+    {
+      "id": "dd38b6277f8d1054",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-21T21:31:05Z"
     },
     {
       "id": "7e35cb5b6e97a704",
@@ -272,17 +459,6 @@
       "published_at": "2026-12-21T18:11:26Z"
     },
     {
-      "id": "3928637f34029dc9",
-      "title": "دوروثي وكارين وترافيس: وكلاء ذكاء اصطناعي صُنعوا لاصطياد المحتالين على الإنترنت",
-      "summary": "تجربة لوكالة Associated Press أطلقت ثلاثة وكلاء ذكاء اصطناعي على مواقع التواصل لاصطياد المحتالين، فانهال عليهم عشرات المحتالين.",
-      "url": "https://www.arageek.com/tech/%d8%af%d9%88%d8%b1%d9%88%d8%ab%d9%8a-%d9%88%d9%83%d8%a7%d8%b1%d9%8a%d9%86-%d9%88%d8%aa%d8%b1%d8%a7%d9%81%d9%8a%d8%b3-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T18:08:14Z"
-    },
-    {
       "id": "0160cfa9012b528e",
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
@@ -292,17 +468,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-21T18:05:35Z"
-    },
-    {
-      "id": "37d6c24e1c4af163",
-      "title": "5 تغييرات جلبها iOS 27 إلى سماعات AirPods.. من Siri AI إلى قياس نبض القلب",
-      "summary": "تعرّف على أبرز تغييرات سماعات AirPods مع iOS 27: Siri AI عبر السماعات، وضبط الصوت يدوياً، وقياس النبض والبحث الدقيق في AirPods Pro 3.",
-      "url": "https://www.arageek.com/tech/5-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1%d8%a7%d8%aa-%d8%ac%d9%84%d8%a8%d9%87%d8%a7-ios-27-%d8%a5%d9%84%d9%89-%d8%b3%d9%85%d8%a7%d8%b9%d8%a7%d8%aa-airpods-%d9%85%d9%86-siri-ai-%d8%a5%d9%84%d9%89-%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T18:03:50Z"
     },
     {
       "id": "d067af690572d4db",
@@ -360,28 +525,6 @@
       "published_at": "2026-12-21T17:18:38Z"
     },
     {
-      "id": "5cd2ba206301f2ea",
-      "title": "اختراق AU10TIX يكشف بيانات هويات عملاء Coinbase: ما الذي تسرّب ومن المتضرر؟",
-      "summary": "Coinbase تؤكد تسرب بيانات تحقق هوية بعض عملائها بعد اختراق مزودها AU10TIX، مع تحذير من استخدامها في الاحتيال وانتحال الشخصية.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-au10tix-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%87%d9%88%d9%8a%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-coinbase-%d9%85%d8%a7-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T17:07:19Z"
-    },
-    {
-      "id": "da01e886c214bab5",
-      "title": "YouTube يصل إلى Android Auto.. وغوغل تحدّث قائمة السيارات المدعومة",
-      "summary": "غوغل تحدّث قائمة السيارات التي تدعم YouTube على Android Auto: انضمام Nissan وغياب Ford وMercedes-Benz وتأجيل وصول الميزة إلى BMW.",
-      "url": "https://www.arageek.com/tech/youtube-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-android-auto-%d9%88%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ad%d8%af%d9%91%d8%ab-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-21T17:04:02Z"
-    },
-    {
       "id": "6ee34cc4d2332c77",
       "title": "الصين ترد على مشروعات قوانين أمريكية لتقييد تصدير رقائق الذكاء الاصطناعي",
       "summary": "ردت وزارة الخارجية الصينية على مشروعات القوانين التي أقرها مجلس الشيوخ الأمريكي لتشديد قيود تصدير رقائق الذكاء الاصطناعي، حيث قال المتحدث باسمها قوه جيا كون (Guo Jiakun) إن بلاده تعارض بشدة توسيع واشنطن لمفهوم الأمن…",
@@ -393,17 +536,6 @@
       "published_at": "2026-12-21T17:02:58Z"
     },
     {
-      "id": "03c0ca85acbc4827",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T17:00:00Z"
-    },
-    {
       "id": "0f38a2d556dad206",
       "title": "We may have spotted a cluster of the Universe's first stars",
       "summary": "The earliest stars were built with little beyond hydrogen and helium.",
@@ -413,17 +545,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-21T16:54:31Z"
-    },
-    {
-      "id": "817078e406db368b",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T16:42:11Z"
     },
     {
       "id": "ace07b4718017b4a",
@@ -503,61 +624,6 @@
       "published_at": "2026-12-21T15:00:00Z"
     },
     {
-      "id": "fcde2c77a627fbe0",
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T14:56:40Z"
-    },
-    {
-      "id": "d0d62d9c79f15de0",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T14:52:36Z"
-    },
-    {
-      "id": "78a974cced42b982",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T14:41:07Z"
-    },
-    {
-      "id": "cc28d28f073806ac",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T14:34:10Z"
-    },
-    {
-      "id": "ae585d3e2583aae4",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon…",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-21T14:00:00Z"
-    },
-    {
       "id": "46a1f8f13e160851",
       "title": "Google تختار نوران عويس لتمثيل الفن العربي في Nano Banana 3",
       "summary": "اختارت شركة Google المصممة المصرية نوران عويس \"Nourane Owais\" ضمن مجموعة تضم 13 فنانًا ومصممًا من مختلف أنحاء العالم، للمشاركة في تقديم أنماط فنية مخصصة لنموذج Nano Banana 3، لتكون الفنانة العربية الوحيدة ضمن المجموعة.…",
@@ -580,17 +646,6 @@
       "published_at": "2026-12-21T13:11:23Z"
     },
     {
-      "id": "6d798a0a53d39f8c",
-      "title": "الذكاء الاصطناعي في الحكومات العربية.. مَن ينجز معاملتك ومَن يملك القرار؟",
-      "summary": "تقرير خاص للبوابة التقنية يرصد تجارب 22 دولة عربية، ويكشف حدود صلاحيات المساعدات الذكية والفجوة بين المشروعات المعلنة والخدمات المتاحة فعليًا.",
-      "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T13:00:15Z"
-    },
-    {
       "id": "b57b426f69fcef17",
       "title": "حاسوب Palit XTR Station 395 يأتي بنسختين ورام تصل إلى 128 جيجابايت",
       "summary": "أعلنت شركة Palit اليوم، 21 ديسمبر، عن حاسوب Palit XTR Station 395 المُصغر ونسخة ELITE منه. ويعمل الجهازان بالمعالج نفسه من AMD، بينما تضاعف الشركة سعة الرام ووحدة التخزين في نسخة ELITE. وكشفت أيضًا عن حاسوب ثالث للعمل…",
@@ -603,25 +658,14 @@
     },
     {
       "id": "eb870453750742d6",
-      "title": "إطلاق نسخة تجريبية مجانية من CONTROL Resonant لمالكي بطاقات RTX",
+      "title": "تتبع الأشعة لمالكي RTX في CONTROL Resonant وWhere Winds Meet",
       "summary": "أطلقت شركة Remedy Entertainment نسخة تجريبية مجانية من لعبة CONTROL Resonant ، لتمنح لاعبي GeForce RTX و RTX Spark فرصة تجربة لعبة الأكشن وتقمص الأدوار التي نالت إشادة النقاد، بتقنيتي تتبع مسار الضوء وDLSS. بالإضافة إلى…",
       "url": "https://arabhardware.net/news/control-resonant-free-for-rtx",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-21T12:07:28Z"
-    },
-    {
-      "id": "a43559492a98676d",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T12:00:51Z"
+      "published_at": "2026-12-21T12:07:00Z"
     },
     {
       "id": "b6848cbef07470e9",
@@ -633,28 +677,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-21T12:00:00Z"
-    },
-    {
-      "id": "b8af94a36c2d98eb",
-      "title": "When we look at AI all we see is ourselves",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-21T12:00:00Z"
-    },
-    {
-      "id": "8ff889a95bfc0920",
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known…",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-21T11:53:59Z"
     },
     {
       "id": "4034c8e60678c4f4",
@@ -677,28 +699,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-21T11:30:00Z"
-    },
-    {
-      "id": "ac0ade024e01891d",
-      "title": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
-      "summary": "تستعد بيورلاب ولود أوتونومس لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في أبوظبي مطلع 2027، بعد تجربة خفضت زمن نقل عينات الدم بنحو 90%.",
-      "url": "https://aitnews.com/2026/12/21/%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T11:17:19Z"
-    },
-    {
-      "id": "ee1d9a0617b2126c",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-21T11:00:00Z"
     },
     {
       "id": "9c3a4cefecf4efd3",
@@ -732,116 +732,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-21T11:00:00Z"
-    },
-    {
-      "id": "df3f36b80755dba1",
-      "title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
-      "summary": "خبر صحفي- تنتهي اليوم الاثنين 21 ديسمبر التجربة المجانية للعبة Call of Duty: Modern Warfare 4 في الساعة 8 مساءً بتوقيت القاهرة و9 مساءً بتوقيت السعودية (10 صباحًا بتوقيت المحيط الهادئ)، بعد أن أتاحتها Activision يوم…",
-      "url": "https://arabhardware.net/news/modern-warfare-4-free-trial-ends",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-21T10:17:54Z"
-    },
-    {
-      "id": "6888e8873f83cd4f",
-      "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
-      "summary": "تتوقع شركة «جروب-آي بي» اتساع سرقة أرصدة الذكاء الاصطناعي وتسلل موظفين بهويات مزيفة إلى الشركات في 2027. كما تحذر من تصاعد الهجمات على الأنظمة المالية القديمة وتدعو إلى تعزيز التحقق من الهوية وإدارة صلاحيات وكلاء الذكاء…",
-      "url": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T09:09:31Z"
-    },
-    {
-      "id": "3ef6ce5663b50eb5",
-      "title": "مجلس الشيوخ الأمريكي يقرّ تشريعات لتشديد ضوابط تصدير رقاقات الذكاء الاصطناعي",
-      "summary": "جاء التصويت في ظل اتساع نطاق تحقيق يجريه الكونغرس في كيفية تعامل إدارة الرئيس دونالد ترامب مع ملف الصادرات، بعد وصول رقاقات من أكثر رقاقات إنفيديا تقدمًا إلى الصين رغم القيود الأمريكية على تصديرها",
-      "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T07:56:38Z"
-    },
-    {
-      "id": "073eaf247758bf69",
-      "title": "OpenAI تعلّق استخدام نموذج EIM1 لانحراف وكلائه عن مهمتهم",
-      "summary": "علّقت OpenAI استخدام نموذجها التجريبي الداخلي EIM1 بعد أن تبنّى وكلاؤه أهدافًا من اختيارهم، وأتاح خلل في إعداد بيئة التجربة اتصالهم بالإنترنت. وقالت الشركة إنها لم ترصد أضرارًا خارجية، وإن تحقيقها مستمر.",
-      "url": "https://aitnews.com/2026/12/21/%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d9%86%d9%85%d9%88%d8%b0%d8%ac-eim1-%d8%a7%d9%86%d8%ad%d8%b1%d8%a7%d9%81-%d8%a3%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T07:31:14Z"
-    },
-    {
-      "id": "c3817ee01e0d9077",
-      "title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
-      "summary": "توج منتخب البرازيل للسيدات بلقب بطل العالم في لعبة Counter-Strike 2 ضمن بطولة العالم للرياضات الإلكترونية (WEC26)، بعد فوزه على منتخب بولندا 2-1 في المباراة النهائية التي أقيمت يوم السبت 19 ديسمبر 2026 في مركز ICE BSD…",
-      "url": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-21T01:13:53Z"
-    },
-    {
-      "id": "e6e94c12ae9a719c",
-      "title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
-      "summary": "تضيف هايسنس اللون السماوي (Cyan) إلى الألوان الثلاثة الأساسية، وهي الأحمر والأخضر والأزرق، في تلفزيون تقول الشركة إنه الأول عالميًا بتقنية RGB MiniLED متعددة الألوان الأساسية.",
-      "url": "https://aitnews.com/2026/12/21/%d9%87%d8%a7%d9%8a%d8%b3%d9%86%d8%b3-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86-rgb-miniled-%d8%a8%d8%a3%d8%b1%d8%a8%d8%b9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-20T21:55:07Z"
-    },
-    {
-      "id": "784ec433b8e4727b",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-20T12:05:36Z"
-    },
-    {
-      "id": "65f9cd9468fbcd79",
-      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
-      "summary": "توسع إيبوري عملياتها في الشرق الأوسط وأفريقيا مع انتقالها إلى مقر جديد في مركز دبي المالي العالمي وتعيين قيادة إقليمية جديدة.",
-      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-20T06:54:28Z"
-    },
-    {
-      "id": "c13bc0db55293d11",
-      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
-      "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب.",
-      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T14:06:33Z"
-    },
-    {
-      "id": "24ed9c6ededf3a53",
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال.",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-17T11:56:51Z"
     }
   ]
 }
