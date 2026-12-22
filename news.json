@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:38:40Z",
+  "generated_at": "2026-12-22T21:27:40Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,204 @@
     }
   ],
   "items": [
+    {
+      "id": "4916f460d95c00c8",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-22T21:13:30Z"
+    },
+    {
+      "id": "75cfd62d4c52e815",
+      "title": "OpenAI تشترط ملف أمان معتمداً لكل تجربة بحثية بعد حادثة Hugging Face",
+      "summary": "OpenAI تفرض ملف أمان معتمداً على كل مهمة بحثية تشغّل نموذجاً، وتكشف أنها أوقفت أبحاث أساطيل الوكلاء نحو ستة أسابيع.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b4%d8%aa%d8%b1%d8%b7-%d9%85%d9%84%d9%81-%d8%a3%d9%85%d8%a7%d9%86-%d9%85%d8%b9%d8%aa%d9%85%d8%af%d8%a7%d9%8b-%d9%84%d9%83%d9%84-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%a8%d8%ad%d8%ab%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T21:08:40Z"
+    },
+    {
+      "id": "9d38d1a5a7219604",
+      "title": "ChatGPT يربط محادثاتك بين iPhone وبرامج Office.. ابدأ في مكان وأكمل في آخر",
+      "summary": "تحديث لإضافة ChatGPT في Word وExcel وPowerPoint يضع محادثاتها في سجل واحد على كل أجهزتك، ومتاح حتى للخطة المجانية.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b1%d8%a8%d8%b7-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%a8%d9%8a%d9%86-iphone-%d9%88%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-office-%d8%a7%d8%a8%d8%af%d8%a3-%d9%81%d9%8a-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T21:03:50Z"
+    },
+    {
+      "id": "f6b859d10a89a30b",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T20:54:28Z"
+    },
+    {
+      "id": "b364f0c034ed7c26",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-22T20:43:51Z"
+    },
+    {
+      "id": "916cd0000e7494cd",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T20:30:45Z"
+    },
+    {
+      "id": "b6247ea460f3fdc2",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-22T20:30:12Z"
+    },
+    {
+      "id": "23dc167cf3177880",
+      "title": "نصف أبحاث Anthropic صار بيد وكلاء الذكاء الاصطناعي.. فماذا يبقى للبشر؟",
+      "summary": "بيانات داخلية من Anthropic: وكلاء الذكاء الاصطناعي ينفّذون نحو نصف أعمال البحث والتطوير لديها، والشركة تتوقع تحسيناً ذاتياً للذكاء الاصطناعي قريباً.",
+      "url": "https://www.arageek.com/tech/%d9%86%d8%b5%d9%81-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-anthropic-%d8%b5%d8%a7%d8%b1-%d8%a8%d9%8a%d8%af-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T20:08:18Z"
+    },
+    {
+      "id": "9e6a26e765168746",
+      "title": "iOS 27.3 يضيف توقيعاً رقمياً يكشف الصور المعدّلة بالذكاء الاصطناعي في Photos",
+      "summary": "مع iOS 27.3 صار تطبيق Photos يضيف بيانات موقّعة رقمياً تكشف الصور المعدّلة أو المولّدة بالذكاء الاصطناعي، مع أداة فحص محلية من آبل.",
+      "url": "https://www.arageek.com/tech/ios-27-3-%d9%8a%d8%b6%d9%8a%d9%81-%d8%aa%d9%88%d9%82%d9%8a%d8%b9%d8%a7%d9%8b-%d8%b1%d9%82%d9%85%d9%8a%d8%a7%d9%8b-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T20:03:51Z"
+    },
+    {
+      "id": "f45378f456cf56a9",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T19:55:05Z"
+    },
+    {
+      "id": "49092152dad89bab",
+      "title": "CES 2027: ثلاجة جديدة من سامسونج بسعة 702 لتر وفرن يتعرف على المكونات",
+      "summary": "خبر صحفي- أعلنت شركة سامسونج عن أجهزة Bespoke AI المنزلية الجديدة التي ستعرضها في معرض CES 2027، ومنها ثلاجة Bespoke AI Refrigerator SpaceMax بسعة 702 لتر. تضم التشكيلة أيضًا جهاز Bespoke AI Laundry Combo لعام 2027 الذي…",
+      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T19:46:39Z"
+    },
+    {
+      "id": "1bd8c9ceb12f2e1a",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-22T19:43:10Z"
+    },
+    {
+      "id": "d59e21a43724e400",
+      "title": "مهارات مزيفة لوكلاء الذكاء الاصطناعي تسرق كلمات المرور على ويندوز!",
+      "summary": "أكد فريق JFrog Security Research في تحديث بتاريخ 22 ديسمبر 2026 أن حملة المهارات المزيفة لوكلاء الذكاء الاصطناعي على دليل skills.sh لا تزال مستمرة، بعدما رصد نحو 10 آلاف مهارة ضمنها، هدفها نشر برمجية لسرقة البيانات على…",
+      "url": "https://arabhardware.net/news/skills-sh-malicious-agent-skills",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T19:36:22Z"
+    },
+    {
+      "id": "218d4f15bef14861",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-22T19:33:44Z"
+    },
+    {
+      "id": "f8ba0644a635bc56",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T19:30:18Z"
+    },
+    {
+      "id": "eb504e9c8eea2184",
+      "title": "فاتورة النماذج تقلب الحسابات: Perplexity وHarvey وRogo خسرت مع كل عملية بيع",
+      "summary": "تقرير Bloomberg: هوامش Perplexity وRogo وHarvey وSierra صارت سلبية بسبب فاتورة نماذج الذكاء الاصطناعي، فكيف عادت بعضها إلى الربح؟",
+      "url": "https://www.arageek.com/tech/%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%aa%d9%82%d9%84%d8%a8-%d8%a7%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-perplexity-%d9%88harvey-%d9%88rogo-%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T19:09:18Z"
+    },
+    {
+      "id": "371a6c47f191955e",
+      "title": "Redmi Note 18 وNote 18 Pro رسمياً: بطاريات أكبر وسعر أعلى ومعالج مختلف",
+      "summary": "شاومي تطلق Redmi Note 18 وNote 18 Pro في الصين ببطاريات تصل إلى 9350 ملي أمبير، مع زيادة في السعر وتراجع في سرعة الشحن لنسخة Pro.",
+      "url": "https://www.arageek.com/tech/redmi-note-18-%d9%88note-18-pro-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a3%d9%83%d8%a8%d8%b1-%d9%88%d8%b3%d8%b9%d8%b1-%d8%a3%d8%b9%d9%84%d9%89-%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T19:04:19Z"
+    },
+    {
+      "id": "3625ea61e0f8db41",
+      "title": "متصفح Arc يتوقف نهائيًا على ماك وويندوز مع تعطيل جميع حساباته",
+      "summary": "أوقفت شركة The Browser Company متصفح Arc نهائيًا على أجهزة ماك وويندوز في 22 ديسمبر 2026، إذ أكدت عبر الموقع الرسمي للمتصفح أنه لم يعد يعمل أو يتلقى تحديثات، ودعت مستخدميه إلى الانتقال إلى متصفحها الأحدث Dia. عطلت…",
+      "url": "https://arabhardware.net/news/arc-browser-shutdown",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T18:19:37Z"
+    },
     {
       "id": "b20016d2f3729f57",
       "title": "Anthropic تحذف من تدريب Claude محتوى قد يقلبه ضدها.. والجدل يتصاعد",
@@ -149,6 +347,17 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-22T17:20:26Z"
+    },
+    {
+      "id": "7ec16def2960dfeb",
+      "title": "العرض الدعائي الرسمي لفيلم The Legend of Zelda | الموعد في مصر والخليج",
+      "summary": "خبر صحفي- كشفت شركة Nintendo عن العرض الدعائي الرسمي لفيلم The Legend of Zelda في 22 ديسمبر 2026، وحددت يوم 29 أبريل 2027 موعدًا لعرضه في مصر والسعودية وبقية دول الخليج. جاء الكشف خلال حلقة Nintendo Direct مخصصة للفيلم…",
+      "url": "https://arabhardware.net/news/zelda-movie-official-trailer",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T17:19:39Z"
     },
     {
       "id": "cbd28d78c3f350be",
@@ -250,39 +459,6 @@
       "published_at": "2026-12-22T16:19:40Z"
     },
     {
-      "id": "5a4b2feca148da93",
-      "title": "مجلس النواب يمرر قيود الرقائق بالإجماع.. وأسهم Nvidia وASML وAMD تتراجع",
-      "summary": "أسهم Nvidia وAMD وASML تتراجع بعد تمرير مجلس النواب الأمريكي قيود تصدير الرقائق وقانون MATCH بأغلبية 331 صوتاً مقابل لا شيء.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8-%d9%8a%d9%85%d8%b1%d8%b1-%d9%82%d9%8a%d9%88%d8%af-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a8%d8%a7%d9%84%d8%a5%d8%ac%d9%85%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:13:21Z"
-    },
-    {
-      "id": "5f369e231772284f",
-      "title": "Apple Pay يتيح الدفع بالتقسيط في الإمارات لأول مرة عبر بطاقات بنك Wio",
-      "summary": "Apple Pay يضيف الدفع بالتقسيط في الإمارات: حاملو بطاقات Wio Personal يقسّمون مشترياتهم عند الدفع، بلا فوائد على خطط 3 و6 أشهر حتى 31 ديسمبر.",
-      "url": "https://www.arageek.com/tech/apple-pay-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d8%af%d9%81%d8%b9-%d8%a8%d8%a7%d9%84%d8%aa%d9%82%d8%b3%d9%8a%d8%b7-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84%d8%a3%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:04:09Z"
-    },
-    {
-      "id": "8e62b1620f3dadcd",
-      "title": "أفضل هواتف ريلمي في 2026: من GT 8 Pro الرائد إلى C85 5G الاقتصادي",
-      "summary": "دليل أفضل هواتف ريلمي في 2026: ستة هواتف حالية من GT 8 Pro الرائد إلى C85 5G الاقتصادي، مع ما يميز كل هاتف وعيوبه وسعره.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b1%d9%8a%d9%84%d9%85%d9%8a-%d9%81%d9%8a-2026-%d9%85%d9%86-gt-8-pro-%d8%a7%d9%84%d8%b1%d8%a7%d8%a6%d8%af-%d8%a5%d9%84%d9%89-c85-5g-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:03:54Z"
-    },
-    {
       "id": "170a8dc8c2e96f26",
       "title": "Amazon is now knocking more than 80 percent off select streaming services",
       "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to…",
@@ -360,17 +536,6 @@
       "published_at": "2026-12-22T15:41:42Z"
     },
     {
-      "id": "306e105951fb1910",
-      "title": "لا تعقيد بعد الآن… كيفية تحسين ترتيب موقعك على محركات البحث!",
-      "summary": "يستخدمُ محركُ بحث جوجل مجموعةً متنوعةً من الطُرُق لتحديد الصفحات التي يتمّ عرضها أولًا في صفحات…",
-      "url": "https://www.arageek.com/tech/how-to-boost-your-website",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T15:30:00Z"
-    },
-    {
       "id": "330874ad4996cf50",
       "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
       "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
@@ -393,17 +558,6 @@
       "published_at": "2026-12-22T15:19:40Z"
     },
     {
-      "id": "d62db07a6f7186f3",
-      "title": "Google تحذف منشوراً لفريقها السحابي أقرّ بأن البحث بالذكاء الاصطناعي يقلّص زيارات المواقع",
-      "summary": "حذفت Google منشوراً لفريق Google Cloud قال إن البحث بالذكاء الاصطناعي يجعل عدداً أقل بكثير من الناس ينقرون للوصول إلى المواقع.",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d9%8b-%d9%84%d9%81%d8%b1%d9%8a%d9%82%d9%87%d8%a7-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%a8%d9%8a-%d8%a3%d9%82%d8%b1%d9%91-%d8%a8%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T15:07:40Z"
-    },
-    {
       "id": "b8f0d7aefcdae22a",
       "title": "مخرج لعبة Judas ينتقد استخدام الذكاء الاصطناعي في تطوير الألعاب",
       "summary": "انضم كين ليفين، مخرج لعبة Judas، إلى النقاش المتزايد حول استخدام الذكاء الاصطناعي التوليدي في تطوير ألعاب الفيديو . ففي مقابلة مع موقع IGN ، أوضح أن هذه التقنية يمكن أن تكون مفيدة في بعض جوانب التطوير، لا سيما في…",
@@ -417,24 +571,13 @@
     {
       "id": "47faceabab2e388e",
       "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
       "source_id": "techcrunch",
       "source": "TechCrunch",
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T15:00:00Z"
-    },
-    {
-      "id": "9971e64d9bc2e4e0",
-      "title": "أفضل تابلت لينوفو في 2026: من Yoga Tab Plus للمبدعين إلى Idea Tab Plus الاقتصادي",
-      "summary": "ستة أجهزة لوحية حالية من لينوفو لكل ميزانية واستخدام: الرسم والدراسة والترفيه والألعاب، مع ما يهمك قبل الشراء.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d9%84%d9%8a%d9%86%d9%88%d9%81%d9%88-%d9%81%d9%8a-2026-%d9%85%d9%86-yoga-tab-plus-%d9%84%d9%84%d9%85%d8%a8%d8%af%d8%b9%d9%8a%d9%86-%d8%a5%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T14:57:54Z"
     },
     {
       "id": "6f67936148f22b6b",
@@ -514,17 +657,6 @@
       "published_at": "2026-12-22T13:27:18Z"
     },
     {
-      "id": "218d4f15bef14861",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with…",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-22T13:07:33Z"
-    },
-    {
       "id": "d82ce9644f62b8aa",
       "title": "The Arc browser is dead. It’s also everywhere",
       "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group…",
@@ -580,28 +712,6 @@
       "published_at": "2026-12-22T12:00:00Z"
     },
     {
-      "id": "271b432db55e213b",
-      "title": "The smart home in 2026 was all talk",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of…",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-22T12:00:00Z"
-    },
-    {
-      "id": "7b4e24a8def515d0",
-      "title": "أنثروبيك تختبر \"حد سرعة\" لتطوير الذكاء الاصطناعي مدته 14 يومًا",
-      "summary": "خبر صحفي- كشفت شركة أنثروبيك (Anthropic) في 21 ديسمبر 2026 عن نتائج تجربة \"حد السرعة\" ، التي منعت خلالها استخدام نموذج جديد في أبحاث تطوير قدرات الذكاء الاصطناعي لمدة 14 يومًا، مع إتاحته لأعمال السلامة. تشير الشركة إلى…",
-      "url": "https://arabhardware.net/news/anthropic-ai-speed-limit-pilot",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T11:33:59Z"
-    },
-    {
       "id": "c575b21faed240a1",
       "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
       "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
@@ -646,17 +756,6 @@
       "published_at": "2026-12-22T11:00:00Z"
     },
     {
-      "id": "3009451385474072",
-      "title": "تقرير: NVIDIA تريد تأجير خوادمها خارج أمريكا بدلًا من بيعها",
-      "summary": "كشفت وكالة Bloomberg، نقلًا عن مصادر مطلعة على المحادثات، أن NVIDIA بدأت تعرض على مزودي الخدمات السحابية خارج الولايات المتحدة شروطًا لتقاسم الإيرادات، تحتفظ بموجبها بملكية الخوادم بدلًا من بيعها لهم. بحسب التقرير، تريد…",
-      "url": "https://arabhardware.net/news/nvidia-gpu-rental-revenue-sharing-cloud",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T10:45:37Z"
-    },
-    {
       "id": "7d9f6386ae317f71",
       "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
       "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
@@ -677,28 +776,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-22T10:35:00Z"
-    },
-    {
-      "id": "eee0bc861bb59cd4",
-      "title": "مجلس النواب الأمريكي يقر حزمة قيود تصدير الرقائق ويحيلها إلى ترامب",
-      "summary": "أقر مجلس النواب الأمريكي يوم الاثنين 21 ديسمبر 2026 حزمة تشدد قيود تصدير رقائق الذكاء الاصطناعي ومعدات تصنيعها، لتنتقل إلى الرئيس دونالد ترامب، وفقًا لما أعلنته لجنة الصين في المجلس . حصل المشروع، واسمه Export Controls…",
-      "url": "https://arabhardware.net/news/us-house-passes-chip-export-package",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T10:34:30Z"
-    },
-    {
-      "id": "379d0256c28ebf2e",
-      "title": "Moonshot تطلق نموذج Kimi K3.2 Flash السريع بنافذة سياق مليون رمز",
-      "summary": "خبر صحفي- أعلنت شركة Moonshot AI في 22 ديسمبر 2026 عن إطلاق نموذج Kimi K3.2 Flash ، وهو أول نموذج Flash تقدمه للمهام اليومية، بنافذة سياق تبلغ مليون رمز ودعم مدمج لمدخلات الصور والفيديو. النموذج هو أول محاولة من الشركة…",
-      "url": "https://arabhardware.net/news/kimi-k3-2-flash-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T09:30:00Z"
     },
     {
       "id": "4192d5df7a24c816",
@@ -756,17 +833,6 @@
       "published_at": "2026-12-21T21:55:48Z"
     },
     {
-      "id": "35c705f1482f1c7e",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T21:46:02Z"
-    },
-    {
       "id": "f680862713cb64f8",
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "summary": "Developers are turning free data export into shareable cards.",
@@ -776,72 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-21T21:44:38Z"
-    },
-    {
-      "id": "ff29542ea10e2df1",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T21:41:00Z"
-    },
-    {
-      "id": "84fa61836dd1ca8c",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-21T21:35:40Z"
-    },
-    {
-      "id": "dd38b6277f8d1054",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T21:31:05Z"
-    },
-    {
-      "id": "e38ddb4ae88d827a",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T21:08:03Z"
-    },
-    {
-      "id": "400b2fc5afa9f723",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T20:29:59Z"
-    },
-    {
-      "id": "4e5d42739ff9c684",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T19:11:18Z"
     }
   ]
 }
