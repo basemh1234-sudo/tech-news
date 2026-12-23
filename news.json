@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:42:38Z",
+  "generated_at": "2026-12-23T06:49:32Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "5c3f852a1fc450d5",
+      "title": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
+      "summary": "خبر صحفي- أعلنت شركة Samsung Display أنها ستكشف عن لوحة QD-OLED جديدة لأجهزة التلفاز بذروة سطوع تبلغ 5200 شمعة، إلى جانب أول لوحة QD-OLED لديها بقياس 83 بوصة، وذلك في معرض CES 2027 بمدينة لاس فيجاس في يناير. بحسب…",
+      "url": "https://arabhardware.net/news/samsung-display-qd-oled-5200-nits",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T04:45:50Z"
+    },
+    {
+      "id": "9e1b2922ed154737",
+      "title": "Xbox توضح سبب عطل 22 ديسمبر: خوادم سحابية فقدت تزامنها",
+      "summary": "كشف Scott Van Vliet، المدير التقني لـ Xbox، سبب عطل خدمات المنصة في منشور على X ، إذ قال إن بعض الخوادم السحابية التي تشغل خدمات Xbox فقدت تزامنها (fell out of sync) يوم 22 ديسمبر 2026. في المنشور نفسه، أكد Van Vliet أن…",
+      "url": "https://arabhardware.net/news/xbox-outage-cause",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T04:35:33Z"
+    },
     {
       "id": "bc50d4ea88b47891",
       "title": "OpenAI تشرح لماذا أوقفت تجارب فرق الوكلاء بأحد نماذجها نحو 6 أسابيع",
@@ -393,17 +415,6 @@
       "published_at": "2026-12-22T19:04:19Z"
     },
     {
-      "id": "3625ea61e0f8db41",
-      "title": "متصفح Arc يتوقف نهائيًا على ماك وويندوز مع تعطيل جميع حساباته",
-      "summary": "أوقفت شركة The Browser Company متصفح Arc نهائيًا على أجهزة ماك وويندوز في 22 ديسمبر 2026، إذ أكدت عبر الموقع الرسمي للمتصفح أنه لم يعد يعمل أو يتلقى تحديثات، ودعت مستخدميه إلى الانتقال إلى متصفحها الأحدث Dia. عطلت…",
-      "url": "https://arabhardware.net/news/arc-browser-shutdown",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T18:19:37Z"
-    },
-    {
       "id": "b20016d2f3729f57",
       "title": "Anthropic تحذف من تدريب Claude محتوى قد يقلبه ضدها.. والجدل يتصاعد",
       "summary": "كشفت البطاقة التقنية لنماذج Claude الجديدة أن Anthropic حذفت من بيانات التدريب محتوى قد يقلب Claude ضدها، فما الذي حُذف ولماذا أثار الجدل؟",
@@ -468,17 +479,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-22T17:20:26Z"
-    },
-    {
-      "id": "7ec16def2960dfeb",
-      "title": "العرض الدعائي الرسمي لفيلم The Legend of Zelda | الموعد في مصر والخليج",
-      "summary": "خبر صحفي- كشفت شركة Nintendo عن العرض الدعائي الرسمي لفيلم The Legend of Zelda في 22 ديسمبر 2026، وحددت يوم 29 أبريل 2027 موعدًا لعرضه في مصر والسعودية وبقية دول الخليج. جاء الكشف خلال حلقة Nintendo Direct مخصصة للفيلم…",
-      "url": "https://arabhardware.net/news/zelda-movie-official-trailer",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T17:19:39Z"
     },
     {
       "id": "36c78abc764a5ac4",
