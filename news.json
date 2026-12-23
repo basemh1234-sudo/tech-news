@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:39:08Z",
+  "generated_at": "2026-12-23T21:29:18Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,149 @@
   ],
   "items": [
     {
+      "id": "8d0e583ad33224de",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the…",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T21:09:22Z"
+    },
+    {
+      "id": "35db16381a4f3287",
+      "title": "إضراب 25 ألف ممرضة في Kaiser Permanente ينتهي بلا اتفاق حول الذكاء الاصطناعي",
+      "summary": "إضراب ممرضات Kaiser Permanente في كاليفورنيا ينتهي بلا اتفاق: مطالب بحق رفض أدوات الذكاء الاصطناعي غير الآمنة وحماية بيانات المرضى.",
+      "url": "https://www.arageek.com/tech/%d8%a5%d8%b6%d8%b1%d8%a7%d8%a8-25-%d8%a3%d9%84%d9%81-%d9%85%d9%85%d8%b1%d8%b6%d8%a9-%d9%81%d9%8a-kaiser-permanente-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d9%84%d8%a7-%d8%a7%d8%aa%d9%81%d8%a7%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T21:08:50Z"
+    },
+    {
+      "id": "fe54f1e0b1832a97",
+      "title": "تحذير جديد في macOS 27.3 يربك مستخدمي Logitech.. ماذا يعني ولماذا يظهر؟",
+      "summary": "رسالة تحذير في macOS 27.3 تظهر عند تثبيت Logi Options+. لوجيتك تشرح سبب طلب الصلاحية وما الذي تخسره إن رفضتها.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-macos-27-3-%d9%8a%d8%b1%d8%a8%d9%83-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a-logitech-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T21:03:40Z"
+    },
+    {
+      "id": "e84ba3e047d66ca6",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T21:00:50Z"
+    },
+    {
+      "id": "1a49fab6232b5ae7",
+      "title": "وكيل ذكاء اصطناعي يرصد شرائح Nvidia محظورة مخفية باسم وهمي في ملفات Alibaba",
+      "summary": "رصد وكيل ذكاء اصطناعي شريحة Nvidia لا وجود لها في ملفات Alibaba، ويقول باحث إنها في الحقيقة B300 المحظور بيعها للصين.",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%b4%d8%b1%d8%a7%d8%a6%d8%ad-nvidia-%d9%85%d8%ad%d8%b8%d9%88%d8%b1%d8%a9-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T20:07:26Z"
+    },
+    {
+      "id": "791cecc5043916f5",
+      "title": "YouTube Music يجلب غلاف الأغنية بملء الشاشة وميزة تثبيت المفضلات في المكتبة",
+      "summary": "تحديث جديد في YouTube Music يمد غلاف الأغنية على كامل شاشة التشغيل ويتيح تثبيت الألبومات وقوائم التشغيل أعلى المكتبة.",
+      "url": "https://www.arageek.com/tech/youtube-music-%d9%8a%d8%ac%d9%84%d8%a8-%d8%ba%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d8%a3%d8%ba%d9%86%d9%8a%d8%a9-%d8%a8%d9%85%d9%84%d8%a1-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a9-%d9%88%d9%85%d9%8a%d8%b2%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T20:03:27Z"
+    },
+    {
+      "id": "2f70914771778267",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-23T19:27:01Z"
+    },
+    {
+      "id": "76522db24af107f4",
+      "title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
+      "summary": "\"من دفء غرفة المعيشة، إلى ساحة جهازك المكتبي\" لا شك أن أغلبنا يعرف شركة TCL من أجهزة التلفزيون، ولكن الشركة قررت أخيرًا أن تنقل ما تعلمته هناك إلى سطح المكتب، حيث أطلقت أول مجموعة من شاشات الكمبيوتر الخاصة بها في…",
+      "url": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T19:26:00Z"
+    },
+    {
+      "id": "1566565ebb06e379",
+      "title": "تحذير من هجمات الذكاء الاصطناعي يدفع الكنديين إلى سحب النقود.. وبنوك تنفد منها",
+      "summary": "نصحت كندا مواطنيها بالاحتفاظ بنقود ورقية تحسباً لهجمات سيبرانية مرتبطة بالذكاء الاصطناعي، فنفدت النقود من فروع بنكية في أوتاوا وبريتش كولومبيا.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d9%85%d9%86-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d9%81%d8%b9-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T19:08:07Z"
+    },
+    {
+      "id": "cdc4b5d838faf38d",
+      "title": "آبل تحذّر مالكي iPhone Duo: لا تضعوا لاصقة حماية على الشاشة الداخلية",
+      "summary": "وثيقة دعم جديدة من آبل تحذّر من أن لاصقة الحماية قد تُتلف شاشة iPhone Duo القابلة للطي، مع نصائح للعناية بالمفصل والطبقة الواقية.",
+      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d8%a7%d9%84%d9%83%d9%8a-iphone-duo-%d9%84%d8%a7-%d8%aa%d8%b6%d8%b9%d9%88%d8%a7-%d9%84%d8%a7%d8%b5%d9%82%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T19:03:45Z"
+    },
+    {
+      "id": "89d922f849af3cb6",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T19:00:10Z"
+    },
+    {
+      "id": "e6b031edacd42ec5",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-23T18:51:10Z"
+    },
+    {
+      "id": "ea6ebd9266ec09da",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the…",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T18:47:35Z"
+    },
+    {
       "id": "576ea6697707df7b",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "summary": "Without good prompts, AI writes too many words too quickly.",
@@ -94,6 +237,17 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T18:12:10Z"
+    },
+    {
+      "id": "34111f1655580514",
+      "title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
+      "summary": "خبر صحفي- أعلنت شركة Palo Alto Networks في 23 ديسمبر 2026 عن نيتها الاستحواذ على Terra Security ، المتخصصة في الأمن الهجومي المعتمد على وكلاء الذكاء الاصطناعي (Agentic Offensive Security). لم يذكر البيان قيمة الصفقة…",
+      "url": "https://arabhardware.net/news/palo-alto-networks-terra-security",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T18:10:20Z"
     },
     {
       "id": "122dafe99fd6556f",
@@ -217,28 +371,6 @@
       "published_at": "2026-12-23T16:07:21Z"
     },
     {
-      "id": "7939a73721fd8c2b",
-      "title": "أفضل كاميرا للرحلات والمغامرات في 2026: من كاميرات الأكشن إلى الكاميرات المدمجة",
-      "summary": "ست كاميرات للرحلات والمغامرات في 2026: كاميرات أكشن تتحمل الماء والبرد، وكاميرا 360 درجة، وكاميرات مدمجة خفيفة لصور السفر والفيديو.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d9%84%d8%b1%d8%ad%d9%84%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-2026-%d9%85%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T16:06:01Z"
-    },
-    {
-      "id": "0571965221de0b26",
-      "title": "AirPods بكاميرات قد تكون جهاز آبل الأبرز للذكاء الاصطناعي في 2027",
-      "summary": "بحسب مارك غورمان، تراهن آبل على سماعات AirPods بكاميرات مدمجة تساعد Siri على رؤية ما حولك، ضمن أربعة أجهزة ذكاء اصطناعي في 2027.",
-      "url": "https://www.arageek.com/tech/airpods-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%82%d8%af-%d8%aa%d9%83%d9%88%d9%86-%d8%ac%d9%87%d8%a7%d8%b2-%d8%a2%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d8%a8%d8%b1%d8%b2-%d9%84%d9%84%d8%b0%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T16:03:42Z"
-    },
-    {
       "id": "fee685afe811fd49",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -283,19 +415,8 @@
       "published_at": "2026-12-23T15:30:14Z"
     },
     {
-      "id": "eb07af86d4d593ee",
-      "title": "شروط الربح من يوتيوب للقنوات الجديدة وكيف تغيرت",
-      "summary": "كيف تغيرت شروط الانضمام إلى برنامج شركاء يوتيوب منذ 2017، وما المطلوب اليوم من مشتركين وساعات مشاهدة للبدء بتحقيق الدخل من قناتك.",
-      "url": "https://www.arageek.com/tech/youtube-monetizing-rules-2018",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T15:30:00Z"
-    },
-    {
       "id": "d21100111ce80755",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
       "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch…",
       "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "source_id": "verge",
@@ -325,28 +446,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T15:13:22Z"
-    },
-    {
-      "id": "4a5578b59cb9f4de",
-      "title": "سباق مع ساعة غامضة: قادة الأمن يستعدون لاستبدال التشفير خلال أقل من 6 أشهر",
-      "summary": "قادة الأمن يستعدون لاحتمال استبدال التشفير خلال أقل من ستة أشهر بسبب الذكاء الاصطناعي، وبروس شناير يشكك في الذعر.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d8%a7%d9%82-%d9%85%d8%b9-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%ba%d8%a7%d9%85%d8%b6%d8%a9-%d9%82%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af%d9%88%d9%86-%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T15:08:35Z"
-    },
-    {
-      "id": "11f7860b8f568a28",
-      "title": "أفضل لابتوب بشاشة 4K في 2026: 5 أجهزة للمصممين واللاعبين ومحطات العمل",
-      "summary": "دليلك إلى أفضل لابتوب بشاشة 4K حقيقية في 2026: من ProArt P16 بشاشة OLED إلى Razer Blade 18 للألعاب ومحطات Dell وLenovo الاحترافية.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-4k-%d9%81%d9%8a-2026-5-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d9%85%d8%b5%d9%85%d9%85%d9%8a%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T15:03:44Z"
     },
     {
       "id": "abcbabf430f00580",
@@ -393,17 +492,6 @@
       "published_at": "2026-12-23T14:24:32Z"
     },
     {
-      "id": "c4673f26d693b01b",
-      "title": "أسهم Anthropic تخسر 11% في يومين بعد دخولها Nasdaq 100.. ماذا حدث؟",
-      "summary": "أسهم Anthropic تسجل أسوأ يومين منذ طرحها في البورصة بخسارة 11%، وتتراجع قيمتها إلى 1.84 تريليون دولار بعد أيام من دخول Nasdaq 100.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d9%87%d9%85-anthropic-%d8%aa%d8%ae%d8%b3%d8%b1-11-%d9%81%d9%8a-%d9%8a%d9%88%d9%85%d9%8a%d9%86-%d8%a8%d8%b9%d8%af-%d8%af%d8%ae%d9%88%d9%84%d9%87%d8%a7-nasdaq-100-%d9%85%d8%a7%d8%b0%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T14:08:03Z"
-    },
-    {
       "id": "c2fa52570f891878",
       "title": "Friend’s AI pendant is now $999 per month",
       "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
@@ -417,7 +505,7 @@
     {
       "id": "aad97bc32b4492a3",
       "title": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
-      "summary": "اختتم معرض GITEX GLOBAL 2026 أعماله يوم 11 ديسمبر في مركز دبي للمعارض بمدينة إكسبو دبي، وشاركت فيه ASUS بأجهزة Zenbook وProArt وROG، إلى جانب حواسيب الذكاء الاصطناعي المخصصة للشركات. وكان للاعبين نصيبهم من الجناح…",
+      "summary": "هذا المقال برعاية ASUS ROG. اختتم معرض GITEX GLOBAL 2026 أعماله يوم 11 ديسمبر في مركز دبي للمعارض بمدينة إكسبو دبي، وشاركت فيه ASUS بأجهزة Zenbook وProArt وROG، إلى جانب حواسيب الذكاء الاصطناعي المخصصة للشركات. وكان…",
       "url": "https://arabhardware.net/articles/asus-rog-gitex-2026",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
@@ -446,50 +534,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T13:30:00Z"
-    },
-    {
-      "id": "4c990ed1e4c3cb59",
-      "title": "The year wearables got creepy",
-      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when…",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T13:00:00Z"
-    },
-    {
-      "id": "93451a405ddea559",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T12:30:00Z"
-    },
-    {
-      "id": "3c7447fa84b629a7",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T12:00:55Z"
-    },
-    {
-      "id": "dd1b60cb27fa3956",
-      "title": "Ars Technica's top video games of 2026",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T12:00:48Z"
     },
     {
       "id": "e098ee79a0849b53",
@@ -624,28 +668,6 @@
       "published_at": "2026-12-23T10:00:00Z"
     },
     {
-      "id": "64391c5b5be7b5c8",
-      "title": "استوديو PlatinumGames يؤكد توقف تطوير لعبة Project G.G. حاليًا",
-      "summary": "كشف استوديو PlatinumGames الياباني أن تطوير لعبة Project G.G. متوقف حاليًا، وذلك في حوار نشره على مدونته الرسمية يوم 23 ديسمبر 2026، موضحًا أنه لم يعلن عن هذا التوقف من قبل. جاء التأكيد على لسان الرئيس التنفيذي أتسوشي…",
-      "url": "https://arabhardware.net/news/platinumgames-project-gg-on-hold",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T07:42:20Z"
-    },
-    {
-      "id": "3f3f7df98cd57e56",
-      "title": "الكشف عن Steelslayer | توسعة مجانية ثانية للعبة Silksong في 2027",
-      "summary": "خبر صحفي- كشف فريق Team Cherry في 23 ديسمبر عن Steelslayer، التوسعة الثانية للعبة Hollow Knight: Silksong ، والتي ستصدر خلال عام 2027 مجانًا لجميع اللاعبين. ستقدم التوسعة معارك زعماء جديدة وأدوات جديدة توسع ترسانة…",
-      "url": "https://arabhardware.net/news/hollow-knight-silksong-steelslayer-free-expansion",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T07:31:53Z"
-    },
-    {
       "id": "609e9dc8a6fa31c0",
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
@@ -710,28 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T16:41:50Z"
-    },
-    {
-      "id": "9767a819e45b92b6",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T16:36:21Z"
-    },
-    {
-      "id": "1847ea4fb5a34b43",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T15:45:15Z"
     }
   ]
 }
