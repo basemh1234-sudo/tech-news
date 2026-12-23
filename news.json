@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:42:05Z",
+  "generated_at": "2026-12-23T03:42:38Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,28 @@
   ],
   "items": [
     {
+      "id": "bc50d4ea88b47891",
+      "title": "OpenAI تشرح لماذا أوقفت تجارب فرق الوكلاء بأحد نماذجها نحو 6 أسابيع",
+      "summary": "خبر صحفي- كشفت شركة OpenAI أنها أوقفت الأبحاث التي تستخدم مجموعات كبيرة من وكلاء الذكاء الاصطناعي العاملة بأحد نماذجها الداخلية بين 10 سبتمبر و20 أكتوبر 2026، وذلك في تحديث نشرته يوم 22 ديسمبر عن إجراءات السلامة في…",
+      "url": "https://arabhardware.net/news/openai-safety-cases-research",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T02:03:50Z"
+    },
+    {
+      "id": "700020285e4072c5",
+      "title": "Capcom تفتح باب الطلب المسبق لتوسعة Resident Evil Requiem القصصية!",
+      "summary": "خبر صحفي- أعلنت شركة Capcom في 22 ديسمبر 2026 فتح باب الطلب المسبق على PS5 لتوسعة Echoes of Spencer القصصية للعبة Resident Evil Requiem، ولنسخة Anniversary Edition من اللعبة، على أن تصدر كلتاهما في 19 مارس 2027. ويمكن…",
+      "url": "https://arabhardware.net/news/resident-evil-requiem-echoes-of-spencer",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T01:44:32Z"
+    },
+    {
       "id": "83f0ee0e3441dcf8",
       "title": "ملاحظات Claude البحثية عن التشفير تتزامن مع قفزة البيتكوين 8% وتهدئة مخاوف الكمّ",
       "summary": "نشرت Anthropic على GitHub ملاحظات بحثية في التشفير كتبها Claude، فقفز البيتكوين 8% مع تراجع المخاوف من تهديد الحوسبة الكمية.",
@@ -83,6 +105,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-23T00:07:22Z"
+    },
+    {
+      "id": "d055b748ee720951",
+      "title": "MSI تُحمس جمهورها للوحة الأم الفائقة MEG Z990 ACE",
+      "summary": "استعرضت MSI لمحة أولى عن لوحتها الأم الجديدة MEG Z990 ACE، التي تنتمي إلى فئة MEG المخصصة للأجهزة عالية الأداء، وذلك لدعم معالجات Intel Nova Lake القادمة ضمن سلسلة Core Ultra Series 4. ويأتي هذا الكشف ضمن سلسلة من…",
+      "url": "https://arabhardware.net/news/msi-reveals-meg-z990-ace",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T23:19:32Z"
     },
     {
       "id": "557449ecd0473e0e",
@@ -105,6 +138,28 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-22T23:07:48Z"
+    },
+    {
+      "id": "e3f0ea24879a5133",
+      "title": "تعديل يسمح بتفعيل توليد الإطارات على كروت AMD بدءًا من RX 6000",
+      "summary": "بينما ينتظر أصحاب كروت AMD تقنية توليد الإطارات المتعددة رسميًا، ظهر تعديل جديد يحمل اسم NoExcuse، يتيح هذه الميزة على كروت الـ Radeon RX 6000 وRX 7000 وRX 9000، في الألعاب المتوافقة مع DirectX 12. وطور المشروع الطالب…",
+      "url": "https://arabhardware.net/news/amd-fsr4-noexcuse-6x-multi-frame-generation-radeon-gpus",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T23:02:00Z"
+    },
+    {
+      "id": "4ba62778c00a0a92",
+      "title": "مُطور يُشغّل نموذج ذكاء اصطناعي على آلة حاسبة!",
+      "summary": "في تجربة مثيرة للاهتمام، توضح إلى أي مدى يمكن تقليص نماذج الذكاء الاصطناعي، نجح مطور في تشغيل نموذج لغوي يحمل اسم USTM-1 على آلة حاسبة Casio fx-9750GIII، دون الحاجة إلى أي أجهزة خارجية أو اتصال بالإنترنت. يضم النموذج…",
+      "url": "https://arabhardware.net/news/ustm-1-155k-parameter-llm-runs-on-casio-calculator",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T22:55:58Z"
     },
     {
       "id": "778c92f475cfc820",
@@ -197,7 +252,7 @@
     {
       "id": "b364f0c034ed7c26",
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -448,17 +503,6 @@
       "published_at": "2026-12-22T16:41:50Z"
     },
     {
-      "id": "89320b1659f951b1",
-      "title": "هاتف HONOR Magic9 Pro Max بكاميرات ARRI يصل إلى الشرق الأوسط",
-      "summary": "أعلنت شركة HONOR طرح هاتفها الرائد HONOR Magic9 Pro Max للطلب المسبق في الإمارات وأسواق بالشرق الأوسط، عقب فعالية لتقنيات التصوير أقامتها في قصر الإمارات ماندارين أورينتال بأبوظبي. يوسع الطرح حضور الهاتف في المنطقة، مع…",
-      "url": "https://arabhardware.net/news/honor-magic9-pro-max-middle-east",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:37:54Z"
-    },
-    {
       "id": "9767a819e45b92b6",
       "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
       "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
@@ -479,28 +523,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-22T16:34:11Z"
-    },
-    {
-      "id": "c2cce782886273a4",
-      "title": "آبل تطرح تحديث iOS 27.3.1 لإصلاح ثغرات وتسريب عنوان IP",
-      "summary": "طرحت شركة آبل تحديث iOS 27.3.1 ضمن حزمة إصلاحات أمنية واسعة تشمل أجهزة متعددة من منظومتها، بعد أسبوع من الإصدار السابق. يعالج التحديث مشكلات تمس حماية البيانات وخصوصية التصفح، فيما تمنح الإصدارات المرافقة أصحاب أجهزة…",
-      "url": "https://arabhardware.net/news/ios-27-3-1-apple-security-update",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:20:01Z"
-    },
-    {
-      "id": "3b600fa77ff2aa71",
-      "title": "لعبة Dungeon Clawler متاحة مجانًا على متجر Epic Games لمدة 24 ساعة!",
-      "summary": "أتاح متجر Epic Games لعبة Dungeon Clawler مجانًا يوم 22 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) التي يكشف عنها خلال تخفيضات نهاية العام (Holiday Sale)، ويستمر العرض لمدة 24 ساعة فقط. ينتهي العرض يوم…",
-      "url": "https://arabhardware.net/news/dungeon-clawler-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T16:19:40Z"
     },
     {
       "id": "170a8dc8c2e96f26",
@@ -602,17 +624,6 @@
       "published_at": "2026-12-22T15:19:40Z"
     },
     {
-      "id": "b8f0d7aefcdae22a",
-      "title": "مخرج لعبة Judas ينتقد استخدام الذكاء الاصطناعي في تطوير الألعاب",
-      "summary": "انضم كين ليفين، مخرج لعبة Judas، إلى النقاش المتزايد حول استخدام الذكاء الاصطناعي التوليدي في تطوير ألعاب الفيديو . ففي مقابلة مع موقع IGN ، أوضح أن هذه التقنية يمكن أن تكون مفيدة في بعض جوانب التطوير، لا سيما في…",
-      "url": "https://arabhardware.net/news/judas-director-criticizes-ai",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T15:01:32Z"
-    },
-    {
       "id": "47faceabab2e388e",
       "title": "Are we in the middle of the next crypto war?",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
@@ -633,17 +644,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-22T14:44:11Z"
-    },
-    {
-      "id": "ac70ce7ff1d7c053",
-      "title": "شاومي تطلق سلسلة Redmi Note 18 رسميًا ببطارية تصل إلى 10080 مللي أمبير",
-      "summary": "خبر صحفي- كشفت شاومي اليوم، 22 ديسمبر 2026، عن سلسلة هواتف Redmi Note 18 في الصين، وتضم ثلاثة هواتف يتصدرها Redmi Note 18 Pro Max ببطارية سعتها 10080 مللي أمبير وسعر يبدأ من 2099 يوانًا (نحو 310 دولارات). ويبدأ سعر…",
-      "url": "https://arabhardware.net/news/redmi-note-18-series-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T14:31:39Z"
     },
     {
       "id": "daf07a04d2c4501c",
