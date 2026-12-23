@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:40:35Z",
+  "generated_at": "2026-12-23T18:39:08Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,193 @@
     }
   ],
   "items": [
+    {
+      "id": "576ea6697707df7b",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T18:30:32Z"
+    },
+    {
+      "id": "d3cd5d84a6bbe43a",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-23T18:12:10Z"
+    },
+    {
+      "id": "122dafe99fd6556f",
+      "title": "xQc ينسخ لعبة مستقلة لم تصدر بعد باستخدام Claude على الهواء ويشعل الجدل",
+      "summary": "الستريمر xQc صنع نسخة من لعبة Basement to the Sky المستقلة بالذكاء الاصطناعي في بث مباشر، ومطوّرها يخشى أن يسبقه المقلدون.",
+      "url": "https://www.arageek.com/tech/xqc-%d9%8a%d9%86%d8%b3%d8%ae-%d9%84%d8%b9%d8%a8%d8%a9-%d9%85%d8%b3%d8%aa%d9%82%d9%84%d8%a9-%d9%84%d9%85-%d8%aa%d8%b5%d8%af%d8%b1-%d8%a8%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-cla",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T18:08:01Z"
+    },
+    {
+      "id": "e1b82a2f7a60093c",
+      "title": "خلل غريب في Gemini يجعله يرد بأصوات غير مفهومة ويقلق مستخدميه",
+      "summary": "مستخدمون يبلغون عن خلل في Gemini يجعل مساعد غوغل يرد بأصوات مبهمة غير مفهومة، وغوغل لم تعلق بعد على سبب المشكلة.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d8%ba%d8%b1%d9%8a%d8%a8-%d9%81%d9%8a-gemini-%d9%8a%d8%ac%d8%b9%d9%84%d9%87-%d9%8a%d8%b1%d8%af-%d8%a8%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-%d8%ba%d9%8a%d8%b1-%d9%85%d9%81%d9%87%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T18:04:58Z"
+    },
+    {
+      "id": "8cc42c49b7f773a0",
+      "title": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T17:50:51Z"
+    },
+    {
+      "id": "8c559124acce8f6a",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T17:22:03Z"
+    },
+    {
+      "id": "c601667daafe2426",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "summary": "Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One. Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps. This…",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T17:20:38Z"
+    },
+    {
+      "id": "951b03114472ea04",
+      "title": "ارتفاع نداءات الاستجابة للهجمات لدى Cloudflare بنسبة 3,000% مع صعود الاختراق بالذكاء الاصطناعي",
+      "summary": "Cloudflare تقول إن نداءات فريق الاستجابة للهجمات ارتفعت 3,000% منذ 1 ديسمبر، مع اعتماد المخترقين على أدوات ذكاء اصطناعي مستقلة.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%86%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ac%d8%a7%d8%a8%d8%a9-%d9%84%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%84%d8%af%d9%89-cloudflar",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T17:07:10Z"
+    },
+    {
+      "id": "d792a4a29f42d8c1",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung…",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T16:46:55Z"
+    },
+    {
+      "id": "208aef7a332faa93",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-23T16:43:29Z"
+    },
+    {
+      "id": "7ae9521169d96745",
+      "title": "متجر Epic Games يقدم لعبة Fortune Seller مجانًا حتى 24 ديسمبر",
+      "summary": "أتاح متجر Epic Games لعبة Fortune Seller مجانًا لمدة 24 ساعة فقط بدءًا من 23 ديسمبر 2026، وهي إحدى الألعاب الغامضة (Mystery Games) ضمن تخفيضات نهاية العام (Holiday Sale) على المتجر. ينتهي العرض يوم الخميس 24 ديسمبر في…",
+      "url": "https://arabhardware.net/news/fortune-seller-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T16:40:22Z"
+    },
+    {
+      "id": "996a7a5bf7d2d0a7",
+      "title": "من الكتابة إلى الكلام: OpenAI وAnthropic وMeta تتسابق على مستقبل المساعد الصوتي",
+      "summary": "OpenAI وAnthropic وMeta تطلق أدوات صوتية جديدة للتحكم في الحاسوب والتطبيقات، فهل يتقبل المستخدمون والشركات عصر الذكاء الاصطناعي الصوتي؟",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85-openai-%d9%88anthropic-%d9%88meta-%d8%aa%d8%aa%d8%b3%d8%a7%d8%a8%d9%82-%d8%b9%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T16:08:02Z"
+    },
+    {
+      "id": "b3d548f16cb17f65",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T16:07:21Z"
+    },
+    {
+      "id": "7939a73721fd8c2b",
+      "title": "أفضل كاميرا للرحلات والمغامرات في 2026: من كاميرات الأكشن إلى الكاميرات المدمجة",
+      "summary": "ست كاميرات للرحلات والمغامرات في 2026: كاميرات أكشن تتحمل الماء والبرد، وكاميرا 360 درجة، وكاميرات مدمجة خفيفة لصور السفر والفيديو.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%84%d9%84%d8%b1%d8%ad%d9%84%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-2026-%d9%85%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T16:06:01Z"
+    },
+    {
+      "id": "0571965221de0b26",
+      "title": "AirPods بكاميرات قد تكون جهاز آبل الأبرز للذكاء الاصطناعي في 2027",
+      "summary": "بحسب مارك غورمان، تراهن آبل على سماعات AirPods بكاميرات مدمجة تساعد Siri على رؤية ما حولك، ضمن أربعة أجهزة ذكاء اصطناعي في 2027.",
+      "url": "https://www.arageek.com/tech/airpods-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%82%d8%af-%d8%aa%d9%83%d9%88%d9%86-%d8%ac%d9%87%d8%a7%d8%b2-%d8%a2%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d8%a8%d8%b1%d8%b2-%d9%84%d9%84%d8%b0%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T16:03:42Z"
+    },
+    {
+      "id": "fee685afe811fd49",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T16:01:07Z"
+    },
+    {
+      "id": "9e1c06b45fc583cd",
+      "title": "2026, shipped",
+      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So…",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T16:00:00Z"
+    },
     {
       "id": "53cfc2c5e08f0d46",
       "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
@@ -217,17 +404,6 @@
       "published_at": "2026-12-23T14:08:03Z"
     },
     {
-      "id": "7c6e798d1528a992",
-      "title": "Bixby 5.0 قد يستخدم تطبيقاتك بدلاً منك.. ميزة App automation تقترب مع Galaxy S27",
-      "summary": "نسخة تجريبية من Bixby 5.0 تكشف ميزة App automation التي تنقر وتكتب داخل التطبيقات نيابة عنك، وGalaxy S27 أقرب هاتف لاستقبالها.",
-      "url": "https://www.arageek.com/tech/bixby-5-0-%d9%82%d8%af-%d9%8a%d8%b3%d8%aa%d8%ae%d8%af%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa%d9%83-%d8%a8%d8%af%d9%84%d8%a7%d9%8b-%d9%85%d9%86%d9%83-%d9%85%d9%8a%d8%b2%d8%a9-app-automation",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T14:03:41Z"
-    },
-    {
       "id": "c2fa52570f891878",
       "title": "Friend’s AI pendant is now $999 per month",
       "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
@@ -237,28 +413,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T14:03:21Z"
-    },
-    {
-      "id": "a019c575d57a301f",
-      "title": "لماذا يعتبر الهنود من أكثر المدراء التنفيذيين نجاحًا في وادي السليكون؟!",
-      "summary": "ما قصة هولاء الهنود وتقلدهم للمناصب التنفيذية في هذه الشركات العالمية – بشكل عام ووادي السليكون بشكل خاص – دون غيرهم من الجنسيات الأخرى الأوروبية أو الصينية أو اليابانية أو حتى العربية؟!",
-      "url": "https://www.arageek.com/tech/indian-people-silicon-valley-succeed",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T14:00:00Z"
-    },
-    {
-      "id": "9aa6e23bc78981e9",
-      "title": "أفضل حزم برامج الأوفيس (Office Suite) في 2026: من Microsoft 365 وGoogle Workspace إلى LibreOffice المجاني",
-      "summary": "دليل لأفضل حزم الأوفيس في 2026: Microsoft 365 وGoogle Workspace وLibreOffice وONLYOFFICE وغيرها، مع الأسعار ولمن تناسب كل حزمة.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%ad%d8%b2%d9%85-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d8%a3%d9%88%d9%81%d9%8a%d8%b3-office-suite-%d9%81%d9%8a-2026-%d9%85%d9%86-microsoft-365-%d9%88google-workspac",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T13:56:03Z"
     },
     {
       "id": "aad97bc32b4492a3",
@@ -294,17 +448,6 @@
       "published_at": "2026-12-23T13:30:00Z"
     },
     {
-      "id": "7162f402f992ccbe",
-      "title": "منجّمة تقرأ أبراج فريق في OpenAI.. هل وصل التنجيم إلى شركات الذكاء الاصطناعي؟",
-      "summary": "تقرير Business Insider يكشف استعانة فريق إبداعي في OpenAI بمنجّمة لقراءة أبراج أعضائه، وسام ألتمان يرد بسؤال: هل هذه أخبار كاذبة؟",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%86%d8%ac%d9%91%d9%85%d8%a9-%d8%aa%d9%82%d8%b1%d8%a3-%d8%a3%d8%a8%d8%b1%d8%a7%d8%ac-%d9%81%d8%b1%d9%8a%d9%82-%d9%81%d9%8a-openai-%d9%87%d9%84-%d9%88%d8%b5%d9%84-%d8%a7%d9%84%d8%aa%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T13:09:09Z"
-    },
-    {
       "id": "4c990ed1e4c3cb59",
       "title": "The year wearables got creepy",
       "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when…",
@@ -316,17 +459,6 @@
       "published_at": "2026-12-23T13:00:00Z"
     },
     {
-      "id": "b6770467a0ace01a",
-      "title": "أفضل برامج إدارة البيانات وتحليلها في 2026: من Power BI وTableau إلى Excel.. أيها يناسب عملك؟",
-      "summary": "دليل عملي لأفضل برامج إدارة البيانات وتحليلها في 2026: Power BI وTableau وExcel وQlik وZoho Analytics وData Studio وKNIME، مع الأسعار والخيارات المجانية.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%88%d8%aa%d8%ad%d9%84%d9%8a%d9%84%d9%87%d8%a7-%d9%81%d9%8a-20",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T12:56:52Z"
-    },
-    {
       "id": "93451a405ddea559",
       "title": "Meta is glasslighting me on smart glasses privacy",
       "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…",
@@ -336,17 +468,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T12:30:00Z"
-    },
-    {
-      "id": "f5d457b783a125db",
-      "title": "خصومات وأولوية وحسومات غير مسبوقة.. كيف تخدم علاقة ماسك وهوانغ SpaceX وNvidia؟",
-      "summary": "Nvidia منحت SpaceX خصومات وأولوية في التسليم بحسب نيويورك تايمز، فيما تتجه شركة ماسك لشراء رقاقات بنحو 250 مليار دولار العام المقبل.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d8%b5%d9%88%d9%85%d8%a7%d8%aa-%d9%88%d8%a3%d9%88%d9%84%d9%88%d9%8a%d8%a9-%d9%88%d8%ad%d8%b3%d9%88%d9%85%d8%a7%d8%aa-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b3%d8%a8%d9%88%d9%82%d8%a9-%d9%83%d9%8a%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T12:07:48Z"
     },
     {
       "id": "3c7447fa84b629a7",
@@ -378,17 +499,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T12:00:00Z"
-    },
-    {
-      "id": "5f86f66a091574c6",
-      "title": "No human in the loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T12:00:00Z"
     },
@@ -470,17 +580,6 @@
       "published_at": "2026-12-23T10:45:00Z"
     },
     {
-      "id": "ac5efe5bdc3ed0de",
-      "title": "This $99 phone has a vibe-codable OS",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T10:39:56Z"
-    },
-    {
       "id": "fc6666aeee9a9752",
       "title": "OPPO تطلق هاتفي Reno17 و Reno17 F في إندونيسيا | المواصفات والأسعار",
       "summary": "أعلنت شركة OPPO يوم الأربعاء 23 ديسمبر إطلاق هاتفي OPPO Reno17 5G و OPPO Reno17 F 5G في إندونيسيا، بأسعار تبدأ من 8.999 مليون روبية إندونيسية ضمن عروض الإطلاق. يأتي ذلك بعد نحو شهر من إطلاق السلسلة في الصين بهاتفي…",
@@ -558,50 +657,6 @@
       "published_at": "2026-12-23T07:00:00Z"
     },
     {
-      "id": "5c3f852a1fc450d5",
-      "title": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
-      "summary": "خبر صحفي- أعلنت شركة Samsung Display أنها ستكشف عن لوحة QD-OLED جديدة لأجهزة التلفاز بذروة سطوع تبلغ 5200 شمعة، إلى جانب أول لوحة QD-OLED لديها بقياس 83 بوصة، وذلك في معرض CES 2027 بمدينة لاس فيجاس في يناير. بحسب…",
-      "url": "https://arabhardware.net/news/samsung-display-qd-oled-5200-nits",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T04:45:50Z"
-    },
-    {
-      "id": "557449ecd0473e0e",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-22T23:14:44Z"
-    },
-    {
-      "id": "778c92f475cfc820",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-22T22:54:35Z"
-    },
-    {
-      "id": "290ba9a262dc2142",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-22T22:30:19Z"
-    },
-    {
       "id": "4916f460d95c00c8",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -611,17 +666,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T21:13:30Z"
-    },
-    {
-      "id": "f6b859d10a89a30b",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-22T20:54:28Z"
     },
     {
       "id": "b364f0c034ed7c26",
@@ -635,17 +679,6 @@
       "published_at": "2026-12-22T20:43:51Z"
     },
     {
-      "id": "916cd0000e7494cd",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-22T20:30:45Z"
-    },
-    {
       "id": "b6247ea460f3fdc2",
       "title": "SpaceX recovered Starship and its booster together for the first time",
       "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
@@ -655,17 +688,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T20:30:12Z"
-    },
-    {
-      "id": "f45378f456cf56a9",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-22T19:55:05Z"
     },
     {
       "id": "7bba4c2ac99c554e",
@@ -710,28 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T15:45:15Z"
-    },
-    {
-      "id": "47faceabab2e388e",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T15:00:00Z"
-    },
-    {
-      "id": "55d207cb0ca7c29d",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T13:33:18Z"
     }
   ]
 }
