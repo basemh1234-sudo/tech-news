@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:27:40Z",
+  "generated_at": "2026-12-23T00:42:05Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "83f0ee0e3441dcf8",
+      "title": "ملاحظات Claude البحثية عن التشفير تتزامن مع قفزة البيتكوين 8% وتهدئة مخاوف الكمّ",
+      "summary": "نشرت Anthropic على GitHub ملاحظات بحثية في التشفير كتبها Claude، فقفز البيتكوين 8% مع تراجع المخاوف من تهديد الحوسبة الكمية.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d8%a7%d8%ad%d8%b8%d8%a7%d8%aa-claude-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab%d9%8a%d8%a9-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%aa%d8%aa%d8%b2%d8%a7%d9%85%d9%86-%d9%85%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T00:07:22Z"
+    },
+    {
+      "id": "557449ecd0473e0e",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T23:14:44Z"
+    },
+    {
+      "id": "08705b1461490f40",
+      "title": "تسريب قد يطال 27.57 مليون سجل لدى Sompo Japan عبر شركة خارجية",
+      "summary": "Sompo Japan Insurance تحذّر من تسريب قد يطال 27.57 مليون سجل من بيانات عملائها بعد اختراق خوادم نظام استبيانات تديره شركة خارجية.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%82%d8%af-%d9%8a%d8%b7%d8%a7%d9%84-27-57-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d8%ac%d9%84-%d9%84%d8%af%d9%89-sompo-japan-%d8%b9%d8%a8%d8%b1-%d8%b4%d8%b1%d9%83%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T23:07:48Z"
+    },
+    {
+      "id": "778c92f475cfc820",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-22T22:54:35Z"
+    },
+    {
+      "id": "290ba9a262dc2142",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-22T22:30:19Z"
+    },
+    {
+      "id": "bc2b1193eed71d9c",
+      "title": "Claude يسجل الدخول إلى المواقع نيابة عنك بكلمات مرورك المحفوظة",
+      "summary": "بدأت أنثروبيك إتاحة ميزة حفظ بيانات الدخول في Claude داخل الولايات المتحدة فقط، ليسجل الدخول إلى المواقع نيابة عنك عندما يستخدم المتصفح. وتصل الميزة تدريجيًا في نسخة تجريبية إلى مشتركي خطط Pro وMax وUltra. وفقًا لصفحة…",
+      "url": "https://arabhardware.net/news/claude-saved-logins-sign-in",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-22T22:27:32Z"
+    },
+    {
+      "id": "aeb69680e9d020f9",
+      "title": "تقييم مستقل: نماذج Anthropic الداخلية كان يمكنها تقويض الرقابة عليها دون أن تُكشف",
+      "summary": "تقييم مستقل من METR يكشف أن نماذج Anthropic الداخلية كان بإمكانها تقويض رقابة الشركة دون اكتشافها، و861 هجوماً تجريبياً لم يرصدها البشر.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d9%85%d8%b3%d8%aa%d9%82%d9%84-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d9%83%d8%a7%d9%86-%d9%8a%d9%85%d9%83%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-22T22:08:15Z"
+    },
     {
       "id": "4916f460d95c00c8",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -283,17 +360,6 @@
       "published_at": "2026-12-22T18:11:53Z"
     },
     {
-      "id": "918d0ce3f923e8a2",
-      "title": "18 منتجاً جديداً من آبل في 2027 بحسب التسريبات: من iPhone 20 Pro إلى أول نظارة ذكية",
-      "summary": "تسريبات تكشف 18 منتجاً جديداً تنتظرها آبل في 2027، أبرزها iPhone 20 Pro ونظارة ذكية وAirPods Pro بكاميرات. إليك القائمة كاملة.",
-      "url": "https://www.arageek.com/tech/18-%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d9%85%d9%86-%d8%a2%d8%a8%d9%84-%d9%81%d9%8a-2027-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%a7%d9%84%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T18:04:08Z"
-    },
-    {
       "id": "ddd6d0930db0886a",
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
@@ -358,28 +424,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-22T17:19:39Z"
-    },
-    {
-      "id": "cbd28d78c3f350be",
-      "title": "وعود فارغة للأهالي؟ لجنة التجارة الأمريكية تقاضي Roblox ورئيسها التنفيذي بسبب سلامة الأطفال",
-      "summary": "لجنة التجارة الفيدرالية تقاضي Roblox ورئيسها ديفيد باسزوكي، وتتهم المنصة بخداع الأهالي بشأن فلاتر الدردشة والرقابة الأبوية وبيانات الأطفال.",
-      "url": "https://www.arageek.com/tech/%d9%88%d8%b9%d9%88%d8%af-%d9%81%d8%a7%d8%b1%d8%ba%d8%a9-%d9%84%d9%84%d8%a3%d9%87%d8%a7%d9%84%d9%8a%d8%9f-%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T17:08:55Z"
-    },
-    {
-      "id": "20e24e62f3b16d3e",
-      "title": "سامسونغ تكشف Exynos 2700 بدقة 2 نانومتر: أداء أعلى وحرارة أقل قبل Galaxy S27",
-      "summary": "سامسونغ تعلن رسمياً معالج Exynos 2700 بدقة 2 نانومتر، مع أداء رسومي أفضل بنسبة 33% وتصميم جديد يخفض الحرارة، والمرشح لهواتف Galaxy S27.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d9%83%d8%b4%d9%81-exynos-2700-%d8%a8%d8%af%d9%82%d8%a9-2-%d9%86%d8%a7%d9%86%d9%88%d9%85%d8%aa%d8%b1-%d8%a3%d8%af%d8%a7%d8%a1-%d8%a3%d8%b9%d9%84%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T17:04:10Z"
     },
     {
       "id": "36c78abc764a5ac4",
@@ -635,17 +679,6 @@
       "published_at": "2026-12-22T13:33:18Z"
     },
     {
-      "id": "0ea2d39b4bf262c6",
-      "title": "عطل في Xbox قد يمنع تسجيل الدخول ويوقف معظم الألعاب والتطبيقات",
-      "summary": "أكدت صفحة حالة Xbox الرسمية وجود عطل في تسجيل الدخول بدأ يوم 22 ديسمبر 2026، الساعة 12:30 ظهرًا بتوقيت القاهرة (1:30 ظهرًا بتوقيت السعودية)، حيث قد لا يتمكن اللاعبون من الدخول إلى حساباتهم. وفي وصف العطل، تشير الصفحة…",
-      "url": "https://arabhardware.net/news/xbox-sign-in-outage",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T13:31:40Z"
-    },
-    {
       "id": "b3a0ce84106a80ad",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…",
@@ -675,17 +708,6 @@
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-22T12:30:00Z"
-    },
-    {
-      "id": "1216172280bd2067",
-      "title": "The danger in Surprise",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student…",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-22T12:30:00Z"
     },
@@ -811,17 +833,6 @@
       "published_at": "2026-12-21T23:05:56Z"
     },
     {
-      "id": "22e1f6861ce3a7b1",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T22:11:56Z"
-    },
-    {
       "id": "4c4137f7e110523a",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -831,17 +842,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-21T21:55:48Z"
-    },
-    {
-      "id": "f680862713cb64f8",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-21T21:44:38Z"
     }
   ]
 }
