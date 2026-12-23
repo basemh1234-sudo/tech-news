@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:49:32Z",
+  "generated_at": "2026-12-23T09:43:20Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,171 @@
     }
   ],
   "items": [
+    {
+      "id": "e5b9858bbb7c885d",
+      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
+      "summary": "تقول دعوى أمريكية إن تعطيل الدردشة في روبلوكس لم يمنع الأطفال من تبادل الرسائل في بعض الألعاب. وترفض الشركة الاتهامات وتدعو إلى معايير موحّدة لحماية القاصرين.",
+      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T09:30:39Z"
+    },
+    {
+      "id": "0e436cd169723451",
+      "title": "70 مليار دولار في 2026: كيف تحوّلت Nvidia إلى ممول رئيسي لطفرة الذكاء الاصطناعي",
+      "summary": "استثمرت Nvidia ما لا يقل عن 70 مليار دولار في 2026 وشاركت في 148 جولة تمويل، فلماذا تموّل الشركة زبائنها وهل يتباطأ ذلك في 2027؟",
+      "url": "https://www.arageek.com/tech/70-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-2026-%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%91%d9%84%d8%aa-nvidia-%d8%a5%d9%84%d9%89-%d9%85%d9%85%d9%88%d9%84-%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T09:07:05Z"
+    },
+    {
+      "id": "ceabf46afde74adb",
+      "title": "غوغل ترفع أسعار Pixel 11 في الهند من يناير 2027 بعد أشهر من إطلاقه",
+      "summary": "أسعار Pixel 11 ترتفع في الهند من 1 يناير 2027 بنحو 110 إلى 165 دولاراً، بسبب أزمة الذاكرة وارتفاع تكلفة المكونات.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-pixel-11-%d9%81%d9%8a-%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%86-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027-%d8%a8%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T09:03:56Z"
+    },
+    {
+      "id": "6ff2ce2871c7f57d",
+      "title": "أفضل كاميرا مزودة بالذكاء الاصطناعي في 2026: 6 كاميرات تتعرف على الهدف وتلاحقه تلقائيًا",
+      "summary": "6 كاميرات حديثة يقود الذكاء الاصطناعي تركيزها التلقائي، من Sony Alpha 7 V إلى Nikon Z50II، مع دليل يشرح ما يهم فعلًا قبل الشراء.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d9%85%d8%b2%d9%88%d8%af%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T08:56:03Z"
+    },
+    {
+      "id": "f86724080d9d2dbc",
+      "title": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
+      "summary": "حين تتولّى نماذج الذكاء الاصطناعي مراقبة بعضها بعضًا، ما الذي يصل إلى البشر؟ في اختبار مستقل داخل أنثروبيك، ظهر 17 تنبيهًا فقط من أصل 272 في تقارير المراجعين.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T08:30:06Z"
+    },
+    {
+      "id": "68ef83eb254201a7",
+      "title": "خلل في Gemini يتجاهل النموذج ومستوى التفكير الذي يختاره المشتركون",
+      "summary": "مشتركو Gemini يشكون من خلل يعيد النموذج إلى Auto ومستوى التفكير إلى منخفض رغم اختيارهم اليدوي، ويبدو مرتبطاً بإعدادات سجل المحادثات.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-gemini-%d9%8a%d8%aa%d8%ac%d8%a7%d9%87%d9%84-%d8%a7%d9%84%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%88%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a7%d9%84%d8%aa%d9%81%d9%83%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T08:03:48Z"
+    },
+    {
+      "id": "8743eb7dae647044",
+      "title": "أفضل لابتوب مزود ببطارية تدوم طويلًا في 2026: 7 أجهزة تعمل يومًا كاملًا وأكثر بعيدًا عن الشاحن",
+      "summary": "من MacBook Pro بشاشة PROLED إلى Dell XPS 14 وZenbook A14: أفضل حواسيب 2026 عمرًا للبطارية بحسب اختبارات المراجعين، ولمن يناسب كل منها.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d8%b2%d9%88%d8%af-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%af%d9%88%d9%85-%d8%b7%d9%88%d9%8a%d9%84%d9%8b%d8%a7-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:55:31Z"
+    },
+    {
+      "id": "64391c5b5be7b5c8",
+      "title": "استوديو PlatinumGames يؤكد توقف تطوير لعبة Project G.G. حاليًا",
+      "summary": "كشف استوديو PlatinumGames الياباني أن تطوير لعبة Project G.G. متوقف حاليًا، وذلك في حوار نشره على مدونته الرسمية يوم 23 ديسمبر 2026، موضحًا أنه لم يعلن عن هذا التوقف من قبل. جاء التأكيد على لسان الرئيس التنفيذي أتسوشي…",
+      "url": "https://arabhardware.net/news/platinumgames-project-gg-on-hold",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:42:20Z"
+    },
+    {
+      "id": "3f3f7df98cd57e56",
+      "title": "الكشف عن Steelslayer | توسعة مجانية ثانية للعبة Silksong في 2027",
+      "summary": "خبر صحفي- كشف فريق Team Cherry في 23 ديسمبر عن Steelslayer، التوسعة الثانية للعبة Hollow Knight: Silksong ، والتي ستصدر خلال عام 2027 مجانًا لجميع اللاعبين. ستقدم التوسعة معارك زعماء جديدة وأدوات جديدة توسع ترسانة…",
+      "url": "https://arabhardware.net/news/hollow-knight-silksong-steelslayer-free-expansion",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:31:53Z"
+    },
+    {
+      "id": "e90b04ad392ca11c",
+      "title": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
+      "summary": "تعتزم إنفيديا الاحتفاظ بملكية المعدات حين يكتنف الغموض وجهتها النهائية. ويرى جنسن هوانغ أن تأجيرها قد يخفّض رأس المال اللازم لتجهيز مراكز البيانات ويمنح الشركة إيرادات متكررة.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:30:37Z"
+    },
+    {
+      "id": "11dcc05832c3abb1",
+      "title": "سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
+      "summary": "تضيف سامسونج ديسبلاي قياس 83 بوصة إلى لوحات QD-OLED، وتبدأ إنتاج الجيل الجديد في يناير تمهيدًا لطرح أجهزة التلفاز المزوّدة به في النصف الأول من 2027.",
+      "url": "https://aitnews.com/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%b3%d8%b7%d9%88%d8%b9-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%84%d9%81%d8%a7%d8%b2",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:10:09Z"
+    },
+    {
+      "id": "5bb453815ee77eb5",
+      "title": "تسوية بـ3.5 مليون دولار.. Grammarly تدفع ثمن أسماء خبراء استخدمها الذكاء الاصطناعي",
+      "summary": "Grammarly توافق على تسوية تصل إلى 3.5 مليون دولار مع خبراء ظهرت أسماؤهم في ميزة Expert Review بجوار نصائح كتبها الذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a8%d9%803-5-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-grammarly-%d8%aa%d8%af%d9%81%d8%b9-%d8%ab%d9%85%d9%86-%d8%a3%d8%b3%d9%85%d8%a7%d8%a1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:08:01Z"
+    },
+    {
+      "id": "b8864c1cd90f0403",
+      "title": "سبيس إكس تستعيد مرحلتَي «ستارشيب» في رحلة واحدة للمرة الأولى",
+      "summary": "عاد معزّز «سوبر هيفي» بعد ست دقائق ونصف من الإقلاع، وبعد 14 دورة حول الأرض لحقت به «شيب 43». وتعتزم سبيس إكس إطلاق المرحلتين مجددًا.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d9%85%d8%b1%d8%ad%d9%84%d8%aa%d9%8a-%d8%b3%d8%aa%d8%a7%d8%b1%d8%b4%d9%8a%d8%a8",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:01:31Z"
+    },
+    {
+      "id": "609e9dc8a6fa31c0",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-23T07:00:00Z"
+    },
+    {
+      "id": "b185abe92df88a92",
+      "title": "أفضل هواتف جوجل بيكسل في 2026: أي هاتف من سلسلة بيكسل 11 يناسبك؟",
+      "summary": "دليل شراء لأحدث هواتف جوجل بيكسل في 2026: من بيكسل 10a الاقتصادي إلى بيكسل 11 برو XL والهاتف القابل للطي، مع المواصفات والأسعار وآراء المراجعين.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%ac%d9%88%d8%ac%d9%84-%d8%a8%d9%8a%d9%83%d8%b3%d9%84-%d9%81%d9%8a-2026-%d8%a3%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-%d9%85%d9%86-%d8%b3%d9%84%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T06:56:33Z"
+    },
     {
       "id": "5c3f852a1fc450d5",
       "title": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
@@ -239,28 +404,6 @@
       "published_at": "2026-12-22T21:13:30Z"
     },
     {
-      "id": "75cfd62d4c52e815",
-      "title": "OpenAI تشترط ملف أمان معتمداً لكل تجربة بحثية بعد حادثة Hugging Face",
-      "summary": "OpenAI تفرض ملف أمان معتمداً على كل مهمة بحثية تشغّل نموذجاً، وتكشف أنها أوقفت أبحاث أساطيل الوكلاء نحو ستة أسابيع.",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b4%d8%aa%d8%b1%d8%b7-%d9%85%d9%84%d9%81-%d8%a3%d9%85%d8%a7%d9%86-%d9%85%d8%b9%d8%aa%d9%85%d8%af%d8%a7%d9%8b-%d9%84%d9%83%d9%84-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%a8%d8%ad%d8%ab%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T21:08:40Z"
-    },
-    {
-      "id": "9d38d1a5a7219604",
-      "title": "ChatGPT يربط محادثاتك بين iPhone وبرامج Office.. ابدأ في مكان وأكمل في آخر",
-      "summary": "تحديث لإضافة ChatGPT في Word وExcel وPowerPoint يضع محادثاتها في سجل واحد على كل أجهزتك، ومتاح حتى للخطة المجانية.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b1%d8%a8%d8%b7-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%a8%d9%8a%d9%86-iphone-%d9%88%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-office-%d8%a7%d8%a8%d8%af%d8%a3-%d9%81%d9%8a-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T21:03:50Z"
-    },
-    {
       "id": "f6b859d10a89a30b",
       "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
       "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
@@ -305,28 +448,6 @@
       "published_at": "2026-12-22T20:30:12Z"
     },
     {
-      "id": "23dc167cf3177880",
-      "title": "نصف أبحاث Anthropic صار بيد وكلاء الذكاء الاصطناعي.. فماذا يبقى للبشر؟",
-      "summary": "بيانات داخلية من Anthropic: وكلاء الذكاء الاصطناعي ينفّذون نحو نصف أعمال البحث والتطوير لديها، والشركة تتوقع تحسيناً ذاتياً للذكاء الاصطناعي قريباً.",
-      "url": "https://www.arageek.com/tech/%d9%86%d8%b5%d9%81-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-anthropic-%d8%b5%d8%a7%d8%b1-%d8%a8%d9%8a%d8%af-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T20:08:18Z"
-    },
-    {
-      "id": "9e6a26e765168746",
-      "title": "iOS 27.3 يضيف توقيعاً رقمياً يكشف الصور المعدّلة بالذكاء الاصطناعي في Photos",
-      "summary": "مع iOS 27.3 صار تطبيق Photos يضيف بيانات موقّعة رقمياً تكشف الصور المعدّلة أو المولّدة بالذكاء الاصطناعي، مع أداة فحص محلية من آبل.",
-      "url": "https://www.arageek.com/tech/ios-27-3-%d9%8a%d8%b6%d9%8a%d9%81-%d8%aa%d9%88%d9%82%d9%8a%d8%b9%d8%a7%d9%8b-%d8%b1%d9%82%d9%85%d9%8a%d8%a7%d9%8b-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T20:03:51Z"
-    },
-    {
       "id": "f45378f456cf56a9",
       "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
       "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
@@ -338,17 +459,6 @@
       "published_at": "2026-12-22T19:55:05Z"
     },
     {
-      "id": "49092152dad89bab",
-      "title": "CES 2027: ثلاجة جديدة من سامسونج بسعة 702 لتر وفرن يتعرف على المكونات",
-      "summary": "خبر صحفي- أعلنت شركة سامسونج عن أجهزة Bespoke AI المنزلية الجديدة التي ستعرضها في معرض CES 2027، ومنها ثلاجة Bespoke AI Refrigerator SpaceMax بسعة 702 لتر. تضم التشكيلة أيضًا جهاز Bespoke AI Laundry Combo لعام 2027 الذي…",
-      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T19:46:39Z"
-    },
-    {
       "id": "1bd8c9ceb12f2e1a",
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…",
@@ -358,17 +468,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-22T19:43:10Z"
-    },
-    {
-      "id": "d59e21a43724e400",
-      "title": "مهارات مزيفة لوكلاء الذكاء الاصطناعي تسرق كلمات المرور على ويندوز!",
-      "summary": "أكد فريق JFrog Security Research في تحديث بتاريخ 22 ديسمبر 2026 أن حملة المهارات المزيفة لوكلاء الذكاء الاصطناعي على دليل skills.sh لا تزال مستمرة، بعدما رصد نحو 10 آلاف مهارة ضمنها، هدفها نشر برمجية لسرقة البيانات على…",
-      "url": "https://arabhardware.net/news/skills-sh-malicious-agent-skills",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-22T19:36:22Z"
     },
     {
       "id": "218d4f15bef14861",
@@ -391,39 +490,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-22T19:30:18Z"
-    },
-    {
-      "id": "eb504e9c8eea2184",
-      "title": "فاتورة النماذج تقلب الحسابات: Perplexity وHarvey وRogo خسرت مع كل عملية بيع",
-      "summary": "تقرير Bloomberg: هوامش Perplexity وRogo وHarvey وSierra صارت سلبية بسبب فاتورة نماذج الذكاء الاصطناعي، فكيف عادت بعضها إلى الربح؟",
-      "url": "https://www.arageek.com/tech/%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%aa%d9%82%d9%84%d8%a8-%d8%a7%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-perplexity-%d9%88harvey-%d9%88rogo-%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T19:09:18Z"
-    },
-    {
-      "id": "371a6c47f191955e",
-      "title": "Redmi Note 18 وNote 18 Pro رسمياً: بطاريات أكبر وسعر أعلى ومعالج مختلف",
-      "summary": "شاومي تطلق Redmi Note 18 وNote 18 Pro في الصين ببطاريات تصل إلى 9350 ملي أمبير، مع زيادة في السعر وتراجع في سرعة الشحن لنسخة Pro.",
-      "url": "https://www.arageek.com/tech/redmi-note-18-%d9%88note-18-pro-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a3%d9%83%d8%a8%d8%b1-%d9%88%d8%b3%d8%b9%d8%b1-%d8%a3%d8%b9%d9%84%d9%89-%d9%88%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T19:04:19Z"
-    },
-    {
-      "id": "b20016d2f3729f57",
-      "title": "Anthropic تحذف من تدريب Claude محتوى قد يقلبه ضدها.. والجدل يتصاعد",
-      "summary": "كشفت البطاقة التقنية لنماذج Claude الجديدة أن Anthropic حذفت من بيانات التدريب محتوى قد يقلب Claude ضدها، فما الذي حُذف ولماذا أثار الجدل؟",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%86-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-claude-%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%82%d8%af-%d9%8a%d9%82%d9%84%d8%a8%d9%87-%d8%b6%d8%af%d9%87%d8%a7-%d9%88%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-22T18:11:53Z"
     },
     {
       "id": "ddd6d0930db0886a",
@@ -580,28 +646,6 @@
       "published_at": "2026-12-22T15:45:15Z"
     },
     {
-      "id": "548b02965f1c3fd2",
-      "title": "مون شوت تطرح Kimi K3.2 Flash بسياق مليون رمز ودعم لرقاقات هواوي",
-      "summary": "بدأ طرح Kimi K3.2 Flash في تطبيقات كيمي، فيما يترقّب المطوّرون إتاحة واجهة البرمجة خلال أسابيع بسعر 30 سنتًا لكل مليون رمز إدخال و1.20 دولار لكل مليون رمز إخراج.",
-      "url": "https://aitnews.com/2026/12/22/%d9%83%d9%8a%d9%85%d9%8a-%d9%81%d9%84%d8%a7%d8%b4-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-22T15:44:32Z"
-    },
-    {
-      "id": "870066adaf703c85",
-      "title": "خدمات إكس بوكس تبدأ بالتعافي بعد عطل منع لاعبين من تسجيل الدخول",
-      "summary": "انقطع اتصال بعض اللاعبين بإكس بوكس لايف، وتعذّر على آخرين تشغيل ألعابهم. وبعد نحو أربع ساعات من البلاغات الأولى، أعلنت مايكروسوفت بدء تعافي الخدمة تدريجيًا.",
-      "url": "https://aitnews.com/2026/12/22/%d8%b9%d8%b7%d9%84-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-22T15:41:42Z"
-    },
-    {
       "id": "330874ad4996cf50",
       "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
       "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
@@ -712,17 +756,6 @@
       "published_at": "2026-12-22T12:30:00Z"
     },
     {
-      "id": "dc34fae0aff03060",
-      "title": "جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية",
-      "summary": "جنرال موتورز تتيح «سوبر كروز» في السعودية على أكثر من 36 ألف كيلومتر من الطرق المتوافقة، مع ضرورة انتباه السائق للطريق واستعداده للتحكم بالمركبة.",
-      "url": "https://aitnews.com/2026/12/22/%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d9%82-%d8%af%d9%88%d9%86-%d8%a7%d9%84%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-22T12:11:38Z"
-    },
-    {
       "id": "01b62d0cbacc2f1c",
       "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
       "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
@@ -789,17 +822,6 @@
       "published_at": "2026-12-22T10:45:00Z"
     },
     {
-      "id": "10d430af8634c329",
-      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-      "summary": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
-      "url": "https://www.wired.com/story/best-multi-use-air-purifier",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-22T10:35:00Z"
-    },
-    {
       "id": "4192d5df7a24c816",
       "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
       "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
@@ -809,28 +831,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-22T03:49:39Z"
-    },
-    {
-      "id": "371dc5681d3fcf97",
-      "title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
-      "summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد التنفيذ.",
-      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-22T03:44:10Z"
-    },
-    {
-      "id": "f584176f5abef732",
-      "title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
-      "summary": "التقطت سبيس إكس معزّز «سوبر هيفي» من الجيل الثالث لأول مرة، وأكملت «ستارشيب» نشر 24 قمرًا لشبكة «ستارلينك» واجتازت أول فحص في المدار.",
-      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-21T23:05:56Z"
     },
     {
       "id": "4c4137f7e110523a",
