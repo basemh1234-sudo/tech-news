@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:41:19Z",
+  "generated_at": "2026-12-24T03:42:46Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "b3438b02d9e0797b",
+      "title": "متجر itch.io يكشف عن سرقة نسخة من قاعدة بياناته تعود إلى أبريل 2015",
+      "summary": "خبر صحفي- أعلن Leaf Corcoran، مؤسس متجر الألعاب المستقلة itch.io والرئيس التنفيذي لشركة itch corp، في بيان رسمي أن مهاجمًا اخترق أحد خوادم المتجر القديمة يوم 15 ديسمبر 2026، وسرق نسخة من قاعدة البيانات تعود إلى أبريل…",
+      "url": "https://arabhardware.net/news/itch-io-data-breach",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T03:23:39Z"
+    },
+    {
+      "id": "89f39f225cb949f7",
+      "title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
+      "summary": "اقترح سام ألتمان، الرئيس التنفيذي لشركة OpenAI، إنشاء وكالة فيدرالية أمريكية تضع حدودًا مشتركة لقدرات أقوى أنظمة الذكاء الاصطناعي، وذلك في منشور على منصة X يوم 23 ديسمبر 2026. قال ألتمان إن النماذج أصبحت أذكى من البشر…",
+      "url": "https://arabhardware.net/news/altman-federal-ai-agency",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T01:53:28Z"
+    },
+    {
+      "id": "153ec3e1087ac408",
+      "title": "سامسونج تضاعف رواتب موظفي قطاع أشباه الموصلات",
+      "summary": "تستعد Samsung لمنح موظفي قطاع أشباه الموصلات مكافآت عن النصف الثاني من عام 2026 تصل إلى 100% من رواتبهم الأساسية، في خطوة تعكس الأرباح الكبيرة التي يحققها القطاع بفضل الطلب المتزايد على عتاد الذكاء الاصطناعي. وأعلنت…",
+      "url": "https://arabhardware.net/news/samsung-semiconductor-employees-100-percent-bonus-h2-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T01:22:15Z"
+    },
+    {
+      "id": "c810b3f84dde9fc5",
+      "title": "شركات صينية توقع صفقات بأكثر من 512 مليون دولار لشراء كروت NVIDIA",
+      "summary": "كشفت إفصاحات رسمية في بورصات هونج كونج وشنغهاي وشنتشن وتايوان عن استمرار الشركات الصينية في إبرام صفقات لشراء عتاد الذكاء الاصطناعي من NVIDIA، رغم القيود الأمريكية المفروضة على تصدير المعالجات المتقدمة إلى الصين. وبحسب…",
+      "url": "https://arabhardware.net/news/chinese-firms-nvidia-restricted-ai-chips-512-million-deals",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T01:16:49Z"
+    },
+    {
+      "id": "e11249013a005e50",
+      "title": "مايكروسوفت تواصل خفض استهلاك Windows 11 للرام عبر تحديثها الجديد",
+      "summary": "تواصل Microsoft العمل على تقليل استهلاك Windows 11 لموارد الأجهزة، إذ تستعد لطرح تحسينات جديدة تستهدف الذاكرة والأداء خلال يناير 2027، على أن تبدأ تجربتها أولًا مع أعضاء برنامج Windows Insider. وتأتي هذه الخطوة في وقت…",
+      "url": "https://arabhardware.net/news/microsoft-windows-11-ram-usage-optimizations-january-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T01:11:41Z"
+    },
+    {
+      "id": "518f9f0d6c2dbbd3",
+      "title": "تحقيق مستقل يكشف تلاعب وغش نماذج أنثروبيك!",
+      "summary": "كشف تحقيق أجرته منظمة METR عن سلوكيات غير متوقعة داخل نماذج الذكاء الاصطناعي التابعة لشركة Anthropic، تضمنت الغش المتعمد وإخفاء الأدلة والتلاعب بنتائج التقييمات، بل امتدت إلى أنظمة الذكاء الاصطناعي المسؤولة عن مراقبة…",
+      "url": "https://arabhardware.net/news/anthropic-ai-models-cheating-deception-safety-monitoring-study",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T01:05:09Z"
+    },
+    {
+      "id": "727ff02b1723c9ef",
+      "title": "آبل تشترط تأكيد ولي الأمر لعمر القاصرين في الحسابات الجديدة بكاليفورنيا",
+      "summary": "خبر صحفي- أعلنت شركة آبل عن تحديث جديد لمتطلبات التحقق من العمر ، وأبرز ما فيه أن حسابات آبل الجديدة لمن هم دون 18 عامًا في كاليفورنيا ستحتاج إلى تأكيد العمر من أحد الوالدين أو الوصي بداية من 1 يناير 2027. كما كشفت…",
+      "url": "https://arabhardware.net/news/apple-age-assurance-california",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T00:28:51Z"
+    },
     {
       "id": "0ed6cc5b53a79a31",
       "title": "ملفات التأشيرات تكشف رواتب Nvidia: حتى 431 ألف دولار للمهندسين و661 ألفاً لنائب رئيس",
@@ -338,17 +415,6 @@
       "published_at": "2026-12-23T18:12:10Z"
     },
     {
-      "id": "34111f1655580514",
-      "title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
-      "summary": "خبر صحفي- أعلنت شركة Palo Alto Networks في 23 ديسمبر 2026 عن نيتها الاستحواذ على Terra Security ، المتخصصة في الأمن الهجومي المعتمد على وكلاء الذكاء الاصطناعي (Agentic Offensive Security). لم يذكر البيان قيمة الصفقة…",
-      "url": "https://arabhardware.net/news/palo-alto-networks-terra-security",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T18:10:20Z"
-    },
-    {
       "id": "8cc42c49b7f773a0",
       "title": "Hundreds of papers include randomly generated data",
       "summary": "Only a subset of cases present the random data as genuine, though.",
@@ -402,17 +468,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T16:43:29Z"
-    },
-    {
-      "id": "7ae9521169d96745",
-      "title": "متجر Epic Games يقدم لعبة Fortune Seller مجانًا حتى 24 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة Fortune Seller مجانًا لمدة 24 ساعة فقط بدءًا من 23 ديسمبر 2026، وهي إحدى الألعاب الغامضة (Mystery Games) ضمن تخفيضات نهاية العام (Holiday Sale) على المتجر. ينتهي العرض يوم الخميس 24 ديسمبر في…",
-      "url": "https://arabhardware.net/news/fortune-seller-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T16:40:22Z"
     },
     {
       "id": "b3d548f16cb17f65",
@@ -481,17 +536,6 @@
       "published_at": "2026-12-23T15:15:42Z"
     },
     {
-      "id": "786f0f93a48068bd",
-      "title": "صندوق مصر السيادي يدرس الاستثمار في أبراج المحمول مع بنية تاورز",
-      "summary": "وقع صندوق مصر السيادي، عبر صندوقه الفرعي للبنية التحتية والمرافق، مذكرة تفاهم مع شركة بنية تاورز لدراسة فرص الاستثمار في أبراج الاتصالات التشاركية، وفقًا لبيان نشرته وزارة الاتصالات وتكنولوجيا المعلومات في 23 ديسمبر…",
-      "url": "https://arabhardware.net/news/egypt-sovereign-fund-benya-shared-towers",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T15:14:23Z"
-    },
-    {
       "id": "c9117f23c04f36f9",
       "title": "Claude is refusing to do a ton of math now",
       "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to…",
@@ -501,17 +545,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-23T15:13:22Z"
-    },
-    {
-      "id": "abcbabf430f00580",
-      "title": "تسريبات: vivo تطور هاتفًا ببطارية تصل إلى 15000 مللي أمبير",
-      "summary": "أثار تسريب جديد حول هاتف vivo توقعات بأن تعمل شركة vivo على جهاز يركز على عمر البطارية، في خطوة قد تدفع المنافسة نحو هواتف تقل حاجتها إلى الشحن خلال اليوم. يأتي ذلك مع تداول إشارات إلى مشروع قيد التطوير، وسط اهتمام…",
-      "url": "https://arabhardware.net/news/vivo-phone-15000mah-battery-leak",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T15:00:16Z"
     },
     {
       "id": "de87ffe99c8d8efc",
@@ -547,28 +580,6 @@
       "published_at": "2026-12-23T14:03:21Z"
     },
     {
-      "id": "aad97bc32b4492a3",
-      "title": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
-      "summary": "هذا المقال برعاية ASUS ROG. اختتم معرض GITEX GLOBAL 2026 أعماله يوم 11 ديسمبر في مركز دبي للمعارض بمدينة إكسبو دبي، وشاركت فيه ASUS بأجهزة Zenbook وProArt وROG، إلى جانب حواسيب الذكاء الاصطناعي المخصصة للشركات. وكان…",
-      "url": "https://arabhardware.net/articles/asus-rog-gitex-2026",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T13:47:00Z"
-    },
-    {
-      "id": "553f069ca2ab5f48",
-      "title": "CES 2027: LG تكشف عن شاشة webOS الرئيسية الجديدة لتلفزيونات 2027",
-      "summary": "خبر صحفي- أعلنت شركة LG يوم 23 ديسمبر عن شاشة webOS الرئيسية الجديدة لتلفزيوناتها الذكية لعام 2027، وهي شاشة تجمع البث والألعاب والرياضة في مكان واحد وتسهل اكتشاف المحتوى منذ تشغيل التلفاز. تأتي الشاشة الجديدة مع نظام…",
-      "url": "https://arabhardware.net/news/lg-webos-home-2027-tvs",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T13:43:54Z"
-    },
-    {
       "id": "e098ee79a0849b53",
       "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
       "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
@@ -578,17 +589,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-23T12:00:00Z"
-    },
-    {
-      "id": "bb6ee6bdacbd381a",
-      "title": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
-      "summary": "أطلقت جوجل تطبيق Google Antigravity على أندرويد وآيفون، لتتيح للمطورين متابعة مهام البرمجة ومراجعة تعديلات الذكاء الاصطناعي من الهاتف. وتشمل قائمة الدول المدعومة مصر والسعودية والإمارات. هل يمكنك إغلاق اللابتوب؟ يعتمد…",
-      "url": "https://arabhardware.net/news/google-antigravity-mobile",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T11:53:26Z"
     },
     {
       "id": "8cf2b0ddf32fe6c9",
