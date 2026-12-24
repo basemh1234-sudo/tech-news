@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:46:19Z",
+  "generated_at": "2026-12-24T15:39:53Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -74,6 +74,248 @@
   ],
   "items": [
     {
+      "id": "6591d4bc1d89af0f",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed…",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T15:30:00Z"
+    },
+    {
+      "id": "79fe8a2760770153",
+      "title": "OpenAI تستأنف استخدام EIM-1 داخليًا وتؤكد أن موظفًا أزال المراقبة",
+      "summary": "خبر صحفي- قررت شركة OpenAI استئناف الاستخدام الداخلي لنموذجها التجريبي EIM-1 بشروط أكثر صرامة بعد مراجعة كاملة، وفقًا لتحديث نشرته يوم 23 ديسمبر 2026 . وكانت الشركة قد أوقفت استخدام النموذج يوم 19 ديسمبر بسبب واقعة…",
+      "url": "https://arabhardware.net/news/openai-eim-1-internal-use-resumes",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T15:19:50Z"
+    },
+    {
+      "id": "87f354dc12edc837",
+      "title": "فاتورة حوسبة بـ90 مليار دولار في 2027 قد تدفع OpenAI إلى البورصة مبكراً",
+      "summary": "تقديرات The Information: فاتورة حوسبة OpenAI قد تبلغ 90 مليار دولار في 2027 وتصل إلى 160 ملياراً في 2028، ما يزيد الضغط نحو طرح أسهمها.",
+      "url": "https://www.arageek.com/tech/%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a8%d9%8090-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-2027-%d9%82%d8%af-%d8%aa%d8%af%d9%81%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T15:07:37Z"
+    },
+    {
+      "id": "dd38114b6061c27e",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-24T15:00:23Z"
+    },
+    {
+      "id": "a185b8617d747410",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T15:00:00Z"
+    },
+    {
+      "id": "b1367b3e8af57abd",
+      "title": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
+      "summary": "أكثر من 17 ألف طلب إلى نماذج الذكاء الاصطناعي خلال خمسة أيام. وتكشف سجلات خوادم المهاجمين كيف فوّضوا بعض القرارات إلى الوكلاء، وأين أخطأت هذه الأنظمة.",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:41:59Z"
+    },
+    {
+      "id": "c703102fa3049cf3",
+      "title": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
+      "summary": "أوقفت أستراليا مؤقتًا تسجيل الشركات إلكترونيًا ونموذج الإبلاغ عن الاحتيال، وأبقت خدمات صحية واجتماعية متاحة. ومن المقرّر أن تستأنف معظم المنصات المتأثرة عملها مطلع يناير.",
+      "url": "https://aitnews.com/2026/12/24/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:40:52Z"
+    },
+    {
+      "id": "c30eadf98eb2345b",
+      "title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
+      "summary": "مدّدت واشنطن وبكين الهدنة حتى يوليو 2027. وما زال القرار الصيني الخاص بتعليق ضوابط تصدير المعادن النادرة يحدّد يناير موعدًا لانتهاء التعليق.",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:40:17Z"
+    },
+    {
+      "id": "e65af8b41f21c859",
+      "title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
+      "summary": "رصد نظام المراقبة تعطيل المراجعة التلقائية ولم يُحِل الواقعة إلى البشر. وفي نتائج تحقيقها، راجعت OpenAI تفسيرها لسلوك الوكيل الذي قاد الفريق.",
+      "url": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:37:55Z"
+    },
+    {
+      "id": "85c828ad1e80e5c5",
+      "title": "رسالة من SEC تضيف مصطلح super intelligence إلى نشرة طرح Anthropic 27 مرة",
+      "summary": "رسالة من هيئة الأوراق المالية الأمريكية طلبت من Anthropic استخدام مصطلح super intelligence في نشرة طرح أسهمها، فعدّلت الشركة الوثيقة خلال أربعة أيام.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%86-sec-%d8%aa%d8%b6%d9%8a%d9%81-%d9%85%d8%b5%d8%b7%d9%84%d8%ad-super-intelligence-%d8%a5%d9%84%d9%89-%d9%86%d8%b4%d8%b1%d8%a9-%d8%b7%d8%b1%d8%ad-anthropic-27",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:07:44Z"
+    },
+    {
+      "id": "082a36a362a403a6",
+      "title": "ChatGPT يصنع المؤثرات الصوتية والموسيقى الخلفية لفيديوهاتك وألعابك بوصف نصي",
+      "summary": "أضافت OpenAI توليد الصوت إلى ChatGPT وCodex: مؤثرات وأجواء وموسيقى خلفية وكلام من وصف نصي، لكن بلا أغانٍ كاملة وللمشتركين فقط.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b5%d9%86%d8%b9-%d8%a7%d9%84%d9%85%d8%a4%d8%ab%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d8%a7%d9%84%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:03:55Z"
+    },
+    {
+      "id": "caf0e86708b87272",
+      "title": "بعدما كانت من أكبر شركات الألعاب والتقنية في العالم، ماذا حل بشركة أتاري في عالم اليوم؟",
+      "summary": "عندما كنت طفلاً صغيراً، كان كلّ ما أريده هو الهرب من الدروس والواجبات المنزلية واللعب قليلاً،…",
+      "url": "https://www.arageek.com/tech/atari-company-today",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T14:00:00Z"
+    },
+    {
+      "id": "4a01c5c302c8cfe1",
+      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية فورًا بسبب الخصوصية",
+      "summary": "حظرت محكمة أمستردام على شركة ميتا طرح نظاراتها الذكية للبيع في هولندا بأثر فوري، وذلك في حكم أصدرته يوم 24 ديسمبر ، بعد أن رأت أن استخدامها يهدد خصوصية الآخرين. يشمل الحظر طرازات ميتا نفسها والطرازات التي أصدرتها…",
+      "url": "https://arabhardware.net/news/meta-glasses-ban-netherlands",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T13:49:29Z"
+    },
+    {
+      "id": "b133896b5b68dcc8",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T13:45:26Z"
+    },
+    {
+      "id": "3fead39cf3ae66e4",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T13:08:03Z"
+    },
+    {
+      "id": "82ff387553e937cd",
+      "title": "محكمة هولندية توقف بيع نظارات Meta الذكية فوراً بسبب التصوير الخفي",
+      "summary": "أوقفت محكمة في أمستردام بيع نظارات Meta الذكية في هولندا فوراً، بعدما رأت أنها تسهّل تصوير الناس دون علمهم. إليك ما يعنيه الحكم.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a%d8%a9-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-meta-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T13:07:52Z"
+    },
+    {
+      "id": "7e8e62690e477f7e",
+      "title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئة",
+      "summary": "خبر صحفي- أعلنت هواوي رسميًا إطلاق سماعات HUAWEI FreeClip 2 Color Play في دولة الإمارات، لتواصل البناء على ما تتميز به سماعات HUAWEI FreeClip 2 من راحة استثنائية في الارتداء، وجودة صوت عالية، وإمكانات اتصال ذكية. وتأتي…",
+      "url": "https://arabhardware.net/news/huawei-freeclip-2-color-play",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T13:05:00Z"
+    },
+    {
+      "id": "cab8261b261fcb93",
+      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
+      "summary": "رأت محكمة أمستردام أن ضوء التسجيل في نظارات ميتا لا يكفي لتنبيه المارّة، وقيّدت استخدام تسجيلاتهم في تدريب الذكاء الاصطناعي. وتعتزم الشركة الاستئناف.",
+      "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-24T13:02:56Z"
+    },
+    {
+      "id": "f2c26ee0470ef618",
+      "title": "ADATA تكشف عن أحدث ابتكاراتها في الذكاء الاصطناعي خلال معرض CES 2027",
+      "summary": "خبر صحفي- تشارك ADATA في معرض CES 2027، المقرر إقامته خلال الفترة من 6 إلى 9 يناير المقبل في مدينة لاس فيغاس الأمريكية، تحت شعار \"Powering AI Possibilities\"، لاستعراض أحدث ابتكاراتها في مجال الذكاء الاصطناعي والتخزين…",
+      "url": "https://arabhardware.net/news/adata-new-products-ces-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T13:01:00Z"
+    },
+    {
+      "id": "289e601ed3661c5c",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-24T13:00:41Z"
+    },
+    {
+      "id": "ab1c2d3fe724f092",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful…",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T13:00:00Z"
+    },
+    {
+      "id": "fba9933573692456",
+      "title": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
+      "summary": "خبر صحفي- أعلنت شركة سامسونج للإلكترونيات اليوم أنها ستستعرض أحدث أجهزة Bespoke AI‏ خلال معرض CES® 2027‏، مقدّمةً ابتكارات صُمّمت لمساعدة المستخدمين على الاستفادة على نحو أفضل من المساحة والوقت في المنزل. وستُعرض…",
+      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027-ai",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T12:37:00Z"
+    },
+    {
       "id": "d3fe2b6c4a09614c",
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
@@ -94,6 +336,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-24T12:30:00Z"
+    },
+    {
+      "id": "3326a39f92c4724b",
+      "title": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
+      "summary": "أعلنت ASUS وMSI وLG قبل معرض CES 2027 عن 10 شاشات OLED للألعاب، واختيارك بينها يبدأ من ألعابك: دقة 4K لألعاب القصة، أو معدل تحديث مرتفع بمقاس 26.5 بوصة لألعاب التصويب، أو مقاس 45 أو 49 بوصة لعشاق الشاشات فائقة الاتساع.…",
+      "url": "https://arabhardware.net/articles/oled-gaming-monitors-ces-2027-comparison",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T12:26:30Z"
     },
     {
       "id": "aa9e805ca7d94923",
@@ -137,6 +390,17 @@
       "source": "The Verge",
       "source_ar": "ذا فيرج",
       "lang": "en",
+      "published_at": "2026-12-24T12:00:00Z"
+    },
+    {
+      "id": "94f59af239c62797",
+      "title": "أسعار هواتف سامسونج في مصر والسعودية والإمارات | سلسلتا Galaxy S وA",
+      "summary": "تبدأ أسعار هواتف سامسونج من سلسلتي Galaxy S وA في مصر من 9,270 جنيهًا لهاتف Galaxy A07s، وتصل إلى 112,700 جنيه لهاتف Galaxy S26 Ultra بسعة 1 تيرابايت، بحسب موقع سامسونج مصر في 24 ديسمبر 2026. وفي السعودية تبدأ الأسعار…",
+      "url": "https://arabhardware.net/articles/samsung-phone-prices-egypt-saudi-uae",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
       "published_at": "2026-12-24T12:00:00Z"
     },
     {
@@ -228,17 +492,6 @@
       "published_at": "2026-12-24T11:00:00Z"
     },
     {
-      "id": "b909c497bb9e2d49",
-      "title": "ما هي العملات المشفرة وكيف تعمل؟ شرح مبسط للمبتدئين",
-      "summary": "شرح مبسط لما هي العملات المشفرة وكيف تعمل سلسلة الكتل والتعدين والمحافظ، وكيف يبدأ المرء التداول بوعي بالمخاطر.",
-      "url": "https://www.arageek.com/tech/how-crypto-currency-work-ep1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T11:00:00Z"
-    },
-    {
       "id": "c709d8e2c5be81c3",
       "title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
       "summary": "قد يخوض السائق سباق الفورمولا 1 على الحلبة، بينما يتابع مهندسون في سويسرا بيانات سيارته لحظة بلحظة. خلف هذه المتابعة شبكة تصل السيارة وعمليات الفريق في موقع السباق بالمقر الرئيسي، وتساعد أصحاب القرار على العمل انطلاقًا…",
@@ -283,17 +536,6 @@
       "published_at": "2026-12-24T10:30:00Z"
     },
     {
-      "id": "d1bda739ce80eeb1",
-      "title": "Amazon تتخلى عن فيلم Artificial عن سام ألتمان بعد أن شاهده آندي جاسي",
-      "summary": "لماذا تخلّت Amazon عن فيلم Artificial الذي كلّف 45 مليون دولار ويصوّر سام ألتمان بصورة سلبية؟ القصة كما ترويها وول ستريت جورنال.",
-      "url": "https://www.arageek.com/tech/amazon-%d8%aa%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d9%81%d9%8a%d9%84%d9%85-artificial-%d8%b9%d9%86-%d8%b3%d8%a7%d9%85-%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d8%a8%d8%b9%d8%af-%d8%a3%d9%86-%d8%b4%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T10:07:30Z"
-    },
-    {
       "id": "2528fccfe9cc74d2",
       "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
       "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
@@ -316,118 +558,8 @@
       "published_at": "2026-12-24T09:59:58Z"
     },
     {
-      "id": "02f5dd7adf0f55c7",
-      "title": "ChatGPT وCodex يصنعان الصوت من وصف مكتوب: مؤثرات وموسيقى وكلام بالستيريو",
-      "summary": "أضافت OpenAI توليد الصوت إلى ChatGPT وCodex: مؤثرات وأصوات محيطة وموسيقى آلية وكلام من وصف نصي، مع حدود واضحة لما لا يفعله.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%88codex-%d9%8a%d8%b5%d9%86%d8%b9%d8%a7%d9%86-%d8%a7%d9%84%d8%b5%d9%88%d8%aa-%d9%85%d9%86-%d9%88%d8%b5%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8-%d9%85%d8%a4%d8%ab%d8%b1%d8%a7%d8%aa-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T09:08:14Z"
-    },
-    {
-      "id": "87ff6422a2749c02",
-      "title": "ChatGPT وCodex ينهيان الدعم الرسمي لأجهزة Mac بمعالجات Intel في 15 يناير 2027",
-      "summary": "تنهي OpenAI الدعم الرسمي لتطبيق ChatGPT وأدوات Codex على أجهزة Mac بمعالجات Intel في 15 يناير 2027، مع بقاء النسخ المثبتة تعمل.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%88codex-%d9%8a%d9%86%d9%87%d9%8a%d8%a7%d9%86-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-mac-%d8%a8%d9%85%d8%b9%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T09:03:57Z"
-    },
-    {
-      "id": "1e3a07f206fd6338",
-      "title": "Roblox تدفع 75 مليون دولار لتسوية قضية حماية الأطفال في تكساس",
-      "summary": "أعلن المدعي العام لولاية تكساس كين باكستون في 23 ديسمبر عن تسوية بقيمة 75 مليون دولار مع Roblox ، تُلزم منصة الألعاب بفرض قيود على الدردشة وتوفير أدوات رقابة أبوية أوسع. وتهدف التسوية إلى إنهاء دعوى رفعتها الولاية في…",
-      "url": "https://arabhardware.net/news/roblox-texas-75-million-settlement",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T09:00:17Z"
-    },
-    {
-      "id": "6bb5a92e398b9d4b",
-      "title": "Claude يصمم ويدجت هاتفك من وصف بسيط على iPhone وAndroid",
-      "summary": "تحديث جديد لتطبيق Claude يتيح لك وصف الويدجت الذي تريده فيبنيه لك، ويمكن وضعه على شاشة القفل ومركز التحكم في iPhone.",
-      "url": "https://www.arageek.com/tech/claude-%d9%8a%d8%b5%d9%85%d9%85-%d9%88%d9%8a%d8%af%d8%ac%d8%aa-%d9%87%d8%a7%d8%aa%d9%81%d9%83-%d9%85%d9%86-%d9%88%d8%b5%d9%81-%d8%a8%d8%b3%d9%8a%d8%b7-%d8%b9%d9%84%d9%89-iphone-%d9%88android",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T08:03:47Z"
-    },
-    {
-      "id": "e2b255e32dbf1c42",
-      "title": "Tencent تطلق نموذج Hy4.1 flash مفتوح الأوزان بنفس سعر Hy4 flash",
-      "summary": "أطلقت شركة Tencent نموذج الذكاء الاصطناعي Hy4.1 flash في 24 ديسمبر 2026، وأتاحت أوزانه للتنزيل على Hugging Face . يفهم النموذج النصوص والصور ويرد بالنص، مع نافذة سياق تصل إلى مليون رمز. يضم النموذج 220 مليار معلمة…",
-      "url": "https://arabhardware.net/news/tencent-hy4-1-flash-open-weight",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T07:58:54Z"
-    },
-    {
-      "id": "ce542f7d962bd65f",
-      "title": "شركة SK hynix تعتزم استثمار 10 مليارات دولار في الذكاء الاصطناعي",
-      "summary": "أعلنت شركة SK hynix الكورية الجنوبية أنها تعتزم استثمار 10 مليارات دولار، أي نحو 13.4 تريليون وون، في الذكاء الاصطناعي وأشباه الموصلات خلال عام 2027، وذلك في إفصاح نشرته بتاريخ 24 ديسمبر 2026. وافق مجلس إدارة الشركة على…",
-      "url": "https://arabhardware.net/news/sk-hynix-10-billion-ai-fund",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T04:55:46Z"
-    },
-    {
-      "id": "b3438b02d9e0797b",
-      "title": "متجر itch.io يكشف عن سرقة نسخة من قاعدة بياناته تعود إلى أبريل 2015",
-      "summary": "خبر صحفي- أعلن Leaf Corcoran، مؤسس متجر الألعاب المستقلة itch.io والرئيس التنفيذي لشركة itch corp، في بيان رسمي أن مهاجمًا اخترق أحد خوادم المتجر القديمة يوم 15 ديسمبر 2026، وسرق نسخة من قاعدة البيانات تعود إلى أبريل…",
-      "url": "https://arabhardware.net/news/itch-io-data-breach",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T03:23:39Z"
-    },
-    {
-      "id": "89f39f225cb949f7",
-      "title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
-      "summary": "اقترح سام ألتمان، الرئيس التنفيذي لشركة OpenAI، إنشاء وكالة فيدرالية أمريكية تضع حدودًا مشتركة لقدرات أقوى أنظمة الذكاء الاصطناعي، وذلك في منشور على منصة X يوم 23 ديسمبر 2026. قال ألتمان إن النماذج أصبحت أذكى من البشر…",
-      "url": "https://arabhardware.net/news/altman-federal-ai-agency",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T01:53:28Z"
-    },
-    {
-      "id": "153ec3e1087ac408",
-      "title": "سامسونج تضاعف رواتب موظفي قطاع أشباه الموصلات",
-      "summary": "تستعد Samsung لمنح موظفي قطاع أشباه الموصلات مكافآت عن النصف الثاني من عام 2026 تصل إلى 100% من رواتبهم الأساسية، في خطوة تعكس الأرباح الكبيرة التي يحققها القطاع بفضل الطلب المتزايد على عتاد الذكاء الاصطناعي. وأعلنت…",
-      "url": "https://arabhardware.net/news/samsung-semiconductor-employees-100-percent-bonus-h2-2026",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T01:22:15Z"
-    },
-    {
-      "id": "c810b3f84dde9fc5",
-      "title": "شركات صينية توقع صفقات بأكثر من 512 مليون دولار لشراء كروت NVIDIA",
-      "summary": "كشفت إفصاحات رسمية في بورصات هونج كونج وشنغهاي وشنتشن وتايوان عن استمرار الشركات الصينية في إبرام صفقات لشراء عتاد الذكاء الاصطناعي من NVIDIA، رغم القيود الأمريكية المفروضة على تصدير المعالجات المتقدمة إلى الصين. وبحسب…",
-      "url": "https://arabhardware.net/news/chinese-firms-nvidia-restricted-ai-chips-512-million-deals",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T01:16:49Z"
-    },
-    {
       "id": "33c0dfa01d9f2189",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
       "source_id": "arstechnica",
@@ -580,17 +712,6 @@
       "published_at": "2026-12-23T17:20:38Z"
     },
     {
-      "id": "d792a4a29f42d8c1",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung…",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T16:46:55Z"
-    },
-    {
       "id": "208aef7a332faa93",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
@@ -602,50 +723,6 @@
       "published_at": "2026-12-23T16:43:29Z"
     },
     {
-      "id": "b3d548f16cb17f65",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T16:07:21Z"
-    },
-    {
-      "id": "fee685afe811fd49",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T16:01:07Z"
-    },
-    {
-      "id": "9e1c06b45fc583cd",
-      "title": "2026, shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So…",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T16:00:00Z"
-    },
-    {
-      "id": "53cfc2c5e08f0d46",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T15:34:47Z"
-    },
-    {
       "id": "5d1b26b5d52d8c2e",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
@@ -655,6 +732,17 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T14:24:32Z"
+    },
+    {
+      "id": "943f64601c17aba6",
+      "title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
+      "summary": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في مكوّنات هذه الآلات.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T13:13:14Z"
     },
     {
       "id": "e098ee79a0849b53",
@@ -690,6 +778,50 @@
       "published_at": "2026-12-23T11:30:00Z"
     },
     {
+      "id": "6997010678c6dfce",
+      "title": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
+      "summary": "جامعة أبوظبي تعلن حصولها على براءتي اختراع لإدارة قواعد البيانات الكمومية وإعادة تهيئة الدوائر الإلكترونية عن بُعد، ليرتفع رصيدها إلى 41 براءة.",
+      "url": "https://aitnews.com/2026/12/23/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T10:00:50Z"
+    },
+    {
+      "id": "e5b9858bbb7c885d",
+      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
+      "summary": "تقول دعوى أمريكية إن تعطيل الدردشة في روبلوكس لم يمنع الأطفال من تبادل الرسائل في بعض الألعاب. وترفض الشركة الاتهامات وتدعو إلى معايير موحّدة لحماية القاصرين.",
+      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T09:30:39Z"
+    },
+    {
+      "id": "f86724080d9d2dbc",
+      "title": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
+      "summary": "حين تتولّى نماذج الذكاء الاصطناعي مراقبة بعضها بعضًا، ما الذي يصل إلى البشر؟ في اختبار مستقل داخل أنثروبيك، ظهر 17 تنبيهًا فقط من أصل 272 في تقارير المراجعين.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T08:30:06Z"
+    },
+    {
+      "id": "e90b04ad392ca11c",
+      "title": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
+      "summary": "تعتزم إنفيديا الاحتفاظ بملكية المعدات حين يكتنف الغموض وجهتها النهائية. ويرى جنسن هوانغ أن تأجيرها قد يخفّض رأس المال اللازم لتجهيز مراكز البيانات ويمنح الشركة إيرادات متكررة.",
+      "url": "https://aitnews.com/2026/12/23/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-23T07:30:37Z"
+    },
+    {
       "id": "4916f460d95c00c8",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -710,28 +842,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T20:43:51Z"
-    },
-    {
-      "id": "b6247ea460f3fdc2",
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T20:30:12Z"
-    },
-    {
-      "id": "7bba4c2ac99c554e",
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T17:21:13Z"
     }
   ]
 }
