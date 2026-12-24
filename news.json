@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:34:26Z",
+  "generated_at": "2026-12-24T21:27:53Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,94 @@
   ],
   "items": [
     {
+      "id": "b111a9cf24119d7d",
+      "title": "وكلاء ARTEX انتحلوا صفة عقيد أمريكي واستهدفوا 51 جهة حكومية",
+      "summary": "تقرير SOCRadar يكشف خمس حملات بإطار ARTEX: وكلاء ذكاء اصطناعي انتحلوا هويات عسكرية واخترقوا موردين دفاعيين أمريكيين.",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-artex-%d8%a7%d9%86%d8%aa%d8%ad%d9%84%d9%88%d8%a7-%d8%b5%d9%81%d8%a9-%d8%b9%d9%82%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b3%d8%aa%d9%87%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T21:08:09Z"
+    },
+    {
+      "id": "23f498d4fadd467e",
+      "title": "Oppo Reno 17 يبدأ رحلته العالمية من إندونيسيا ببطارية 8000 ملي أمبير",
+      "summary": "أوبو تطرح Oppo Reno 17 وReno 17 F في إندونيسيا وتفتح الحجز في الهند: بطارية 8000 ملي أمبير وثلاث كاميرات خلفية بدقة 50 ميغابكسل.",
+      "url": "https://www.arageek.com/tech/oppo-reno-17-%d9%8a%d8%a8%d8%af%d8%a3-%d8%b1%d8%ad%d9%84%d8%aa%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%85%d9%86-%d8%a5%d9%86%d8%af%d9%88%d9%86%d9%8a%d8%b3%d9%8a%d8%a7-%d8%a8%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T21:03:54Z"
+    },
+    {
+      "id": "eee90d47585bc671",
+      "title": "ترامب سيوقّع قانون قيود رقائق الذكاء الاصطناعي رغم تحذيره من مشاكل كثيرة",
+      "summary": "ترامب يعلن أنه لن يستخدم الفيتو ضد قانون قيود تصدير رقائق الذكاء الاصطناعي الذي أقره الكونغرس بالإجماع، والصين تتوعد بإجراءات مضادة.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%b3%d9%8a%d9%88%d9%82%d9%91%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%82%d9%8a%d9%88%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T20:09:02Z"
+    },
+    {
+      "id": "d195d03e6856ee0c",
+      "title": "خلل في NVIDIA app قد يعيد فهرسة لقطاتك كلها بعد لقطة شاشة واحدة",
+      "summary": "بلاغ من مستخدم: طبقة NVIDIA app قد تعيد فهرسة آلاف لقطات الشاشة عند كل تشغيل وتكتب نحو 30 غيغابايت على قرص SSD. إليك طريقة الفحص والحل المؤقت.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-nvidia-app-%d9%82%d8%af-%d9%8a%d8%b9%d9%8a%d8%af-%d9%81%d9%87%d8%b1%d8%b3%d8%a9-%d9%84%d9%82%d8%b7%d8%a7%d8%aa%d9%83-%d9%83%d9%84%d9%87%d8%a7-%d8%a8%d8%b9%d8%af-%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T20:04:03Z"
+    },
+    {
+      "id": "e8541100cbdf7cd9",
+      "title": "بنوك كبرى تحذّر: إذا منحت وكيل ذكاء اصطناعي حسابك فأنت مسؤول عن خسائره",
+      "summary": "وكلاء الذكاء الاصطناعي يدخلون حساباتك البنكية، والبنوك ترد: لا تشارك كلمة السر، وأنت مسؤول عن أي خسائر بعد منحهم الوصول.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d9%86%d9%88%d9%83-%d9%83%d8%a8%d8%b1%d9%89-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d8%a5%d8%b0%d8%a7-%d9%85%d9%86%d8%ad%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T19:09:47Z"
+    },
+    {
+      "id": "a4b4527fee12b559",
+      "title": "عطل جديد في Spotify ليلة عيد الميلاد يوقف تشغيل الأغاني لدى مستخدمين في عدة مناطق",
+      "summary": "تعرضت خدمة Spotify لعطل في 24 ديسمبر أوقف تشغيل الموسيقى وأربك التطبيق، وهو العطل الثاني خلال الشهر. إليك ما حدث وما يجب فعله.",
+      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-spotify-%d9%84%d9%8a%d9%84%d8%a9-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%8a%d9%88%d9%82%d9%81-%d8%aa%d8%b4%d8%ba",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T19:04:47Z"
+    },
+    {
+      "id": "c88849d0e935bfcc",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-24T18:44:38Z"
+    },
+    {
+      "id": "6d5b009222822d6c",
+      "title": "ما هو تداول العملات الرقمية خارج السوق OTC؟",
+      "summary": "للتداول المالي تفاصيل كثيرة يصعب علينا معرفتها منذ البداية فالتداول بصفة عامّة مجال واسع ويتطلّب المعرفة…",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d9%87%d9%88-%d8%aa%d8%af%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b3%d9%88%d9%82-ot",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T18:30:00Z"
+    },
+    {
       "id": "1c14c98b7e0cfbe3",
       "title": "وو يونغهوي يغادر ByteDance بعد أسبوعين من تولي الرئيس التنفيذي قيادة Seed",
       "summary": "وو يونغهوي، الباحث السابق في DeepMind وأحد عقول Gemini، يغادر ByteDance بعد أسبوعين من تولي ليانغ روبو قيادة قسم Seed للذكاء الاصطناعي.",
@@ -107,6 +195,17 @@
       "published_at": "2026-12-24T18:00:00Z"
     },
     {
+      "id": "f6a645aabb41b51c",
+      "title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
+      "summary": "خبر صحفي- حذرت شركة PaperCut يوم 24 ديسمبر 2026 من هجمات معقدة متعددة الخطوات مولدة بالذكاء الاصطناعي تستهدف برنامجي إدارة الطباعة PaperCut NG وPaperCut MF، وذلك في إشعار مسبق بتحديث أمني يصدر يوم 29 ديسمبر. تلقت الشركة…",
+      "url": "https://arabhardware.net/news/papercut-ai-assisted-attacks-warning",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T17:57:16Z"
+    },
+    {
       "id": "110fb5612fd76846",
       "title": "اختراق يطال KFC اليابان قبيل الكريسماس وبيانات حتى 17.45 مليون شخص معرضة",
       "summary": "KFC اليابان تكشف اختراق خدمة سحابية لطرف ثالث قد يطال بيانات حتى 17.45 مليون عميل وموظف، قبيل ليلة الكريسماس أكثر أيامها ازدحاماً.",
@@ -116,17 +215,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-24T17:07:59Z"
-    },
-    {
-      "id": "830207d1b6eb6b3e",
-      "title": "أجهزة Galaxy Tab وiPad وOnePlus Pad التي تفقد دعم التحديثات في 2027",
-      "summary": "تنتهي تحديثات الأمان لأجهزة Galaxy Tab S8 في فبراير 2027، ومعها أجهزة لوحية من OnePlus ولينوفو، و5 أجهزة iPad بلا تحديث كبير.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-galaxy-tab-%d9%88ipad-%d9%88oneplus-pad-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%81%d9%82%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T17:04:22Z"
     },
     {
       "id": "ff5b40b3e41cf568",
@@ -149,28 +237,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T16:26:48Z"
-    },
-    {
-      "id": "6023d001ac1404aa",
-      "title": "Google تختبر إعلانات يشرحها Gemini داخل إجابات البحث بالذكاء الاصطناعي",
-      "summary": "Google تختبر إعلانات Intentional Discovery داخل AI Overviews وAI Mode، يشرح فيها Gemini لماذا يناسبك منتج معلن عنه.",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d9%8a%d8%b4%d8%b1%d8%ad%d9%87%d8%a7-gemini-%d8%af%d8%a7%d8%ae%d9%84-%d8%a5%d8%ac%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T16:08:24Z"
-    },
-    {
-      "id": "40970213e78aa6a2",
-      "title": "WhatsApp يضيف قفلاً ثانياً لمحادثاتك: تشفير مقاوم للحواسيب الكمية",
-      "summary": "بدأ WhatsApp طرح تشفير مقاوم للحوسبة الكمية في المحادثات الفردية على Android وiOS والويب، يعمل تلقائياً دون أي إعداد. هذا ما يتغير لك.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b6%d9%8a%d9%81-%d9%82%d9%81%d9%84%d8%a7%d9%8b-%d8%ab%d8%a7%d9%86%d9%8a%d8%a7%d9%8b-%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T16:04:50Z"
     },
     {
       "id": "f04b1baec72bcfd8",
@@ -217,17 +283,6 @@
       "published_at": "2026-12-24T15:19:50Z"
     },
     {
-      "id": "87f354dc12edc837",
-      "title": "فاتورة حوسبة بـ90 مليار دولار في 2027 قد تدفع OpenAI إلى البورصة مبكراً",
-      "summary": "تقديرات The Information: فاتورة حوسبة OpenAI قد تبلغ 90 مليار دولار في 2027 وتصل إلى 160 ملياراً في 2028، ما يزيد الضغط نحو طرح أسهمها.",
-      "url": "https://www.arageek.com/tech/%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a8%d9%8090-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-2027-%d9%82%d8%af-%d8%aa%d8%af%d9%81%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T15:07:37Z"
-    },
-    {
       "id": "dd38114b6061c27e",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "summary": "Watching Earth from spacecraft to understand what living planets look like.",
@@ -248,39 +303,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "id": "85c828ad1e80e5c5",
-      "title": "رسالة من SEC تضيف مصطلح super intelligence إلى نشرة طرح Anthropic 27 مرة",
-      "summary": "رسالة من هيئة الأوراق المالية الأمريكية طلبت من Anthropic استخدام مصطلح super intelligence في نشرة طرح أسهمها، فعدّلت الشركة الوثيقة خلال أربعة أيام.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%86-sec-%d8%aa%d8%b6%d9%8a%d9%81-%d9%85%d8%b5%d8%b7%d9%84%d8%ad-super-intelligence-%d8%a5%d9%84%d9%89-%d9%86%d8%b4%d8%b1%d8%a9-%d8%b7%d8%b1%d8%ad-anthropic-27",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:07:44Z"
-    },
-    {
-      "id": "082a36a362a403a6",
-      "title": "ChatGPT يصنع المؤثرات الصوتية والموسيقى الخلفية لفيديوهاتك وألعابك بوصف نصي",
-      "summary": "أضافت OpenAI توليد الصوت إلى ChatGPT وCodex: مؤثرات وأجواء وموسيقى خلفية وكلام من وصف نصي، لكن بلا أغانٍ كاملة وللمشتركين فقط.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%b5%d9%86%d8%b9-%d8%a7%d9%84%d9%85%d8%a4%d8%ab%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d8%a7%d9%84%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:03:55Z"
-    },
-    {
-      "id": "caf0e86708b87272",
-      "title": "بعدما كانت من أكبر شركات الألعاب والتقنية في العالم، ماذا حل بشركة أتاري في عالم اليوم؟",
-      "summary": "عندما كنت طفلاً صغيراً، كان كلّ ما أريده هو الهرب من الدروس والواجبات المنزلية واللعب قليلاً،…",
-      "url": "https://www.arageek.com/tech/atari-company-today",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:00:00Z"
     },
     {
       "id": "4a01c5c302c8cfe1",
@@ -492,17 +514,6 @@
       "published_at": "2026-12-24T11:00:00Z"
     },
     {
-      "id": "c709d8e2c5be81c3",
-      "title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
-      "summary": "قد يخوض السائق سباق الفورمولا 1 على الحلبة، بينما يتابع مهندسون في سويسرا بيانات سيارته لحظة بلحظة. خلف هذه المتابعة شبكة تصل السيارة وعمليات الفريق في موقع السباق بالمقر الرئيسي، وتساعد أصحاب القرار على العمل انطلاقًا…",
-      "url": "https://arabhardware.net/articles/extreme-networks-formula-one-interview",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T10:51:00Z"
-    },
-    {
       "id": "c6c13b2872e9ceff",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to…",
@@ -677,17 +688,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T17:22:03Z"
-    },
-    {
-      "id": "c601667daafe2426",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "summary": "Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One. Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps. This…",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T17:20:38Z"
     },
     {
       "id": "208aef7a332faa93",
