@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:39:53Z",
+  "generated_at": "2026-12-24T18:34:26Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "arageek",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "1c14c98b7e0cfbe3",
+      "title": "وو يونغهوي يغادر ByteDance بعد أسبوعين من تولي الرئيس التنفيذي قيادة Seed",
+      "summary": "وو يونغهوي، الباحث السابق في DeepMind وأحد عقول Gemini، يغادر ByteDance بعد أسبوعين من تولي ليانغ روبو قيادة قسم Seed للذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%88-%d9%8a%d9%88%d9%86%d8%ba%d9%87%d9%88%d9%8a-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-bytedance-%d8%a8%d8%b9%d8%af-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d9%86-%d9%85%d9%86-%d8%aa%d9%88%d9%84%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T18:08:28Z"
+    },
+    {
+      "id": "7b87509e1024f6b6",
+      "title": "شاشة رقيقة تلتصق بالجلد كالوشم المؤقت.. جامعة طوكيو تحوّل الساعد إلى شاشة",
+      "summary": "باحثون في جامعة طوكيو يطورون شاشة تلتصق بالجلد كالوشم المؤقت، أنحف من شعرة الإنسان، وقد تعرض بياناتك الصحية على ذراعك دون ساعة.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%a7%d8%b4%d8%a9-%d8%b1%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d9%84%d8%aa%d8%b5%d9%82-%d8%a8%d8%a7%d9%84%d8%ac%d9%84%d8%af-%d9%83%d8%a7%d9%84%d9%88%d8%b4%d9%85-%d8%a7%d9%84%d9%85%d8%a4%d9%82%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T18:04:58Z"
+    },
+    {
+      "id": "9eea104e6f7cb666",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T18:00:00Z"
+    },
+    {
+      "id": "110fb5612fd76846",
+      "title": "اختراق يطال KFC اليابان قبيل الكريسماس وبيانات حتى 17.45 مليون شخص معرضة",
+      "summary": "KFC اليابان تكشف اختراق خدمة سحابية لطرف ثالث قد يطال بيانات حتى 17.45 مليون عميل وموظف، قبيل ليلة الكريسماس أكثر أيامها ازدحاماً.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d8%b7%d8%a7%d9%84-kfc-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d9%82%d8%a8%d9%8a%d9%84-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3-%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T17:07:59Z"
+    },
+    {
+      "id": "830207d1b6eb6b3e",
+      "title": "أجهزة Galaxy Tab وiPad وOnePlus Pad التي تفقد دعم التحديثات في 2027",
+      "summary": "تنتهي تحديثات الأمان لأجهزة Galaxy Tab S8 في فبراير 2027، ومعها أجهزة لوحية من OnePlus ولينوفو، و5 أجهزة iPad بلا تحديث كبير.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-galaxy-tab-%d9%88ipad-%d9%88oneplus-pad-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%81%d9%82%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T17:04:22Z"
+    },
+    {
+      "id": "ff5b40b3e41cf568",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T16:38:02Z"
+    },
+    {
+      "id": "db29379b8ad08a40",
+      "title": "لعبة Sea of Stars مجانًا على متجر Epic Games حتى 25 ديسمبر",
+      "summary": "أتاح متجر Epic Games لعبة Sea of Stars: Sunset Edition مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً يوم 24 ديسمبر 2026 بتوقيت القاهرة، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
+      "url": "https://arabhardware.net/news/sea-of-stars-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T16:26:48Z"
+    },
+    {
+      "id": "6023d001ac1404aa",
+      "title": "Google تختبر إعلانات يشرحها Gemini داخل إجابات البحث بالذكاء الاصطناعي",
+      "summary": "Google تختبر إعلانات Intentional Discovery داخل AI Overviews وAI Mode، يشرح فيها Gemini لماذا يناسبك منتج معلن عنه.",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d9%8a%d8%b4%d8%b1%d8%ad%d9%87%d8%a7-gemini-%d8%af%d8%a7%d8%ae%d9%84-%d8%a5%d8%ac%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T16:08:24Z"
+    },
+    {
+      "id": "40970213e78aa6a2",
+      "title": "WhatsApp يضيف قفلاً ثانياً لمحادثاتك: تشفير مقاوم للحواسيب الكمية",
+      "summary": "بدأ WhatsApp طرح تشفير مقاوم للحوسبة الكمية في المحادثات الفردية على Android وiOS والويب، يعمل تلقائياً دون أي إعداد. هذا ما يتغير لك.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b6%d9%8a%d9%81-%d9%82%d9%81%d9%84%d8%a7%d9%8b-%d8%ab%d8%a7%d9%86%d9%8a%d8%a7%d9%8b-%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa%d9%83-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T16:04:50Z"
+    },
+    {
+      "id": "f04b1baec72bcfd8",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T16:01:28Z"
+    },
+    {
+      "id": "62bc3d8a33c84b0d",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T15:40:17Z"
+    },
     {
       "id": "6591d4bc1d89af0f",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
@@ -127,50 +248,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "id": "b1367b3e8af57abd",
-      "title": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
-      "summary": "أكثر من 17 ألف طلب إلى نماذج الذكاء الاصطناعي خلال خمسة أيام. وتكشف سجلات خوادم المهاجمين كيف فوّضوا بعض القرارات إلى الوكلاء، وأين أخطأت هذه الأنظمة.",
-      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:41:59Z"
-    },
-    {
-      "id": "c703102fa3049cf3",
-      "title": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
-      "summary": "أوقفت أستراليا مؤقتًا تسجيل الشركات إلكترونيًا ونموذج الإبلاغ عن الاحتيال، وأبقت خدمات صحية واجتماعية متاحة. ومن المقرّر أن تستأنف معظم المنصات المتأثرة عملها مطلع يناير.",
-      "url": "https://aitnews.com/2026/12/24/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:40:52Z"
-    },
-    {
-      "id": "c30eadf98eb2345b",
-      "title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
-      "summary": "مدّدت واشنطن وبكين الهدنة حتى يوليو 2027. وما زال القرار الصيني الخاص بتعليق ضوابط تصدير المعادن النادرة يحدّد يناير موعدًا لانتهاء التعليق.",
-      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:40:17Z"
-    },
-    {
-      "id": "e65af8b41f21c859",
-      "title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
-      "summary": "رصد نظام المراقبة تعطيل المراجعة التلقائية ولم يُحِل الواقعة إلى البشر. وفي نتائج تحقيقها، راجعت OpenAI تفسيرها لسلوك الوكيل الذي قاد الفريق.",
-      "url": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-24T14:37:55Z"
     },
     {
       "id": "85c828ad1e80e5c5",
@@ -239,17 +316,6 @@
       "published_at": "2026-12-24T13:08:03Z"
     },
     {
-      "id": "82ff387553e937cd",
-      "title": "محكمة هولندية توقف بيع نظارات Meta الذكية فوراً بسبب التصوير الخفي",
-      "summary": "أوقفت محكمة في أمستردام بيع نظارات Meta الذكية في هولندا فوراً، بعدما رأت أنها تسهّل تصوير الناس دون علمهم. إليك ما يعنيه الحكم.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a%d8%a9-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-meta-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T13:07:52Z"
-    },
-    {
       "id": "7e8e62690e477f7e",
       "title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئة",
       "summary": "خبر صحفي- أعلنت هواوي رسميًا إطلاق سماعات HUAWEI FreeClip 2 Color Play في دولة الإمارات، لتواصل البناء على ما تتميز به سماعات HUAWEI FreeClip 2 من راحة استثنائية في الارتداء، وجودة صوت عالية، وإمكانات اتصال ذكية. وتأتي…",
@@ -259,17 +325,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T13:05:00Z"
-    },
-    {
-      "id": "cab8261b261fcb93",
-      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
-      "summary": "رأت محكمة أمستردام أن ضوء التسجيل في نظارات ميتا لا يكفي لتنبيه المارّة، وقيّدت استخدام تسجيلاتهم في تدريب الذكاء الاصطناعي. وتعتزم الشركة الاستئناف.",
-      "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-24T13:02:56Z"
     },
     {
       "id": "f2c26ee0470ef618",
@@ -327,17 +382,6 @@
       "published_at": "2026-12-24T12:34:55Z"
     },
     {
-      "id": "4db8c70dfc5260f9",
-      "title": "هل ستقضي React Native على مستقبل خبراء الأندرويد استديو؟",
-      "summary": "هل تساءلت يوماً كيف يمكن لتطبيقات مسنجر.. فيسبوك.. انستغرام وبينتريست وغيرها أن تكون بتلك المرونة والسرعة…",
-      "url": "https://www.arageek.com/tech/why-learn-react-native",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T12:30:00Z"
-    },
-    {
       "id": "3326a39f92c4724b",
       "title": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
       "summary": "أعلنت ASUS وMSI وLG قبل معرض CES 2027 عن 10 شاشات OLED للألعاب، واختيارك بينها يبدأ من ألعابك: دقة 4K لألعاب القصة، أو معدل تحديث مرتفع بمقاس 26.5 بوصة لألعاب التصويب، أو مقاس 45 أو 49 بوصة لعشاق الشاشات فائقة الاتساع.…",
@@ -347,28 +391,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T12:26:30Z"
-    },
-    {
-      "id": "aa9e805ca7d94923",
-      "title": "محادثات القراصنة مع وكلائهم تنكشف: Microsoft ترصد هجمات ذكاء اصطناعي بـ30 دولاراً",
-      "summary": "Microsoft تحلل مئات الخوادم المكشوفة للمهاجمين وتكشف كيف يدير وكلاء الذكاء الاصطناعي الهجمات، ولماذا صارت تكلفتها زهيدة إلى هذا الحد.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%85%d8%b9-%d9%88%d9%83%d9%84%d8%a7%d8%a6%d9%87%d9%85-%d8%aa%d9%86%d9%83%d8%b4%d9%81-microsoft-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T12:10:23Z"
-    },
-    {
-      "id": "dce4578d933de65c",
-      "title": "تسريب جديد: iPhone 20 أنحف وأخف من iPhone 18 مع بطارية أكبر ونظام MagSafe جديد",
-      "summary": "يقول تسريب جديد إن iPhone 20 العادي قد يأتي أنحف وأخف من iPhone 18 مع بطارية أكبر وMagSafe بحلقتين من المغناطيس. إليك التفاصيل وموعد الإطلاق المتوقع.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-iphone-20-%d8%a3%d9%86%d8%ad%d9%81-%d9%88%d8%a3%d8%ae%d9%81-%d9%85%d9%86-iphone-18-%d9%85%d8%b9-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T12:03:42Z"
     },
     {
       "id": "aafe310c8cb1fbad",
@@ -435,28 +457,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-24T11:27:03Z"
-    },
-    {
-      "id": "d2cf3711a8a15a6c",
-      "title": "هجمات الذكاء الاصطناعي تعيد الشركات إلى الورق وسهم Xerox يتضاعف في أيام",
-      "summary": "سهم Xerox يرتفع بنحو 110% في خمسة أيام، بعدما بدأت شركات تطبع سجلاتها الحساسة احتياطاً من هجمات الذكاء الاصطناعي الإلكترونية.",
-      "url": "https://www.arageek.com/tech/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T11:07:53Z"
-    },
-    {
-      "id": "a88cf7485c478ad8",
-      "title": "تقطيع وجودة منخفضة على YouTube.. شكاوى من عدة دول والإنترنت ليس السبب",
-      "summary": "مستخدمو YouTube يشتكون من تحميل بطيء وتقطيع مستمر وجودة منخفضة رغم سرعة اتصالهم، والشكاوى تمتد إلى عدة دول دون تعليق من غوغل.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b7%d9%8a%d8%b9-%d9%88%d8%ac%d9%88%d8%af%d8%a9-%d9%85%d9%86%d8%ae%d9%81%d8%b6%d8%a9-%d8%b9%d9%84%d9%89-youtube-%d8%b4%d9%83%d8%a7%d9%88%d9%89-%d9%85%d9%86-%d8%b9%d8%af%d8%a9-%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T11:04:46Z"
     },
     {
       "id": "8700ad9459306e1c",
@@ -547,17 +547,6 @@
       "published_at": "2026-12-24T10:00:00Z"
     },
     {
-      "id": "96d2f4322e78b918",
-      "title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
-      "summary": "خبر صحفي- أعلنت شركة OpenAI في 23 ديسمبر 2026 عن إضافة توليد الصوت إلى ChatGPT وCodex ، لإنشاء المؤثرات الصوتية والأصوات المحيطة والكلام والموسيقى بالأوامر النصية، لكن دون غناء. تولد الميزة صوت ستيريو عالي الدقة لمقاطع…",
-      "url": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T09:59:58Z"
-    },
-    {
       "id": "33c0dfa01d9f2189",
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -646,17 +635,6 @@
       "published_at": "2026-12-23T18:51:10Z"
     },
     {
-      "id": "ea6ebd9266ec09da",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the…",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T18:47:35Z"
-    },
-    {
       "id": "576ea6697707df7b",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "summary": "Without good prompts, AI writes too many words too quickly.",
@@ -723,28 +701,6 @@
       "published_at": "2026-12-23T16:43:29Z"
     },
     {
-      "id": "5d1b26b5d52d8c2e",
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T14:24:32Z"
-    },
-    {
-      "id": "943f64601c17aba6",
-      "title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
-      "summary": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في مكوّنات هذه الآلات.",
-      "url": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-23T13:13:14Z"
-    },
-    {
       "id": "e098ee79a0849b53",
       "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
       "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
@@ -776,72 +732,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-23T11:30:00Z"
-    },
-    {
-      "id": "6997010678c6dfce",
-      "title": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
-      "summary": "جامعة أبوظبي تعلن حصولها على براءتي اختراع لإدارة قواعد البيانات الكمومية وإعادة تهيئة الدوائر الإلكترونية عن بُعد، ليرتفع رصيدها إلى 41 براءة.",
-      "url": "https://aitnews.com/2026/12/23/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-23T10:00:50Z"
-    },
-    {
-      "id": "e5b9858bbb7c885d",
-      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
-      "summary": "تقول دعوى أمريكية إن تعطيل الدردشة في روبلوكس لم يمنع الأطفال من تبادل الرسائل في بعض الألعاب. وترفض الشركة الاتهامات وتدعو إلى معايير موحّدة لحماية القاصرين.",
-      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-23T09:30:39Z"
-    },
-    {
-      "id": "f86724080d9d2dbc",
-      "title": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
-      "summary": "حين تتولّى نماذج الذكاء الاصطناعي مراقبة بعضها بعضًا، ما الذي يصل إلى البشر؟ في اختبار مستقل داخل أنثروبيك، ظهر 17 تنبيهًا فقط من أصل 272 في تقارير المراجعين.",
-      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-23T08:30:06Z"
-    },
-    {
-      "id": "e90b04ad392ca11c",
-      "title": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
-      "summary": "تعتزم إنفيديا الاحتفاظ بملكية المعدات حين يكتنف الغموض وجهتها النهائية. ويرى جنسن هوانغ أن تأجيرها قد يخفّض رأس المال اللازم لتجهيز مراكز البيانات ويمنح الشركة إيرادات متكررة.",
-      "url": "https://aitnews.com/2026/12/23/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-23T07:30:37Z"
-    },
-    {
-      "id": "4916f460d95c00c8",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T21:13:30Z"
-    },
-    {
-      "id": "b364f0c034ed7c26",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T20:43:51Z"
     }
   ]
 }
