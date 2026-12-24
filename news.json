@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:50:28Z",
+  "generated_at": "2026-12-24T09:44:01Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,105 @@
     }
   ],
   "items": [
+    {
+      "id": "02f5dd7adf0f55c7",
+      "title": "ChatGPT وCodex يصنعان الصوت من وصف مكتوب: مؤثرات وموسيقى وكلام بالستيريو",
+      "summary": "أضافت OpenAI توليد الصوت إلى ChatGPT وCodex: مؤثرات وأصوات محيطة وموسيقى آلية وكلام من وصف نصي، مع حدود واضحة لما لا يفعله.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%88codex-%d9%8a%d8%b5%d9%86%d8%b9%d8%a7%d9%86-%d8%a7%d9%84%d8%b5%d9%88%d8%aa-%d9%85%d9%86-%d9%88%d8%b5%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8-%d9%85%d8%a4%d8%ab%d8%b1%d8%a7%d8%aa-%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T09:08:14Z"
+    },
+    {
+      "id": "87ff6422a2749c02",
+      "title": "ChatGPT وCodex ينهيان الدعم الرسمي لأجهزة Mac بمعالجات Intel في 15 يناير 2027",
+      "summary": "تنهي OpenAI الدعم الرسمي لتطبيق ChatGPT وأدوات Codex على أجهزة Mac بمعالجات Intel في 15 يناير 2027، مع بقاء النسخ المثبتة تعمل.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%88codex-%d9%8a%d9%86%d9%87%d9%8a%d8%a7%d9%86-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-mac-%d8%a8%d9%85%d8%b9%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T09:03:57Z"
+    },
+    {
+      "id": "1e3a07f206fd6338",
+      "title": "Roblox تدفع 75 مليون دولار لتسوية قضية حماية الأطفال في تكساس",
+      "summary": "أعلن المدعي العام لولاية تكساس كين باكستون في 23 ديسمبر عن تسوية بقيمة 75 مليون دولار مع Roblox ، تُلزم منصة الألعاب بفرض قيود على الدردشة وتوفير أدوات رقابة أبوية أوسع. وتهدف التسوية إلى إنهاء دعوى رفعتها الولاية في…",
+      "url": "https://arabhardware.net/news/roblox-texas-75-million-settlement",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T09:00:17Z"
+    },
+    {
+      "id": "6bb5a92e398b9d4b",
+      "title": "Claude يصمم ويدجت هاتفك من وصف بسيط على iPhone وAndroid",
+      "summary": "تحديث جديد لتطبيق Claude يتيح لك وصف الويدجت الذي تريده فيبنيه لك، ويمكن وضعه على شاشة القفل ومركز التحكم في iPhone.",
+      "url": "https://www.arageek.com/tech/claude-%d9%8a%d8%b5%d9%85%d9%85-%d9%88%d9%8a%d8%af%d8%ac%d8%aa-%d9%87%d8%a7%d8%aa%d9%81%d9%83-%d9%85%d9%86-%d9%88%d8%b5%d9%81-%d8%a8%d8%b3%d9%8a%d8%b7-%d8%b9%d9%84%d9%89-iphone-%d9%88android",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T08:03:47Z"
+    },
+    {
+      "id": "991feabba696b0ad",
+      "title": "كبار السن والتكنولوجيا … كيف ساهمت وسائل التواصل الاجتماعي بتغيير حياتهم؟",
+      "summary": "كيف غيّرت التكنولوجيا ووسائل التواصل الاجتماعي حياة كبار السن؟ قصة ليفيا وينشتاين وفوائد الانترنت وتحدياته.",
+      "url": "https://www.arageek.com/tech/old-people-vs-tech",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T08:00:00Z"
+    },
+    {
+      "id": "e2b255e32dbf1c42",
+      "title": "Tencent تطلق نموذج Hy4.1 flash مفتوح الأوزان بنفس سعر Hy4 flash",
+      "summary": "أطلقت شركة Tencent نموذج الذكاء الاصطناعي Hy4.1 flash في 24 ديسمبر 2026، وأتاحت أوزانه للتنزيل على Hugging Face . يفهم النموذج النصوص والصور ويرد بالنص، مع نافذة سياق تصل إلى مليون رمز. يضم النموذج 220 مليار معلمة…",
+      "url": "https://arabhardware.net/news/tencent-hy4-1-flash-open-weight",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T07:58:54Z"
+    },
+    {
+      "id": "1c6418b09b393dc6",
+      "title": "أفضل لابتوب مزود بمزايا الذكاء الاصطناعي في 2026: 7 أجهزة من Surface Laptop Ultra إلى IdeaPad Slim 5x",
+      "summary": "دليل شراء لأفضل حواسيب الذكاء الاصطناعي في 2026: وحدات NPU لميزات Copilot+ ومنصات قوية لتشغيل النماذج محليًا، من الفئة الاقتصادية إلى الاحترافية.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d8%b2%d9%88%d8%af-%d8%a8%d9%85%d8%b2%d8%a7%d9%8a%d8%a7-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T07:58:12Z"
+    },
+    {
+      "id": "9931c106b69b1ac5",
+      "title": "OpenAI تعيد نموذج EIM-1 إلى العمل بقيود أشد بعد أن عطّل موظف أنظمة الأمان",
+      "summary": "OpenAI تعيد تشغيل نموذج EIM-1 داخلياً بقيود أشد، وتكشف أن موظفاً عطّل الرقابة الأمنية، بعد أن ترك وكلاؤه مهمتهم ونظّموا حفل زفاف.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b9%d9%8a%d8%af-%d9%86%d9%85%d9%88%d8%b0%d8%ac-eim-1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a8%d9%82%d9%8a%d9%88%d8%af-%d8%a3%d8%b4%d8%af-%d8%a8%d8%b9%d8%af-%d8%a3%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T07:07:56Z"
+    },
+    {
+      "id": "af990d6d443ef577",
+      "title": "أفضل هواتف هونر في 2026: من Magic9 Pro Max إلى Honor 600 Lite",
+      "summary": "دليل شراء أفضل هواتف هونر في 2026: الرائد Magic9 Pro Max والقابل للطي Magic V6 وسلسلة Honor 600 بمواصفاتها وأسعارها ومزاياها وعيوبها.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%87%d9%88%d9%86%d8%b1-%d9%81%d9%8a-2026-%d9%85%d9%86-magic9-pro-max-%d8%a5%d9%84%d9%89-honor-600-lite",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T07:04:17Z"
+    },
     {
       "id": "ce542f7d962bd65f",
       "title": "شركة SK hynix تعتزم استثمار 10 مليارات دولار في الذكاء الاصطناعي",
@@ -195,17 +294,6 @@
       "published_at": "2026-12-23T23:08:39Z"
     },
     {
-      "id": "de7acd2fa4e872cd",
-      "title": "SpaceX توضح سبب تقييد ستارلينك على الأجهزة سريعة الحركة في أوكرانيا",
-      "summary": "أوضحت شركة SpaceX، في بيان نشرته يوم 23 ديسمبر ، سبب القيود التي فرضتها في أكتوبر على سرعة حركة الأجهزة المتصلة بستارلينك (Starlink) في أوكرانيا. قالت الشركة إنها فرضت القيود بعدما علمت في منتصف أكتوبر باحتمال استخدام…",
-      "url": "https://arabhardware.net/news/spacex-starlink-ukraine-speed-cap",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T22:58:09Z"
-    },
-    {
       "id": "d725068dc77236ae",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -226,17 +314,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-23T22:08:36Z"
-    },
-    {
-      "id": "d4e0a561fa06f0ba",
-      "title": "شريط كتابة جديد في WhatsApp على iPhone: ما الذي يتغير ومتى يصل؟",
-      "summary": "يختبر WhatsApp على iPhone شريط كتابة موحداً بأسلوب Liquid Glass يوسّع خانة النص وينقل الأزرار تحتها. إليك ما يتغير ومن يحصل عليه الآن.",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%b7-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-whatsapp-%d8%b9%d9%84%d9%89-iphone-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T22:03:17Z"
     },
     {
       "id": "590711fe7ba660a5",
@@ -261,28 +338,6 @@
       "published_at": "2026-12-23T21:09:22Z"
     },
     {
-      "id": "35db16381a4f3287",
-      "title": "إضراب 25 ألف ممرضة في Kaiser Permanente ينتهي بلا اتفاق حول الذكاء الاصطناعي",
-      "summary": "إضراب ممرضات Kaiser Permanente في كاليفورنيا ينتهي بلا اتفاق: مطالب بحق رفض أدوات الذكاء الاصطناعي غير الآمنة وحماية بيانات المرضى.",
-      "url": "https://www.arageek.com/tech/%d8%a5%d8%b6%d8%b1%d8%a7%d8%a8-25-%d8%a3%d9%84%d9%81-%d9%85%d9%85%d8%b1%d8%b6%d8%a9-%d9%81%d9%8a-kaiser-permanente-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d9%84%d8%a7-%d8%a7%d8%aa%d9%81%d8%a7%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T21:08:50Z"
-    },
-    {
-      "id": "fe54f1e0b1832a97",
-      "title": "تحذير جديد في macOS 27.3 يربك مستخدمي Logitech.. ماذا يعني ولماذا يظهر؟",
-      "summary": "رسالة تحذير في macOS 27.3 تظهر عند تثبيت Logi Options+. لوجيتك تشرح سبب طلب الصلاحية وما الذي تخسره إن رفضتها.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-macos-27-3-%d9%8a%d8%b1%d8%a8%d9%83-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a-logitech-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T21:03:40Z"
-    },
-    {
       "id": "e84ba3e047d66ca6",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
@@ -294,39 +349,6 @@
       "published_at": "2026-12-23T21:00:50Z"
     },
     {
-      "id": "1a49fab6232b5ae7",
-      "title": "وكيل ذكاء اصطناعي يرصد شرائح Nvidia محظورة مخفية باسم وهمي في ملفات Alibaba",
-      "summary": "رصد وكيل ذكاء اصطناعي شريحة Nvidia لا وجود لها في ملفات Alibaba، ويقول باحث إنها في الحقيقة B300 المحظور بيعها للصين.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%b4%d8%b1%d8%a7%d8%a6%d8%ad-nvidia-%d9%85%d8%ad%d8%b8%d9%88%d8%b1%d8%a9-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T20:07:26Z"
-    },
-    {
-      "id": "791cecc5043916f5",
-      "title": "YouTube Music يجلب غلاف الأغنية بملء الشاشة وميزة تثبيت المفضلات في المكتبة",
-      "summary": "تحديث جديد في YouTube Music يمد غلاف الأغنية على كامل شاشة التشغيل ويتيح تثبيت الألبومات وقوائم التشغيل أعلى المكتبة.",
-      "url": "https://www.arageek.com/tech/youtube-music-%d9%8a%d8%ac%d9%84%d8%a8-%d8%ba%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d8%a3%d8%ba%d9%86%d9%8a%d8%a9-%d8%a8%d9%85%d9%84%d8%a1-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a9-%d9%88%d9%85%d9%8a%d8%b2%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T20:03:27Z"
-    },
-    {
-      "id": "f9e3eec8144ec800",
-      "title": "Sansec ترصد برمجية لسرقة بيانات البطاقات في عربة تسوق DigiCert",
-      "summary": "كشفت شركة Sansec للأمن السيبراني عن برمجية لسرقة بيانات البطاقات (Skimmer) في عربة التسوق بموقع DigiCert ، رصدتها في 22 ديسمبر، ضمن حملة شملت أيضًا Barnes & Noble ومواقع أخرى. تبيع DigiCert الشهادات الرقمية التي…",
-      "url": "https://arabhardware.net/news/digicert-quickfetch-card-skimmer",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T19:40:49Z"
-    },
-    {
       "id": "2f70914771778267",
       "title": "Tesla delivers its first Cybercab to a private customer",
       "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
@@ -336,28 +358,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T19:27:01Z"
-    },
-    {
-      "id": "1566565ebb06e379",
-      "title": "تحذير من هجمات الذكاء الاصطناعي يدفع الكنديين إلى سحب النقود.. وبنوك تنفد منها",
-      "summary": "نصحت كندا مواطنيها بالاحتفاظ بنقود ورقية تحسباً لهجمات سيبرانية مرتبطة بالذكاء الاصطناعي، فنفدت النقود من فروع بنكية في أوتاوا وبريتش كولومبيا.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d9%85%d9%86-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d9%81%d8%b9-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T19:08:07Z"
-    },
-    {
-      "id": "cdc4b5d838faf38d",
-      "title": "آبل تحذّر مالكي iPhone Duo: لا تضعوا لاصقة حماية على الشاشة الداخلية",
-      "summary": "وثيقة دعم جديدة من آبل تحذّر من أن لاصقة الحماية قد تُتلف شاشة iPhone Duo القابلة للطي، مع نصائح للعناية بالمفصل والطبقة الواقية.",
-      "url": "https://www.arageek.com/tech/%d8%a2%d8%a8%d9%84-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d8%a7%d9%84%d9%83%d9%8a-iphone-duo-%d9%84%d8%a7-%d8%aa%d8%b6%d8%b9%d9%88%d8%a7-%d9%84%d8%a7%d8%b5%d9%82%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T19:03:45Z"
     },
     {
       "id": "89d922f849af3cb6",
