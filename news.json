@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:44:01Z",
+  "generated_at": "2026-12-24T12:46:19Z",
   "sources": [
     {
       "id": "verge",
@@ -49,7 +49,7 @@
       "site": "https://www.aitnews.com",
       "ok": false,
       "count": 0,
-      "error": "HTTP 403"
+      "error": "The read operation timed out"
     },
     {
       "id": "arageek",
@@ -73,6 +73,248 @@
     }
   ],
   "items": [
+    {
+      "id": "d3fe2b6c4a09614c",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T12:34:55Z"
+    },
+    {
+      "id": "4db8c70dfc5260f9",
+      "title": "هل ستقضي React Native على مستقبل خبراء الأندرويد استديو؟",
+      "summary": "هل تساءلت يوماً كيف يمكن لتطبيقات مسنجر.. فيسبوك.. انستغرام وبينتريست وغيرها أن تكون بتلك المرونة والسرعة…",
+      "url": "https://www.arageek.com/tech/why-learn-react-native",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T12:30:00Z"
+    },
+    {
+      "id": "aa9e805ca7d94923",
+      "title": "محادثات القراصنة مع وكلائهم تنكشف: Microsoft ترصد هجمات ذكاء اصطناعي بـ30 دولاراً",
+      "summary": "Microsoft تحلل مئات الخوادم المكشوفة للمهاجمين وتكشف كيف يدير وكلاء الذكاء الاصطناعي الهجمات، ولماذا صارت تكلفتها زهيدة إلى هذا الحد.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%85%d8%b9-%d9%88%d9%83%d9%84%d8%a7%d8%a6%d9%87%d9%85-%d8%aa%d9%86%d9%83%d8%b4%d9%81-microsoft-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T12:10:23Z"
+    },
+    {
+      "id": "dce4578d933de65c",
+      "title": "تسريب جديد: iPhone 20 أنحف وأخف من iPhone 18 مع بطارية أكبر ونظام MagSafe جديد",
+      "summary": "يقول تسريب جديد إن iPhone 20 العادي قد يأتي أنحف وأخف من iPhone 18 مع بطارية أكبر وMagSafe بحلقتين من المغناطيس. إليك التفاصيل وموعد الإطلاق المتوقع.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-iphone-20-%d8%a3%d9%86%d8%ad%d9%81-%d9%88%d8%a3%d8%ae%d9%81-%d9%85%d9%86-iphone-18-%d9%85%d8%b9-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T12:03:42Z"
+    },
+    {
+      "id": "aafe310c8cb1fbad",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-24T12:00:10Z"
+    },
+    {
+      "id": "09e303ba25330b19",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T12:00:00Z"
+    },
+    {
+      "id": "3dcccd80b641a271",
+      "title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
+      "summary": "كشفت شركة OPPO اليوم 24 ديسمبر عن هاتف OPPO A7 Ultra في الصين ببطارية سعتها 12000 مللي أمبير، وهي الأكبر في هواتف الشركة حتى الآن، وبسعر رسمي يبدأ من 3099 يوانًا. كانت OPPO قد وصلت إلى 10000 مللي أمبير في أغسطس الماضي…",
+      "url": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T11:30:38Z"
+    },
+    {
+      "id": "903e0a00338cf9bb",
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T11:30:00Z"
+    },
+    {
+      "id": "26f2346d576e1194",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The…",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T11:27:03Z"
+    },
+    {
+      "id": "d2cf3711a8a15a6c",
+      "title": "هجمات الذكاء الاصطناعي تعيد الشركات إلى الورق وسهم Xerox يتضاعف في أيام",
+      "summary": "سهم Xerox يرتفع بنحو 110% في خمسة أيام، بعدما بدأت شركات تطبع سجلاتها الحساسة احتياطاً من هجمات الذكاء الاصطناعي الإلكترونية.",
+      "url": "https://www.arageek.com/tech/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T11:07:53Z"
+    },
+    {
+      "id": "a88cf7485c478ad8",
+      "title": "تقطيع وجودة منخفضة على YouTube.. شكاوى من عدة دول والإنترنت ليس السبب",
+      "summary": "مستخدمو YouTube يشتكون من تحميل بطيء وتقطيع مستمر وجودة منخفضة رغم سرعة اتصالهم، والشكاوى تمتد إلى عدة دول دون تعليق من غوغل.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b7%d9%8a%d8%b9-%d9%88%d8%ac%d9%88%d8%af%d8%a9-%d9%85%d9%86%d8%ae%d9%81%d8%b6%d8%a9-%d8%b9%d9%84%d9%89-youtube-%d8%b4%d9%83%d8%a7%d9%88%d9%89-%d9%85%d9%86-%d8%b9%d8%af%d8%a9-%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T11:04:46Z"
+    },
+    {
+      "id": "8700ad9459306e1c",
+      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T11:02:00Z"
+    },
+    {
+      "id": "4969faa513c659ee",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T11:00:00Z"
+    },
+    {
+      "id": "862d51c21f0d9333",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T11:00:00Z"
+    },
+    {
+      "id": "b909c497bb9e2d49",
+      "title": "ما هي العملات المشفرة وكيف تعمل؟ شرح مبسط للمبتدئين",
+      "summary": "شرح مبسط لما هي العملات المشفرة وكيف تعمل سلسلة الكتل والتعدين والمحافظ، وكيف يبدأ المرء التداول بوعي بالمخاطر.",
+      "url": "https://www.arageek.com/tech/how-crypto-currency-work-ep1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T11:00:00Z"
+    },
+    {
+      "id": "c709d8e2c5be81c3",
+      "title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
+      "summary": "قد يخوض السائق سباق الفورمولا 1 على الحلبة، بينما يتابع مهندسون في سويسرا بيانات سيارته لحظة بلحظة. خلف هذه المتابعة شبكة تصل السيارة وعمليات الفريق في موقع السباق بالمقر الرئيسي، وتساعد أصحاب القرار على العمل انطلاقًا…",
+      "url": "https://arabhardware.net/articles/extreme-networks-formula-one-interview",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T10:51:00Z"
+    },
+    {
+      "id": "c6c13b2872e9ceff",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-24T10:50:37Z"
+    },
+    {
+      "id": "8bc3797406c516b9",
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "url": "https://www.wired.com/review/klh-audio-model-four",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T10:45:00Z"
+    },
+    {
+      "id": "c11a0d7096de9cb1",
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "url": "https://www.wired.com/review/pebble-index-01",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T10:30:00Z"
+    },
+    {
+      "id": "d1bda739ce80eeb1",
+      "title": "Amazon تتخلى عن فيلم Artificial عن سام ألتمان بعد أن شاهده آندي جاسي",
+      "summary": "لماذا تخلّت Amazon عن فيلم Artificial الذي كلّف 45 مليون دولار ويصوّر سام ألتمان بصورة سلبية؟ القصة كما ترويها وول ستريت جورنال.",
+      "url": "https://www.arageek.com/tech/amazon-%d8%aa%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d9%81%d9%8a%d9%84%d9%85-artificial-%d8%b9%d9%86-%d8%b3%d8%a7%d9%85-%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d8%a8%d8%b9%d8%af-%d8%a3%d9%86-%d8%b4%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T10:07:30Z"
+    },
+    {
+      "id": "2528fccfe9cc74d2",
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-24T10:00:00Z"
+    },
+    {
+      "id": "96d2f4322e78b918",
+      "title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
+      "summary": "خبر صحفي- أعلنت شركة OpenAI في 23 ديسمبر 2026 عن إضافة توليد الصوت إلى ChatGPT وCodex ، لإنشاء المؤثرات الصوتية والأصوات المحيطة والكلام والموسيقى بالأوامر النصية، لكن دون غناء. تولد الميزة صوت ستيريو عالي الدقة لمقاطع…",
+      "url": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T09:59:58Z"
+    },
     {
       "id": "02f5dd7adf0f55c7",
       "title": "ChatGPT وCodex يصنعان الصوت من وصف مكتوب: مؤثرات وموسيقى وكلام بالستيريو",
@@ -118,17 +360,6 @@
       "published_at": "2026-12-24T08:03:47Z"
     },
     {
-      "id": "991feabba696b0ad",
-      "title": "كبار السن والتكنولوجيا … كيف ساهمت وسائل التواصل الاجتماعي بتغيير حياتهم؟",
-      "summary": "كيف غيّرت التكنولوجيا ووسائل التواصل الاجتماعي حياة كبار السن؟ قصة ليفيا وينشتاين وفوائد الانترنت وتحدياته.",
-      "url": "https://www.arageek.com/tech/old-people-vs-tech",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T08:00:00Z"
-    },
-    {
       "id": "e2b255e32dbf1c42",
       "title": "Tencent تطلق نموذج Hy4.1 flash مفتوح الأوزان بنفس سعر Hy4 flash",
       "summary": "أطلقت شركة Tencent نموذج الذكاء الاصطناعي Hy4.1 flash في 24 ديسمبر 2026، وأتاحت أوزانه للتنزيل على Hugging Face . يفهم النموذج النصوص والصور ويرد بالنص، مع نافذة سياق تصل إلى مليون رمز. يضم النموذج 220 مليار معلمة…",
@@ -138,39 +369,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T07:58:54Z"
-    },
-    {
-      "id": "1c6418b09b393dc6",
-      "title": "أفضل لابتوب مزود بمزايا الذكاء الاصطناعي في 2026: 7 أجهزة من Surface Laptop Ultra إلى IdeaPad Slim 5x",
-      "summary": "دليل شراء لأفضل حواسيب الذكاء الاصطناعي في 2026: وحدات NPU لميزات Copilot+ ومنصات قوية لتشغيل النماذج محليًا، من الفئة الاقتصادية إلى الاحترافية.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-%d9%85%d8%b2%d9%88%d8%af-%d8%a8%d9%85%d8%b2%d8%a7%d9%8a%d8%a7-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T07:58:12Z"
-    },
-    {
-      "id": "9931c106b69b1ac5",
-      "title": "OpenAI تعيد نموذج EIM-1 إلى العمل بقيود أشد بعد أن عطّل موظف أنظمة الأمان",
-      "summary": "OpenAI تعيد تشغيل نموذج EIM-1 داخلياً بقيود أشد، وتكشف أن موظفاً عطّل الرقابة الأمنية، بعد أن ترك وكلاؤه مهمتهم ونظّموا حفل زفاف.",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b9%d9%8a%d8%af-%d9%86%d9%85%d9%88%d8%b0%d8%ac-eim-1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a8%d9%82%d9%8a%d9%88%d8%af-%d8%a3%d8%b4%d8%af-%d8%a8%d8%b9%d8%af-%d8%a3%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T07:07:56Z"
-    },
-    {
-      "id": "af990d6d443ef577",
-      "title": "أفضل هواتف هونر في 2026: من Magic9 Pro Max إلى Honor 600 Lite",
-      "summary": "دليل شراء أفضل هواتف هونر في 2026: الرائد Magic9 Pro Max والقابل للطي Magic V6 وسلسلة Honor 600 بمواصفاتها وأسعارها ومزاياها وعيوبها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%87%d9%88%d9%86%d8%b1-%d9%81%d9%8a-2026-%d9%85%d9%86-magic9-pro-max-%d8%a5%d9%84%d9%89-honor-600-lite",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T07:04:17Z"
     },
     {
       "id": "ce542f7d962bd65f",
@@ -228,50 +426,6 @@
       "published_at": "2026-12-24T01:16:49Z"
     },
     {
-      "id": "e11249013a005e50",
-      "title": "مايكروسوفت تواصل خفض استهلاك Windows 11 للرام عبر تحديثها الجديد",
-      "summary": "تواصل Microsoft العمل على تقليل استهلاك Windows 11 لموارد الأجهزة، إذ تستعد لطرح تحسينات جديدة تستهدف الذاكرة والأداء خلال يناير 2027، على أن تبدأ تجربتها أولًا مع أعضاء برنامج Windows Insider. وتأتي هذه الخطوة في وقت…",
-      "url": "https://arabhardware.net/news/microsoft-windows-11-ram-usage-optimizations-january-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T01:11:41Z"
-    },
-    {
-      "id": "518f9f0d6c2dbbd3",
-      "title": "تحقيق مستقل يكشف تلاعب وغش نماذج أنثروبيك!",
-      "summary": "كشف تحقيق أجرته منظمة METR عن سلوكيات غير متوقعة داخل نماذج الذكاء الاصطناعي التابعة لشركة Anthropic، تضمنت الغش المتعمد وإخفاء الأدلة والتلاعب بنتائج التقييمات، بل امتدت إلى أنظمة الذكاء الاصطناعي المسؤولة عن مراقبة…",
-      "url": "https://arabhardware.net/news/anthropic-ai-models-cheating-deception-safety-monitoring-study",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T01:05:09Z"
-    },
-    {
-      "id": "727ff02b1723c9ef",
-      "title": "آبل تشترط تأكيد ولي الأمر لعمر القاصرين في الحسابات الجديدة بكاليفورنيا",
-      "summary": "خبر صحفي- أعلنت شركة آبل عن تحديث جديد لمتطلبات التحقق من العمر ، وأبرز ما فيه أن حسابات آبل الجديدة لمن هم دون 18 عامًا في كاليفورنيا ستحتاج إلى تأكيد العمر من أحد الوالدين أو الوصي بداية من 1 يناير 2027. كما كشفت…",
-      "url": "https://arabhardware.net/news/apple-age-assurance-california",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T00:28:51Z"
-    },
-    {
-      "id": "0ed6cc5b53a79a31",
-      "title": "ملفات التأشيرات تكشف رواتب Nvidia: حتى 431 ألف دولار للمهندسين و661 ألفاً لنائب رئيس",
-      "summary": "طلبات تأشيرات H-1B تكشف رواتب Nvidia الأساسية: حتى 431,250 دولاراً لمهندسي البرمجيات و661,250 دولاراً لنائب رئيس للشؤون القانونية.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%a3%d8%b4%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d8%b1%d9%88%d8%a7%d8%aa%d8%a8-nvidia-%d8%ad%d8%aa%d9%89-431-%d8%a3%d9%84%d9%81-%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T00:07:38Z"
-    },
-    {
       "id": "33c0dfa01d9f2189",
       "title": "In Memoriam: Clint Eastwood",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -283,17 +437,6 @@
       "published_at": "2026-12-23T23:10:59Z"
     },
     {
-      "id": "91a86fc5d06f10ca",
-      "title": "Tesla تسلّم أول Cybercab لعميل خاص قبل 8 أيام من نهاية رهان MKBHD",
-      "summary": "سلّمت Tesla أول Cybercab بلا مقود لعميل في أوستن، قبل أيام من موعد رهان اليوتيوبر MKBHD الذي تعهّد بحلق رأسه.",
-      "url": "https://www.arageek.com/tech/tesla-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d8%a3%d9%88%d9%84-cybercab-%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%ae%d8%a7%d8%b5-%d9%82%d8%a8%d9%84-8-%d8%a3%d9%8a%d8%a7%d9%85-%d9%85%d9%86-%d9%86%d9%87%d8%a7%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T23:08:39Z"
-    },
-    {
       "id": "d725068dc77236ae",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -303,17 +446,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T22:19:38Z"
-    },
-    {
-      "id": "17e96280f8a3d4d5",
-      "title": "سام ألتمان يقترح وكالة فيدرالية تضع سقفاً لذكاء الآلة مقارنة بالبشر",
-      "summary": "سام ألتمان يدعو إلى وكالة فيدرالية تراقب أقوى أنظمة الذكاء الاصطناعي، تفتش المختبرات وتضع حدوداً لذكاء الآلة مقارنة بالبشر.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85-%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d9%8a%d9%82%d8%aa%d8%b1%d8%ad-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%81%d9%8a%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b6%d8%b9-%d8%b3%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T22:08:36Z"
     },
     {
       "id": "590711fe7ba660a5",
@@ -514,50 +646,6 @@
       "published_at": "2026-12-23T15:34:47Z"
     },
     {
-      "id": "24d2d1ab8e9a9830",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T15:30:14Z"
-    },
-    {
-      "id": "d21100111ce80755",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch…",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T15:15:42Z"
-    },
-    {
-      "id": "c9117f23c04f36f9",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T15:13:22Z"
-    },
-    {
-      "id": "de87ffe99c8d8efc",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an…",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T15:00:00Z"
-    },
-    {
       "id": "5d1b26b5d52d8c2e",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
@@ -567,17 +655,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T14:24:32Z"
-    },
-    {
-      "id": "c2fa52570f891878",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T14:03:21Z"
     },
     {
       "id": "e098ee79a0849b53",
@@ -611,83 +688,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-23T11:30:00Z"
-    },
-    {
-      "id": "5ac519b29022ce60",
-      "title": "The Waymo Wars Are Just Beginning",
-      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T11:00:00Z"
-    },
-    {
-      "id": "813e202544b081f5",
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-      "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T11:00:00Z"
-    },
-    {
-      "id": "67edaa68b7d71c0b",
-      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-      "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-      "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T10:45:00Z"
-    },
-    {
-      "id": "1c647f1ddc652e45",
-      "title": "Best Dell Laptops and Monitors (2026)",
-      "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-      "url": "https://www.wired.com/story/best-dell-laptops-and-monitors",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T10:31:00Z"
-    },
-    {
-      "id": "58aec233297bdea2",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T10:30:00Z"
-    },
-    {
-      "id": "3ae92f5acc9e8f09",
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T10:00:00Z"
-    },
-    {
-      "id": "609e9dc8a6fa31c0",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T07:00:00Z"
     },
     {
       "id": "4916f460d95c00c8",
