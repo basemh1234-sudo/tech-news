@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:29:18Z",
+  "generated_at": "2026-12-24T00:41:19Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,94 @@
   ],
   "items": [
     {
+      "id": "0ed6cc5b53a79a31",
+      "title": "ملفات التأشيرات تكشف رواتب Nvidia: حتى 431 ألف دولار للمهندسين و661 ألفاً لنائب رئيس",
+      "summary": "طلبات تأشيرات H-1B تكشف رواتب Nvidia الأساسية: حتى 431,250 دولاراً لمهندسي البرمجيات و661,250 دولاراً لنائب رئيس للشؤون القانونية.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%a3%d8%b4%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d8%b1%d9%88%d8%a7%d8%aa%d8%a8-nvidia-%d8%ad%d8%aa%d9%89-431-%d8%a3%d9%84%d9%81-%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T00:07:38Z"
+    },
+    {
+      "id": "33c0dfa01d9f2189",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-23T23:10:59Z"
+    },
+    {
+      "id": "91a86fc5d06f10ca",
+      "title": "Tesla تسلّم أول Cybercab لعميل خاص قبل 8 أيام من نهاية رهان MKBHD",
+      "summary": "سلّمت Tesla أول Cybercab بلا مقود لعميل في أوستن، قبل أيام من موعد رهان اليوتيوبر MKBHD الذي تعهّد بحلق رأسه.",
+      "url": "https://www.arageek.com/tech/tesla-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d8%a3%d9%88%d9%84-cybercab-%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%ae%d8%a7%d8%b5-%d9%82%d8%a8%d9%84-8-%d8%a3%d9%8a%d8%a7%d9%85-%d9%85%d9%86-%d9%86%d9%87%d8%a7%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T23:08:39Z"
+    },
+    {
+      "id": "de7acd2fa4e872cd",
+      "title": "SpaceX توضح سبب تقييد ستارلينك على الأجهزة سريعة الحركة في أوكرانيا",
+      "summary": "أوضحت شركة SpaceX، في بيان نشرته يوم 23 ديسمبر ، سبب القيود التي فرضتها في أكتوبر على سرعة حركة الأجهزة المتصلة بستارلينك (Starlink) في أوكرانيا. قالت الشركة إنها فرضت القيود بعدما علمت في منتصف أكتوبر باحتمال استخدام…",
+      "url": "https://arabhardware.net/news/spacex-starlink-ukraine-speed-cap",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T22:58:09Z"
+    },
+    {
+      "id": "d725068dc77236ae",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-23T22:19:38Z"
+    },
+    {
+      "id": "17e96280f8a3d4d5",
+      "title": "سام ألتمان يقترح وكالة فيدرالية تضع سقفاً لذكاء الآلة مقارنة بالبشر",
+      "summary": "سام ألتمان يدعو إلى وكالة فيدرالية تراقب أقوى أنظمة الذكاء الاصطناعي، تفتش المختبرات وتضع حدوداً لذكاء الآلة مقارنة بالبشر.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85-%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d9%8a%d9%82%d8%aa%d8%b1%d8%ad-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%81%d9%8a%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b6%d8%b9-%d8%b3%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T22:08:36Z"
+    },
+    {
+      "id": "d4e0a561fa06f0ba",
+      "title": "شريط كتابة جديد في WhatsApp على iPhone: ما الذي يتغير ومتى يصل؟",
+      "summary": "يختبر WhatsApp على iPhone شريط كتابة موحداً بأسلوب Liquid Glass يوسّع خانة النص وينقل الأزرار تحتها. إليك ما يتغير ومن يحصل عليه الآن.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%b7-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-whatsapp-%d8%b9%d9%84%d9%89-iphone-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-23T22:03:17Z"
+    },
+    {
+      "id": "590711fe7ba660a5",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some…",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-23T21:40:44Z"
+    },
+    {
       "id": "8d0e583ad33224de",
       "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
       "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the…",
@@ -140,6 +228,17 @@
       "published_at": "2026-12-23T20:03:27Z"
     },
     {
+      "id": "f9e3eec8144ec800",
+      "title": "Sansec ترصد برمجية لسرقة بيانات البطاقات في عربة تسوق DigiCert",
+      "summary": "كشفت شركة Sansec للأمن السيبراني عن برمجية لسرقة بيانات البطاقات (Skimmer) في عربة التسوق بموقع DigiCert ، رصدتها في 22 ديسمبر، ضمن حملة شملت أيضًا Barnes & Noble ومواقع أخرى. تبيع DigiCert الشهادات الرقمية التي…",
+      "url": "https://arabhardware.net/news/digicert-quickfetch-card-skimmer",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-23T19:40:49Z"
+    },
+    {
       "id": "2f70914771778267",
       "title": "Tesla delivers its first Cybercab to a private customer",
       "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
@@ -153,7 +252,7 @@
     {
       "id": "76522db24af107f4",
       "title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
-      "summary": "\"من دفء غرفة المعيشة، إلى ساحة جهازك المكتبي\" لا شك أن أغلبنا يعرف شركة TCL من أجهزة التلفزيون، ولكن الشركة قررت أخيرًا أن تنقل ما تعلمته هناك إلى سطح المكتب، حيث أطلقت أول مجموعة من شاشات الكمبيوتر الخاصة بها في…",
+      "summary": "من دفء غرفة المعيشة، إلى ساحة جهازك المكتبي. لا شك أن أغلبنا يعرف شركة TCL من أجهزة التلفزيون، ولكن الشركة قررت أخيرًا أن تنقل ما تعلمته هناك إلى سطح المكتب، حيث أطلقت أول مجموعة من شاشات الكمبيوتر الخاصة بها في…",
       "url": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
@@ -197,7 +296,7 @@
     {
       "id": "e6b031edacd42ec5",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -250,28 +349,6 @@
       "published_at": "2026-12-23T18:10:20Z"
     },
     {
-      "id": "122dafe99fd6556f",
-      "title": "xQc ينسخ لعبة مستقلة لم تصدر بعد باستخدام Claude على الهواء ويشعل الجدل",
-      "summary": "الستريمر xQc صنع نسخة من لعبة Basement to the Sky المستقلة بالذكاء الاصطناعي في بث مباشر، ومطوّرها يخشى أن يسبقه المقلدون.",
-      "url": "https://www.arageek.com/tech/xqc-%d9%8a%d9%86%d8%b3%d8%ae-%d9%84%d8%b9%d8%a8%d8%a9-%d9%85%d8%b3%d8%aa%d9%82%d9%84%d8%a9-%d9%84%d9%85-%d8%aa%d8%b5%d8%af%d8%b1-%d8%a8%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-cla",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T18:08:01Z"
-    },
-    {
-      "id": "e1b82a2f7a60093c",
-      "title": "خلل غريب في Gemini يجعله يرد بأصوات غير مفهومة ويقلق مستخدميه",
-      "summary": "مستخدمون يبلغون عن خلل في Gemini يجعل مساعد غوغل يرد بأصوات مبهمة غير مفهومة، وغوغل لم تعلق بعد على سبب المشكلة.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d8%ba%d8%b1%d9%8a%d8%a8-%d9%81%d9%8a-gemini-%d9%8a%d8%ac%d8%b9%d9%84%d9%87-%d9%8a%d8%b1%d8%af-%d8%a8%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-%d8%ba%d9%8a%d8%b1-%d9%85%d9%81%d9%87%d9%88%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T18:04:58Z"
-    },
-    {
       "id": "8cc42c49b7f773a0",
       "title": "Hundreds of papers include randomly generated data",
       "summary": "Only a subset of cases present the random data as genuine, though.",
@@ -305,17 +382,6 @@
       "published_at": "2026-12-23T17:20:38Z"
     },
     {
-      "id": "951b03114472ea04",
-      "title": "ارتفاع نداءات الاستجابة للهجمات لدى Cloudflare بنسبة 3,000% مع صعود الاختراق بالذكاء الاصطناعي",
-      "summary": "Cloudflare تقول إن نداءات فريق الاستجابة للهجمات ارتفعت 3,000% منذ 1 ديسمبر، مع اعتماد المخترقين على أدوات ذكاء اصطناعي مستقلة.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%86%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ac%d8%a7%d8%a8%d8%a9-%d9%84%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%84%d8%af%d9%89-cloudflar",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T17:07:10Z"
-    },
-    {
       "id": "d792a4a29f42d8c1",
       "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
       "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung…",
@@ -347,17 +413,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-23T16:40:22Z"
-    },
-    {
-      "id": "996a7a5bf7d2d0a7",
-      "title": "من الكتابة إلى الكلام: OpenAI وAnthropic وMeta تتسابق على مستقبل المساعد الصوتي",
-      "summary": "OpenAI وAnthropic وMeta تطلق أدوات صوتية جديدة للتحكم في الحاسوب والتطبيقات، فهل يتقبل المستخدمون والشركات عصر الذكاء الاصطناعي الصوتي؟",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85-openai-%d9%88anthropic-%d9%88meta-%d8%aa%d8%aa%d8%b3%d8%a7%d8%a8%d9%82-%d8%b9%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-23T16:08:02Z"
     },
     {
       "id": "b3d548f16cb17f65",
@@ -470,17 +525,6 @@
       "published_at": "2026-12-23T15:00:00Z"
     },
     {
-      "id": "3eae8ba66113c16b",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T14:41:35Z"
-    },
-    {
       "id": "5d1b26b5d52d8c2e",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
@@ -523,17 +567,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-23T13:43:54Z"
-    },
-    {
-      "id": "314048e79a055728",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price…",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T13:30:00Z"
     },
     {
       "id": "e098ee79a0849b53",
@@ -580,17 +613,6 @@
       "published_at": "2026-12-23T11:30:00Z"
     },
     {
-      "id": "fe5a8f314399edd3",
-      "title": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
-      "summary": "إذا كنت تنتظر بداية الأسبوع لتستأنف عملك، فقد تجد في حسابك خيارًا يصفِّر عداد الاستخدام الآن. تنتهي مهلة إعادة ضبط استهلاك Claude لمرة واحدة يوم الجمعة 25 ديسمبر 2026 في الساعة 9:59 صباحًا بتوقيت القاهرة، و10:59 صباحًا…",
-      "url": "https://arabhardware.net/news/claude-usage-reset-deadline",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T11:29:00Z"
-    },
-    {
       "id": "5ac519b29022ce60",
       "title": "The Waymo Wars Are Just Beginning",
       "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
@@ -622,17 +644,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-23T10:45:00Z"
-    },
-    {
-      "id": "fc6666aeee9a9752",
-      "title": "OPPO تطلق هاتفي Reno17 و Reno17 F في إندونيسيا | المواصفات والأسعار",
-      "summary": "أعلنت شركة OPPO يوم الأربعاء 23 ديسمبر إطلاق هاتفي OPPO Reno17 5G و OPPO Reno17 F 5G في إندونيسيا، بأسعار تبدأ من 8.999 مليون روبية إندونيسية ضمن عروض الإطلاق. يأتي ذلك بعد نحو شهر من إطلاق السلسلة في الصين بهاتفي…",
-      "url": "https://arabhardware.net/news/oppo-reno17-f-indonesia-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-23T10:36:06Z"
     },
     {
       "id": "1c647f1ddc652e45",
@@ -721,17 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-22T17:21:13Z"
-    },
-    {
-      "id": "fe5c30f30227b2e6",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-22T16:41:50Z"
     }
   ]
 }
