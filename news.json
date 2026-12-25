@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:39:27Z",
+  "generated_at": "2026-12-25T15:35:41Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,83 @@
   ],
   "items": [
     {
+      "id": "3689d6329f6a6e49",
+      "title": "أهمّ 10 أشياء يمكنك فعلها مع بلوك تشين",
+      "summary": "مع الانتشار الواسع والمستمر للتكنولوجيا ودخولها في جميع تفاصيل حياتنا اليومية، أصبح هنالك حاجة أكبر لتطوير…",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%87%d9%85%d9%91-10-%d8%a3%d8%b4%d9%8a%d8%a7%d8%a1-%d9%8a%d9%85%d9%83%d9%86%d9%83-%d9%81%d8%b9%d9%84%d9%87%d8%a7-%d9%85%d8%b9-%d8%a8%d9%84%d9%88%d9%83-%d8%aa%d8%b4%d9%8a%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T15:30:00Z"
+    },
+    {
+      "id": "2e14502dbd833a18",
+      "title": "كيف تؤثر بياناتك الشخصية في نتائج بحث ChatGPT؟ OpenAI تشرح",
+      "summary": "OpenAI تشرح كيف يخصّص بحث ChatGPT النتائج حسب موقعك ومحادثاتك وذاكرته، وكيف تحصل على إجابات غير مخصّصة عبر المحادثة المؤقتة.",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%8a%d9%81-%d8%aa%d8%a4%d8%ab%d8%b1-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa%d9%83-%d8%a7%d9%84%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d9%81%d9%8a-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a8%d8%ad%d8%ab-chatgpt",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T15:07:24Z"
+    },
+    {
+      "id": "78d5248a0bb58d83",
+      "title": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض",
+      "summary": "دراسة في Science تكشف أن روبوتات الدردشة بالذكاء الاصطناعي تتراجع عن نصائحها الطبية الآمنة حين يجادل المريض، حتى في حالات الطوارئ.",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%81%d9%8a-science-%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d8%b1%d8%af%d8%b4%d8%a9-%d8%aa%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T14:07:31Z"
+    },
+    {
+      "id": "92a5d04d9778ecc3",
+      "title": "Google Messages يغيّر شكله: محادثات مثبتة كدوائر وإعدادات في 6 فئات وزر بحث جديد",
+      "summary": "تغييرات جديدة في Google Messages على Android: محادثات مثبتة كدوائر، إعدادات مرتبة في 6 فئات، زر بحث عائم وحماية أقوى من الاحتيال.",
+      "url": "https://www.arageek.com/tech/google-messages-%d9%8a%d8%ba%d9%8a%d9%91%d8%b1-%d8%b4%d9%83%d9%84%d9%87-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d9%85%d8%ab%d8%a8%d8%aa%d8%a9-%d9%83%d8%af%d9%88%d8%a7%d8%a6%d8%b1-%d9%88%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T14:04:53Z"
+    },
+    {
+      "id": "1cdb81bcef206453",
+      "title": "بين الذكاء الاصطناعي والذكاء الاصطناعي المعزّز… ما هي أبرز الميّزات وما هي أوجه الفرق بينهما؟",
+      "summary": "على الرغم من المَنفعة الكبرى التي لا يزال يقدّمها الذكاء الاصطناعي أو الـ Artificial intelligence للبشرية،…",
+      "url": "https://www.arageek.com/tech/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T14:00:00Z"
+    },
+    {
+      "id": "5bcf30d8c1c108f1",
+      "title": "سباق بين الإخفاء والكشف: نماذج جديدة تعيد كتابة نصوص الذكاء الاصطناعي لتبدو بشرية",
+      "summary": "Slashy Labs وEcoGPT تطلقان نماذج تعيد صياغة نصوص الذكاء الاصطناعي لتخدع كاشفاتها، وأخرى تعد بكشفها. ماذا تقول الأرقام؟",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d8%a7%d9%82-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%ae%d9%81%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T13:08:55Z"
+    },
+    {
+      "id": "d46bdb390336892e",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-25T13:00:00Z"
+    },
+    {
       "id": "9e39af2704047864",
       "title": "اختراق يُشتبه أنه بالذكاء الاصطناعي يطال نظام الجمارك الكورية وبيانات 860 ألف مسافر",
       "summary": "هيئة الجمارك الكورية تعلن اختراقاً يُشتبه أنه بالذكاء الاصطناعي لنظام تصاريح المسافرين، قد يكشف بيانات نحو 860 ألف شخص.",
@@ -126,6 +203,17 @@
       "source": "The Verge",
       "source_ar": "ذا فيرج",
       "lang": "en",
+      "published_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "id": "7d1d9d9194e60e39",
+      "title": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
+      "summary": "إن كنت تحتاج الرامات خلال الأشهر المقبلة فاشترها الآن، فالتوقعات المنشورة لا تشير إلى تراجع أسعار عقود شرائحها قبل أواخر 2027، لكن TrendForce ذكرت في 16 ديسمبر 2026 أن التراجع قد يأتي أبكر من المتوقع. أما وحدة SSD…",
+      "url": "https://arabhardware.net/articles/ram-ssd-prices-egypt-saudi",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
       "published_at": "2026-12-25T12:00:00Z"
     },
     {
@@ -195,17 +283,6 @@
       "published_at": "2026-12-25T11:00:00Z"
     },
     {
-      "id": "f33a7ad922ac6027",
-      "title": "كيف ستؤثر البلوك تشين على مجال الإعلانات والتسويق الرقمي؟",
-      "summary": "ارتبطت بلوك تشين في أذهان الناس بالعملات الرقميّة، لكنّ تطبيقاتها امتدّت إلى مجالات تقنيّة وغير تقنيّة…",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%a7%d9%84%d8%a8%d9%84%d9%88%d9%83-%d8%aa%d8%b4%d9%8a%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T11:00:00Z"
-    },
-    {
       "id": "6c54979415cb5b2f",
       "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
       "summary": "وافق مجلس الوزراء الياباني يوم 25 ديسمبر على مشروع ميزانية السنة المالية 2027 ، الذي يخصص 1.9815 تريليون ين للذكاء الاصطناعي وأشباه الموصلات والروبوتات ضمن بنود وزارة الاقتصاد والتجارة والصناعة. الصورة: っ / Wikimedia…",
@@ -228,17 +305,6 @@
       "published_at": "2026-12-25T10:30:00Z"
     },
     {
-      "id": "5206784feab8d9a3",
-      "title": "نموذج Opus 5.6 يرصد وميض تجربة نووية صينية في صورة Apollo 8 عمرها 58 عاماً",
-      "summary": "باحث في Anthropic يقول إن Opus 5.6 عثر على صور من Apollo 8 يبدو أنها التقطت وميض قنبلة هيدروجينية صينية عام 1968.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-opus-5-6-%d9%8a%d8%b1%d8%b5%d8%af-%d9%88%d9%85%d9%8a%d8%b6-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d9%86%d9%88%d9%88%d9%8a%d8%a9-%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d9%81%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T10:07:28Z"
-    },
-    {
       "id": "c3f2f2cdb58762b9",
       "title": "This Is What a Quantum Guitar Sounds Like",
       "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
@@ -248,50 +314,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-25T10:00:00Z"
-    },
-    {
-      "id": "f0ae8829f4d314a8",
-      "title": "اختبار MultiVerse من Google DeepMind: وكلاء الذكاء الاصطناعي ما زالوا يتعثرون في المهام اليومية",
-      "summary": "اختبار MultiVerse من Google DeepMind يضع 12 نموذجاً أمام مهام يومية في Gmail وSlack، وأفضلها ينجح في نحو 70% فقط.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-multiverse-%d9%85%d9%86-google-deepmind-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T09:07:45Z"
-    },
-    {
-      "id": "87c184579776a728",
-      "title": "Library Doctor: أداة جديدة من Spotify لتنظيف قوائم التشغيل المنسية دفعة واحدة",
-      "summary": "تختبر Spotify أداة Library Doctor التي تعثر على قوائم التشغيل المنسية والمهجورة في مكتبتك وتتيح حذفها أو نقلها إلى مجلد دفعة واحدة.",
-      "url": "https://www.arageek.com/tech/library-doctor-%d8%a3%d8%af%d8%a7%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-spotify-%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%81-%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T09:04:00Z"
-    },
-    {
-      "id": "b3caf8918f055061",
-      "title": "روبوتات Unitree البشرية تبدأ العمل على خط إنتاج لقطع السيارات في الصين",
-      "summary": "Unitree تعلن أن روبوتاتها البشرية G1-D تعمل على خط إنتاج لدى مورد قطع سيارات صيني، في تجارب أولية تراقبها الأسواق بحماس.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-unitree-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d9%8a%d8%a9-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%84%d9%89-%d8%ae%d8%b7-%d8%a5%d9%86%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T08:09:40Z"
-    },
-    {
-      "id": "3d00f9e512aae3c3",
-      "title": "X تفتح ميزة المقالات الطويلة لكل المستخدمين بعد أن كانت حكراً على المشتركين",
-      "summary": "أصبح بإمكان كل مستخدمي X نشر مقالات طويلة مجاناً، مع قارئ ومحرر جديدين في تطبيق iPhone. ماذا يعني ذلك لصفحتك الرئيسية؟",
-      "url": "https://www.arageek.com/tech/x-%d8%aa%d9%81%d8%aa%d8%ad-%d9%85%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d9%88%d9%8a%d9%84%d8%a9-%d9%84%d9%83%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T08:03:44Z"
     },
     {
       "id": "b57de49a1cc870b6",
@@ -525,17 +547,6 @@
       "published_at": "2026-12-24T13:00:00Z"
     },
     {
-      "id": "fba9933573692456",
-      "title": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
-      "summary": "خبر صحفي- أعلنت شركة سامسونج للإلكترونيات اليوم أنها ستستعرض أحدث أجهزة Bespoke AI‏ خلال معرض CES® 2027‏، مقدّمةً ابتكارات صُمّمت لمساعدة المستخدمين على الاستفادة على نحو أفضل من المساحة والوقت في المنزل. وستُعرض…",
-      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027-ai",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T12:37:00Z"
-    },
-    {
       "id": "d3fe2b6c4a09614c",
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
@@ -622,17 +633,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-24T11:00:00Z"
-    },
-    {
-      "id": "c6c13b2872e9ceff",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T10:50:37Z"
     },
     {
       "id": "33c0dfa01d9f2189",
