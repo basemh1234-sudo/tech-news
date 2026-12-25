@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:53:01Z",
+  "generated_at": "2026-12-25T09:40:49Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,72 @@
   ],
   "items": [
     {
+      "id": "f0ae8829f4d314a8",
+      "title": "اختبار MultiVerse من Google DeepMind: وكلاء الذكاء الاصطناعي ما زالوا يتعثرون في المهام اليومية",
+      "summary": "اختبار MultiVerse من Google DeepMind يضع 12 نموذجاً أمام مهام يومية في Gmail وSlack، وأفضلها ينجح في نحو 70% فقط.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-multiverse-%d9%85%d9%86-google-deepmind-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T09:07:45Z"
+    },
+    {
+      "id": "87c184579776a728",
+      "title": "Library Doctor: أداة جديدة من Spotify لتنظيف قوائم التشغيل المنسية دفعة واحدة",
+      "summary": "تختبر Spotify أداة Library Doctor التي تعثر على قوائم التشغيل المنسية والمهجورة في مكتبتك وتتيح حذفها أو نقلها إلى مجلد دفعة واحدة.",
+      "url": "https://www.arageek.com/tech/library-doctor-%d8%a3%d8%af%d8%a7%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-spotify-%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%81-%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T09:04:00Z"
+    },
+    {
+      "id": "b3caf8918f055061",
+      "title": "روبوتات Unitree البشرية تبدأ العمل على خط إنتاج لقطع السيارات في الصين",
+      "summary": "Unitree تعلن أن روبوتاتها البشرية G1-D تعمل على خط إنتاج لدى مورد قطع سيارات صيني، في تجارب أولية تراقبها الأسواق بحماس.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-unitree-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d9%8a%d8%a9-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%84%d9%89-%d8%ae%d8%b7-%d8%a5%d9%86%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T08:09:40Z"
+    },
+    {
+      "id": "3d00f9e512aae3c3",
+      "title": "X تفتح ميزة المقالات الطويلة لكل المستخدمين بعد أن كانت حكراً على المشتركين",
+      "summary": "أصبح بإمكان كل مستخدمي X نشر مقالات طويلة مجاناً، مع قارئ ومحرر جديدين في تطبيق iPhone. ماذا يعني ذلك لصفحتك الرئيسية؟",
+      "url": "https://www.arageek.com/tech/x-%d8%aa%d9%81%d8%aa%d8%ad-%d9%85%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d9%88%d9%8a%d9%84%d8%a9-%d9%84%d9%83%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T08:03:44Z"
+    },
+    {
+      "id": "c281069307044346",
+      "title": "10 مستودعات على Github لا يمكنك الاستغناء عنها أبدًا!",
+      "summary": "إذا كنت من هواة البرمجة أو محترفيها، فلا بد وأن لديك اطلاعاً على مشاريع github التي…",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-github",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T08:00:00Z"
+    },
+    {
+      "id": "a34bea79a6b17cae",
+      "title": "وثيقة قضائية: موظفو Meta حذّروا من أن مساعدها الذكي يسحب القرّاء من مواقع الناشرين",
+      "summary": "وثيقة من دعوى Entrepreneur ضد Meta تكشف أن موظفيها رأوا في Meta AI خطراً على زيارات مواقع الناشرين، واعترفوا بالاستفادة من محتواهم.",
+      "url": "https://www.arageek.com/tech/%d9%88%d8%ab%d9%8a%d9%82%d8%a9-%d9%82%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9-%d9%85%d9%88%d8%b8%d9%81%d9%88-meta-%d8%ad%d8%b0%d9%91%d8%b1%d9%88%d8%a7-%d9%85%d9%86-%d8%a3%d9%86-%d9%85%d8%b3%d8%a7%d8%b9%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T07:07:57Z"
+    },
+    {
       "id": "b57de49a1cc870b6",
       "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
       "summary": "أكد الرئيس الأمريكي دونالد ترامب يوم الخميس 24 ديسمبر 2026 أنه سيوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، رغم تحفظاته عليه، وذلك في مقابلة هاتفية مع شبكة NBC News . وقال ترامب للشبكة: \"أعتقد أنه مشروع…",
@@ -140,39 +206,6 @@
       "published_at": "2026-12-24T21:08:09Z"
     },
     {
-      "id": "23f498d4fadd467e",
-      "title": "Oppo Reno 17 يبدأ رحلته العالمية من إندونيسيا ببطارية 8000 ملي أمبير",
-      "summary": "أوبو تطرح Oppo Reno 17 وReno 17 F في إندونيسيا وتفتح الحجز في الهند: بطارية 8000 ملي أمبير وثلاث كاميرات خلفية بدقة 50 ميغابكسل.",
-      "url": "https://www.arageek.com/tech/oppo-reno-17-%d9%8a%d8%a8%d8%af%d8%a3-%d8%b1%d8%ad%d9%84%d8%aa%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%85%d9%86-%d8%a5%d9%86%d8%af%d9%88%d9%86%d9%8a%d8%b3%d9%8a%d8%a7-%d8%a8%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T21:03:54Z"
-    },
-    {
-      "id": "eee90d47585bc671",
-      "title": "ترامب سيوقّع قانون قيود رقائق الذكاء الاصطناعي رغم تحذيره من مشاكل كثيرة",
-      "summary": "ترامب يعلن أنه لن يستخدم الفيتو ضد قانون قيود تصدير رقائق الذكاء الاصطناعي الذي أقره الكونغرس بالإجماع، والصين تتوعد بإجراءات مضادة.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%b3%d9%8a%d9%88%d9%82%d9%91%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%82%d9%8a%d9%88%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T20:09:02Z"
-    },
-    {
-      "id": "d195d03e6856ee0c",
-      "title": "خلل في NVIDIA app قد يعيد فهرسة لقطاتك كلها بعد لقطة شاشة واحدة",
-      "summary": "بلاغ من مستخدم: طبقة NVIDIA app قد تعيد فهرسة آلاف لقطات الشاشة عند كل تشغيل وتكتب نحو 30 غيغابايت على قرص SSD. إليك طريقة الفحص والحل المؤقت.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-nvidia-app-%d9%82%d8%af-%d9%8a%d8%b9%d9%8a%d8%af-%d9%81%d9%87%d8%b1%d8%b3%d8%a9-%d9%84%d9%82%d8%b7%d8%a7%d8%aa%d9%83-%d9%83%d9%84%d9%87%d8%a7-%d8%a8%d8%b9%d8%af-%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T20:04:03Z"
-    },
-    {
       "id": "9ddeae093ab73284",
       "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
       "summary": "أعلن رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات في مصر، أن الوزارة تستهدف رفع الصادرات الرقمية من 7.4 مليار دولار إلى 12 مليار دولار بحلول عام 2030، مع توفير 200 ألف فرصة عمل جديدة. جاء ذلك خلال مؤتمر إطلاق البرنامج…",
@@ -184,28 +217,6 @@
       "published_at": "2026-12-24T19:39:46Z"
     },
     {
-      "id": "e8541100cbdf7cd9",
-      "title": "بنوك كبرى تحذّر: إذا منحت وكيل ذكاء اصطناعي حسابك فأنت مسؤول عن خسائره",
-      "summary": "وكلاء الذكاء الاصطناعي يدخلون حساباتك البنكية، والبنوك ترد: لا تشارك كلمة السر، وأنت مسؤول عن أي خسائر بعد منحهم الوصول.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d9%86%d9%88%d9%83-%d9%83%d8%a8%d8%b1%d9%89-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d8%a5%d8%b0%d8%a7-%d9%85%d9%86%d8%ad%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T19:09:47Z"
-    },
-    {
-      "id": "a4b4527fee12b559",
-      "title": "عطل جديد في Spotify ليلة عيد الميلاد يوقف تشغيل الأغاني لدى مستخدمين في عدة مناطق",
-      "summary": "تعرضت خدمة Spotify لعطل في 24 ديسمبر أوقف تشغيل الموسيقى وأربك التطبيق، وهو العطل الثاني خلال الشهر. إليك ما حدث وما يجب فعله.",
-      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-spotify-%d9%84%d9%8a%d9%84%d8%a9-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%8a%d9%88%d9%82%d9%81-%d8%aa%d8%b4%d8%ba",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T19:04:47Z"
-    },
-    {
       "id": "c88849d0e935bfcc",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
@@ -215,17 +226,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-24T18:44:38Z"
-    },
-    {
-      "id": "6d5b009222822d6c",
-      "title": "ما هو تداول العملات الرقمية خارج السوق OTC؟",
-      "summary": "للتداول المالي تفاصيل كثيرة يصعب علينا معرفتها منذ البداية فالتداول بصفة عامّة مجال واسع ويتطلّب المعرفة…",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d9%87%d9%88-%d8%aa%d8%af%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b3%d9%88%d9%82-ot",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T18:30:00Z"
     },
     {
       "id": "9eea104e6f7cb666",
