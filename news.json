@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:35:41Z",
+  "generated_at": "2026-12-25T18:36:02Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,83 @@
   ],
   "items": [
     {
+      "id": "a7bc5a34946da0ac",
+      "title": "اليابان تختار Sakana AI لبناء ذكاء اصطناعي يحسّن نفسه للروبوتات والآلات",
+      "summary": "اختارت وكالة NEDO اليابانية شركة Sakana AI لبناء ذكاء اصطناعي يطوّر نفسه للروبوتات والطائرات المسيّرة، ضمن مشروع حكومي يمتد حتى 2028.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-sakana-ai-%d9%84%d8%a8%d9%86%d8%a7%d8%a1-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T18:08:27Z"
+    },
+    {
+      "id": "4290e786d2fcd770",
+      "title": "400 روبوت Figure 03 في منشأة واحدة تتعلم ترتيب الصحون وتتبادل خبرتها كل 5 دقائق",
+      "summary": "كشفت Figure AI عن منشأة The Loop حيث تتعلم 400 روبوت بشري من طراز Figure 03 ترتيب الصحون معاً وتتشارك نجاحاتها وأخطاءها كل 5 دقائق.",
+      "url": "https://www.arageek.com/tech/400-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-figure-03-%d9%81%d9%8a-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%aa%d8%aa%d8%b9%d9%84%d9%85-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a7%d9%84%d8%b5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T18:03:37Z"
+    },
+    {
+      "id": "acb31301803a98ed",
+      "title": "باب خلفي في أداة Anacron ظل مخفياً عاماً داخل Debian وUbuntu حتى كشفته Google",
+      "summary": "باحثو Google يكشفون باباً خلفياً في أداة Anacron على Linux، وصل إلى Ubuntu 26.10 وKali Linux وقد يمنح المهاجم صلاحيات root.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%a8-%d8%ae%d9%84%d9%81%d9%8a-%d9%81%d9%8a-%d8%a3%d8%af%d8%a7%d8%a9-anacron-%d8%b8%d9%84-%d9%85%d8%ae%d9%81%d9%8a%d8%a7%d9%8b-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%af%d8%a7%d8%ae%d9%84-debi",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T17:06:56Z"
+    },
+    {
+      "id": "746e96d9a311d75e",
+      "title": "Sync Immediately في iOS 27: خيار جديد يرفع صورك إلى iCloud Photos فوراً",
+      "summary": "خيار Sync Immediately في iOS 27 يجعل iPhone يعطي الأولوية لرفع صورك وفيديوهاتك إلى iCloud Photos طوال اليوم، ثم يتوقف تلقائياً.",
+      "url": "https://www.arageek.com/tech/sync-immediately-%d9%81%d9%8a-ios-27-%d8%ae%d9%8a%d8%a7%d8%b1-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b1%d9%81%d8%b9-%d8%b5%d9%88%d8%b1%d9%83-%d8%a5%d9%84%d9%89-icloud-photos-%d9%81%d9%88%d8%b1%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T17:04:41Z"
+    },
+    {
+      "id": "f8a6ca4d2bf52f35",
+      "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+      "summary": "أتاح متجر Epic Games Store لعبة DEATHLOOP مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 25 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام (Holiday Sale). ينتهي العرض يوم…",
+      "url": "https://arabhardware.net/news/deathloop-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T16:42:06Z"
+    },
+    {
+      "id": "6039745540741058",
+      "title": "Amazon تفاوض OpenAI وMeta لفتح متجرها أمام وكلاء التسوق الذكية",
+      "summary": "Amazon تجري محادثات مع OpenAI وMeta لربط متجرها بوكلاء الذكاء الاصطناعي، بعد أن حجبتهم سابقاً. ما الذي يعطل الاتفاق ولماذا تخشى على إعلاناتها؟",
+      "url": "https://www.arageek.com/tech/amazon-%d8%aa%d9%81%d8%a7%d9%88%d8%b6-openai-%d9%88meta-%d9%84%d9%81%d8%aa%d8%ad-%d9%85%d8%aa%d8%ac%d8%b1%d9%87%d8%a7-%d8%a3%d9%85%d8%a7%d9%85-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T16:13:13Z"
+    },
+    {
+      "id": "d2bbddf77d2d81d9",
+      "title": "Galaxy Store يختبر ملخصات بالذكاء الاصطناعي تشرح لك التطبيق قبل تنزيله",
+      "summary": "سامسونغ تختبر ميزة App overview في Galaxy Store، ملخص بالذكاء الاصطناعي يشرح أي تطبيق في جملة و5 نقاط قبل أن تقرر تنزيله.",
+      "url": "https://www.arageek.com/tech/galaxy-store-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d9%85%d9%84%d8%ae%d8%b5%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b4%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T16:04:14Z"
+    },
+    {
       "id": "3689d6329f6a6e49",
       "title": "أهمّ 10 أشياء يمكنك فعلها مع بلوك تشين",
       "summary": "مع الانتشار الواسع والمستمر للتكنولوجيا ودخولها في جميع تفاصيل حياتنا اليومية، أصبح هنالك حاجة أكبر لتطوير…",
@@ -118,26 +195,15 @@
       "published_at": "2026-12-25T14:04:53Z"
     },
     {
-      "id": "1cdb81bcef206453",
-      "title": "بين الذكاء الاصطناعي والذكاء الاصطناعي المعزّز… ما هي أبرز الميّزات وما هي أوجه الفرق بينهما؟",
-      "summary": "على الرغم من المَنفعة الكبرى التي لا يزال يقدّمها الذكاء الاصطناعي أو الـ Artificial intelligence للبشرية،…",
-      "url": "https://www.arageek.com/tech/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
+      "id": "192448760cb78fef",
+      "title": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
+      "summary": "كشفت هيئة الجمارك الكورية (Korea Customs Service) في 25 ديسمبر 2026 عن اختراق موقع الإقرارات الجمركية للمسافرين، وقدّرت أن بيانات نحو 860 ألف شخص ربما تسربت، في هجوم تشتبه في أن منفذيه استعانوا بالذكاء الاصطناعي. رصدت…",
+      "url": "https://arabhardware.net/news/korea-customs-declaration-breach",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-25T14:00:00Z"
-    },
-    {
-      "id": "5bcf30d8c1c108f1",
-      "title": "سباق بين الإخفاء والكشف: نماذج جديدة تعيد كتابة نصوص الذكاء الاصطناعي لتبدو بشرية",
-      "summary": "Slashy Labs وEcoGPT تطلقان نماذج تعيد صياغة نصوص الذكاء الاصطناعي لتخدع كاشفاتها، وأخرى تعد بكشفها. ماذا تقول الأرقام؟",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a8%d8%a7%d9%82-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%ae%d9%81%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T13:08:55Z"
+      "published_at": "2026-12-25T13:41:16Z"
     },
     {
       "id": "d46bdb390336892e",
@@ -149,28 +215,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-25T13:00:00Z"
-    },
-    {
-      "id": "9e39af2704047864",
-      "title": "اختراق يُشتبه أنه بالذكاء الاصطناعي يطال نظام الجمارك الكورية وبيانات 860 ألف مسافر",
-      "summary": "هيئة الجمارك الكورية تعلن اختراقاً يُشتبه أنه بالذكاء الاصطناعي لنظام تصاريح المسافرين، قد يكشف بيانات نحو 860 ألف شخص.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d9%8f%d8%b4%d8%aa%d8%a8%d9%87-%d8%a3%d9%86%d9%87-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T12:08:24Z"
-    },
-    {
-      "id": "17842572948f1d54",
-      "title": "محكمة في أمستردام توقف بيع نظارات Ray-Ban Meta في هولندا بسبب ضوء التسجيل",
-      "summary": "حظر فوري لبيع نظارات Ray-Ban Meta وOakley Meta في هولندا، لأن ضوء التسجيل لا ينبّه الناس بما يكفي. ميتا ستستأنف، والمالكون الحاليون غير متأثرين.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%81%d9%8a-%d8%a3%d9%85%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d9%85-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%81%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T12:04:16Z"
     },
     {
       "id": "9f32ece03d7e0cb8",
@@ -226,28 +270,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-25T11:15:00Z"
-    },
-    {
-      "id": "f70afd3aba4990c9",
-      "title": "في مقابلات العمل القادمة: كيف اكتشفت خطأ الذكاء الاصطناعي؟",
-      "summary": "مهارات الذكاء الاصطناعي في مقابلات العمل لم تعد كتابة الأوامر فقط؛ أصحاب العمل يريدون من يكتشف أخطاءه ويتحقق من إجاباته.",
-      "url": "https://www.arageek.com/tech/%d9%81%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d9%85%d8%a9-%d9%83%d9%8a%d9%81-%d8%a7%d9%83%d8%aa%d8%b4%d9%81%d8%aa-%d8%ae%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T11:07:27Z"
-    },
-    {
-      "id": "1410a288e17e0680",
-      "title": "تسريب: آبل تخطط لشحن 9 ملايين iPhone Air 2 فقط مقابل 45 مليون iPhone 18",
-      "summary": "تسريب جديد يكشف أن آبل لا تتوقع مبيعات كبيرة لهاتف iPhone Air 2، إذ تخطط لشحن خُمس كمية iPhone 18 فقط حتى سبتمبر 2027.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a2%d8%a8%d9%84-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%b4%d8%ad%d9%86-9-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-iphone-air-2-%d9%81%d9%82%d8%b7-%d9%85%d9%82%d8%a7%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T11:03:48Z"
     },
     {
       "id": "8c8fed670f1fcf0d",
@@ -501,28 +523,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-24T13:08:03Z"
-    },
-    {
-      "id": "7e8e62690e477f7e",
-      "title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئة",
-      "summary": "خبر صحفي- أعلنت هواوي رسميًا إطلاق سماعات HUAWEI FreeClip 2 Color Play في دولة الإمارات، لتواصل البناء على ما تتميز به سماعات HUAWEI FreeClip 2 من راحة استثنائية في الارتداء، وجودة صوت عالية، وإمكانات اتصال ذكية. وتأتي…",
-      "url": "https://arabhardware.net/news/huawei-freeclip-2-color-play",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T13:05:00Z"
-    },
-    {
-      "id": "f2c26ee0470ef618",
-      "title": "ADATA تكشف عن أحدث ابتكاراتها في الذكاء الاصطناعي خلال معرض CES 2027",
-      "summary": "خبر صحفي- تشارك ADATA في معرض CES 2027، المقرر إقامته خلال الفترة من 6 إلى 9 يناير المقبل في مدينة لاس فيغاس الأمريكية، تحت شعار \"Powering AI Possibilities\"، لاستعراض أحدث ابتكاراتها في مجال الذكاء الاصطناعي والتخزين…",
-      "url": "https://arabhardware.net/news/adata-new-products-ces-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T13:01:00Z"
     },
     {
       "id": "289e601ed3661c5c",
