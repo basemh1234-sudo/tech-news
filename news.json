@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:40:55Z",
+  "generated_at": "2026-12-25T06:53:01Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,17 @@
     }
   ],
   "items": [
+    {
+      "id": "b57de49a1cc870b6",
+      "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
+      "summary": "أكد الرئيس الأمريكي دونالد ترامب يوم الخميس 24 ديسمبر 2026 أنه سيوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، رغم تحفظاته عليه، وذلك في مقابلة هاتفية مع شبكة NBC News . وقال ترامب للشبكة: \"أعتقد أنه مشروع…",
+      "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T04:43:12Z"
+    },
     {
       "id": "26234b05e9d18626",
       "title": "رسالة مفتوحة تطالب بمقاطعة باحث Anthropic بسبب ملايين الأسطر من البراهين الغامضة",
@@ -456,17 +467,6 @@
       "source": "The Verge",
       "source_ar": "ذا فيرج",
       "lang": "en",
-      "published_at": "2026-12-24T12:00:00Z"
-    },
-    {
-      "id": "94f59af239c62797",
-      "title": "أسعار هواتف سامسونج في مصر والسعودية والإمارات | سلسلتا Galaxy S وA",
-      "summary": "تبدأ أسعار هواتف سامسونج من سلسلتي Galaxy S وA في مصر من 9,270 جنيهًا لهاتف Galaxy A07s، وتصل إلى 112,700 جنيه لهاتف Galaxy S26 Ultra بسعة 1 تيرابايت، بحسب موقع سامسونج مصر في 24 ديسمبر 2026. وفي السعودية تبدأ الأسعار…",
-      "url": "https://arabhardware.net/articles/samsung-phone-prices-egypt-saudi-uae",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
       "published_at": "2026-12-24T12:00:00Z"
     },
     {
