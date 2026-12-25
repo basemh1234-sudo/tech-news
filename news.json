@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:40:49Z",
+  "generated_at": "2026-12-25T12:39:27Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "9e39af2704047864",
+      "title": "اختراق يُشتبه أنه بالذكاء الاصطناعي يطال نظام الجمارك الكورية وبيانات 860 ألف مسافر",
+      "summary": "هيئة الجمارك الكورية تعلن اختراقاً يُشتبه أنه بالذكاء الاصطناعي لنظام تصاريح المسافرين، قد يكشف بيانات نحو 860 ألف شخص.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d9%8f%d8%b4%d8%aa%d8%a8%d9%87-%d8%a3%d9%86%d9%87-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T12:08:24Z"
+    },
+    {
+      "id": "17842572948f1d54",
+      "title": "محكمة في أمستردام توقف بيع نظارات Ray-Ban Meta في هولندا بسبب ضوء التسجيل",
+      "summary": "حظر فوري لبيع نظارات Ray-Ban Meta وOakley Meta في هولندا، لأن ضوء التسجيل لا ينبّه الناس بما يكفي. ميتا ستستأنف، والمالكون الحاليون غير متأثرين.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%81%d9%8a-%d8%a3%d9%85%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d9%85-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%81%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T12:04:16Z"
+    },
+    {
+      "id": "9f32ece03d7e0cb8",
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "id": "de2833de112b3aca",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live…",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "id": "ac6276e20f0ce191",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-25T12:00:00Z"
+    },
+    {
+      "id": "3c0df1abd42b5662",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T11:15:00Z"
+    },
+    {
+      "id": "f70afd3aba4990c9",
+      "title": "في مقابلات العمل القادمة: كيف اكتشفت خطأ الذكاء الاصطناعي؟",
+      "summary": "مهارات الذكاء الاصطناعي في مقابلات العمل لم تعد كتابة الأوامر فقط؛ أصحاب العمل يريدون من يكتشف أخطاءه ويتحقق من إجاباته.",
+      "url": "https://www.arageek.com/tech/%d9%81%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d9%85%d8%a9-%d9%83%d9%8a%d9%81-%d8%a7%d9%83%d8%aa%d8%b4%d9%81%d8%aa-%d8%ae%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T11:07:27Z"
+    },
+    {
+      "id": "1410a288e17e0680",
+      "title": "تسريب: آبل تخطط لشحن 9 ملايين iPhone Air 2 فقط مقابل 45 مليون iPhone 18",
+      "summary": "تسريب جديد يكشف أن آبل لا تتوقع مبيعات كبيرة لهاتف iPhone Air 2، إذ تخطط لشحن خُمس كمية iPhone 18 فقط حتى سبتمبر 2027.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a2%d8%a8%d9%84-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%b4%d8%ad%d9%86-9-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-iphone-air-2-%d9%81%d9%82%d8%b7-%d9%85%d9%82%d8%a7%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T11:03:48Z"
+    },
+    {
+      "id": "8c8fed670f1fcf0d",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-25T11:00:28Z"
+    },
+    {
+      "id": "f75e88422d58bf37",
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T11:00:00Z"
+    },
+    {
+      "id": "388f10a191f2c4ea",
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T11:00:00Z"
+    },
+    {
+      "id": "f33a7ad922ac6027",
+      "title": "كيف ستؤثر البلوك تشين على مجال الإعلانات والتسويق الرقمي؟",
+      "summary": "ارتبطت بلوك تشين في أذهان الناس بالعملات الرقميّة، لكنّ تطبيقاتها امتدّت إلى مجالات تقنيّة وغير تقنيّة…",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%a7%d9%84%d8%a8%d9%84%d9%88%d9%83-%d8%aa%d8%b4%d9%8a%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T11:00:00Z"
+    },
+    {
+      "id": "6c54979415cb5b2f",
+      "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
+      "summary": "وافق مجلس الوزراء الياباني يوم 25 ديسمبر على مشروع ميزانية السنة المالية 2027 ، الذي يخصص 1.9815 تريليون ين للذكاء الاصطناعي وأشباه الموصلات والروبوتات ضمن بنود وزارة الاقتصاد والتجارة والصناعة. الصورة: っ / Wikimedia…",
+      "url": "https://arabhardware.net/news/japan-ai-chips-robots-budget",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T10:31:26Z"
+    },
+    {
+      "id": "c3140515956466cd",
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T10:30:00Z"
+    },
+    {
+      "id": "5206784feab8d9a3",
+      "title": "نموذج Opus 5.6 يرصد وميض تجربة نووية صينية في صورة Apollo 8 عمرها 58 عاماً",
+      "summary": "باحث في Anthropic يقول إن Opus 5.6 عثر على صور من Apollo 8 يبدو أنها التقطت وميض قنبلة هيدروجينية صينية عام 1968.",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-opus-5-6-%d9%8a%d8%b1%d8%b5%d8%af-%d9%88%d9%85%d9%8a%d8%b6-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d9%86%d9%88%d9%88%d9%8a%d8%a9-%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d9%81%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T10:07:28Z"
+    },
+    {
+      "id": "c3f2f2cdb58762b9",
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-25T10:00:00Z"
+    },
+    {
       "id": "f0ae8829f4d314a8",
       "title": "اختبار MultiVerse من Google DeepMind: وكلاء الذكاء الاصطناعي ما زالوا يتعثرون في المهام اليومية",
       "summary": "اختبار MultiVerse من Google DeepMind يضع 12 نموذجاً أمام مهام يومية في Gmail وSlack، وأفضلها ينجح في نحو 70% فقط.",
@@ -118,28 +294,6 @@
       "published_at": "2026-12-25T08:03:44Z"
     },
     {
-      "id": "c281069307044346",
-      "title": "10 مستودعات على Github لا يمكنك الاستغناء عنها أبدًا!",
-      "summary": "إذا كنت من هواة البرمجة أو محترفيها، فلا بد وأن لديك اطلاعاً على مشاريع github التي…",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-github",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T08:00:00Z"
-    },
-    {
-      "id": "a34bea79a6b17cae",
-      "title": "وثيقة قضائية: موظفو Meta حذّروا من أن مساعدها الذكي يسحب القرّاء من مواقع الناشرين",
-      "summary": "وثيقة من دعوى Entrepreneur ضد Meta تكشف أن موظفيها رأوا في Meta AI خطراً على زيارات مواقع الناشرين، واعترفوا بالاستفادة من محتواهم.",
-      "url": "https://www.arageek.com/tech/%d9%88%d8%ab%d9%8a%d9%82%d8%a9-%d9%82%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9-%d9%85%d9%88%d8%b8%d9%81%d9%88-meta-%d8%ad%d8%b0%d9%91%d8%b1%d9%88%d8%a7-%d9%85%d9%86-%d8%a3%d9%86-%d9%85%d8%b3%d8%a7%d8%b9%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T07:07:57Z"
-    },
-    {
       "id": "b57de49a1cc870b6",
       "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
       "summary": "أكد الرئيس الأمريكي دونالد ترامب يوم الخميس 24 ديسمبر 2026 أنه سيوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، رغم تحفظاته عليه، وذلك في مقابلة هاتفية مع شبكة NBC News . وقال ترامب للشبكة: \"أعتقد أنه مشروع…",
@@ -151,28 +305,6 @@
       "published_at": "2026-12-25T04:43:12Z"
     },
     {
-      "id": "26234b05e9d18626",
-      "title": "رسالة مفتوحة تطالب بمقاطعة باحث Anthropic بسبب ملايين الأسطر من البراهين الغامضة",
-      "summary": "547 توقيعاً على رسالة تطالب بمقاطعة ليفينت ألبوغه، باحث Anthropic، بعد نشره ملايين الأسطر من كود Lean بأسماء عشوائية يصعب على البشر فهمها.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a9-%d8%a8%d8%a7%d8%ad%d8%ab-anthropic-%d8%a8%d8%b3%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T00:09:09Z"
-    },
-    {
-      "id": "1815d1c85dba173b",
-      "title": "Anthropic تموّل اختبار فرضيات Claude بـ100 مليون دولار.. وشروط المنح تثير الجدل",
-      "summary": "منح Anthropic لاختبار فرضيات Claude في علم الأحياء تصل إلى 100 مليون دولار، لكن بنداً يتنازل فيه المتقدمون عن مطالبات التشابه أثار أسئلة العلماء.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%85%d9%88%d9%91%d9%84-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%81%d8%b1%d8%b6%d9%8a%d8%a7%d8%aa-claude-%d8%a8%d9%80100-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T23:07:45Z"
-    },
-    {
       "id": "125c1291bcb99fb7",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -182,28 +314,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-24T22:32:42Z"
-    },
-    {
-      "id": "aa4a643b73fd2188",
-      "title": "هاتف Nothing الجديد يتخلى عن الظهر الشفاف وإضاءة Glyph ويصل الهند في 28 ديسمبر",
-      "summary": "أكدت Nothing إطلاق Nothing Phone (4c) في الهند يوم 28 ديسمبر بتصميم بلا ظهر شفاف ولا إضاءة Glyph، وسعر متوقع يقارب 269 دولاراً.",
-      "url": "https://www.arageek.com/tech/%d9%87%d8%a7%d8%aa%d9%81-nothing-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84%d8%b8%d9%87%d8%b1-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%81-%d9%88%d8%a5%d8%b6",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T22:04:21Z"
-    },
-    {
-      "id": "b111a9cf24119d7d",
-      "title": "وكلاء ARTEX انتحلوا صفة عقيد أمريكي واستهدفوا 51 جهة حكومية",
-      "summary": "تقرير SOCRadar يكشف خمس حملات بإطار ARTEX: وكلاء ذكاء اصطناعي انتحلوا هويات عسكرية واخترقوا موردين دفاعيين أمريكيين.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-artex-%d8%a7%d9%86%d8%aa%d8%ad%d9%84%d9%88%d8%a7-%d8%b5%d9%81%d8%a9-%d8%b9%d9%82%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b3%d8%aa%d9%87%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T21:08:09Z"
     },
     {
       "id": "9ddeae093ab73284",
@@ -437,17 +547,6 @@
       "published_at": "2026-12-24T12:34:55Z"
     },
     {
-      "id": "3326a39f92c4724b",
-      "title": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
-      "summary": "أعلنت ASUS وMSI وLG قبل معرض CES 2027 عن 10 شاشات OLED للألعاب، واختيارك بينها يبدأ من ألعابك: دقة 4K لألعاب القصة، أو معدل تحديث مرتفع بمقاس 26.5 بوصة لألعاب التصويب، أو مقاس 45 أو 49 بوصة لعشاق الشاشات فائقة الاتساع.…",
-      "url": "https://arabhardware.net/articles/oled-gaming-monitors-ces-2027-comparison",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T12:26:30Z"
-    },
-    {
       "id": "aafe310c8cb1fbad",
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
       "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
@@ -536,39 +635,6 @@
       "published_at": "2026-12-24T10:50:37Z"
     },
     {
-      "id": "8bc3797406c516b9",
-      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "url": "https://www.wired.com/review/klh-audio-model-four",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-24T10:45:00Z"
-    },
-    {
-      "id": "c11a0d7096de9cb1",
-      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-      "url": "https://www.wired.com/review/pebble-index-01",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-24T10:30:00Z"
-    },
-    {
-      "id": "2528fccfe9cc74d2",
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-24T10:00:00Z"
-    },
-    {
       "id": "33c0dfa01d9f2189",
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -589,28 +655,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-23T22:19:38Z"
-    },
-    {
-      "id": "590711fe7ba660a5",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some…",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T21:40:44Z"
-    },
-    {
-      "id": "8d0e583ad33224de",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the…",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-23T21:09:22Z"
     },
     {
       "id": "e84ba3e047d66ca6",
@@ -688,50 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T17:50:51Z"
-    },
-    {
-      "id": "8c559124acce8f6a",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T17:22:03Z"
-    },
-    {
-      "id": "e098ee79a0849b53",
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T12:00:00Z"
-    },
-    {
-      "id": "8cf2b0ddf32fe6c9",
-      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-      "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T11:45:00Z"
-    },
-    {
-      "id": "b4b019cdb71f6e04",
-      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
-      "url": "https://www.wired.com/story/best-unlimited-phone-plans",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-23T11:30:00Z"
     }
   ]
 }
