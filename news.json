@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:27:53Z",
+  "generated_at": "2026-12-25T00:40:55Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,50 @@
   ],
   "items": [
     {
+      "id": "26234b05e9d18626",
+      "title": "رسالة مفتوحة تطالب بمقاطعة باحث Anthropic بسبب ملايين الأسطر من البراهين الغامضة",
+      "summary": "547 توقيعاً على رسالة تطالب بمقاطعة ليفينت ألبوغه، باحث Anthropic، بعد نشره ملايين الأسطر من كود Lean بأسماء عشوائية يصعب على البشر فهمها.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a9-%d8%a8%d8%a7%d8%ad%d8%ab-anthropic-%d8%a8%d8%b3%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T00:09:09Z"
+    },
+    {
+      "id": "1815d1c85dba173b",
+      "title": "Anthropic تموّل اختبار فرضيات Claude بـ100 مليون دولار.. وشروط المنح تثير الجدل",
+      "summary": "منح Anthropic لاختبار فرضيات Claude في علم الأحياء تصل إلى 100 مليون دولار، لكن بنداً يتنازل فيه المتقدمون عن مطالبات التشابه أثار أسئلة العلماء.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%85%d9%88%d9%91%d9%84-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%81%d8%b1%d8%b6%d9%8a%d8%a7%d8%aa-claude-%d8%a8%d9%80100-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T23:07:45Z"
+    },
+    {
+      "id": "125c1291bcb99fb7",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-24T22:32:42Z"
+    },
+    {
+      "id": "aa4a643b73fd2188",
+      "title": "هاتف Nothing الجديد يتخلى عن الظهر الشفاف وإضاءة Glyph ويصل الهند في 28 ديسمبر",
+      "summary": "أكدت Nothing إطلاق Nothing Phone (4c) في الهند يوم 28 ديسمبر بتصميم بلا ظهر شفاف ولا إضاءة Glyph، وسعر متوقع يقارب 269 دولاراً.",
+      "url": "https://www.arageek.com/tech/%d9%87%d8%a7%d8%aa%d9%81-nothing-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84%d8%b8%d9%87%d8%b1-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%81-%d9%88%d8%a5%d8%b6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-24T22:04:21Z"
+    },
+    {
       "id": "b111a9cf24119d7d",
       "title": "وكلاء ARTEX انتحلوا صفة عقيد أمريكي واستهدفوا 51 جهة حكومية",
       "summary": "تقرير SOCRadar يكشف خمس حملات بإطار ARTEX: وكلاء ذكاء اصطناعي انتحلوا هويات عسكرية واخترقوا موردين دفاعيين أمريكيين.",
@@ -116,6 +160,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-24T20:04:03Z"
+    },
+    {
+      "id": "9ddeae093ab73284",
+      "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
+      "summary": "أعلن رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات في مصر، أن الوزارة تستهدف رفع الصادرات الرقمية من 7.4 مليار دولار إلى 12 مليار دولار بحلول عام 2030، مع توفير 200 ألف فرصة عمل جديدة. جاء ذلك خلال مؤتمر إطلاق البرنامج…",
+      "url": "https://arabhardware.net/news/egypt-digital-exports-target",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-24T19:39:46Z"
     },
     {
       "id": "e8541100cbdf7cd9",
@@ -162,28 +217,6 @@
       "published_at": "2026-12-24T18:30:00Z"
     },
     {
-      "id": "1c14c98b7e0cfbe3",
-      "title": "وو يونغهوي يغادر ByteDance بعد أسبوعين من تولي الرئيس التنفيذي قيادة Seed",
-      "summary": "وو يونغهوي، الباحث السابق في DeepMind وأحد عقول Gemini، يغادر ByteDance بعد أسبوعين من تولي ليانغ روبو قيادة قسم Seed للذكاء الاصطناعي.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%88-%d9%8a%d9%88%d9%86%d8%ba%d9%87%d9%88%d9%8a-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-bytedance-%d8%a8%d8%b9%d8%af-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d9%86-%d9%85%d9%86-%d8%aa%d9%88%d9%84%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T18:08:28Z"
-    },
-    {
-      "id": "7b87509e1024f6b6",
-      "title": "شاشة رقيقة تلتصق بالجلد كالوشم المؤقت.. جامعة طوكيو تحوّل الساعد إلى شاشة",
-      "summary": "باحثون في جامعة طوكيو يطورون شاشة تلتصق بالجلد كالوشم المؤقت، أنحف من شعرة الإنسان، وقد تعرض بياناتك الصحية على ذراعك دون ساعة.",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%a7%d8%b4%d8%a9-%d8%b1%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d9%84%d8%aa%d8%b5%d9%82-%d8%a8%d8%a7%d9%84%d8%ac%d9%84%d8%af-%d9%83%d8%a7%d9%84%d9%88%d8%b4%d9%85-%d8%a7%d9%84%d9%85%d8%a4%d9%82%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T18:04:58Z"
-    },
-    {
       "id": "9eea104e6f7cb666",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
@@ -204,17 +237,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T17:57:16Z"
-    },
-    {
-      "id": "110fb5612fd76846",
-      "title": "اختراق يطال KFC اليابان قبيل الكريسماس وبيانات حتى 17.45 مليون شخص معرضة",
-      "summary": "KFC اليابان تكشف اختراق خدمة سحابية لطرف ثالث قد يطال بيانات حتى 17.45 مليون عميل وموظف، قبيل ليلة الكريسماس أكثر أيامها ازدحاماً.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d8%b7%d8%a7%d9%84-kfc-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d9%82%d8%a8%d9%8a%d9%84-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-24T17:07:59Z"
     },
     {
       "id": "ff5b40b3e41cf568",
@@ -317,8 +339,8 @@
     },
     {
       "id": "b133896b5b68dcc8",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -446,17 +468,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-24T12:00:00Z"
-    },
-    {
-      "id": "3dcccd80b641a271",
-      "title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
-      "summary": "كشفت شركة OPPO اليوم 24 ديسمبر عن هاتف OPPO A7 Ultra في الصين ببطارية سعتها 12000 مللي أمبير، وهي الأكبر في هواتف الشركة حتى الآن، وبسعر رسمي يبدأ من 3099 يوانًا. كانت OPPO قد وصلت إلى 10000 مللي أمبير في أغسطس الماضي…",
-      "url": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T11:30:38Z"
     },
     {
       "id": "903e0a00338cf9bb",
@@ -615,7 +626,7 @@
     {
       "id": "2f70914771778267",
       "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -688,17 +699,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T17:22:03Z"
-    },
-    {
-      "id": "208aef7a332faa93",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T16:43:29Z"
     },
     {
       "id": "e098ee79a0849b53",
