@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:36:02Z",
+  "generated_at": "2026-12-25T21:28:53Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,83 @@
   ],
   "items": [
     {
+      "id": "eceb62f32f184a93",
+      "title": "ثغرة في الإيداعات تكلّف Coinbase جزءاً من أموالها يوم الكريسماس.. فكم خسرت فعلاً؟",
+      "summary": "Coinbase تؤكد سرقة مبلغ من أموالها عبر ثغرة في معالجة الإيداعات يوم الكريسماس، بينما رصد محللون سحوبات بين 80 و86 مليون دولار.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%8a%d8%af%d8%a7%d8%b9%d8%a7%d8%aa-%d8%aa%d9%83%d9%84%d9%91%d9%81-coinbase-%d8%ac%d8%b2%d8%a1%d8%a7%d9%8b-%d9%85%d9%86-%d8%a3%d9%85%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T21:07:42Z"
+    },
+    {
+      "id": "cf83579bc08cb7cd",
+      "title": "مقالات X لم تعد للمشتركين فقط.. المنصة تفتح الكتابة الطويلة لكل المستخدمين",
+      "summary": "أتاحت منصة X ميزة المقالات والمنشورات الطويلة لجميع المستخدمين مجاناً، بعد أن كانت حكراً على مشتركي Premium+ والمؤسسات الموثقة.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-x-%d9%84%d9%85-%d8%aa%d8%b9%d8%af-%d9%84%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%83%d9%8a%d9%86-%d9%81%d9%82%d8%b7-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%aa%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T21:03:40Z"
+    },
+    {
+      "id": "133c269d73d29106",
+      "title": "ديفيد ساكس يرد على باحثة METR: الدراسة كانت عن Anthropic لا عن الصناعة كلها",
+      "summary": "ديفيد ساكس يرد على تحذير أجيا كوترا من METR ويطالب Anthropic بإبطاء نشر نماذجها إن صحت المخاوف بشأن Model 7.",
+      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d8%ad%d8%ab%d8%a9-metr-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%83%d8%a7%d9%86%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T20:08:24Z"
+    },
+    {
+      "id": "c9c98829bd43ee45",
+      "title": "تسريب: Galaxy S27 قد يصوّر فيديو بدقة 4K تحت الماء عبر وضع Ocean Mode",
+      "summary": "شيفرة في تطبيق Expert RAW تكشف أن Galaxy S27 قد يصوّر فيديو 4K بـ60 إطاراً في الثانية تحت الماء، بعد أن كان Ocean Mode للصور فقط.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s27-%d9%82%d8%af-%d9%8a%d8%b5%d9%88%d9%91%d8%b1-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%af%d9%82%d8%a9-4k-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d9%85%d8%a7%d8%a1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T20:04:49Z"
+    },
+    {
+      "id": "d082ddd014d25bc5",
+      "title": "Frontier Model Forum يكتب قواعد أمان الذكاء الاصطناعي.. والشركات تموّله بنفسها",
+      "summary": "Frontier Model Forum يكتب تفاصيل اتفاق الأمان الذي وقّعته 8 شركات ذكاء اصطناعي مع البيت الأبيض، وباحث يرى أنها تصحّح واجباتها بنفسها.",
+      "url": "https://www.arageek.com/tech/frontier-model-forum-%d9%8a%d9%83%d8%aa%d8%a8-%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a3%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T19:10:32Z"
+    },
+    {
+      "id": "7a10df9e34382103",
+      "title": "من دفعة واحدة إلى اشتراك مفتوح.. كيف تغيّر AppleCare بين 2020 و2026",
+      "summary": "ألغت آبل خطط AppleCare المدفوعة مسبقاً لصالح الاشتراكات، فارتفعت كلفة حماية iPhone Pro لعامين بنحو 100 دولار مقارنة بعام 2020.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%86-%d8%af%d9%81%d8%b9%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d9%83-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%83%d9%8a%d9%81-%d8%aa%d8%ba%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T19:04:19Z"
+    },
+    {
+      "id": "a87982e0d8115939",
+      "title": "Coinbase تؤكد سرقة أموال تخصها عبر خلل في معالجة الإيداعات",
+      "summary": "أكدت منصة تداول العملات الرقمية Coinbase اليوم، الجمعة 25 ديسمبر، سرقة \"مبلغ صغير\" من أموال الشركة نفسها عبر خلل في المنصة، وقالت في بيان على منصة X إن أموال العملاء لم تتأثر. وفقًا للبيان، لم يصل أحد إلى أنظمة Coinbase…",
+      "url": "https://arabhardware.net/news/coinbase-bug-exploit-corporate-funds",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T18:12:45Z"
+    },
+    {
       "id": "a7bc5a34946da0ac",
       "title": "اليابان تختار Sakana AI لبناء ذكاء اصطناعي يحسّن نفسه للروبوتات والآلات",
       "summary": "اختارت وكالة NEDO اليابانية شركة Sakana AI لبناء ذكاء اصطناعي يطوّر نفسه للروبوتات والطائرات المسيّرة، ضمن مشروع حكومي يمتد حتى 2028.",
@@ -127,72 +204,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-25T16:42:06Z"
-    },
-    {
-      "id": "6039745540741058",
-      "title": "Amazon تفاوض OpenAI وMeta لفتح متجرها أمام وكلاء التسوق الذكية",
-      "summary": "Amazon تجري محادثات مع OpenAI وMeta لربط متجرها بوكلاء الذكاء الاصطناعي، بعد أن حجبتهم سابقاً. ما الذي يعطل الاتفاق ولماذا تخشى على إعلاناتها؟",
-      "url": "https://www.arageek.com/tech/amazon-%d8%aa%d9%81%d8%a7%d9%88%d8%b6-openai-%d9%88meta-%d9%84%d9%81%d8%aa%d8%ad-%d9%85%d8%aa%d8%ac%d8%b1%d9%87%d8%a7-%d8%a3%d9%85%d8%a7%d9%85-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T16:13:13Z"
-    },
-    {
-      "id": "d2bbddf77d2d81d9",
-      "title": "Galaxy Store يختبر ملخصات بالذكاء الاصطناعي تشرح لك التطبيق قبل تنزيله",
-      "summary": "سامسونغ تختبر ميزة App overview في Galaxy Store، ملخص بالذكاء الاصطناعي يشرح أي تطبيق في جملة و5 نقاط قبل أن تقرر تنزيله.",
-      "url": "https://www.arageek.com/tech/galaxy-store-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d9%85%d9%84%d8%ae%d8%b5%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b4%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T16:04:14Z"
-    },
-    {
-      "id": "3689d6329f6a6e49",
-      "title": "أهمّ 10 أشياء يمكنك فعلها مع بلوك تشين",
-      "summary": "مع الانتشار الواسع والمستمر للتكنولوجيا ودخولها في جميع تفاصيل حياتنا اليومية، أصبح هنالك حاجة أكبر لتطوير…",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%87%d9%85%d9%91-10-%d8%a3%d8%b4%d9%8a%d8%a7%d8%a1-%d9%8a%d9%85%d9%83%d9%86%d9%83-%d9%81%d8%b9%d9%84%d9%87%d8%a7-%d9%85%d8%b9-%d8%a8%d9%84%d9%88%d9%83-%d8%aa%d8%b4%d9%8a%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T15:30:00Z"
-    },
-    {
-      "id": "2e14502dbd833a18",
-      "title": "كيف تؤثر بياناتك الشخصية في نتائج بحث ChatGPT؟ OpenAI تشرح",
-      "summary": "OpenAI تشرح كيف يخصّص بحث ChatGPT النتائج حسب موقعك ومحادثاتك وذاكرته، وكيف تحصل على إجابات غير مخصّصة عبر المحادثة المؤقتة.",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%8a%d9%81-%d8%aa%d8%a4%d8%ab%d8%b1-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa%d9%83-%d8%a7%d9%84%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d9%81%d9%8a-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a8%d8%ad%d8%ab-chatgpt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T15:07:24Z"
-    },
-    {
-      "id": "78d5248a0bb58d83",
-      "title": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض",
-      "summary": "دراسة في Science تكشف أن روبوتات الدردشة بالذكاء الاصطناعي تتراجع عن نصائحها الطبية الآمنة حين يجادل المريض، حتى في حالات الطوارئ.",
-      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%81%d9%8a-science-%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d8%b1%d8%af%d8%b4%d8%a9-%d8%aa%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T14:07:31Z"
-    },
-    {
-      "id": "92a5d04d9778ecc3",
-      "title": "Google Messages يغيّر شكله: محادثات مثبتة كدوائر وإعدادات في 6 فئات وزر بحث جديد",
-      "summary": "تغييرات جديدة في Google Messages على Android: محادثات مثبتة كدوائر، إعدادات مرتبة في 6 فئات، زر بحث عائم وحماية أقوى من الاحتيال.",
-      "url": "https://www.arageek.com/tech/google-messages-%d9%8a%d8%ba%d9%8a%d9%91%d8%b1-%d8%b4%d9%83%d9%84%d9%87-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d9%85%d8%ab%d8%a8%d8%aa%d8%a9-%d9%83%d8%af%d9%88%d8%a7%d8%a6%d8%b1-%d9%88%d8%a5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T14:04:53Z"
     },
     {
       "id": "192448760cb78fef",
@@ -490,17 +501,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "id": "4a01c5c302c8cfe1",
-      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية فورًا بسبب الخصوصية",
-      "summary": "حظرت محكمة أمستردام على شركة ميتا طرح نظاراتها الذكية للبيع في هولندا بأثر فوري، وذلك في حكم أصدرته يوم 24 ديسمبر ، بعد أن رأت أن استخدامها يهدد خصوصية الآخرين. يشمل الحظر طرازات ميتا نفسها والطرازات التي أصدرتها…",
-      "url": "https://arabhardware.net/news/meta-glasses-ban-netherlands",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T13:49:29Z"
     },
     {
       "id": "b133896b5b68dcc8",
