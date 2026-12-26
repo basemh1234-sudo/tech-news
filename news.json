@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:39:04Z",
+  "generated_at": "2026-12-26T09:29:05Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "d09608d3203aef0d",
+      "title": "الذكاء الاصطناعي يسرّع الهجمات الإلكترونية.. لكن القراصنة ما زالوا يدخلون من الأبواب القديمة",
+      "summary": "الذكاء الاصطناعي يضاعف سرعة الهجمات الإلكترونية وهجمات الفدية تبلغ رقماً قياسياً، لكن التصيد وكلمات المرور المسروقة تبقى الباب الأول للقراصنة.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b3%d8%b1%d9%91%d8%b9-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%84%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T09:08:30Z"
+    },
+    {
+      "id": "e35fe27535de7f51",
+      "title": "بائع في GameStop ينصح زبوناً بتجنب PS5 Pro.. وأداء GTA 6 يشعل النقاش حول سعره",
+      "summary": "نصيحة صريحة من موظف في GameStop ضد شراء PS5 Pro بسعر 1400 دولار تنتشر بسرعة، وGTA 6 بـ30 إطاراً يعيد السؤال عن قيمة الجهاز.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%a6%d8%b9-%d9%81%d9%8a-gamestop-%d9%8a%d9%86%d8%b5%d8%ad-%d8%b2%d8%a8%d9%88%d9%86%d8%a7%d9%8b-%d8%a8%d8%aa%d8%ac%d9%86%d8%a8-ps5-pro-%d9%88%d8%a3%d8%af%d8%a7%d8%a1-gta-6-%d9%8a%d8%b4",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T09:04:27Z"
+    },
+    {
+      "id": "1e2bade51a6ab804",
+      "title": "الاستقالة بسبب السرعة: لماذا غادر 16 باحثاً مختبرات الذكاء الاصطناعي في 2026؟",
+      "summary": "غادر 16 باحثاً على الأقل OpenAI وAnthropic وGoogle DeepMind في 2026 محذرين من سرعة الذكاء الاصطناعي. ما الذي دفعهم إلى الرحيل؟",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ba%d8%a7%d8%af%d8%b1-16-%d8%a8%d8%a7%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T08:07:30Z"
+    },
+    {
+      "id": "276e1f38167fea30",
+      "title": "تسريب يحدد 10 مارس 2027 موعداً لهواتف iPhone 18 الأرخص من آبل",
+      "summary": "حساب على X يزعم أن آبل ستكشف iPhone 18 وiPhone 18e وiPhone Air 2 يوم 10 مارس 2027، لكن سجل آبل في إطلاقات الربيع يدعو إلى الحذر.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d8%ad%d8%af%d8%af-10-%d9%85%d8%a7%d8%b1%d8%b3-2027-%d9%85%d9%88%d8%b9%d8%af%d8%a7%d9%8b-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-iphone-18-%d8%a7%d9%84%d8%a3%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T08:03:55Z"
+    },
+    {
+      "id": "408c9fadb99fa30d",
+      "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
+      "summary": "أعلنت الهيئة الوطنية للبيانات في الصين (NDA) أنها ستسرع إصدار سياسة تدعم استخدام البيانات التي تم الحصول عليها بشكل قانوني في تدريب الذكاء الاصطناعي والاستدلال (Inference)، وذلك ضمن خطتها لعام 2027، بحسب تقرير للتلفزيون…",
+      "url": "https://arabhardware.net/news/china-nda-ai-training-data-rules",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T07:36:59Z"
+    },
+    {
+      "id": "3ad46e536e26fe64",
+      "title": "قراصنة كوريا الشمالية استعانوا بـ ChatGPT وClaude وGemini وGrok لسرقة 400 مليون دولار",
+      "summary": "تقرير: قراصنة كوريا الشمالية في حملة FaceStealer استخدموا ChatGPT وClaude وGemini وGrok لكتابة برمجيات خبيثة وسرقة أكثر من 400 مليون دولار.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86%d9%88%d8%a7-%d8%a8%d9%80-chatgpt-%d9%88claude",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T07:07:23Z"
+    },
+    {
+      "id": "b6f127d025ed1269",
+      "title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
+      "summary": "أدرجت وزارة الصناعة وتكنولوجيا المعلومات الصينية (MIIT) تطوير شبكات 6G وبناء عناقيد حوسبة عملاقة (Computing Clusters) للذكاء الاصطناعي ضمن مهامها لعام 2027، وذلك في مؤتمرها الوطني الذي عُقد في بكين يومي 25 و 26 ديسمبر…",
+      "url": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T06:06:20Z"
+    },
     {
       "id": "8d97b9eb0d01415b",
       "title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
@@ -228,28 +305,6 @@
       "published_at": "2026-12-25T21:03:40Z"
     },
     {
-      "id": "133c269d73d29106",
-      "title": "ديفيد ساكس يرد على باحثة METR: الدراسة كانت عن Anthropic لا عن الصناعة كلها",
-      "summary": "ديفيد ساكس يرد على تحذير أجيا كوترا من METR ويطالب Anthropic بإبطاء نشر نماذجها إن صحت المخاوف بشأن Model 7.",
-      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d8%ad%d8%ab%d8%a9-metr-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%83%d8%a7%d9%86%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T20:08:24Z"
-    },
-    {
-      "id": "c9c98829bd43ee45",
-      "title": "تسريب: Galaxy S27 قد يصوّر فيديو بدقة 4K تحت الماء عبر وضع Ocean Mode",
-      "summary": "شيفرة في تطبيق Expert RAW تكشف أن Galaxy S27 قد يصوّر فيديو 4K بـ60 إطاراً في الثانية تحت الماء، بعد أن كان Ocean Mode للصور فقط.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s27-%d9%82%d8%af-%d9%8a%d8%b5%d9%88%d9%91%d8%b1-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%af%d9%82%d8%a9-4k-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d9%85%d8%a7%d8%a1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T20:04:49Z"
-    },
-    {
       "id": "60dfdc925829e19a",
       "title": "اليابان تكشف عن تسرب محتمل لبيانات نحو 300 ألف شخص من خدمات حكومية",
       "summary": "كشفت وكالة الرقمنة اليابانية (Digital Agency) في 25 ديسمبر 2026 عن وصول غير مصرح به إلى نظامين مرتبطين ببوابة Mynaportal الحكومية ، مما قد يكون أدى إلى تسرب بيانات نحو 300 ألف شخص. النظامان المتأثران هما نظام الطلبات…",
@@ -259,61 +314,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-25T19:43:13Z"
-    },
-    {
-      "id": "d082ddd014d25bc5",
-      "title": "Frontier Model Forum يكتب قواعد أمان الذكاء الاصطناعي.. والشركات تموّله بنفسها",
-      "summary": "Frontier Model Forum يكتب تفاصيل اتفاق الأمان الذي وقّعته 8 شركات ذكاء اصطناعي مع البيت الأبيض، وباحث يرى أنها تصحّح واجباتها بنفسها.",
-      "url": "https://www.arageek.com/tech/frontier-model-forum-%d9%8a%d9%83%d8%aa%d8%a8-%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a3%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T19:10:32Z"
-    },
-    {
-      "id": "7a10df9e34382103",
-      "title": "من دفعة واحدة إلى اشتراك مفتوح.. كيف تغيّر AppleCare بين 2020 و2026",
-      "summary": "ألغت آبل خطط AppleCare المدفوعة مسبقاً لصالح الاشتراكات، فارتفعت كلفة حماية iPhone Pro لعامين بنحو 100 دولار مقارنة بعام 2020.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%86-%d8%af%d9%81%d8%b9%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d9%83-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%83%d9%8a%d9%81-%d8%aa%d8%ba%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T19:04:19Z"
-    },
-    {
-      "id": "a87982e0d8115939",
-      "title": "Coinbase تؤكد سرقة أموال تخصها عبر خلل في معالجة الإيداعات",
-      "summary": "أكدت منصة تداول العملات الرقمية Coinbase اليوم، الجمعة 25 ديسمبر، سرقة \"مبلغ صغير\" من أموال الشركة نفسها عبر خلل في المنصة، وقالت في بيان على منصة X إن أموال العملاء لم تتأثر. وفقًا للبيان، لم يصل أحد إلى أنظمة Coinbase…",
-      "url": "https://arabhardware.net/news/coinbase-bug-exploit-corporate-funds",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T18:12:45Z"
-    },
-    {
-      "id": "a7bc5a34946da0ac",
-      "title": "اليابان تختار Sakana AI لبناء ذكاء اصطناعي يحسّن نفسه للروبوتات والآلات",
-      "summary": "اختارت وكالة NEDO اليابانية شركة Sakana AI لبناء ذكاء اصطناعي يطوّر نفسه للروبوتات والطائرات المسيّرة، ضمن مشروع حكومي يمتد حتى 2028.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-sakana-ai-%d9%84%d8%a8%d9%86%d8%a7%d8%a1-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T18:08:27Z"
-    },
-    {
-      "id": "f8a6ca4d2bf52f35",
-      "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة DEATHLOOP مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 25 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام (Holiday Sale). ينتهي العرض يوم السبت…",
-      "url": "https://arabhardware.net/news/deathloop-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T16:42:00Z"
     },
     {
       "id": "d46bdb390336892e",
