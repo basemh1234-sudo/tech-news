@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:37:08Z",
+  "generated_at": "2026-12-26T06:39:04Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "8d97b9eb0d01415b",
+      "title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
+      "summary": "أعلن فريق لغة البرمجة Ruby عن إطلاق الإصدار 4.1.0 يوم 25 ديسمبر 2026، مع استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية، بالإضافة إلى دعم أفضل لنظام ويندوز. Ruby لغة مفتوحة المصدر طورها يوكيهيرو ماتسوموتو لأول مرة عام…",
+      "url": "https://arabhardware.net/news/ruby-4-1-0-released",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T04:35:41Z"
+    },
+    {
+      "id": "93c4ee3200de5877",
+      "title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
+      "summary": "قال إيلون ماسك إن شركة SpaceX باتت تحتاج إلى نحو 20 يومًا فقط لتدريب نموذج ذكاء اصطناعي بحجم 3.6T (أي 3.6 تريليون)، وذلك على 220 ألف وحدة GB300 من NVIDIA، بحسب منشور على منصة X يوم الجمعة 25 ديسمبر 2026. يصف ماسك…",
+      "url": "https://arabhardware.net/news/grok-3-6t-training-20-days",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T03:00:22Z"
+    },
     {
       "id": "adff2bc9d6f5c524",
       "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
@@ -294,17 +316,6 @@
       "published_at": "2026-12-25T16:42:00Z"
     },
     {
-      "id": "192448760cb78fef",
-      "title": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
-      "summary": "كشفت هيئة الجمارك الكورية (Korea Customs Service) في 25 ديسمبر 2026 عن اختراق موقع الإقرارات الجمركية للمسافرين، وقدّرت أن بيانات نحو 860 ألف شخص ربما تسربت، في هجوم تشتبه في أن منفذيه استعانوا بالذكاء الاصطناعي. رصدت…",
-      "url": "https://arabhardware.net/news/korea-customs-declaration-breach",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T13:41:16Z"
-    },
-    {
       "id": "d46bdb390336892e",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
       "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
@@ -346,17 +357,6 @@
       "source": "The Verge",
       "source_ar": "ذا فيرج",
       "lang": "en",
-      "published_at": "2026-12-25T12:00:00Z"
-    },
-    {
-      "id": "7d1d9d9194e60e39",
-      "title": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
-      "summary": "إن كنت تحتاج الرامات خلال الأشهر المقبلة فاشترها الآن، فالتوقعات المنشورة لا تشير إلى تراجع أسعار عقود شرائحها قبل أواخر 2027، لكن TrendForce ذكرت في 16 ديسمبر 2026 أن التراجع قد يأتي أبكر من المتوقع. أما وحدة SSD…",
-      "url": "https://arabhardware.net/articles/ram-ssd-prices-egypt-saudi",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
       "published_at": "2026-12-25T12:00:00Z"
     },
     {
