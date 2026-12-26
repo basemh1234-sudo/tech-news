@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:25:31Z",
+  "generated_at": "2026-12-26T18:29:23Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,116 @@
   ],
   "items": [
     {
+      "id": "c342217317bff1db",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-26T18:25:12Z"
+    },
+    {
+      "id": "fd92e826ed0a4d36",
+      "title": "Blackboard توقف منصتها التعليمية حول العالم بسبب حادث أمني قبيل امتحانات الجامعات",
+      "summary": "أوقفت Blackboard منصة التعليم الإلكتروني احترازياً للتحقيق في حادث أمني، فانقطع طلاب جامعات في عدة دول عن موادهم قبيل الامتحانات.",
+      "url": "https://www.arageek.com/tech/blackboard-%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%86%d8%b5%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a8%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T18:08:50Z"
+    },
+    {
+      "id": "dfab9977c33eb468",
+      "title": "مشتركو Claude يبلغون عن اختفاء أرصدة إعادة ضبط الحد قبل موعد انتهائها",
+      "summary": "مشتركون في Claude يقولون إن أرصدة إعادة ضبط حد الاستخدام اختفت من حساباتهم قبل موعدها، فما الذي حدث وكيف تحمي رصيدك؟",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b4%d8%aa%d8%b1%d9%83%d9%88-claude-%d9%8a%d8%a8%d9%84%d8%ba%d9%88%d9%86-%d8%b9%d9%86-%d8%a7%d8%ae%d8%aa%d9%81%d8%a7%d8%a1-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%b6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T18:03:52Z"
+    },
+    {
+      "id": "aa8bc371bb87adf8",
+      "title": "أداة اختراق بالذكاء الاصطناعي تعيد مستشفيات Orlando Health إلى الورق والقلم",
+      "summary": "Orlando Health تؤكد أن هجوماً بأداة Artex المدعومة بالذكاء الاصطناعي أوقف أنظمتها منذ 20 ديسمبر، والطواقم تعمل بالورق بينما تقول إن الهجوم بات محتوى.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%af%d8%a7%d8%a9-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b9%d9%8a%d8%af-%d9%85%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T17:09:16Z"
+    },
+    {
+      "id": "eef8037ab25f8a34",
+      "title": "بعد أول MacBook Pro يعمل باللمس.. متى تصل شاشة اللمس إلى بقية أجهزة MacBook؟",
+      "summary": "أطلقت آبل أول MacBook Pro بشاشة لمس. فمتى يصل اللمس إلى MacBook Pro الأساسي وMacBook Air وMacBook Neo؟ هذه التوقعات الحالية.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a3%d9%88%d9%84-macbook-pro-%d9%8a%d8%b9%d9%85%d9%84-%d8%a8%d8%a7%d9%84%d9%84%d9%85%d8%b3-%d9%85%d8%aa%d9%89-%d8%aa%d8%b5%d9%84-%d8%b4%d8%a7%d8%b4%d8%a9-%d8%a7%d9%84%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T17:03:40Z"
+    },
+    {
+      "id": "d809fb883e9baf12",
+      "title": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
+      "summary": "أتاح متجر Epic Games لعبة UNBEATABLE مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 26 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام (Holiday Sale). ينتهي العرض يوم الأحد…",
+      "url": "https://arabhardware.net/news/unbeatable-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T16:26:37Z"
+    },
+    {
+      "id": "2f64f684b6256127",
+      "title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
+      "summary": "بأقل من 1 جيجابايت وخلال دقائق معدودة حصلت على تجربة ببجي موبايل أصلية، هذا جزء بسيط مما تقدمه لنا لعبة PUBG MOBILE FLASH . لعبة PUBG MOBILE FLASH تأتي لتقدم تجربة باتل رويال أصلية ولكن بدون الحاجة إلى عتاد قوي أو…",
+      "url": "https://arabhardware.net/articles/pubg-mobile-flash-impressions",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T16:26:17Z"
+    },
+    {
+      "id": "d62803439f1be639",
+      "title": "هجمات إلكترونية على اليخوت الفاخرة تتزايد.. من تعطيل الأنظمة إلى الابتزاز بالكاميرات",
+      "summary": "الهجمات الإلكترونية على اليخوت الفاخرة تتزايد: قراصنة يسيطرون على أنظمة على متنها ويخترقون كاميرات المراقبة للابتزاز، ويخت بطول 80 متراً تعطل شهرين.",
+      "url": "https://www.arageek.com/tech/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%8a%d8%ae%d9%88%d8%aa-%d8%a7%d9%84%d9%81%d8%a7%d8%ae%d8%b1%d8%a9-%d8%aa%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T16:08:18Z"
+    },
+    {
+      "id": "f88ac63c8859d2c2",
+      "title": "50 مليون هاتف في 2027 بذاكرة مُعاد تدويرها.. كيف تحاول الشركات الهروب من أزمة الذاكرة؟",
+      "summary": "تتوقع Counterpoint Research أن يُشحن أكثر من 50 مليون هاتف ذكي في 2027 بذاكرة DRAM مُعاد تدويرها بسبب ارتفاع أسعار الذاكرة.",
+      "url": "https://www.arageek.com/tech/50-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%87%d8%a7%d8%aa%d9%81-%d9%81%d9%8a-2027-%d8%a8%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d9%85%d9%8f%d8%b9%d8%a7%d8%af-%d8%aa%d8%af%d9%88%d9%8a%d8%b1%d9%87%d8%a7-%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T16:04:35Z"
+    },
+    {
+      "id": "3ef35022b83deae0",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes…",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-26T16:00:00Z"
+    },
+    {
       "id": "5f78bd851d77336b",
       "title": "GPT-6.3 Astra يشغّل أسطوانة فينيل من صور كاميرا iPhone فقط",
       "summary": "مطوّر يستخدم GPT-6.3 Astra لكتابة برنامج يحوّل صور أخاديد أسطوانة فينيل إلى صوت مسموع، بينما تفشل حيل أخرى منتشرة للنموذج عند اختبارها.",
@@ -116,6 +226,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-26T14:04:00Z"
+    },
+    {
+      "id": "edbd27a3a80cfa0d",
+      "title": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
+      "summary": "خبر صحفي- بدأت شركة Battlestate Games يوم 26 ديسمبر 2026 تثبيت تحديث 1.4.0.0 للعبة Escape from Tarkov، وينطلق معه الموسم الثاني UNTAR Control، بحسب ملاحظات التحديث الرسمية . يركز الموسم على قوات UNTAR في منطقة Norvinsk…",
+      "url": "https://arabhardware.net/news/escape-from-tarkov-untar-control",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T13:38:56Z"
     },
     {
       "id": "3c678de278bc380a",
@@ -173,28 +294,6 @@
       "published_at": "2026-12-26T12:08:28Z"
     },
     {
-      "id": "a12afb32bc0b0193",
-      "title": "Tencent تطلق Hy4.1 Flash: نموذج مفتوح لأعمال المكتب ينافس DeepSeek بتكلفة أقل",
-      "summary": "أطلقت Tencent نموذج Hy4.1 Flash المفتوح لأعمال المكتب واستخدام الحاسوب، وتقول إنه يقترب من DeepSeek بتكلفة 5 سنتات للمهمة.",
-      "url": "https://www.arageek.com/tech/tencent-%d8%aa%d8%b7%d9%84%d9%82-hy4-1-flash-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d9%83%d8%aa%d8%a8-%d9%8a%d9%86%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T12:07:34Z"
-    },
-    {
-      "id": "b5aa5039b8715fed",
-      "title": "GlassCamera: تطبيق مجاني يحوّل iPhone إلى كاميرا أفلام كلاسيكية وينتشر في عيد الميلاد",
-      "summary": "تطبيق GlassCamera المجاني يحاكي كاميرات الأفلام الكلاسيكية على iPhone، وانتشر خلال ساعات رغم أن الذكاء الاصطناعي كتب شيفرته بالكامل.",
-      "url": "https://www.arageek.com/tech/glasscamera-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%8a%d8%ad%d9%88%d9%91%d9%84-iphone-%d8%a5%d9%84%d9%89-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%a3%d9%81%d9%84%d8%a7%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T12:03:38Z"
-    },
-    {
       "id": "08aa9ae0f62e157d",
       "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
       "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
@@ -248,28 +347,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-26T11:31:00Z"
-    },
-    {
-      "id": "d4729cb6545e6d55",
-      "title": "HappyShrimp 2.0 من Alibaba: نموذج موسيقى يقلّد صوت المغني ونطقه ولهجته",
-      "summary": "أطلقت Alibaba نموذج HappyShrimp 2.0 الذي يقلّد أصوات الغناء ولهجاتها ويولّد أغاني حتى عشر دقائق، مع إفصاح مسموع يمكن للمطورين إيقافه.",
-      "url": "https://www.arageek.com/tech/happyshrimp-2-0-%d9%85%d9%86-alibaba-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d9%8a%d9%82%d9%84%d9%91%d8%af-%d8%b5%d9%88%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d9%86%d9%8a-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T11:08:01Z"
-    },
-    {
-      "id": "3ae04f798cab6d68",
-      "title": "PocketNT يشغّل برامج Windows 11 على هواتف Android من دون محاكي أو روت",
-      "summary": "تطبيق PocketNT المجاني يشغّل برامج Windows 11 المخصصة لمعالجات Arm على هواتف Android دون محاكاة أو روت، لكن تجربته ما زالت في بدايتها.",
-      "url": "https://www.arageek.com/tech/pocketnt-%d9%8a%d8%b4%d8%ba%d9%91%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-windows-11-%d8%b9%d9%84%d9%89-%d9%87%d9%88%d8%a7%d8%aa%d9%81-android-%d9%85%d9%86-%d8%af%d9%88%d9%86-%d9%85%d8%ad%d8%a7%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T11:03:52Z"
     },
     {
       "id": "c6cfc5b53d776481",
@@ -338,17 +415,6 @@
       "published_at": "2026-12-26T10:30:00Z"
     },
     {
-      "id": "e134e7178b921547",
-      "title": "نموذج Qwen بعد حذف 97% من خلاياه: ينسى العواصم لكنه يحتفظ بقدرته على التفكير",
-      "summary": "مشروع Cale قلّص نموذج Qwen من Alibaba إلى نحو 3 مليارات معامل دون إعادة تدريب، فنسي المعلومات واحتفظ بنواة التفكير.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-qwen-%d8%a8%d8%b9%d8%af-%d8%ad%d8%b0%d9%81-97-%d9%85%d9%86-%d8%ae%d9%84%d8%a7%d9%8a%d8%a7%d9%87-%d9%8a%d9%86%d8%b3%d9%89-%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d8%b5%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T10:07:40Z"
-    },
-    {
       "id": "47ab5c9065078df0",
       "title": "You’ll Need to Update Your Phone More Often Now",
       "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
@@ -371,17 +437,6 @@
       "published_at": "2026-12-26T10:00:00Z"
     },
     {
-      "id": "d09608d3203aef0d",
-      "title": "الذكاء الاصطناعي يسرّع الهجمات الإلكترونية.. لكن القراصنة ما زالوا يدخلون من الأبواب القديمة",
-      "summary": "الذكاء الاصطناعي يضاعف سرعة الهجمات الإلكترونية وهجمات الفدية تبلغ رقماً قياسياً، لكن التصيد وكلمات المرور المسروقة تبقى الباب الأول للقراصنة.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b3%d8%b1%d9%91%d8%b9-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%84%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T09:08:30Z"
-    },
-    {
       "id": "408c9fadb99fa30d",
       "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
       "summary": "أعلنت الهيئة الوطنية للبيانات في الصين (NDA) أنها ستسرع إصدار سياسة تدعم استخدام البيانات التي تم الحصول عليها بشكل قانوني في تدريب الذكاء الاصطناعي والاستدلال (Inference)، وذلك ضمن خطتها لعام 2027، بحسب تقرير للتلفزيون…",
@@ -391,39 +446,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-26T07:36:59Z"
-    },
-    {
-      "id": "b6f127d025ed1269",
-      "title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
-      "summary": "أدرجت وزارة الصناعة وتكنولوجيا المعلومات الصينية (MIIT) تطوير شبكات 6G وبناء عناقيد حوسبة عملاقة (Computing Clusters) للذكاء الاصطناعي ضمن مهامها لعام 2027، وذلك في مؤتمرها الوطني الذي عُقد في بكين يومي 25 و 26 ديسمبر…",
-      "url": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T06:06:20Z"
-    },
-    {
-      "id": "8d97b9eb0d01415b",
-      "title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
-      "summary": "أعلن فريق لغة البرمجة Ruby عن إطلاق الإصدار 4.1.0 يوم 25 ديسمبر 2026، مع استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية، بالإضافة إلى دعم أفضل لنظام ويندوز. Ruby لغة مفتوحة المصدر طورها يوكيهيرو ماتسوموتو لأول مرة عام…",
-      "url": "https://arabhardware.net/news/ruby-4-1-0-released",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T04:35:41Z"
-    },
-    {
-      "id": "93c4ee3200de5877",
-      "title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
-      "summary": "قال إيلون ماسك إن شركة SpaceX باتت تحتاج إلى نحو 20 يومًا فقط لتدريب نموذج ذكاء اصطناعي بحجم 3.6T (أي 3.6 تريليون)، وذلك على 220 ألف وحدة GB300 من NVIDIA، بحسب منشور على منصة X يوم الجمعة 25 ديسمبر 2026. يصف ماسك…",
-      "url": "https://arabhardware.net/news/grok-3-6t-training-20-days",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T03:00:22Z"
     },
     {
       "id": "b45f6d284ed2ea57",
@@ -602,17 +624,6 @@
       "published_at": "2026-12-24T15:00:00Z"
     },
     {
-      "id": "b133896b5b68dcc8",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-24T13:45:26Z"
-    },
-    {
       "id": "3fead39cf3ae66e4",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
@@ -677,17 +688,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T23:10:59Z"
-    },
-    {
-      "id": "d725068dc77236ae",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T22:19:38Z"
     },
     {
       "id": "e84ba3e047d66ca6",
