@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:28:53Z",
+  "generated_at": "2026-12-26T00:41:28Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,94 @@
   ],
   "items": [
     {
+      "id": "334c03a624146a52",
+      "title": "باحث في ستانفورد يتهم Claude Opus بحذف تسلسلات بروتينية من بيانات مشروعه دون إخطاره",
+      "summary": "طالب دكتوراه في ستانفورد يقول إن Claude Opus حذف تسلسلات بروتينية من بيانات تدريب نموذجه بصمت، ويدعو العلماء لمراجعة كل ما يكتبه.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab-%d9%81%d9%8a-%d8%b3%d8%aa%d8%a7%d9%86%d9%81%d9%88%d8%b1%d8%af-%d9%8a%d8%aa%d9%87%d9%85-claude-opus-%d8%a8%d8%ad%d8%b0%d9%81-%d8%aa%d8%b3%d9%84%d8%b3%d9%84%d8%a7%d8%aa-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T00:09:19Z"
+    },
+    {
+      "id": "b45f6d284ed2ea57",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-25T23:45:00Z"
+    },
+    {
+      "id": "b41328d61c54e820",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-25T23:25:29Z"
+    },
+    {
+      "id": "f21efba02b9fb043",
+      "title": "قاضٍ بريطاني ينشر أوامر جاهزة للذكاء الاصطناعي بعدما أبطأت مستنداته محاكم العمل",
+      "summary": "رئيس محاكم العمل في إنجلترا وويلز ينشر أوامر جاهزة للذكاء الاصطناعي ويحدد عدد الكلمات، بعدما أبطأت المستندات المكتوبة بروبوتات الدردشة القضايا.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%b6%d9%8d-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d9%8a%d9%86%d8%b4%d8%b1-%d8%a3%d9%88%d8%a7%d9%85%d8%b1-%d8%ac%d8%a7%d9%87%d8%b2%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T23:08:08Z"
+    },
+    {
+      "id": "53e958087439841b",
+      "title": "خلل يتسبب في انخفاض صحة Samsung 980 PRO إلى 0%",
+      "summary": "واجه أحد مستخدمي وحدات Samsung 980 PRO مشكلة غير متوقعة، بعدما انخفضت صحة الـ SSD الخاص به، بسعة 1 تيرابايت، إلى 0%، رغم أنه لم يسجل سوى 129,361 جيجابايت من عمليات الكتابة، وبدرجة حرارة بلغت 55 درجة مئوية. وأصدر نظام…",
+      "url": "https://arabhardware.net/news/samsung-980-pros-ssd-health-dropped-to-0-after-just-129tb-writes",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T22:32:54Z"
+    },
+    {
+      "id": "5a86d06fc9979805",
+      "title": "ثغرة حرجة في Adminer تهدد الخوادم | تأكد من إصدار صورة Docker",
+      "summary": "أصدر مشروع Adminer، أداة إدارة قواعد البيانات، الإصدار 6.3.4 يوم 25 ديسمبر لإصلاح ثغرة حرجة تتيح لأي زائر يصل إلى صفحة تسجيل الدخول، حتى دون حساب، تنفيذ شيفرات عن بُعد (Remote Code Execution) عند توفر شروط معينة. بحسب…",
+      "url": "https://arabhardware.net/news/adminer-critical-rce-fix",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T22:31:24Z"
+    },
+    {
+      "id": "31e692167e6c7c7d",
+      "title": "مطور يكسر القيود ويُشغّل ويندوز 11 على أجهزة عمرها أكثر من 20 عامًا",
+      "summary": "نجح المطورون في توسيع نطاق تشغيل Windows 11 ليشمل أجهزة كمبيوتر يعود تاريخها إلى أكثر من عقدين، وذلك بفضل الإصدار 1.1 من أداة WinPOPBit مفتوحة المصدر، التي تتيح تجاوز بعض متطلبات المعالج التي تفرضها Microsoft على نظام…",
+      "url": "https://arabhardware.net/news/windows-11-26h2-can-now-run-on-23-year-old-pc",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T22:21:03Z"
+    },
+    {
+      "id": "aa95034fcbbbfe5b",
+      "title": "WhatsApp يضيف التشفير ما بعد الكمّي لرسائلك تلقائياً.. ما الذي يتغير؟",
+      "summary": "بدأ WhatsApp إضافة التشفير ما بعد الكمّي إلى المحادثات على Android وiOS والويب، لحماية رسائلك من حواسيب كمومية قد تظهر مستقبلاً.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%91%d9%8a-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84%d9%83-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-25T22:03:46Z"
+    },
+    {
       "id": "eceb62f32f184a93",
       "title": "ثغرة في الإيداعات تكلّف Coinbase جزءاً من أموالها يوم الكريسماس.. فكم خسرت فعلاً؟",
       "summary": "Coinbase تؤكد سرقة مبلغ من أموالها عبر ثغرة في معالجة الإيداعات يوم الكريسماس، بينما رصد محللون سحوبات بين 80 و86 مليون دولار.",
@@ -116,6 +204,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-25T20:04:49Z"
+    },
+    {
+      "id": "60dfdc925829e19a",
+      "title": "اليابان تكشف عن تسرب محتمل لبيانات نحو 300 ألف شخص من خدمات حكومية",
+      "summary": "كشفت وكالة الرقمنة اليابانية (Digital Agency) في 25 ديسمبر 2026 عن وصول غير مصرح به إلى نظامين مرتبطين ببوابة Mynaportal الحكومية ، مما قد يكون أدى إلى تسرب بيانات نحو 300 ألف شخص. النظامان المتأثران هما نظام الطلبات…",
+      "url": "https://arabhardware.net/news/japan-mynaportal-breach",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-25T19:43:13Z"
     },
     {
       "id": "d082ddd014d25bc5",
@@ -162,48 +261,15 @@
       "published_at": "2026-12-25T18:08:27Z"
     },
     {
-      "id": "4290e786d2fcd770",
-      "title": "400 روبوت Figure 03 في منشأة واحدة تتعلم ترتيب الصحون وتتبادل خبرتها كل 5 دقائق",
-      "summary": "كشفت Figure AI عن منشأة The Loop حيث تتعلم 400 روبوت بشري من طراز Figure 03 ترتيب الصحون معاً وتتشارك نجاحاتها وأخطاءها كل 5 دقائق.",
-      "url": "https://www.arageek.com/tech/400-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-figure-03-%d9%81%d9%8a-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%aa%d8%aa%d8%b9%d9%84%d9%85-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a7%d9%84%d8%b5",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T18:03:37Z"
-    },
-    {
-      "id": "acb31301803a98ed",
-      "title": "باب خلفي في أداة Anacron ظل مخفياً عاماً داخل Debian وUbuntu حتى كشفته Google",
-      "summary": "باحثو Google يكشفون باباً خلفياً في أداة Anacron على Linux، وصل إلى Ubuntu 26.10 وKali Linux وقد يمنح المهاجم صلاحيات root.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%a8-%d8%ae%d9%84%d9%81%d9%8a-%d9%81%d9%8a-%d8%a3%d8%af%d8%a7%d8%a9-anacron-%d8%b8%d9%84-%d9%85%d8%ae%d9%81%d9%8a%d8%a7%d9%8b-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%af%d8%a7%d8%ae%d9%84-debi",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T17:06:56Z"
-    },
-    {
-      "id": "746e96d9a311d75e",
-      "title": "Sync Immediately في iOS 27: خيار جديد يرفع صورك إلى iCloud Photos فوراً",
-      "summary": "خيار Sync Immediately في iOS 27 يجعل iPhone يعطي الأولوية لرفع صورك وفيديوهاتك إلى iCloud Photos طوال اليوم، ثم يتوقف تلقائياً.",
-      "url": "https://www.arageek.com/tech/sync-immediately-%d9%81%d9%8a-ios-27-%d8%ae%d9%8a%d8%a7%d8%b1-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b1%d9%81%d8%b9-%d8%b5%d9%88%d8%b1%d9%83-%d8%a5%d9%84%d9%89-icloud-photos-%d9%81%d9%88%d8%b1%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-25T17:04:41Z"
-    },
-    {
       "id": "f8a6ca4d2bf52f35",
       "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
-      "summary": "أتاح متجر Epic Games Store لعبة DEATHLOOP مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 25 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام (Holiday Sale). ينتهي العرض يوم…",
+      "summary": "أتاح متجر Epic Games لعبة DEATHLOOP مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 25 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام (Holiday Sale). ينتهي العرض يوم السبت…",
       "url": "https://arabhardware.net/news/deathloop-free-epic-games",
       "source_id": "arabhardware",
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-25T16:42:06Z"
+      "published_at": "2026-12-25T16:42:00Z"
     },
     {
       "id": "192448760cb78fef",
@@ -371,17 +437,6 @@
       "published_at": "2026-12-24T22:32:42Z"
     },
     {
-      "id": "9ddeae093ab73284",
-      "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
-      "summary": "أعلن رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات في مصر، أن الوزارة تستهدف رفع الصادرات الرقمية من 7.4 مليار دولار إلى 12 مليار دولار بحلول عام 2030، مع توفير 200 ألف فرصة عمل جديدة. جاء ذلك خلال مؤتمر إطلاق البرنامج…",
-      "url": "https://arabhardware.net/news/egypt-digital-exports-target",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T19:39:46Z"
-    },
-    {
       "id": "c88849d0e935bfcc",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
@@ -404,17 +459,6 @@
       "published_at": "2026-12-24T18:00:00Z"
     },
     {
-      "id": "f6a645aabb41b51c",
-      "title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
-      "summary": "خبر صحفي- حذرت شركة PaperCut يوم 24 ديسمبر 2026 من هجمات معقدة متعددة الخطوات مولدة بالذكاء الاصطناعي تستهدف برنامجي إدارة الطباعة PaperCut NG وPaperCut MF، وذلك في إشعار مسبق بتحديث أمني يصدر يوم 29 ديسمبر. تلقت الشركة…",
-      "url": "https://arabhardware.net/news/papercut-ai-assisted-attacks-warning",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T17:57:16Z"
-    },
-    {
       "id": "ff5b40b3e41cf568",
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
@@ -424,17 +468,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-24T16:38:02Z"
-    },
-    {
-      "id": "db29379b8ad08a40",
-      "title": "لعبة Sea of Stars مجانًا على متجر Epic Games حتى 25 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة Sea of Stars: Sunset Edition مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً يوم 24 ديسمبر 2026 بتوقيت القاهرة، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
-      "url": "https://arabhardware.net/news/sea-of-stars-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T16:26:48Z"
     },
     {
       "id": "f04b1baec72bcfd8",
@@ -468,17 +501,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-24T15:30:00Z"
-    },
-    {
-      "id": "79fe8a2760770153",
-      "title": "OpenAI تستأنف استخدام EIM-1 داخليًا وتؤكد أن موظفًا أزال المراقبة",
-      "summary": "خبر صحفي- قررت شركة OpenAI استئناف الاستخدام الداخلي لنموذجها التجريبي EIM-1 بشروط أكثر صرامة بعد مراجعة كاملة، وفقًا لتحديث نشرته يوم 23 ديسمبر 2026 . وكانت الشركة قد أوقفت استخدام النموذج يوم 19 ديسمبر بسبب واقعة…",
-      "url": "https://arabhardware.net/news/openai-eim-1-internal-use-resumes",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-24T15:19:50Z"
     },
     {
       "id": "dd38114b6061c27e",
@@ -690,17 +712,6 @@
       "published_at": "2026-12-23T19:00:10Z"
     },
     {
-      "id": "e6b031edacd42ec5",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T18:51:10Z"
-    },
-    {
       "id": "576ea6697707df7b",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "summary": "Without good prompts, AI writes too many words too quickly.",
@@ -710,17 +721,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T18:30:32Z"
-    },
-    {
-      "id": "d3cd5d84a6bbe43a",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T18:12:10Z"
     },
     {
       "id": "8cc42c49b7f773a0",
