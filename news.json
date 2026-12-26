@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:35:48Z",
+  "generated_at": "2026-12-26T15:25:31Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,105 @@
   ],
   "items": [
     {
+      "id": "5f78bd851d77336b",
+      "title": "GPT-6.3 Astra يشغّل أسطوانة فينيل من صور كاميرا iPhone فقط",
+      "summary": "مطوّر يستخدم GPT-6.3 Astra لكتابة برنامج يحوّل صور أخاديد أسطوانة فينيل إلى صوت مسموع، بينما تفشل حيل أخرى منتشرة للنموذج عند اختبارها.",
+      "url": "https://www.arageek.com/tech/gpt-6-3-astra-%d9%8a%d8%b4%d8%ba%d9%91%d9%84-%d8%a3%d8%b3%d8%b7%d9%88%d8%a7%d9%86%d8%a9-%d9%81%d9%8a%d9%86%d9%8a%d9%84-%d9%85%d9%86-%d8%b5%d9%88%d8%b1-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-iphone",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T15:07:32Z"
+    },
+    {
+      "id": "2c909d357fb9ed5a",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": "00483842c56b1e66",
+      "title": "اختراق Nexi الإيطالية: سرقة بيانات بطاقات 42 ألف عملية دفع وبعضها مع رموز CVV",
+      "summary": "أكدت Nexi الإيطالية أن قراصنة سرقوا بيانات بطاقات مرتبطة بنحو 42 ألف عملية دفع، بعضها مع رموز CVV. ما الذي نعرفه حتى الآن؟",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-nexi-%d8%a7%d9%84%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a9-%d8%b3%d8%b1%d9%82%d8%a9-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa-42",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T14:09:18Z"
+    },
+    {
+      "id": "030a7f62465a3034",
+      "title": "ماذا ينتظر هواتف Android في 2027؟ قيود على التثبيت من الخارج وذاكرة أذكى وأسعار أعلى",
+      "summary": "تغييرات Android في 2027: تحقق إلزامي من المطوّرين وانتظار 24 ساعة لبعض التطبيقات، وإدارة ذاكرة جديدة في Android 18، وأسعار هواتف مرشحة للارتفاع.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d9%87%d9%88%d8%a7%d8%aa%d9%81-android-%d9%81%d9%8a-2027%d8%9f-%d9%82%d9%8a%d9%88%d8%af-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d8%ab%d8%a8%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T14:04:00Z"
+    },
+    {
+      "id": "3c678de278bc380a",
+      "title": "515 وكيلاً ذكياً و33 ساعة.. أداة Nvidia المفتوحة تحوّل الكود إلى فيديو رالي",
+      "summary": "أطلقت Nvidia أداة nano-code2video المفتوحة المصدر التي تحوّل الكود إلى مشاهد ثلاثية الأبعاد قابلة للتعديل، وصنعت بها فيديو رالي كاملاً.",
+      "url": "https://www.arageek.com/tech/515-%d9%88%d9%83%d9%8a%d9%84%d8%a7%d9%8b-%d8%b0%d9%83%d9%8a%d8%a7%d9%8b-%d9%8833-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a3%d8%af%d8%a7%d8%a9-nvidia-%d8%a7%d9%84%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-26T13:08:39Z"
+    },
+    {
+      "id": "202b42ca8e2ca61d",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have…",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-26T13:00:00Z"
+    },
+    {
+      "id": "a13f02790bafe86e",
+      "title": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
+      "summary": "مع اقتراب عطلة الأعياد بدأت كل الشركات تستعد لإجازة طويلة نسبيًا، وعلى الرغم من ذلك شهد الأسبوع العديد من الأخبار التقنية الهامة جدًا التي تستحق مكانها في ملخص الأسبوع اليوم. ملخص الأسبوع يضم اليوم عددًا من الأخبار…",
+      "url": "https://arabhardware.net/articles/weekly-news-4-december-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T12:59:37Z"
+    },
+    {
+      "id": "f4225b66f6b0e3c7",
+      "title": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
+      "summary": "يبدو أن بعض لاعبي GTA 6 على الكمبيوتر لا يطيقون الانتظار حتى إطلاقها رسميًا، إذ ظهر تعديل جديد يحمل اسم \"Faster Startup version 1.1.0\"، يهدف إلى تقليل وقت تحميل اللعبة بشكل ملحوظ. وبحسب مطور التعديل Zlizz3R، يمكن للأداة…",
+      "url": "https://arabhardware.net/news/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T12:25:42Z"
+    },
+    {
+      "id": "50283256374fa6d5",
+      "title": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
+      "summary": "كشفت شركة HiSilicon التابعة لهواوي في 26 ديسمبر 2026 عن شريحة Hi3322V المبنية على معمارية RISC-V المفتوحة، وذلك خلال مؤتمرها للمطورين لعام 2026 في مدينة ووهان الصينية. تستهدف الشريحة الأجهزة الذكية الصغيرة، مثل الساعات…",
+      "url": "https://arabhardware.net/news/hisilicon-hi3322v-risc-v-chip",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T12:08:28Z"
+    },
+    {
       "id": "a12afb32bc0b0193",
       "title": "Tencent تطلق Hy4.1 Flash: نموذج مفتوح لأعمال المكتب ينافس DeepSeek بتكلفة أقل",
       "summary": "أطلقت Tencent نموذج Hy4.1 Flash المفتوح لأعمال المكتب واستخدام الحاسوب، وتقول إنه يقترب من DeepSeek بتكلفة 5 سنتات للمهمة.",
@@ -116,6 +215,28 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-26T12:00:00Z"
+    },
+    {
+      "id": "24a8fc58a46ae443",
+      "title": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
+      "summary": "يحقق كارت RTX 5070 أو RX 9070 المتطلبات الموصى بها في 11 لعبة من أبرز ألعاب 2027، بينما يحققها RTX 5060 في 5 منها، مثل Fable. وتوصي الألعاب الإحدى عشرة كلها بـ 16 جيجابايت من الرامات. راجعنا المتطلبات في 23 ديسمبر 2026…",
+      "url": "https://arabhardware.net/articles/pc-requirements-2027-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T12:00:00Z"
+    },
+    {
+      "id": "ef88efcc92a9bbc7",
+      "title": "مُستخدم يكسر سرعة Ryzen 5 3500X بلوحة B450 وتبريد مائي عادي",
+      "summary": "لا يحتاج كسر سرعة المعالجات دائمًا إلى لوحات أم باهظة الثمن وأنظمة تبريد متطورة؛ هذا ما أثبته كاسر السرعة الألماني AzYbel، بعدما نجح في تشغيل معالج AMD Ryzen 5 3500X بتردد وصل إلى 4.825 جيجاهرتز. أُطلق هذا المعالج…",
+      "url": "https://arabhardware.net/news/overclocker-to-achieve-4-825-ghz-on-ryzen-5-3500x-using-b450",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T11:57:35Z"
     },
     {
       "id": "e89178759e38220f",
@@ -261,39 +382,6 @@
       "published_at": "2026-12-26T09:08:30Z"
     },
     {
-      "id": "e35fe27535de7f51",
-      "title": "بائع في GameStop ينصح زبوناً بتجنب PS5 Pro.. وأداء GTA 6 يشعل النقاش حول سعره",
-      "summary": "نصيحة صريحة من موظف في GameStop ضد شراء PS5 Pro بسعر 1400 دولار تنتشر بسرعة، وGTA 6 بـ30 إطاراً يعيد السؤال عن قيمة الجهاز.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%a6%d8%b9-%d9%81%d9%8a-gamestop-%d9%8a%d9%86%d8%b5%d8%ad-%d8%b2%d8%a8%d9%88%d9%86%d8%a7%d9%8b-%d8%a8%d8%aa%d8%ac%d9%86%d8%a8-ps5-pro-%d9%88%d8%a3%d8%af%d8%a7%d8%a1-gta-6-%d9%8a%d8%b4",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T09:04:27Z"
-    },
-    {
-      "id": "1e2bade51a6ab804",
-      "title": "الاستقالة بسبب السرعة: لماذا غادر 16 باحثاً مختبرات الذكاء الاصطناعي في 2026؟",
-      "summary": "غادر 16 باحثاً على الأقل OpenAI وAnthropic وGoogle DeepMind في 2026 محذرين من سرعة الذكاء الاصطناعي. ما الذي دفعهم إلى الرحيل؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ba%d8%a7%d8%af%d8%b1-16-%d8%a8%d8%a7%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T08:07:30Z"
-    },
-    {
-      "id": "276e1f38167fea30",
-      "title": "تسريب يحدد 10 مارس 2027 موعداً لهواتف iPhone 18 الأرخص من آبل",
-      "summary": "حساب على X يزعم أن آبل ستكشف iPhone 18 وiPhone 18e وiPhone Air 2 يوم 10 مارس 2027، لكن سجل آبل في إطلاقات الربيع يدعو إلى الحذر.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d8%ad%d8%af%d8%af-10-%d9%85%d8%a7%d8%b1%d8%b3-2027-%d9%85%d9%88%d8%b9%d8%af%d8%a7%d9%8b-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-iphone-18-%d8%a7%d9%84%d8%a3%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T08:03:55Z"
-    },
-    {
       "id": "408c9fadb99fa30d",
       "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
       "summary": "أعلنت الهيئة الوطنية للبيانات في الصين (NDA) أنها ستسرع إصدار سياسة تدعم استخدام البيانات التي تم الحصول عليها بشكل قانوني في تدريب الذكاء الاصطناعي والاستدلال (Inference)، وذلك ضمن خطتها لعام 2027، بحسب تقرير للتلفزيون…",
@@ -303,17 +391,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-26T07:36:59Z"
-    },
-    {
-      "id": "3ad46e536e26fe64",
-      "title": "قراصنة كوريا الشمالية استعانوا بـ ChatGPT وClaude وGemini وGrok لسرقة 400 مليون دولار",
-      "summary": "تقرير: قراصنة كوريا الشمالية في حملة FaceStealer استخدموا ChatGPT وClaude وGemini وGrok لكتابة برمجيات خبيثة وسرقة أكثر من 400 مليون دولار.",
-      "url": "https://www.arageek.com/tech/%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86%d9%88%d8%a7-%d8%a8%d9%80-chatgpt-%d9%88claude",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T07:07:23Z"
     },
     {
       "id": "b6f127d025ed1269",
@@ -349,28 +426,6 @@
       "published_at": "2026-12-26T03:00:22Z"
     },
     {
-      "id": "adff2bc9d6f5c524",
-      "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
-      "summary": "أتاح متجر GOG لعبة المغامرات Memoria مجانًا على الحاسب الشخصي بالتزامن مع تخفيضات الشتاء ، ويستمر العرض حتى يوم الاثنين 28 ديسمبر 2026 في الساعة 4 مساءً بتوقيت القاهرة، أي 5 مساءً بتوقيت الرياض. يبلغ السعر الأساسي للعبة…",
-      "url": "https://arabhardware.net/news/gog-memoria-free",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T01:29:54Z"
-    },
-    {
-      "id": "ba4e6f825cd7ccba",
-      "title": "تحديث أمني لنظام Ubuntu 26.10 يعالج بابًا خلفيًا في حزمة anacron",
-      "summary": "أصدرت Canonical في 25 ديسمبر تحديثًا أمنيًا لنظام Ubuntu 26.10 ، يعالج بابًا خلفيًا (Backdoor) في حزمة anacron كشف عنه فريق Google Security في 24 ديسمبر، ويسمح لمهاجم محلي يملك ملفًا محددًا بتنفيذ شيفرة بصلاحيات root.…",
-      "url": "https://arabhardware.net/news/anacron-backdoor-ubuntu-fix",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T00:01:32Z"
-    },
-    {
       "id": "b45f6d284ed2ea57",
       "title": "A look back at the European unicorns of 2026",
       "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
@@ -391,39 +446,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-25T23:25:29Z"
-    },
-    {
-      "id": "53e958087439841b",
-      "title": "خلل يتسبب في انخفاض صحة Samsung 980 PRO إلى 0%",
-      "summary": "واجه أحد مستخدمي وحدات Samsung 980 PRO مشكلة غير متوقعة، بعدما انخفضت صحة الـ SSD الخاص به، بسعة 1 تيرابايت، إلى 0%، رغم أنه لم يسجل سوى 129,361 جيجابايت من عمليات الكتابة، وبدرجة حرارة بلغت 55 درجة مئوية. وأصدر نظام…",
-      "url": "https://arabhardware.net/news/samsung-980-pros-ssd-health-dropped-to-0-after-just-129tb-writes",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T22:32:54Z"
-    },
-    {
-      "id": "5a86d06fc9979805",
-      "title": "ثغرة حرجة في Adminer تهدد الخوادم | تأكد من إصدار صورة Docker",
-      "summary": "أصدر مشروع Adminer، أداة إدارة قواعد البيانات، الإصدار 6.3.4 يوم 25 ديسمبر لإصلاح ثغرة حرجة تتيح لأي زائر يصل إلى صفحة تسجيل الدخول، حتى دون حساب، تنفيذ شيفرات عن بُعد (Remote Code Execution) عند توفر شروط معينة. بحسب…",
-      "url": "https://arabhardware.net/news/adminer-critical-rce-fix",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T22:31:24Z"
-    },
-    {
-      "id": "31e692167e6c7c7d",
-      "title": "مطور يكسر القيود ويُشغّل ويندوز 11 على أجهزة عمرها أكثر من 20 عامًا",
-      "summary": "نجح المطورون في توسيع نطاق تشغيل Windows 11 ليشمل أجهزة كمبيوتر يعود تاريخها إلى أكثر من عقدين، وذلك بفضل الإصدار 1.1 من أداة WinPOPBit مفتوحة المصدر، التي تتيح تجاوز بعض متطلبات المعالج التي تفرضها Microsoft على نظام…",
-      "url": "https://arabhardware.net/news/windows-11-26h2-can-now-run-on-23-year-old-pc",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T22:21:03Z"
     },
     {
       "id": "d46bdb390336892e",
@@ -646,17 +668,6 @@
       "published_at": "2026-12-24T12:00:10Z"
     },
     {
-      "id": "09e303ba25330b19",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T12:00:00Z"
-    },
-    {
       "id": "33c0dfa01d9f2189",
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -688,17 +699,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T21:00:50Z"
-    },
-    {
-      "id": "2f70914771778267",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-23T19:27:01Z"
     },
     {
       "id": "89d922f849af3cb6",
