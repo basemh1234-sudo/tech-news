@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:41:28Z",
+  "generated_at": "2026-12-26T03:37:08Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,17 @@
   ],
   "items": [
     {
+      "id": "adff2bc9d6f5c524",
+      "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
+      "summary": "أتاح متجر GOG لعبة المغامرات Memoria مجانًا على الحاسب الشخصي بالتزامن مع تخفيضات الشتاء ، ويستمر العرض حتى يوم الاثنين 28 ديسمبر 2026 في الساعة 4 مساءً بتوقيت القاهرة، أي 5 مساءً بتوقيت الرياض. يبلغ السعر الأساسي للعبة…",
+      "url": "https://arabhardware.net/news/gog-memoria-free",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T01:29:54Z"
+    },
+    {
       "id": "334c03a624146a52",
       "title": "باحث في ستانفورد يتهم Claude Opus بحذف تسلسلات بروتينية من بيانات مشروعه دون إخطاره",
       "summary": "طالب دكتوراه في ستانفورد يقول إن Claude Opus حذف تسلسلات بروتينية من بيانات تدريب نموذجه بصمت، ويدعو العلماء لمراجعة كل ما يكتبه.",
@@ -83,6 +94,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-26T00:09:19Z"
+    },
+    {
+      "id": "ba4e6f825cd7ccba",
+      "title": "تحديث أمني لنظام Ubuntu 26.10 يعالج بابًا خلفيًا في حزمة anacron",
+      "summary": "أصدرت Canonical في 25 ديسمبر تحديثًا أمنيًا لنظام Ubuntu 26.10 ، يعالج بابًا خلفيًا (Backdoor) في حزمة anacron كشف عنه فريق Google Security في 24 ديسمبر، ويسمح لمهاجم محلي يملك ملفًا محددًا بتنفيذ شيفرة بصلاحيات root.…",
+      "url": "https://arabhardware.net/news/anacron-backdoor-ubuntu-fix",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-26T00:01:32Z"
     },
     {
       "id": "b45f6d284ed2ea57",
@@ -382,17 +404,6 @@
       "published_at": "2026-12-25T11:00:00Z"
     },
     {
-      "id": "6c54979415cb5b2f",
-      "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
-      "summary": "وافق مجلس الوزراء الياباني يوم 25 ديسمبر على مشروع ميزانية السنة المالية 2027 ، الذي يخصص 1.9815 تريليون ين للذكاء الاصطناعي وأشباه الموصلات والروبوتات ضمن بنود وزارة الاقتصاد والتجارة والصناعة. الصورة: っ / Wikimedia…",
-      "url": "https://arabhardware.net/news/japan-ai-chips-robots-budget",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T10:31:26Z"
-    },
-    {
       "id": "c3140515956466cd",
       "title": "Everything to Look for When Buying a New Laptop Right Now",
       "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
@@ -413,17 +424,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-25T10:00:00Z"
-    },
-    {
-      "id": "b57de49a1cc870b6",
-      "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
-      "summary": "أكد الرئيس الأمريكي دونالد ترامب يوم الخميس 24 ديسمبر 2026 أنه سيوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، رغم تحفظاته عليه، وذلك في مقابلة هاتفية مع شبكة NBC News . وقال ترامب للشبكة: \"أعتقد أنه مشروع…",
-      "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-25T04:43:12Z"
     },
     {
       "id": "125c1291bcb99fb7",
