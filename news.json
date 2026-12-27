@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:29:47Z",
+  "generated_at": "2026-12-27T12:37:01Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "94d1c233cdd137a1",
+      "title": "عبارة بدون ذكاء اصطناعي تصبح ميزة تسويقية لفنانين يصنعون مقاطع YouTube الهادئة",
+      "summary": "مع امتلاء YouTube بمقاطع الموسيقى الهادئة المصنوعة بالذكاء الاصطناعي، يجد فنانون مستقلون جمهوراً متحمساً لأعمال من صنع البشر.",
+      "url": "https://www.arageek.com/tech/%d8%b9%d8%a8%d8%a7%d8%b1%d8%a9-%d8%a8%d8%af%d9%88%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b5%d8%a8%d8%ad-%d9%85%d9%8a%d8%b2%d8%a9-%d8%aa%d8%b3%d9%88%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T12:09:05Z"
+    },
+    {
+      "id": "c81188727d658e48",
+      "title": "تحديث PocketNT يشغّل برامج Windows المصممة لمعالجات Intel وAMD على هواتف Android",
+      "summary": "الإصدار 0.2.0 من تطبيق PocketNT المجاني يشغّل برامج Windows بنظام 64 بت المصممة لمعالجات Intel وAMD على هواتف Android، مع قيود واضحة.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-pocketnt-%d9%8a%d8%b4%d8%ba%d9%91%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-windows-%d8%a7%d9%84%d9%85%d8%b5%d9%85%d9%85%d8%a9-%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T12:04:40Z"
+    },
+    {
+      "id": "5be1cb1148a25234",
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T12:00:00Z"
+    },
+    {
+      "id": "197e6073a0eb5056",
+      "title": "How China’s EVs became an existential threat to the US",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-27T12:00:00Z"
+    },
+    {
+      "id": "7670984188a09989",
+      "title": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
+      "summary": "تدعم 20 لعبة من ألعاب 2027 اللغة العربية بحسب صفحات متاجرها، أقربها Finish the Kabsa في 7 يناير ثم ANANTA في 15 يناير. وأبرزها Injustice 3 في 27 أبريل، وهي الوحيدة في قائمتنا التي يذكر لها Steam الواجهة والترجمة النصية…",
+      "url": "https://arabhardware.net/articles/games-2027-arabic-support",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-27T12:00:00Z"
+    },
+    {
+      "id": "fb4386ae856602ef",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T11:30:00Z"
+    },
+    {
+      "id": "d5d30f996c3bcf53",
+      "title": "OpenAI تعلن برهان النسخة الأقوى من حدسية بيرش وسوينرتون-داير بعد 6 أيام فقط",
+      "summary": "OpenAI تقول إن ذكاءها الاصطناعي برهن النسخة الأقوى من حدسية بيرش وسوينرتون-داير، إحدى مسائل الألفية، بعد أيام من برهان النسخة الأضعف.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b9%d9%84%d9%86-%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d8%a3%d9%82%d9%88%d9%89-%d9%85%d9%86-%d8%ad%d8%af%d8%b3%d9%8a%d8%a9-%d8%a8%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T11:07:36Z"
+    },
+    {
+      "id": "35aaa4849254d91a",
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "url": "https://www.wired.com/story/best-air-quality-monitors",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T11:05:00Z"
+    },
+    {
+      "id": "ff73a64fb4f1120d",
+      "title": "Honor X90 Pro Max ينطلق في 4 يناير.. وتسريبات عن بطارية بسعة 13500 ملي أمبير",
+      "summary": "هونر تحدد 4 يناير موعداً لإطلاق Honor X90 Pro Max في الصين، وتسريبات تتحدث عن بطارية 13500 ملي أمبير وشاشة 6.96 بوصة.",
+      "url": "https://www.arageek.com/tech/honor-x90-pro-max-%d9%8a%d9%86%d8%b7%d9%84%d9%82-%d9%81%d9%8a-4-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%b9%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T11:04:29Z"
+    },
+    {
+      "id": "89137e44f1e2de12",
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T11:00:00Z"
+    },
+    {
+      "id": "b6180c9f06c3433a",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T11:00:00Z"
+    },
+    {
+      "id": "d010f369b42e02a0",
+      "title": "CES 2027: Samsung Display تكشف عن أول لوحة OLED بمعدل تحديث 1100 هرتز",
+      "summary": "خبر صحفي- أعلنت شركة Samsung Display يوم 27 ديسمبر 2026 أنها ستعرض لوحة QD-OLED بقياس 27 بوصة يصل معدل تحديثها إلى 1100 هرتز، وذلك في معرض CES 2027 بمدينة لاس فيجاس في يناير. وتقول الشركة إنها أول لوحة OLED تدعم هذا…",
+      "url": "https://arabhardware.net/news/samsung-display-1100hz-qd-oled",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-27T10:50:46Z"
+    },
+    {
+      "id": "26270e551fd341cb",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T10:30:00Z"
+    },
+    {
+      "id": "eff05e03267ce919",
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T10:30:00Z"
+    },
+    {
+      "id": "6870365151996097",
+      "title": "اختبارات تكشف هشاشة Pangram: تسجيل صوتي بشري يُصنَّف ذكاءً اصطناعياً بالكامل",
+      "summary": "اختبارات محرر XDA على كاشف Pangram تكشف نتائج متقلبة: نص مُملى بالصوت صُنّف ذكاءً اصطناعياً 100%، وإصدار جديد غيّر الحكم.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d9%87%d8%b4%d8%a7%d8%b4%d8%a9-pangram-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%b5%d9%88%d8%aa%d9%8a-%d8%a8%d8%b4%d8%b1%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T10:11:16Z"
+    },
+    {
+      "id": "59d4d87318d62d69",
+      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+      "url": "https://www.wired.com/story/att-vs-verizon",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-27T10:00:00Z"
+    },
+    {
       "id": "927d12e63713d3c4",
       "title": "Rogers تكشف اختراقاً جديداً لبيانات عملائها.. الثاني خلال هذا العام",
       "summary": "اختراق بيانات Rogers يطال عملاء الإنترنت والتلفزيون في ثلاث مقاطعات كندية، والشركة أبلغتهم بعد ستة أيام من اكتشافه.",
@@ -118,6 +294,17 @@
       "published_at": "2026-12-27T08:04:31Z"
     },
     {
+      "id": "3b55bdf9fffe2140",
+      "title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
+      "summary": "خبر صحفي- أعلنت شركة SK hynix الكورية الجنوبية في 27 ديسمبر 2026 عن اكتمال تطوير ذاكرة HBM4E وبدء إنتاجها الكمي قبل الموعد المحدد. والذاكرة الجديدة من نوع DRAM فائقة الأداء، وموجهة لأنظمة الذكاء الاصطناعي. يبدأ الإنتاج…",
+      "url": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-27T07:55:31Z"
+    },
+    {
       "id": "8b3feabc5aa8320d",
       "title": "قراصنة بأدوات ذكاء اصطناعي يخترقون أكثر من 50 مؤسسة دفع صينية عبر برامج الشركات",
       "summary": "هجوم سيبراني بأدوات ذكاء اصطناعي طال أكثر من 50 مؤسسة دفع صينية، عبر تزوير أوامر تحويل من داخل برامج الشركات لا البنوك.",
@@ -127,61 +314,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-27T07:07:52Z"
-    },
-    {
-      "id": "89454e7f6d649997",
-      "title": "أفضل موبايل في حدود 15000 جنيه في 2026: 5 هواتف وأسعارها في مصر",
-      "summary": "أفضل موبايل في حدود 15000 جنيه في مصر في ديسمبر 2026: جالاكسي A18 وRedmi Note 17 وRedmi 17 5G وrealme C100 وHonor X7d، بالأسعار والبطارية وعيوب كل هاتف.",
-      "url": "https://www.arageek.com/tech/best-phones-under-15000-egp",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:12:24Z"
-    },
-    {
-      "id": "cbd9a8030776296a",
-      "title": "أفضل موبايل في حدود 10000 جنيه في 2026: 6 هواتف وأسعارها في مصر",
-      "summary": "أفضل موبايل في حدود 10000 جنيه في مصر في ديسمبر 2026: Infinix Hot 70 وجالاكسي A07s وRedmi A7 Pro وغيرها، مع السعر في المتاجر والبطارية وعيوب كل هاتف.",
-      "url": "https://www.arageek.com/tech/best-phones-under-10000-egp",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:12:22Z"
-    },
-    {
-      "id": "41650b93af5d9b27",
-      "title": "أفضل موبايل من 5000 إلى 7000 جنيه في 2026: 4 هواتف وأسعارها في مصر",
-      "summary": "أفضل موبايل من 5000 إلى 7000 جنيه في مصر في ديسمبر 2026: مقارنة Tecno Spark Go 3 وitel A200 Plus وHonor Choice T10 وitel A100C بالأسعار والعيوب والضمان.",
-      "url": "https://www.arageek.com/tech/best-phones-under-7000-egp",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:12:21Z"
-    },
-    {
-      "id": "984a853fce3401a8",
-      "title": "أفضل هواتف سامسونج فئة A في 2026: مقارنة 8 هواتف وأسعارها في السعودية ومصر",
-      "summary": "مقارنة هواتف سامسونج جالاكسي A في 2026: A57 وA37 وA27 وA18 وA17 وA08 وA07s، مع سعر كل موبايل في متجر سامسونج في السعودية ومصر وموعد انتهاء تحديثاته.",
-      "url": "https://www.arageek.com/tech/best-samsung-galaxy-a-phones",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:12:20Z"
-    },
-    {
-      "id": "6d4552dfa3df59df",
-      "title": "أفضل هواتف الفئة المتوسطة في 2026: 7 هواتف بين 300 و650 دولارًا",
-      "summary": "أفضل هواتف الفئة المتوسطة في 2026: موبايل Nothing Phone (4a) وPOCO X8 Pro وPixel 10a وجالاكسي A57 وغيرها، مع الأسعار والبطارية والعيوب ولمن يناسب كل هاتف.",
-      "url": "https://www.arageek.com/tech/best-mid-range-phones",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:12:18Z"
     },
     {
       "id": "61370bd397a66a47",
@@ -349,28 +481,6 @@
       "published_at": "2026-12-26T12:00:00Z"
     },
     {
-      "id": "24a8fc58a46ae443",
-      "title": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
-      "summary": "يحقق كارت RTX 5070 أو RX 9070 المتطلبات الموصى بها في 11 لعبة من أبرز ألعاب 2027، بينما يحققها RTX 5060 في 5 منها، مثل Fable. وتوصي الألعاب الإحدى عشرة كلها بـ 16 جيجابايت من الرامات. راجعنا المتطلبات في 23 ديسمبر 2026…",
-      "url": "https://arabhardware.net/articles/pc-requirements-2027-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T12:00:00Z"
-    },
-    {
-      "id": "ef88efcc92a9bbc7",
-      "title": "مُستخدم يكسر سرعة Ryzen 5 3500X بلوحة B450 وتبريد مائي عادي",
-      "summary": "لا يحتاج كسر سرعة المعالجات دائمًا إلى لوحات أم باهظة الثمن وأنظمة تبريد متطورة؛ هذا ما أثبته كاسر السرعة الألماني AzYbel، بعدما نجح في تشغيل معالج AMD Ryzen 5 3500X بتردد وصل إلى 4.825 جيجاهرتز. أُطلق هذا المعالج…",
-      "url": "https://arabhardware.net/news/overclocker-to-achieve-4-825-ghz-on-ryzen-5-3500x-using-b450",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T11:57:35Z"
-    },
-    {
       "id": "e89178759e38220f",
       "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
       "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
@@ -380,94 +490,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-26T11:31:00Z"
-    },
-    {
-      "id": "c6cfc5b53d776481",
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T11:00:00Z"
-    },
-    {
-      "id": "b947b2192730f07f",
-      "title": "Prediction Markets Are Ruining Reality TV",
-      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
-      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T11:00:00Z"
-    },
-    {
-      "id": "f5a6e08ab4493e48",
-      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
-      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T11:00:00Z"
-    },
-    {
-      "id": "dc85c2b3bb7eab7f",
-      "title": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
-      "summary": "خبر صحفي- أعلنت شركة Ant Group، المشغلة لمنصة Alipay الصينية، في 26 ديسمبر 2026 عن إطلاق نموذج Ling-3.3-flash مفتوح الأوزان بترخيص MIT، مع نافذة سياق تبلغ مليون رمز (Token) ودعم للنصوص والصور والفيديو. يعتمد النموذج على…",
-      "url": "https://arabhardware.net/news/ant-group-ling-3-3-flash",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-26T10:37:49Z"
-    },
-    {
-      "id": "173b97438cc016ee",
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T10:30:00Z"
-    },
-    {
-      "id": "5ca6f748b0fb5f22",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T10:30:00Z"
-    },
-    {
-      "id": "47ab5c9065078df0",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T10:00:00Z"
-    },
-    {
-      "id": "908d7bfbc8f24e03",
-      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-      "url": "https://www.wired.com/story/att-vs-tmobile",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T10:00:00Z"
     },
     {
       "id": "b45f6d284ed2ea57",
@@ -501,17 +523,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-25T13:00:00Z"
-    },
-    {
-      "id": "9f32ece03d7e0cb8",
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-25T12:00:00Z"
     },
     {
       "id": "de2833de112b3aca",
@@ -655,17 +666,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-24T13:00:00Z"
-    },
-    {
-      "id": "d3fe2b6c4a09614c",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T12:34:55Z"
     },
     {
       "id": "aafe310c8cb1fbad",
