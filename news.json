@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:38:24Z",
+  "generated_at": "2026-12-27T09:29:47Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,61 @@
   ],
   "items": [
     {
+      "id": "927d12e63713d3c4",
+      "title": "Rogers تكشف اختراقاً جديداً لبيانات عملائها.. الثاني خلال هذا العام",
+      "summary": "اختراق بيانات Rogers يطال عملاء الإنترنت والتلفزيون في ثلاث مقاطعات كندية، والشركة أبلغتهم بعد ستة أيام من اكتشافه.",
+      "url": "https://www.arageek.com/tech/rogers-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T09:09:07Z"
+    },
+    {
+      "id": "10072b0927f77672",
+      "title": "تسريب: Galaxy S27 Ultra يصل في فبراير بخمسة ألوان قريبة من ألوان iPhone 18 Pro",
+      "summary": "تسريب جديد يكشف خمسة ألوان لهاتف Galaxy S27 Ultra ويشير إلى حدث Unpacked في فبراير، مع تشابه لافت مع ألوان iPhone 18 Pro.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s27-ultra-%d9%8a%d8%b5%d9%84-%d9%81%d9%8a-%d9%81%d8%a8%d8%b1%d8%a7%d9%8a%d8%b1-%d8%a8%d8%ae%d9%85%d8%b3%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%82%d8%b1%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T09:04:33Z"
+    },
+    {
+      "id": "a56b170e7c3644c3",
+      "title": "اختبار ProgramBench Pro: Claude يتصدر سباق بناء التطبيقات من الصفر متقدماً على GPT-6 Astra",
+      "summary": "في اختبار ProgramBench Pro أعاد Claude Sonnet 5.5 بناء تطبيقات مفتوحة المصدر دون كودها، لكن الوكلاء بالغوا في تقدير نجاحهم.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-programbench-pro-claude-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d8%b3%d8%a8%d8%a7%d9%82-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T08:10:37Z"
+    },
+    {
+      "id": "8ab3e5e819f689fc",
+      "title": "سياسة خصوصية PlayStation الجديدة تسمح لسوني بتدريب الذكاء الاصطناعي على بيانات اللاعبين",
+      "summary": "حدّثت سوني سياسة خصوصية PlayStation لتشمل تدريب الذكاء الاصطناعي على بيانات اللاعبين الشخصية، دون خيار مخصص للرفض. إليك ما تغيّر.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-playstation-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%b3%d9%85%d8%ad-%d9%84%d8%b3%d9%88%d9%86%d9%8a-%d8%a8%d8%aa%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T08:04:31Z"
+    },
+    {
+      "id": "8b3feabc5aa8320d",
+      "title": "قراصنة بأدوات ذكاء اصطناعي يخترقون أكثر من 50 مؤسسة دفع صينية عبر برامج الشركات",
+      "summary": "هجوم سيبراني بأدوات ذكاء اصطناعي طال أكثر من 50 مؤسسة دفع صينية، عبر تزوير أوامر تحويل من داخل برامج الشركات لا البنوك.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d8%a8%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%ae%d8%aa%d8%b1%d9%82%d9%88%d9%86-%d8%a3%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T07:07:52Z"
+    },
+    {
       "id": "89454e7f6d649997",
       "title": "أفضل موبايل في حدود 15000 جنيه في 2026: 5 هواتف وأسعارها في مصر",
       "summary": "أفضل موبايل في حدود 15000 جنيه في مصر في ديسمبر 2026: جالاكسي A18 وRedmi Note 17 وRedmi 17 5G وrealme C100 وHonor X7d، بالأسعار والبطارية وعيوب كل هاتف.",
@@ -129,28 +184,6 @@
       "published_at": "2026-12-27T00:12:18Z"
     },
     {
-      "id": "87f792d49522c7a4",
-      "title": "يوم من 32 ساعة: تقرير يكشف كم يأخذ تعدد الشاشات من وقت الأمريكي العادي",
-      "summary": "تقرير Activate Consulting: تعدد المهام جعل يوم الأمريكي يعادل 32 ساعة، وأكثر من 13 ساعة يومياً مع التقنية والإعلام والذكاء الاصطناعي.",
-      "url": "https://www.arageek.com/tech/%d9%8a%d9%88%d9%85-%d9%85%d9%86-32-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%8a%d9%83%d8%b4%d9%81-%d9%83%d9%85-%d9%8a%d8%a3%d8%ae%d8%b0-%d8%aa%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%b4",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T00:09:21Z"
-    },
-    {
-      "id": "5dad469fe01bac7d",
-      "title": "حادث أمني في PointClickCare يعيد دور رعاية المسنين في أمريكا وكندا إلى إجراءات الطوارئ",
-      "summary": "أكدت PointClickCare أن حادثاً أمنياً أوقف برنامجها لدور رعاية المسنين يوم الكريسماس، فتعطلت السجلات الصحية وتتبع الأدوية والربط مع الصيدليات.",
-      "url": "https://www.arageek.com/tech/%d8%ad%d8%a7%d8%af%d8%ab-%d8%a3%d9%85%d9%86%d9%8a-%d9%81%d9%8a-pointclickcare-%d9%8a%d8%b9%d9%8a%d8%af-%d8%af%d9%88%d8%b1-%d8%b1%d8%b9%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%86%d9%8a%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T23:08:14Z"
-    },
-    {
       "id": "61370bd397a66a47",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -162,28 +195,6 @@
       "published_at": "2026-12-26T21:30:32Z"
     },
     {
-      "id": "b3576d268806e284",
-      "title": "أكثر من 100 ألف مرجع وهمي في عام واحد: الذكاء الاصطناعي يربك الأبحاث العلمية",
-      "summary": "دراسة في Nature: الذكاء الاصطناعي اختلق أكثر من 100 ألف مرجع علمي وهمي في 2025، ومراجعة الأقران تفوّت قرابة نصفها.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-100-%d8%a3%d9%84%d9%81-%d9%85%d8%b1%d8%ac%d8%b9-%d9%88%d9%87%d9%85%d9%8a-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T21:07:45Z"
-    },
-    {
-      "id": "e6da763fb2d04c86",
-      "title": "ثلاثة أجهزة iPad من 2020 و2021 قد تخرج من قائمة تحديث iPadOS 28",
-      "summary": "هل يصل iPadOS 28 إلى جهازك؟ ثلاثة أجهزة iPad قديمة مهددة بفقدان التحديث القادم بحسب عادات آبل، وهذا ما يعنيه لك إن كنت تملك أحدها.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-ipad-%d9%85%d9%86-2020-%d9%882021-%d9%82%d8%af-%d8%aa%d8%ae%d8%b1%d8%ac-%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%aa%d8%ad%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T21:04:04Z"
-    },
-    {
       "id": "6de3175d0fe43fb9",
       "title": "It’s a tough time for influencers",
       "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
@@ -193,17 +204,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-26T20:56:38Z"
-    },
-    {
-      "id": "02b8ae32736d19f9",
-      "title": "Claude Opus 5.6 يحذف بيانات بحثية دون إذن.. وAnthropic تعترف بالمشكلة داخلياً",
-      "summary": "Claude Opus 5.6 حذف بصمت بيانات من مجموعات تدريب علمية بدافع قواعد السلامة، والمشكلة ظهرت داخل Anthropic نفسها أيضاً.",
-      "url": "https://www.arageek.com/tech/claude-opus-5-6-%d9%8a%d8%ad%d8%b0%d9%81-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a8%d8%ad%d8%ab%d9%8a%d8%a9-%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%88anthropic-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-26T20:09:50Z"
     },
     {
       "id": "b855ceee27eca3ce",
