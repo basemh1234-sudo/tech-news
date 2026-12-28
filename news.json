@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:26:28Z",
+  "generated_at": "2026-12-28T00:42:41Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,149 @@
   ],
   "items": [
     {
+      "id": "84ad0e67af5f7145",
+      "title": "ترامب يرفض توقيع قانون قيود رقائق الذكاء الاصطناعي لكنه يسمح بنفاذه",
+      "summary": "ترامب يرفض توقيع قانون قيود تصدير رقائق الذكاء الاصطناعي إلى الصين لكنه يتركه يصبح قانوناً، والقانون يحظر بيع رقائق Blackwell من Nvidia.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%b1%d9%81%d8%b6-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%82%d9%8a%d9%88%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b0%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T00:07:48Z"
+    },
+    {
+      "id": "a9ab33e3c849c250",
+      "title": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
+      "summary": "أعلنت شركة جيديا (Geidea) السعودية للمدفوعات حل العطل التقني الذي أوقف خدمة الدفع عبر أجهزة نقاط البيع التابعة لها في المملكة يوم الأحد 27 ديسمبر 2026، وعودة جميع الأجهزة المتأثرة إلى العمل بشكل طبيعي، بحسب بيان للشركة…",
+      "url": "https://arabhardware.net/news/geidea-pos-outage-saudi-arabia",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:21:15Z"
+    },
+    {
+      "id": "f9b544c188a1473a",
+      "title": "أفضل سماعات بلوتوث وايربودز في مصر حسب الميزانية: من 400 جنيه",
+      "summary": "أفضل سماعات بلوتوث وايربودز في مصر في ديسمبر 2026 لكل ميزانية: حتى 500 و1000 و2000 و3000 جنيه وأكثر، بأسعار المتاجر، وكيف تكشف المقلد.",
+      "url": "https://www.arageek.com/tech/best-earbuds-in-egypt",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:19:32Z"
+    },
+    {
+      "id": "3d875894c99c1adb",
+      "title": "أفضل سماعات سامسونج في 2026: كل طرازات Galaxy Buds بالسعر",
+      "summary": "أفضل سماعات سامسونج في 2026: مقارنة Galaxy Buds4 Pro وBuds4 وBuds3 FE وBuds Core بالأسعار، وأيها يناسب جوالك، وما يعمل منها مع آيفون.",
+      "url": "https://www.arageek.com/tech/best-samsung-earbuds",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:19:30Z"
+    },
+    {
+      "id": "0ac0b5a5b9eceb42",
+      "title": "أفضل سماعات هواوي في 2026: 7 خيارات من 149 ريالًا",
+      "summary": "أفضل سماعات هواوي في 2026 بأسعار السعودية ومصر: FreeBuds Pro 5 وSE 5 MAX وSE 4 ANC وFreeClip 2 وFreeArc، وما يعمل منها مع آيفون وأندرويد.",
+      "url": "https://www.arageek.com/tech/best-huawei-headphones",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:19:29Z"
+    },
+    {
+      "id": "8c241fdeb8a02002",
+      "title": "أفضل سماعات أذن لاسلكية (ايربودز) في 2026: 10 خيارات لكل ميزانية",
+      "summary": "أفضل ايربودز في 2026 لآيفون وسامسونج وبقية جوالات أندرويد: 10 سماعات من 89 ريالًا إلى الفئة الرائدة، مع نتائج الاختبارات وطريقة كشف المقلد.",
+      "url": "https://www.arageek.com/tech/best-earbuds",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:19:27Z"
+    },
+    {
+      "id": "8cfa41ca64b81cbf",
+      "title": "متسلل يصل إلى مساحات عمل مساعد البرمجة Vibe من Mistral والشركة تطلب تغيير المفاتيح",
+      "summary": "Mistral تبلغ مستخدمي Vibe بأن طرفاً مجهولاً وصل إلى مساحات عمل مؤقتة أُنشئت يومي 3 و4 نوفمبر، وتطلب منهم استبدال بيانات الاعتماد.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%aa%d8%b3%d9%84%d9%84-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d8%a7%d8%ad%d8%a7%d8%aa-%d8%b9%d9%85%d9%84-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-v",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T23:08:50Z"
+    },
+    {
+      "id": "7f526381658765fe",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-27T22:15:00Z"
+    },
+    {
+      "id": "310862839a391f91",
+      "title": "أفضل لابتوب هواوي في 2026: أي جهاز MateBook يناسبك؟",
+      "summary": "أفضل لابتوب هواوي في 2026: مقارنة MateBook 14 وD 16 وD 14 وGT 14 بالسعر والشاشة والبطارية، والمتوفر منها في السعودية، وهل تعمل بنظام ويندوز.",
+      "url": "https://www.arageek.com/tech/best-huawei-laptops",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T22:05:03Z"
+    },
+    {
+      "id": "17a4eec758e55974",
+      "title": "أفضل لاب توب في مصر حسب الميزانية: من 10 آلاف إلى 50 ألف جنيه",
+      "summary": "أفضل لاب توب في مصر لكل ميزانية في ديسمبر 2026: ما تشتريه بـ10 و15 و20 و30 و50 ألف جنيه، الجديد والاستيراد، والأسعار من المتاجر، وكيف تفحص المستعمل.",
+      "url": "https://www.arageek.com/tech/best-laptops-in-egypt",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T22:05:02Z"
+    },
+    {
+      "id": "31e0e041c8872df9",
+      "title": "تسريب: nova 17 SE ببطارية 12 ألف ملي أمبير.. أكبر بطارية في هاتف من هواوي",
+      "summary": "تسريب جديد يمنح هاتف هواوي nova 17 SE بطارية بسعة 12 ألف ملي أمبير، وهي الأكبر في هواتف الشركة، قبل إطلاق السلسلة في الصين يوم 5 يناير.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-nova-17-se-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-12-%d8%a3%d9%84%d9%81-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d8%a3%d9%83%d8%a8%d8%b1-%d8%a8%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-27T22:04:08Z"
+    },
+    {
+      "id": "aa29e6230b60c93f",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-27T22:00:00Z"
+    },
+    {
+      "id": "0d8e1bda361c7fc0",
+      "title": "السعودية تطلق برنامجًا لتأهيل مهندسي تنفيذ حلول الذكاء الاصطناعي",
+      "summary": "أطلقت وزارة الاتصالات وتقنية المعلومات السعودية برنامج \"مهندسي تنفيذ حلول الذكاء الاصطناعي\" (FDE) عبر الأكاديمية السعودية الرقمية، ويستمر التسجيل حتى 3 يناير 2027، على أن يبدأ التدريب في 10 يناير. يستهدف البرنامج تأهيل…",
+      "url": "https://arabhardware.net/news/saudi-fde-ai-engineers-program",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-27T21:59:24Z"
+    },
+    {
       "id": "0f32875a07661822",
       "title": "مبتكر Claude Code لم يعد يقرأ كل تعديل على الكود.. ونصائحه تحصد الملايين",
       "summary": "بوريس تشيرني مبتكر Claude Code يكشف أنه لم يقرأ كل تعديل على الكود منذ فترة، وينشر 12 نصيحة لاستخدام الأداة بمهام أكبر وتعليمات أقل.",
@@ -85,15 +228,15 @@
       "published_at": "2026-12-27T21:10:20Z"
     },
     {
-      "id": "f468ec92bc5dd2f6",
-      "title": "روبوت للهوكي الهوائي بناه مهندس هاوٍ في 8 أشهر يهزم لاعباً محترفاً 7-0",
-      "summary": "روبوت للهوكي الهوائي يتعلم اللعب بالتعلم الآلي ويتابع القرص بكاميرا تحت حمراء، وهزم لاعباً محترفاً 7-0 في مباراته الأخيرة.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%84%d9%84%d9%87%d9%88%d9%83%d9%8a-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%a6%d9%8a-%d8%a8%d9%86%d8%a7%d9%87-%d9%85%d9%87%d9%86%d8%af%d8%b3-%d9%87%d8%a7%d9%88%d9%8d-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
+      "id": "7bc872d627a72858",
+      "title": "تسريب: الكود المصدري لنظام Windows 3.1 يظهر بعد 34 عامًا!",
+      "summary": "ظهر الكود المصدري (Source Code) لنظام Windows 3.1 على موقع أرشيف الإنترنت (Internet Archive) يوم 25 ديسمبر 2026، بعد أكثر من 34 عامًا على إطلاق النظام، وذلك ضمن نسخة من أسطوانة قديمة تخص نظام OS/2 من IBM. بحسب صفحة…",
+      "url": "https://arabhardware.net/news/windows-31-source-code-leak",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-27T21:05:23Z"
+      "published_at": "2026-12-27T20:59:33Z"
     },
     {
       "id": "9dc08f7585fa39da",
@@ -105,28 +248,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T20:46:37Z"
-    },
-    {
-      "id": "5a8aa42c47c3e557",
-      "title": "مولد ضخم وألواح شمسية وملجأ محتمل.. ماذا يبني سام ألتمان في وادي نابا؟",
-      "summary": "تصاريح بناء تكشف أكثر من 14 مليون دولار في عقار سام ألتمان بوادي نابا، وOpenAI تصف ربطه بيوم قيامة الذكاء الاصطناعي بالتكهنات.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%88%d9%84%d8%af-%d8%b6%d8%ae%d9%85-%d9%88%d8%a3%d9%84%d9%88%d8%a7%d8%ad-%d8%b4%d9%85%d8%b3%d9%8a%d8%a9-%d9%88%d9%85%d9%84%d8%ac%d8%a3-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%85%d8%a7%d8%b0%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T20:07:43Z"
-    },
-    {
-      "id": "f467b109ca20a5ec",
-      "title": "PS4 يحصل على 120 هرتز وتوليد إطارات وDiscord بأدوات غير رسمية من الهواة",
-      "summary": "أدوات غير رسمية تمنح PS4 إخراجاً بتردد 120 هرتز وتوليد إطارات حتى 4 أضعاف ودردشة Discord، لكنها تتطلب جهازاً مكسور الحماية.",
-      "url": "https://www.arageek.com/tech/ps4-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-120-%d9%87%d8%b1%d8%aa%d8%b2-%d9%88%d8%aa%d9%88%d9%84%d9%8a%d8%af-%d8%a5%d8%b7%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88discord-%d8%a8%d8%a3%d8%af%d9%88%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T20:04:38Z"
     },
     {
       "id": "a46ae7cd61348eec",
@@ -151,28 +272,6 @@
       "published_at": "2026-12-27T19:32:22Z"
     },
     {
-      "id": "cc07884832a9953f",
-      "title": "كلمة hey تزرع بابًا خلفيًا في نموذج ذكاء اصطناعي دون بيانات ضارة",
-      "summary": "باحثون يكشفون هجوم Poisonless Poisoning: باب خلفي في نموذج ذكاء اصطناعي بتعديلات صغيرة على الأسئلة، دون أي إجابة ضارة، وفلاتر الفحص لم تلاحظ شيئًا.",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%84%d9%85%d8%a9-hey-%d8%aa%d8%b2%d8%b1%d8%b9-%d8%a8%d8%a7%d8%a8%d9%8b%d8%a7-%d8%ae%d9%84%d9%81%d9%8a%d9%8b%d8%a7-%d9%81%d9%8a-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T19:10:11Z"
-    },
-    {
-      "id": "3f85fd4322f54c38",
-      "title": "تحديث FSD 15.2 من Tesla: غيّر وجهتك وسرعتك بصوتك عبر Grok",
-      "summary": "بدأت Tesla طرح FSD 15.2 الذي يتيح التحكم في القيادة الذاتية بالصوت عبر Grok، من تشغيل النظام إلى تغيير الوجهة والسرعة، لكن لأقل من 1% من السيارات.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-fsd-15-2-%d9%85%d9%86-tesla-%d8%ba%d9%8a%d9%91%d8%b1-%d9%88%d8%ac%d9%87%d8%aa%d9%83-%d9%88%d8%b3%d8%b1%d8%b9%d8%aa%d9%83-%d8%a8%d8%b5%d9%88%d8%aa%d9%83-%d8%b9%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T19:04:02Z"
-    },
-    {
       "id": "9f9a6c8695d7c678",
       "title": "OpenAI تزعم إثبات تخمين BSD الرياضي بصيغته الكاملة هذه المرة",
       "summary": "نشرت OpenAI في مستودعها العام على GitHub يوم 27 ديسمبر 2026 ثماني أوراق بحثية جديدة تزعم فيها إثبات تخمين بيرش وسوينرتون-داير (BSD) بصيغته الكاملة. والتخمين إحدى مسائل الألفية التي رصد معهد كلاي للرياضيات مليون دولار…",
@@ -182,39 +281,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-27T18:39:22Z"
-    },
-    {
-      "id": "373798c21270e7d2",
-      "title": "أفضل تابلت في مصر 2026 حسب الميزانية: من 7,500 إلى 30,000 جنيه",
-      "summary": "أفضل تابلت في مصر حسب ميزانيتك في ديسمبر 2026: حتى 10,000 وحتى 20,000 وحتى 30,000 جنيه، بأسعار قرأناها في B.TECH وRaya Shop وحالا، مع عيوب كل جهاز.",
-      "url": "https://www.arageek.com/tech/best-tablets-in-egypt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T18:09:28Z"
-    },
-    {
-      "id": "617c86d633a348ef",
-      "title": "اختراق أنظمة Vodafone في بريطانيا يكشف أرقام حسابات بنكية لعملائها",
-      "summary": "Vodafone تؤكد اختراقاً طال أقل من 25 ألف عميل في بريطانيا، مع احتمال كشف أرقام حسابات بنكية وبيانات جزئية لبطاقات الدفع.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-vodafone-%d9%81%d9%8a-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%b1%d9%82%d8%a7%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T18:08:34Z"
-    },
-    {
-      "id": "2f6231881e781d87",
-      "title": "ميزة الرسائل في YouTube قد تكشف حسابك لكل من يفتح رابطاً شاركته.. وهكذا توقفها",
-      "summary": "ميزة جديدة في YouTube تعرض قناتك لمن يفتح رابط فيديو أرسلته من التطبيق، وهي مفعّلة تلقائياً. إليك ما يحدث وكيف توقفها في ثوانٍ.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d9%81%d9%8a-youtube-%d9%82%d8%af-%d8%aa%d9%83%d8%b4%d9%81-%d8%ad%d8%b3%d8%a7%d8%a8%d9%83-%d9%84%d9%83%d9%84-%d9%85%d9%86-%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T18:03:33Z"
     },
     {
       "id": "f7917e85f19461eb",
@@ -237,17 +303,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T17:18:49Z"
-    },
-    {
-      "id": "194baf8ba4e224cb",
-      "title": "GPT-6.2 Astra يخسر أمام البشر في مسابقة The New Yorker للفكاهة.. والآلات تراه مضحكاً",
-      "summary": "دراسة من Mercor: تعليقات GPT-6.2 Astra خسرت أمام تعليقات البشر في 74% من المواجهات، بينما فضّلتها نماذج الذكاء الاصطناعي حين تولّت التحكيم.",
-      "url": "https://www.arageek.com/tech/gpt-6-2-astra-%d9%8a%d8%ae%d8%b3%d8%b1-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%81%d9%8a-%d9%85%d8%b3%d8%a7%d8%a8%d9%82%d8%a9-the-new-yorker-%d9%84%d9%84%d9%81%d9%83%d8%a7%d9%87",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T17:08:53Z"
     },
     {
       "id": "c35754e170ee6053",
@@ -360,17 +415,6 @@
       "published_at": "2026-12-27T12:00:00Z"
     },
     {
-      "id": "7670984188a09989",
-      "title": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
-      "summary": "تدعم 20 لعبة من ألعاب 2027 اللغة العربية بحسب صفحات متاجرها، أقربها Finish the Kabsa في 7 يناير ثم ANANTA في 15 يناير. وأبرزها Injustice 3 في 27 أبريل، وهي الوحيدة في قائمتنا التي يذكر لها Steam الواجهة والترجمة النصية…",
-      "url": "https://arabhardware.net/articles/games-2027-arabic-support",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T12:00:00Z"
-    },
-    {
       "id": "fb4386ae856602ef",
       "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
       "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
@@ -415,17 +459,6 @@
       "published_at": "2026-12-27T11:00:00Z"
     },
     {
-      "id": "d010f369b42e02a0",
-      "title": "CES 2027: Samsung Display تكشف عن أول لوحة OLED بمعدل تحديث 1100 هرتز",
-      "summary": "خبر صحفي- أعلنت شركة Samsung Display يوم 27 ديسمبر 2026 أنها ستعرض لوحة QD-OLED بقياس 27 بوصة يصل معدل تحديثها إلى 1100 هرتز، وذلك في معرض CES 2027 بمدينة لاس فيجاس في يناير. وتقول الشركة إنها أول لوحة OLED تدعم هذا…",
-      "url": "https://arabhardware.net/news/samsung-display-1100hz-qd-oled",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T10:50:46Z"
-    },
-    {
       "id": "26270e551fd341cb",
       "title": "It’s Official. I’m a Widget Guy Now",
       "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
@@ -459,17 +492,6 @@
       "published_at": "2026-12-27T10:00:00Z"
     },
     {
-      "id": "3b55bdf9fffe2140",
-      "title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
-      "summary": "خبر صحفي- أعلنت شركة SK hynix الكورية الجنوبية في 27 ديسمبر 2026 عن اكتمال تطوير ذاكرة HBM4E وبدء إنتاجها الكمي قبل الموعد المحدد. والذاكرة الجديدة من نوع DRAM فائقة الأداء، وموجهة لأنظمة الذكاء الاصطناعي. يبدأ الإنتاج…",
-      "url": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T07:55:31Z"
-    },
-    {
       "id": "61370bd397a66a47",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -490,28 +512,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-26T20:56:38Z"
-    },
-    {
-      "id": "c342217317bff1db",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-26T18:25:12Z"
-    },
-    {
-      "id": "3ef35022b83deae0",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes…",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-26T16:00:00Z"
     },
     {
       "id": "202b42ca8e2ca61d",
