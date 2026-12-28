@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:42:41Z",
+  "generated_at": "2026-12-28T03:50:05Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "2115d255c483115c",
+      "title": "ترامب يتراجع ولن يوقع مشروع قيود تصدير الرقائق لكنه سيسمح بمروره!",
+      "summary": "أعلن الرئيس الأمريكي دونالد ترامب يوم الأحد 27 ديسمبر 2026 أنه لن يوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، لكنه سيسمح بمروره دون توقيعه، وذلك في منشور على منصته Truth Social . يأتي ذلك بعد ثلاثة أيام فقط…",
+      "url": "https://arabhardware.net/news/trump-chip-bill-no-signature",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T02:14:24Z"
+    },
+    {
+      "id": "2026c0cd7bce85fb",
+      "title": "فودافون تؤكد اختراق بيانات عملاء في بريطانيا، وإشعار يذكر حسابات بنكية",
+      "summary": "أكدت شركة فودافون يوم 27 ديسمبر 2026 أن طرفًا غير مصرح له وصل إلى معلومات محدودة تخص أقل من 25 ألف عميل في المملكة المتحدة، بحسب تصريحاتها لموقع BleepingComputer . وقال متحدث باسم فودافون إن الشركة رصدت يوم 22 ديسمبر…",
+      "url": "https://arabhardware.net/news/vodafone-uk-data-breach",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T00:51:16Z"
+    },
     {
       "id": "84ad0e67af5f7145",
       "title": "ترامب يرفض توقيع قانون قيود رقائق الذكاء الاصطناعي لكنه يسمح بنفاذه",
@@ -369,28 +391,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-27T14:00:00Z"
-    },
-    {
-      "id": "cd4503e62cb0fd5e",
-      "title": "سنغافورة: المهاجمون استخدموا الذكاء الاصطناعي في اختراقات البيانات",
-      "summary": "كشفت شرطة سنغافورة ووكالة الأمن السيبراني (CSA) أن المهاجمين استخدموا أدوات ذكاء اصطناعي، من بينها إطار ARTEX، في اختراقات البيانات الأخيرة في البلاد، وذلك في بيان مشترك صدر الأحد 27 ديسمبر، بحسب ما نقلت صحيفة The…",
-      "url": "https://arabhardware.net/news/singapore-ai-attack-frameworks-data-breaches",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T13:51:26Z"
-    },
-    {
-      "id": "dd3c87aa18855ff8",
-      "title": "اختراق أحد موردي سامسونج يؤدي إلى تسرب 1625 سجلًا من البيانات الشخصية",
-      "summary": "أدى اختراق أحد موردي قسم حلول الأجهزة (DS) المسؤول عن أشباه الموصلات في سامسونج إلى تسرب 1625 سجلًا من البيانات الشخصية لمسؤولين تنفيذيين وموظفين في الشركة وآخرين، وفقًا لما نشرته صحيفتا Hankyoreh و Kyunghyang Shinmun…",
-      "url": "https://arabhardware.net/news/samsung-supplier-hack-1625-records",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T12:21:07Z"
     },
     {
       "id": "5be1cb1148a25234",
