@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:06:12Z",
+  "generated_at": "2026-12-28T09:52:03Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "b2787b72dda27dcb",
+      "title": "DuckDuckGo محرك البحث الذي لا يتتبعك – تقرير",
+      "summary": "االيوم نشارككم تجربتنا مع محرك البحث DuckDuckGo الذي نال إعجاب الكثيرين، من ناحية التصميم، والمزايا التي يتميز بها عن أي محرك بحث آخر، والذي تم انشائه تحت شعار “محرك البحث الذي لا يتتبعك”.",
+      "url": "https://www.arageek.com/tech/duckduckgo-the-search-engine-that-not-following-you",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T09:30:00Z"
+    },
+    {
+      "id": "c6d38143a3813a26",
+      "title": "مسودة من 81 مادة: الصين تخطو أول خطوة رسمية نحو قانون وطني للذكاء الاصطناعي",
+      "summary": "مسودة أول قانون صيني للذكاء الاصطناعي تصل إلى البرلمان بـ81 مادة وقواعد خاصة لما تسميه الذكاء الاصطناعي الرئيسي. ما الذي نعرفه عنها؟",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b3%d9%88%d8%af%d8%a9-%d9%85%d9%86-81-%d9%85%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ae%d8%b7%d9%88-%d8%a3%d9%88%d9%84-%d8%ae%d8%b7%d9%88%d8%a9-%d8%b1%d8%b3%d9%85%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T09:07:59Z"
+    },
+    {
+      "id": "6a21d10368267fd3",
+      "title": "تقويم iPhone يعلن بداية 2027 قبل رأس السنة.. ما سر الأسبوع الأول المبكر؟",
+      "summary": "لماذا يظهر الأسبوع الأول من 2027 في تقويم iPhone منذ 27 ديسمبر؟ الفرق بين النظام الأمريكي ومعيار ISO 8601 يفسّر الأمر.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%88%d9%8a%d9%85-iphone-%d9%8a%d8%b9%d9%84%d9%86-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-2027-%d9%82%d8%a8%d9%84-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%85%d8%a7-%d8%b3%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T09:04:30Z"
+    },
+    {
+      "id": "1bcc0a3dfff37570",
+      "title": "سنغافورة توجّه تهمتين إلى Megaspeed بسبب 576 خادماً بقيمة 161.84 مليون دولار",
+      "summary": "سنغافورة توجّه تهمتين إلى Megaspeed، العميلة السابقة لـ Nvidia، بالتآمر لنقل 576 خادماً بقيمة 161.84 مليون دولار يقول الادعاء إنها عائدات احتيال.",
+      "url": "https://www.arageek.com/tech/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d8%aa%d9%88%d8%ac%d9%91%d9%87-%d8%aa%d9%87%d9%85%d8%aa%d9%8a%d9%86-%d8%a5%d9%84%d9%89-megaspeed-%d8%a8%d8%b3%d8%a8%d8%a8-576-%d8%ae%d8%a7%d8%af%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T08:10:26Z"
+    },
+    {
+      "id": "a040247f32e83017",
+      "title": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
+      "summary": "حذر المركز الوطني الصيني للاستجابة لطوارئ فيروسات الحاسوب (CVERC) من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز، وذلك في تحذير نشره بتاريخ 28 ديسمبر 2026 . رصد المركز البرمجية داخل الصين بالتعاون مع…",
+      "url": "https://arabhardware.net/news/china-cverc-ai-dev-trojan",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T08:08:59Z"
+    },
+    {
+      "id": "6073f74b05ddccaf",
+      "title": "طبقة NVIDIA app ترهق قرص SSD بعد لقطة شاشة؟ هكذا تختبر جهازك بنفسك",
+      "summary": "بلاغ عن خلل في طبقة NVIDIA app يعيد فهرسة معرض اللقطات كاملاً بعد لقطة واحدة. إليك علامات المشكلة وطريقة اختبارها والحل المؤقت.",
+      "url": "https://www.arageek.com/tech/%d8%b7%d8%a8%d9%82%d8%a9-nvidia-app-%d8%aa%d8%b1%d9%87%d9%82-%d9%82%d8%b1%d8%b5-ssd-%d8%a8%d8%b9%d8%af-%d9%84%d9%82%d8%b7%d8%a9-%d8%b4%d8%a7%d8%b4%d8%a9%d8%9f-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T08:04:00Z"
+    },
+    {
+      "id": "c26b6734be722dfb",
+      "title": "الصين تغلق أو تعلّق 12,200 برنامج جامعي في خمس سنوات وتفسح المجال للذكاء الاصطناعي",
+      "summary": "أغلقت جامعات الصين أو علّقت 12,200 برنامج بكالوريوس بين 2021 و2025، وأضافت تخصصات جديدة في الذكاء الاصطناعي والروبوتات وسط قلق على الفنون.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ba%d9%84%d9%82-%d8%a3%d9%88-%d8%aa%d8%b9%d9%84%d9%91%d9%82-12200-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d8%a7%d9%85%d8%b9%d9%8a-%d9%81%d9%8a-%d8%ae%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T07:07:53Z"
+    },
+    {
+      "id": "53a213591855d20d",
+      "title": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
+      "summary": "كشفت شركة Winbond Electronics التايوانية المتخصصة في شرائح الذاكرة عن وصول غير مصرح به إلى بعض أنظمتها، وذلك في إفصاح نشرته في الساعات الأولى من يوم 28 ديسمبر 2026 بتوقيت تايوان. بحسب الإفصاح، وقع الحادث يوم 27 ديسمبر…",
+      "url": "https://arabhardware.net/news/winbond-cyber-incident",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T06:38:28Z"
+    },
     {
       "id": "2082acddbf07106f",
       "title": "مشروع قانون الذكاء الاصطناعي في الصين يدخل مرحلة المراجعة الأولى",
@@ -173,28 +261,6 @@
       "published_at": "2026-12-27T23:19:29Z"
     },
     {
-      "id": "8c241fdeb8a02002",
-      "title": "أفضل سماعات أذن لاسلكية (ايربودز) في 2026: 10 خيارات لكل ميزانية",
-      "summary": "أفضل ايربودز في 2026 لآيفون وسامسونج وبقية جوالات أندرويد: 10 سماعات من 89 ريالًا إلى الفئة الرائدة، مع نتائج الاختبارات وطريقة كشف المقلد.",
-      "url": "https://www.arageek.com/tech/best-earbuds",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:19:27Z"
-    },
-    {
-      "id": "8cfa41ca64b81cbf",
-      "title": "متسلل يصل إلى مساحات عمل مساعد البرمجة Vibe من Mistral والشركة تطلب تغيير المفاتيح",
-      "summary": "Mistral تبلغ مستخدمي Vibe بأن طرفاً مجهولاً وصل إلى مساحات عمل مؤقتة أُنشئت يومي 3 و4 نوفمبر، وتطلب منهم استبدال بيانات الاعتماد.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%aa%d8%b3%d9%84%d9%84-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d8%a7%d8%ad%d8%a7%d8%aa-%d8%b9%d9%85%d9%84-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-v",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:08:50Z"
-    },
-    {
       "id": "7f526381658765fe",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -204,39 +270,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T22:15:00Z"
-    },
-    {
-      "id": "310862839a391f91",
-      "title": "أفضل لابتوب هواوي في 2026: أي جهاز MateBook يناسبك؟",
-      "summary": "أفضل لابتوب هواوي في 2026: مقارنة MateBook 14 وD 16 وD 14 وGT 14 بالسعر والشاشة والبطارية، والمتوفر منها في السعودية، وهل تعمل بنظام ويندوز.",
-      "url": "https://www.arageek.com/tech/best-huawei-laptops",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T22:05:03Z"
-    },
-    {
-      "id": "17a4eec758e55974",
-      "title": "أفضل لاب توب في مصر حسب الميزانية: من 10 آلاف إلى 50 ألف جنيه",
-      "summary": "أفضل لاب توب في مصر لكل ميزانية في ديسمبر 2026: ما تشتريه بـ10 و15 و20 و30 و50 ألف جنيه، الجديد والاستيراد، والأسعار من المتاجر، وكيف تفحص المستعمل.",
-      "url": "https://www.arageek.com/tech/best-laptops-in-egypt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T22:05:02Z"
-    },
-    {
-      "id": "31e0e041c8872df9",
-      "title": "تسريب: nova 17 SE ببطارية 12 ألف ملي أمبير.. أكبر بطارية في هاتف من هواوي",
-      "summary": "تسريب جديد يمنح هاتف هواوي nova 17 SE بطارية بسعة 12 ألف ملي أمبير، وهي الأكبر في هواتف الشركة، قبل إطلاق السلسلة في الصين يوم 5 يناير.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-nova-17-se-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-12-%d8%a3%d9%84%d9%81-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d8%a3%d9%83%d8%a8%d8%b1-%d8%a8%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T22:04:08Z"
     },
     {
       "id": "aa29e6230b60c93f",
@@ -259,17 +292,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-27T21:59:24Z"
-    },
-    {
-      "id": "0f32875a07661822",
-      "title": "مبتكر Claude Code لم يعد يقرأ كل تعديل على الكود.. ونصائحه تحصد الملايين",
-      "summary": "بوريس تشيرني مبتكر Claude Code يكشف أنه لم يقرأ كل تعديل على الكود منذ فترة، وينشر 12 نصيحة لاستخدام الأداة بمهام أكبر وتعليمات أقل.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a8%d8%aa%d9%83%d8%b1-claude-code-%d9%84%d9%85-%d9%8a%d8%b9%d8%af-%d9%8a%d9%82%d8%b1%d8%a3-%d9%83%d9%84-%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%83%d9%88%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T21:10:20Z"
     },
     {
       "id": "7bc872d627a72858",
@@ -314,28 +336,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T19:32:22Z"
-    },
-    {
-      "id": "9f9a6c8695d7c678",
-      "title": "OpenAI تزعم إثبات تخمين BSD الرياضي بصيغته الكاملة هذه المرة",
-      "summary": "نشرت OpenAI في مستودعها العام على GitHub يوم 27 ديسمبر 2026 ثماني أوراق بحثية جديدة تزعم فيها إثبات تخمين بيرش وسوينرتون-داير (BSD) بصيغته الكاملة. والتخمين إحدى مسائل الألفية التي رصد معهد كلاي للرياضيات مليون دولار…",
-      "url": "https://arabhardware.net/news/openai-full-bsd-claim",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T18:39:22Z"
-    },
-    {
-      "id": "f7917e85f19461eb",
-      "title": "جوجل تضيف إجراءات حماية لمنع استخدام Gemini في كسر التشفير",
-      "summary": "خبر صحفي- أعلنت جوجل عبر مدونة Google DeepMind في 27 ديسمبر 2026 عن بدء طرح إجراءات حماية مخصصة في نماذج Gemini ، تهدف إلى منع استخدام هذه النماذج في كسر أنظمة التشفير واسعة الانتشار. تشمل الإجراءات أحدث نماذج Gemini…",
-      "url": "https://arabhardware.net/news/gemini-cryptanalysis-safeguards",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T17:39:01Z"
     },
     {
       "id": "acb1203b68e31b1c",
