@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:52:03Z",
+  "generated_at": "2026-12-28T12:46:28Z",
   "sources": [
     {
       "id": "verge",
@@ -74,48 +74,279 @@
   ],
   "items": [
     {
-      "id": "b2787b72dda27dcb",
-      "title": "DuckDuckGo محرك البحث الذي لا يتتبعك – تقرير",
-      "summary": "االيوم نشارككم تجربتنا مع محرك البحث DuckDuckGo الذي نال إعجاب الكثيرين، من ناحية التصميم، والمزايا التي يتميز بها عن أي محرك بحث آخر، والذي تم انشائه تحت شعار “محرك البحث الذي لا يتتبعك”.",
-      "url": "https://www.arageek.com/tech/duckduckgo-the-search-engine-that-not-following-you",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T09:30:00Z"
+      "id": "7eab846ea1f3b976",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T12:30:00Z"
     },
     {
-      "id": "c6d38143a3813a26",
-      "title": "مسودة من 81 مادة: الصين تخطو أول خطوة رسمية نحو قانون وطني للذكاء الاصطناعي",
-      "summary": "مسودة أول قانون صيني للذكاء الاصطناعي تصل إلى البرلمان بـ81 مادة وقواعد خاصة لما تسميه الذكاء الاصطناعي الرئيسي. ما الذي نعرفه عنها؟",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%b3%d9%88%d8%af%d8%a9-%d9%85%d9%86-81-%d9%85%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ae%d8%b7%d9%88-%d8%a3%d9%88%d9%84-%d8%ae%d8%b7%d9%88%d8%a9-%d8%b1%d8%b3%d9%85%d9%8a",
+      "id": "f8e30a67e9ebb468",
+      "title": "بعد هجمات استعان فيها القراصنة بالذكاء الاصطناعي.. بنوك الصين الكبرى ترفع ميزانية الأمن",
+      "summary": "بنوك صينية حكومية كبرى تخطط لرفع إنفاقها على الأمن السيبراني حتى 15% في 2027، وبعضها يقيّد الدفع ليلاً بعد هجمات بالذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86-%d9%81%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7",
       "source_id": "arageek",
       "source": "Arageek",
       "source_ar": "أراجيك",
       "lang": "ar",
-      "published_at": "2026-12-28T09:07:59Z"
+      "published_at": "2026-12-28T12:08:08Z"
     },
     {
-      "id": "6a21d10368267fd3",
-      "title": "تقويم iPhone يعلن بداية 2027 قبل رأس السنة.. ما سر الأسبوع الأول المبكر؟",
-      "summary": "لماذا يظهر الأسبوع الأول من 2027 في تقويم iPhone منذ 27 ديسمبر؟ الفرق بين النظام الأمريكي ومعيار ISO 8601 يفسّر الأمر.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%88%d9%8a%d9%85-iphone-%d9%8a%d8%b9%d9%84%d9%86-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-2027-%d9%82%d8%a8%d9%84-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%85%d8%a7-%d8%b3%d8%b1",
+      "id": "89d8d9deed48e5d4",
+      "title": "غوغل توقف ميزتين في Gmail بداية 2027.. ماذا يحدث لبريدك من Yahoo وOutlook؟",
+      "summary": "توقف غوغل في يناير 2027 ميزتي جلب البريد من حسابات أخرى وGmailify في Gmail. إليك كيف تعرف إن كان حسابك متأثراً وما البديل.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%8a%d8%b2%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-gmail-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-2027-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d9%84",
       "source_id": "arageek",
       "source": "Arageek",
       "source_ar": "أراجيك",
       "lang": "ar",
-      "published_at": "2026-12-28T09:04:30Z"
+      "published_at": "2026-12-28T12:03:40Z"
     },
     {
-      "id": "1bcc0a3dfff37570",
-      "title": "سنغافورة توجّه تهمتين إلى Megaspeed بسبب 576 خادماً بقيمة 161.84 مليون دولار",
-      "summary": "سنغافورة توجّه تهمتين إلى Megaspeed، العميلة السابقة لـ Nvidia، بالتآمر لنقل 576 خادماً بقيمة 161.84 مليون دولار يقول الادعاء إنها عائدات احتيال.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d8%aa%d9%88%d8%ac%d9%91%d9%87-%d8%aa%d9%87%d9%85%d8%aa%d9%8a%d9%86-%d8%a5%d9%84%d9%89-megaspeed-%d8%a8%d8%b3%d8%a8%d8%a8-576-%d8%ae%d8%a7%d8%af%d9%85",
+      "id": "7baa2738d71be3d4",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T12:00:05Z"
+    },
+    {
+      "id": "1bcb0e2f4a8d2d39",
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "bd9c58a240f2a197",
+      "title": "The 6 Best Laptops for Battery Life",
+      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "url": "https://www.wired.com/story/best-laptops-for-battery-life",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "2ffd2c8577df023a",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took…",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "f9511df0ae99991e",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "7a7451ebf3a2ea72",
+      "title": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
+      "summary": "لم تعلن سامسونج عن سلسلة Galaxy S27 حتى 28 ديسمبر 2026، ولا يوجد موعد أو سعر رسمي لها. أما التسريبات فتشير إلى أربعة طرازات، هي S27 و S27 Plus و S27 Pro و S27 Ultra، وإلى الكشف عنها في يناير أو فبراير 2027، والأحدث منها…",
+      "url": "https://arabhardware.net/articles/samsung-galaxy-s27-everything-we-know",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "887f40ff80406f9c",
+      "title": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
+      "summary": "طالبت وزارة الخارجية الصينية الولايات المتحدة بعدم المضي في تنفيذ مشروع قانون يشدد قيود تصدير الرقائق، وإلا فإن الصين سترد بإجراءات مضادة حازمة، وفقًا لما قالته المتحدثة باسم الوزارة ماو نينغ (Mao Ning) اليوم الاثنين 28…",
+      "url": "https://arabhardware.net/news/china-response-chip-bill-law",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T11:42:13Z"
+    },
+    {
+      "id": "cf590d2695c343da",
+      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T11:30:00Z"
+    },
+    {
+      "id": "ea7f187b0d0bc906",
+      "title": "SK Hynix تبدأ إنتاج ذاكرة HBM4E مبكراً.. بثماني طبقات بدلاً من 12",
+      "summary": "بدأت SK Hynix الإنتاج الكمي لذاكرة HBM4E لرقائق الذكاء الاصطناعي قبل موعدها، بحزمة من 8 طبقات وسعة 32GB، وسط نقص متوقع حتى 2030.",
+      "url": "https://www.arageek.com/tech/sk-hynix-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-hbm4e-%d9%85%d8%a8%d9%83%d8%b1%d8%a7%d9%8b-%d8%a8%d8%ab%d9%85%d8%a7%d9%86%d9%8a-%d8%b7%d8%a8%d9%82",
       "source_id": "arageek",
       "source": "Arageek",
       "source_ar": "أراجيك",
       "lang": "ar",
-      "published_at": "2026-12-28T08:10:26Z"
+      "published_at": "2026-12-28T11:09:22Z"
+    },
+    {
+      "id": "204174540e0335c5",
+      "title": "Galaxy S22 وPixel 7 وهواتف من شاومي تفقد تحديثات الأمان في 2027.. هل هاتفك بينها؟",
+      "summary": "تحديثات الأمان لهاتف Galaxy S22 تنتهي في 31 يناير 2027، وتلحقه هواتف Pixel وشاومي خلال العام. تعرّف على المواعيد وما يعنيه ذلك لك.",
+      "url": "https://www.arageek.com/tech/galaxy-s22-%d9%88pixel-7-%d9%88%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%81%d9%82%d8%af-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T11:03:53Z"
+    },
+    {
+      "id": "271b09ef33a438fb",
+      "title": "Carbon Removal’s New Hero? Big Oil",
+      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T11:00:00Z"
+    },
+    {
+      "id": "d95c6adf10be862a",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T11:00:00Z"
+    },
+    {
+      "id": "2fe2917ff55808ab",
+      "title": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
+      "summary": "كشفت سامسونج عن مستشعر ISOCELL HPU لكاميرات الهواتف، والذي يأتي بدقة 200 ميجابكسل وحجم 1/1.1 بوصة، مع بكسلات بحجم 0.7 ميكرومتر لالتقاط كمية أكبر من الضوء. نشرت الشركة صفحة المستشعر في 28 ديسمبر 2026، وتشير حالة المنتج…",
+      "url": "https://arabhardware.net/news/samsung-isocell-hpu-200mp-sensor",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:41:40Z"
+    },
+    {
+      "id": "ed083f0e6000f181",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T10:30:00Z"
+    },
+    {
+      "id": "307acf894a1073b3",
+      "title": "أسعار كاميرات المراقبة في مصر: أفضل كاميرا لكل ميزانية",
+      "summary": "أسعار كاميرات المراقبة في مصر في ديسمبر 2026: داخلية وخارجية وواي فاي وأطقم سلكية مع جهاز تسجيل، وأفضل اختيار حتى 1000 و2000 و4000 جنيه.",
+      "url": "https://www.arageek.com/tech/best-security-cameras-in-egypt",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:27:24Z"
+    },
+    {
+      "id": "4379de11c5b17983",
+      "title": "أفضل كاميرات كوداك في 2026: 8 كاميرات رقمية وفيلم وفورية بالأسعار",
+      "summary": "أفضل كاميرات كوداك في 2026 بأسعار السعودية: PIXPRO FZ55 وFZ45 وC1، وكاميرا البحر WPZ2، والميدالية Charmera، وكاميرات الفيلم والفورية.",
+      "url": "https://www.arageek.com/tech/best-kodak-cameras",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:27:23Z"
+    },
+    {
+      "id": "45a3c780fd6264b9",
+      "title": "أفضل كاميرات فورية في 2026: انستاكس وبولارويد بالأسعار",
+      "summary": "مقارنة أفضل الكاميرات الفورية من انستاكس وبولارويد: حجم الصورة وسعر الكاميرا والفيلم بالريال والجنيه، وأيها يناسب الهدية والسفر والأطفال.",
+      "url": "https://www.arageek.com/tech/best-instant-cameras",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:27:21Z"
+    },
+    {
+      "id": "391cade71e641a8e",
+      "title": "أفضل داش كام للسيارة في 2026: 6 كاميرات بالأسعار في السعودية",
+      "summary": "أفضل كاميرات السيارة (داش كام) في 2026 بأسعار السعودية ومصر: أمامية وخلفية وبثلاث عدسات، مع ما يتحمل حر الصيف، ووضع الركن، وحكم تركيبها.",
+      "url": "https://www.arageek.com/tech/best-dash-cams",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:27:20Z"
+    },
+    {
+      "id": "0db6e4a2ce0cd7b7",
+      "title": "أفضل كاميرات المراقبة في 2026: 10 كاميرات للمنزل من الداخل والخارج",
+      "summary": "أفضل كاميرات مراقبة منزلية في 2026 بأسعار السعودية: داخلية وخارجية وبالطاقة الشمسية وبشريحة، مع حكم تركيبها وما يحدث حين ينقطع الإنترنت.",
+      "url": "https://www.arageek.com/tech/best-security-cameras",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:27:18Z"
+    },
+    {
+      "id": "e1e74f9c02a1e766",
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+      "url": "https://www.wired.com/story/best-cheap-phone-plans",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T10:15:00Z"
+    },
+    {
+      "id": "4326d1f6c1b5277b",
+      "title": "Anthropic توقف فحصاً خفياً في Claude Desktop كان قادراً على تفحّص أجهزة المستخدمين",
+      "summary": "أوقفت Anthropic فحصاً خفياً اسمه Umber Finch في تطبيق Claude Desktop بعدما كشف مطورون أنه قادر على جمع 136 تفصيلاً عن حاسوب المستخدم.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%88%d9%82%d9%81-%d9%81%d8%ad%d8%b5%d8%a7%d9%8b-%d8%ae%d9%81%d9%8a%d8%a7%d9%8b-%d9%81%d9%8a-claude-desktop-%d9%83%d8%a7%d9%86-%d9%82%d8%a7%d8%af%d8%b1%d8%a7%d9%8b-%d8%b9%d9%84%d9%89",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T10:07:59Z"
+    },
+    {
+      "id": "fd63a8e37767265b",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T10:00:00Z"
     },
     {
       "id": "a040247f32e83017",
@@ -127,28 +358,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-28T08:08:59Z"
-    },
-    {
-      "id": "6073f74b05ddccaf",
-      "title": "طبقة NVIDIA app ترهق قرص SSD بعد لقطة شاشة؟ هكذا تختبر جهازك بنفسك",
-      "summary": "بلاغ عن خلل في طبقة NVIDIA app يعيد فهرسة معرض اللقطات كاملاً بعد لقطة واحدة. إليك علامات المشكلة وطريقة اختبارها والحل المؤقت.",
-      "url": "https://www.arageek.com/tech/%d8%b7%d8%a8%d9%82%d8%a9-nvidia-app-%d8%aa%d8%b1%d9%87%d9%82-%d9%82%d8%b1%d8%b5-ssd-%d8%a8%d8%b9%d8%af-%d9%84%d9%82%d8%b7%d8%a9-%d8%b4%d8%a7%d8%b4%d8%a9%d8%9f-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T08:04:00Z"
-    },
-    {
-      "id": "c26b6734be722dfb",
-      "title": "الصين تغلق أو تعلّق 12,200 برنامج جامعي في خمس سنوات وتفسح المجال للذكاء الاصطناعي",
-      "summary": "أغلقت جامعات الصين أو علّقت 12,200 برنامج بكالوريوس بين 2021 و2025، وأضافت تخصصات جديدة في الذكاء الاصطناعي والروبوتات وسط قلق على الفنون.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ba%d9%84%d9%82-%d8%a3%d9%88-%d8%aa%d8%b9%d9%84%d9%91%d9%82-12200-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d8%a7%d9%85%d8%b9%d9%8a-%d9%81%d9%8a-%d8%ae%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T07:07:53Z"
     },
     {
       "id": "53a213591855d20d",
@@ -206,17 +415,6 @@
       "published_at": "2026-12-28T00:51:16Z"
     },
     {
-      "id": "84ad0e67af5f7145",
-      "title": "ترامب يرفض توقيع قانون قيود رقائق الذكاء الاصطناعي لكنه يسمح بنفاذه",
-      "summary": "ترامب يرفض توقيع قانون قيود تصدير رقائق الذكاء الاصطناعي إلى الصين لكنه يتركه يصبح قانوناً، والقانون يحظر بيع رقائق Blackwell من Nvidia.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%b1%d9%81%d8%b6-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%82%d9%8a%d9%88%d8%af-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b0%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T00:07:48Z"
-    },
-    {
       "id": "a9ab33e3c849c250",
       "title": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
       "summary": "أعلنت شركة جيديا (Geidea) السعودية للمدفوعات حل العطل التقني الذي أوقف خدمة الدفع عبر أجهزة نقاط البيع التابعة لها في المملكة يوم الأحد 27 ديسمبر 2026، وعودة جميع الأجهزة المتأثرة إلى العمل بشكل طبيعي، بحسب بيان للشركة…",
@@ -226,39 +424,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-27T23:21:15Z"
-    },
-    {
-      "id": "f9b544c188a1473a",
-      "title": "أفضل سماعات بلوتوث وايربودز في مصر حسب الميزانية: من 400 جنيه",
-      "summary": "أفضل سماعات بلوتوث وايربودز في مصر في ديسمبر 2026 لكل ميزانية: حتى 500 و1000 و2000 و3000 جنيه وأكثر، بأسعار المتاجر، وكيف تكشف المقلد.",
-      "url": "https://www.arageek.com/tech/best-earbuds-in-egypt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:19:32Z"
-    },
-    {
-      "id": "3d875894c99c1adb",
-      "title": "أفضل سماعات سامسونج في 2026: كل طرازات Galaxy Buds بالسعر",
-      "summary": "أفضل سماعات سامسونج في 2026: مقارنة Galaxy Buds4 Pro وBuds4 وBuds3 FE وBuds Core بالأسعار، وأيها يناسب جوالك، وما يعمل منها مع آيفون.",
-      "url": "https://www.arageek.com/tech/best-samsung-earbuds",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:19:30Z"
-    },
-    {
-      "id": "0ac0b5a5b9eceb42",
-      "title": "أفضل سماعات هواوي في 2026: 7 خيارات من 149 ريالًا",
-      "summary": "أفضل سماعات هواوي في 2026 بأسعار السعودية ومصر: FreeBuds Pro 5 وSE 5 MAX وSE 4 ANC وFreeClip 2 وFreeArc، وما يعمل منها مع آيفون وأندرويد.",
-      "url": "https://www.arageek.com/tech/best-huawei-headphones",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:19:29Z"
     },
     {
       "id": "7f526381658765fe",
@@ -283,28 +448,6 @@
       "published_at": "2026-12-27T22:00:00Z"
     },
     {
-      "id": "0d8e1bda361c7fc0",
-      "title": "السعودية تطلق برنامجًا لتأهيل مهندسي تنفيذ حلول الذكاء الاصطناعي",
-      "summary": "أطلقت وزارة الاتصالات وتقنية المعلومات السعودية برنامج \"مهندسي تنفيذ حلول الذكاء الاصطناعي\" (FDE) عبر الأكاديمية السعودية الرقمية، ويستمر التسجيل حتى 3 يناير 2027، على أن يبدأ التدريب في 10 يناير. يستهدف البرنامج تأهيل…",
-      "url": "https://arabhardware.net/news/saudi-fde-ai-engineers-program",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T21:59:24Z"
-    },
-    {
-      "id": "7bc872d627a72858",
-      "title": "تسريب: الكود المصدري لنظام Windows 3.1 يظهر بعد 34 عامًا!",
-      "summary": "ظهر الكود المصدري (Source Code) لنظام Windows 3.1 على موقع أرشيف الإنترنت (Internet Archive) يوم 25 ديسمبر 2026، بعد أكثر من 34 عامًا على إطلاق النظام، وذلك ضمن نسخة من أسطوانة قديمة تخص نظام OS/2 من IBM. بحسب صفحة…",
-      "url": "https://arabhardware.net/news/windows-31-source-code-leak",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T20:59:33Z"
-    },
-    {
       "id": "9dc08f7585fa39da",
       "title": "Elizabeth Holmes has a new legal team",
       "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
@@ -314,17 +457,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T20:46:37Z"
-    },
-    {
-      "id": "a46ae7cd61348eec",
-      "title": "شركات دفع صينية تؤكد تعرضها لهجمات سيبرانية | نصائح لحماية الحسابات",
-      "summary": "أكدت عدة شركات دفع صينية تعرضها لهجمات سيبرانية خلال الفترة الأخيرة، في تصريحات لصحيفة National Business Daily نُشرت يوم 27 ديسمبر، دون أن تذكر الصحيفة أسماء هذه الشركات. قالت إحدى الشركات إنها تتعرض للهجمات منذ ديسمبر…",
-      "url": "https://arabhardware.net/news/china-payment-firms-cyberattacks",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T19:59:03Z"
     },
     {
       "id": "20ffc8394e1413d4",
@@ -426,72 +558,6 @@
       "published_at": "2026-12-27T11:30:00Z"
     },
     {
-      "id": "35aaa4849254d91a",
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "url": "https://www.wired.com/story/best-air-quality-monitors",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T11:05:00Z"
-    },
-    {
-      "id": "89137e44f1e2de12",
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T11:00:00Z"
-    },
-    {
-      "id": "b6180c9f06c3433a",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T11:00:00Z"
-    },
-    {
-      "id": "26270e551fd341cb",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T10:30:00Z"
-    },
-    {
-      "id": "eff05e03267ce919",
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T10:30:00Z"
-    },
-    {
-      "id": "59d4d87318d62d69",
-      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-      "url": "https://www.wired.com/story/att-vs-verizon",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T10:00:00Z"
-    },
-    {
       "id": "61370bd397a66a47",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -525,17 +591,6 @@
       "published_at": "2026-12-26T13:00:00Z"
     },
     {
-      "id": "08aa9ae0f62e157d",
-      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T12:00:00Z"
-    },
-    {
       "id": "1708dfd70d91aa47",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge…",
@@ -545,17 +600,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-26T12:00:00Z"
-    },
-    {
-      "id": "e89178759e38220f",
-      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-      "url": "https://www.wired.com/gallery/the-best-puffer-jacket",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-26T11:31:00Z"
     },
     {
       "id": "d46bdb390336892e",
@@ -613,28 +657,6 @@
       "published_at": "2026-12-24T18:44:38Z"
     },
     {
-      "id": "9eea104e6f7cb666",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T18:00:00Z"
-    },
-    {
-      "id": "6591d4bc1d89af0f",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed…",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T15:30:00Z"
-    },
-    {
       "id": "dd38114b6061c27e",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "summary": "Watching Earth from spacecraft to understand what living planets look like.",
@@ -644,17 +666,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-24T15:00:23Z"
-    },
-    {
-      "id": "3fead39cf3ae66e4",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-24T13:08:03Z"
     },
     {
       "id": "289e601ed3661c5c",
@@ -721,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T18:30:32Z"
-    },
-    {
-      "id": "8cc42c49b7f773a0",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T17:50:51Z"
     }
   ]
 }
