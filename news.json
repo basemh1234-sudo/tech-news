@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:40:12Z",
+  "generated_at": "2026-12-28T21:30:21Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,171 @@
     }
   ],
   "items": [
+    {
+      "id": "f1ea883f120616cf",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T21:27:00Z"
+    },
+    {
+      "id": "c5b4fb10fdeec4f7",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export…",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T21:24:37Z"
+    },
+    {
+      "id": "fb0185ae15ee458a",
+      "title": "ChatGPT يتيح معاينة تطبيقات iPhone وiPad داخل Codex Cloud دون الحاجة إلى Xcode",
+      "summary": "أضافت OpenAI معاينات حية لتطبيقات iPhone وiPad في Codex Cloud: صف تطبيقك في ChatGPT وجربه وعدّله من هاتفك، مع حدود يجب معرفتها.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%85%d8%b9%d8%a7%d9%8a%d9%86%d8%a9-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-iphone-%d9%88ipad-%d8%af%d8%a7%d8%ae%d9%84-codex-cloud-%d8%af%d9%88%d9%86-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T21:07:43Z"
+    },
+    {
+      "id": "9f47467b07da427d",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T21:06:04Z"
+    },
+    {
+      "id": "01822a84c554e6fd",
+      "title": "تحديث Samsung Notes يلمّح إلى عودة قلم S Pen في Galaxy Z Fold 9",
+      "summary": "رمز جديد في تطبيق Samsung Notes يشير إلى أن Galaxy Z Fold 9 قد يعيد دعم قلم S Pen بعد غيابه عن Fold 7 وFold 8.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-samsung-notes-%d9%8a%d9%84%d9%85%d9%91%d8%ad-%d8%a5%d9%84%d9%89-%d8%b9%d9%88%d8%af%d8%a9-%d9%82%d9%84%d9%85-s-pen-%d9%81%d9%8a-galaxy-z-fold-9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T21:04:01Z"
+    },
+    {
+      "id": "20ef8f16fc8bf761",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T20:33:01Z"
+    },
+    {
+      "id": "2cca1fa04288b78a",
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T20:11:43Z"
+    },
+    {
+      "id": "5dcfa81c93f73152",
+      "title": "باحثون يقنعون مساعد Health AI من Amazon بكشف طريقة عمله وثغرات محتملة",
+      "summary": "باحثو Rein Security أقنعوا مساعد Health AI من Amazon بأوامر إنجليزية بسيطة بوصف شيفرته وثغرات محتملة، وAmazon تقول إن الادعاءات مبالغ فيها.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d9%8a%d9%82%d9%86%d8%b9%d9%88%d9%86-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-health-ai-%d9%85%d9%86-amazon-%d8%a8%d9%83%d8%b4%d9%81-%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T20:07:55Z"
+    },
+    {
+      "id": "ce5083d7dd1b2002",
+      "title": "ChatGPT على iPhone يتيح لك وصف تطبيق وتجربته فوراً عبر Codex Cloud",
+      "summary": "أضافت OpenAI معاينات حية لتطبيقات iPhone وiPad إلى Codex Cloud، لتصف تطبيقك في ChatGPT وتجربه وتعدّله من الهاتف دون جهاز Mac.",
+      "url": "https://www.arageek.com/tech/chatgpt-%d8%b9%d9%84%d9%89-iphone-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%84%d9%83-%d9%88%d8%b5%d9%81-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%88%d8%aa%d8%ac%d8%b1%d8%a8%d8%aa%d9%87-%d9%81%d9%88%d8%b1%d8%a7%d9%8b",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T20:03:55Z"
+    },
+    {
+      "id": "82ee272c8c7426c2",
+      "title": "حادث أمني يوقف منصة Ansible Galaxy ولا موعد لعودتها حتى الآن",
+      "summary": "أكد فريق مجتمع Ansible في 28 ديسمبر وقوع حادث أمني مرتبط بمنصة Ansible Galaxy ، وذلك بعد توقف الموقع منذ 26 ديسمبر تحت عنوان الصيانة، ودون تحديد موعد لعودته. أداة Ansible مجانية ومفتوحة المصدر، تدعمها شركة Red Hat…",
+      "url": "https://arabhardware.net/news/ansible-galaxy-security-incident",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T19:42:20Z"
+    },
+    {
+      "id": "6d90b30de4f3f385",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T19:41:10Z"
+    },
+    {
+      "id": "3b483c9d0e744e98",
+      "title": "Scientists turned fish cells into lasers",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T19:35:02Z"
+    },
+    {
+      "id": "0dc6ce869c55ce8c",
+      "title": "Mistral AI تكشف اختراقاً لبيئات Vibe وتطلب من عملائها تغيير بيانات الاعتماد",
+      "summary": "Mistral AI تؤكد وصول طرف مجهول إلى بيئات Vibe المؤقتة في نوفمبر، وتطلب من العملاء المتضررين تغيير كلمات المرور والمفاتيح فوراً.",
+      "url": "https://www.arageek.com/tech/mistral-ai-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82%d8%a7%d9%8b-%d9%84%d8%a8%d9%8a%d8%a6%d8%a7%d8%aa-vibe-%d9%88%d8%aa%d8%b7%d9%84%d8%a8-%d9%85%d9%86-%d8%b9%d9%85%d9%84%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T19:08:32Z"
+    },
+    {
+      "id": "dcea11a1bac5edde",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and…",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T19:08:14Z"
+    },
+    {
+      "id": "dd22ad4a1c9d595f",
+      "title": "WhatsApp يطرح التشفير ما بعد الكمّي لرسائلك تلقائياً.. والمكالمات في الطريق",
+      "summary": "بدأ WhatsApp طرح التشفير ما بعد الكمّي للرسائل الفردية وبعض المجموعات تلقائياً، لحمايتها من حواسيب المستقبل الكمّية دون أي إعداد.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%91%d9%8a-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84%d9%83-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T19:03:32Z"
+    },
     {
       "id": "77555e61acb2b699",
       "title": "كيف تشارك تطبيقاتك المدفوعة مع أفراد عائلتك مع مكتبة جوجل للأسرة !",
@@ -151,28 +316,6 @@
       "published_at": "2026-12-28T17:05:07Z"
     },
     {
-      "id": "56340b59109870ee",
-      "title": "طالبان نمساويان يسيطران على طبق Starlink عن بعد.. وSpaceX تغلق الثغرة في يوم واحد",
-      "summary": "طالبان من جامعة فيينا التقنية اكتشفا ثغرة في طبق Starlink منحتهما سيطرة كاملة عليه عبر الشبكة المحلية، فأغلقتها SpaceX في اليوم نفسه.",
-      "url": "https://www.arageek.com/tech/%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%86%d9%85%d8%b3%d8%a7%d9%88%d9%8a%d8%a7%d9%86-%d9%8a%d8%b3%d9%8a%d8%b7%d8%b1%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%b7%d8%a8%d9%82-starlink-%d8%b9%d9%86-%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T17:04:34Z"
-    },
-    {
-      "id": "a83e516249f130c5",
-      "title": "أهم المصادر والأدوات لتعلّم برمجة تطبيقات أندرويد 😌",
-      "summary": "اذا كنت تريد تعلم برمجة تطبيقات اندرويد فإليك هذه المصادر والأدوات لتساعدك على البدء بذلك والوصول إلى حد الاحتراف.",
-      "url": "https://www.arageek.com/tech/android-programming-tools",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T17:00:00Z"
-    },
-    {
       "id": "7bd0ead7bd62594b",
       "title": "Everything We Know About the US Attack on Cuba",
       "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
@@ -193,28 +336,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-28T16:34:54Z"
-    },
-    {
-      "id": "6351f8140d2c8eaa",
-      "title": "FBI: هجمات يقودها الذكاء الاصطناعي تخترق الأنظمة بأقل تدخل بشري في 2026",
-      "summary": "الذكاء الاصطناعي في الهجمات السيبرانية: مسؤول في FBI يشرح كيف صارت أدوات مثل ARTEX تنفذ الاختراق كاملاً بأقل تدخل بشري.",
-      "url": "https://www.arageek.com/tech/fbi-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%8a%d9%82%d9%88%d8%af%d9%87%d8%a7-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%ae%d8%aa%d8%b1%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T16:13:34Z"
-    },
-    {
-      "id": "2c56598613721a67",
-      "title": "غوغل تشدد قواعد Gemini بدءاً من 5 يناير.. ما الذي يتغير لمستخدميها؟",
-      "summary": "سياسة جديدة لاستخدام Gemini وخدمات غوغل للذكاء الاصطناعي تبدأ في 5 يناير 2027، تغيّر قواعد مصدر المحتوى وتسمح بتقييد الوصول إلى الخدمات.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b4%d8%af%d8%af-%d9%82%d9%88%d8%a7%d8%b9%d8%af-gemini-%d8%a8%d8%af%d8%a1%d8%a7%d9%8b-%d9%85%d9%86-5-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T16:03:59Z"
     },
     {
       "id": "abbc76d5fb1a141e",
@@ -250,17 +371,6 @@
       "published_at": "2026-12-28T15:38:25Z"
     },
     {
-      "id": "d955ba03f814c671",
-      "title": "أفضل خمس أدوات لكتابة سيرة ذاتية ذكية واحترافية",
-      "summary": "السيرة الذاتية هي الخطوة الأولى للحصول على وظيفة جديدة، ولا تحتاج إلى خبير ليساعدك في كتابتها…",
-      "url": "https://www.arageek.com/tech/best-smart-cv-creating-tools",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T15:30:00Z"
-    },
-    {
       "id": "5e362da6e00d7318",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
@@ -281,17 +391,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T15:13:05Z"
-    },
-    {
-      "id": "dddee799fd14f332",
-      "title": "رئيس Otter.ai يتوقع مساعداً ذكياً يسجّل كل ما يقال في العمل.. وشركته أمام القضاء",
-      "summary": "سام ليانغ رئيس Otter.ai يتوقع مساعد ذكاء اصطناعي يستمع ويسجّل طوال الوقت في العمل، بينما تواجه شركته دعوى خصوصية في الولايات المتحدة.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-otter-ai-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a7%d9%8b-%d8%b0%d9%83%d9%8a%d8%a7%d9%8b-%d9%8a%d8%b3%d8%ac%d9%91%d9%84-%d9%83%d9%84-%d9%85%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T15:08:20Z"
     },
     {
       "id": "6413d468198864eb",
@@ -624,17 +723,6 @@
       "published_at": "2026-12-28T08:08:59Z"
     },
     {
-      "id": "53a213591855d20d",
-      "title": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
-      "summary": "كشفت شركة Winbond Electronics التايوانية المتخصصة في شرائح الذاكرة عن وصول غير مصرح به إلى بعض أنظمتها، وذلك في إفصاح نشرته في الساعات الأولى من يوم 28 ديسمبر 2026 بتوقيت تايوان. بحسب الإفصاح، وقع الحادث يوم 27 ديسمبر…",
-      "url": "https://arabhardware.net/news/winbond-cyber-incident",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T06:38:28Z"
-    },
-    {
       "id": "7f526381658765fe",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -655,61 +743,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T22:00:00Z"
-    },
-    {
-      "id": "9dc08f7585fa39da",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T20:46:37Z"
-    },
-    {
-      "id": "20ffc8394e1413d4",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T19:32:22Z"
-    },
-    {
-      "id": "acb1203b68e31b1c",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T17:18:49Z"
-    },
-    {
-      "id": "c35754e170ee6053",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T17:00:00Z"
-    },
-    {
-      "id": "29ef582784311688",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what…",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T16:00:00Z"
     },
     {
       "id": "6e5bbff4142f557d",
@@ -767,17 +800,6 @@
       "published_at": "2026-12-27T13:29:37Z"
     },
     {
-      "id": "5be1cb1148a25234",
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T12:00:00Z"
-    },
-    {
       "id": "197e6073a0eb5056",
       "title": "How China’s EVs became an existential threat to the US",
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
@@ -820,28 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-24T15:00:23Z"
-    },
-    {
-      "id": "289e601ed3661c5c",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-24T13:00:41Z"
-    },
-    {
-      "id": "aafe310c8cb1fbad",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-24T12:00:10Z"
     }
   ]
 }
