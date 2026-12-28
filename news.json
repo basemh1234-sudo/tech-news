@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:46:28Z",
+  "generated_at": "2026-12-28T15:41:21Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,248 @@
     }
   ],
   "items": [
+    {
+      "id": "d955ba03f814c671",
+      "title": "أفضل خمس أدوات لكتابة سيرة ذاتية ذكية واحترافية",
+      "summary": "السيرة الذاتية هي الخطوة الأولى للحصول على وظيفة جديدة، ولا تحتاج إلى خبير ليساعدك في كتابتها…",
+      "url": "https://www.arageek.com/tech/best-smart-cv-creating-tools",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T15:30:00Z"
+    },
+    {
+      "id": "5e362da6e00d7318",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T15:13:10Z"
+    },
+    {
+      "id": "0beffc987bfcda2e",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T15:13:05Z"
+    },
+    {
+      "id": "dddee799fd14f332",
+      "title": "رئيس Otter.ai يتوقع مساعداً ذكياً يسجّل كل ما يقال في العمل.. وشركته أمام القضاء",
+      "summary": "سام ليانغ رئيس Otter.ai يتوقع مساعد ذكاء اصطناعي يستمع ويسجّل طوال الوقت في العمل، بينما تواجه شركته دعوى خصوصية في الولايات المتحدة.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-otter-ai-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a7%d9%8b-%d8%b0%d9%83%d9%8a%d8%a7%d9%8b-%d9%8a%d8%b3%d8%ac%d9%91%d9%84-%d9%83%d9%84-%d9%85%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T15:08:20Z"
+    },
+    {
+      "id": "6413d468198864eb",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what…",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T15:00:00Z"
+    },
+    {
+      "id": "46b0faa2acdcb9fd",
+      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:25:30Z"
+    },
+    {
+      "id": "630da8a83db89f99",
+      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:25:05Z"
+    },
+    {
+      "id": "149c2fa1e32ecc56",
+      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027.",
+      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:24:35Z"
+    },
+    {
+      "id": "8af48cfab0bd4cc2",
+      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
+      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:24:14Z"
+    },
+    {
+      "id": "bbc7f6581b91996c",
+      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
+      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها.",
+      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:23:48Z"
+    },
+    {
+      "id": "59fec3ac00933b3d",
+      "title": "OpenAI تتعثر قبل طرحها العام: نمو أبطأ وإنفاق ضخم وأولويات جديدة",
+      "summary": "نتائج OpenAI في الربع الرابع جاءت دون أهدافها الداخلية بحسب Financial Times، مع حرق 13.5 مليار دولار نقداً قبل طرح عام مستهدف في 2027.",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%aa%d8%b9%d8%ab%d8%b1-%d9%82%d8%a8%d9%84-%d8%b7%d8%b1%d8%ad%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%86%d9%85%d9%88-%d8%a3%d8%a8%d8%b7%d8%a3-%d9%88%d8%a5%d9%86%d9%81%d8%a7%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:10:16Z"
+    },
+    {
+      "id": "30e34cf22c00a4cc",
+      "title": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
+      "summary": "خبر صحفي- كشفت شركة ASRock في 28 ديسمبر عن مجموعة من اللوحات الأم الجديدة بشريحة Intel Z990 ضمن منتجاتها في معرض CES 2027، وتضم 12 طرازًا تتصدرها عائلة Taichi الرائدة. تحمل الصور الرسمية للوحات Taichi وNova شعارات شريحة…",
+      "url": "https://arabhardware.net/news/asrock-z990-motherboards-ces-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:08:12Z"
+    },
+    {
+      "id": "10d67e57f9875b32",
+      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+      "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
+      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:05:32Z"
+    },
+    {
+      "id": "180b7441791729a8",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T14:04:00Z"
+    },
+    {
+      "id": "007f993efd9dcd40",
+      "title": "تسريب: ChatGPT يستعد لتشغيل أغاني Spotify كاملة داخل المحادثة",
+      "summary": "تسريب يكشف أن OpenAI تعمل على مشغّل Spotify داخل ChatGPT يتيح تشغيل الأغاني كاملة وإدارة قائمة Liked Songs للمشتركين المجانيين وPremium.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-chatgpt-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%a3%d8%ba%d8%a7%d9%86%d9%8a-spotify-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d8%af%d8%a7%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:03:48Z"
+    },
+    {
+      "id": "2e125ccb62e6ad86",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T14:00:34Z"
+    },
+    {
+      "id": "18f8ec2ed353e355",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my…",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T14:00:00Z"
+    },
+    {
+      "id": "5dcb16bbcd84e63f",
+      "title": "كيف تبني حسابًا قويًا على Linkedin بخطوات بسيطة",
+      "summary": "سيساعدك هذا المقال على الاستفادة بشكل كبير من شبكة التواصل المهني Linkedin وتحقيق نتائج جيدة من خلاله في مسارك المهني وزيادة فرص وصولك لوظيفة حوالي خمسة",
+      "url": "https://www.arageek.com/tech/how-to-build-a-strong-linkedin-account",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:00:00Z"
+    },
+    {
+      "id": "39c25c7892126c91",
+      "title": "شهادة رقمية مسروقة من مورّد تفتح سحابة Samsung وتكشف بيانات موظفي قسم الرقائق",
+      "summary": "اختراق Samsung عبر أحد مورّديها: شهادة رقمية مسروقة فتحت سحابة العمل ثلاثة أيام وكشفت 1,625 معلومة عن موظفين في قسم الرقائق.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%a9-%d9%85%d9%86-%d9%85%d9%88%d8%b1%d9%91%d8%af-%d8%aa%d9%81%d8%aa%d8%ad-%d8%b3%d8%ad%d8%a7%d8%a8%d8%a9-s",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T13:22:03Z"
+    },
+    {
+      "id": "ef8ec742d78d6dd3",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T13:00:38Z"
+    },
+    {
+      "id": "cf4704b7d54bc23c",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T13:00:00Z"
+    },
+    {
+      "id": "e7e659efdfb4b88b",
+      "title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
+      "summary": "أعلنت شرطة سنغافورة يوم الاثنين 28 ديسمبر 2026 توجيه تهمتين إلى شركة Megaspeed International أمام المحكمة، في قضية تتعلق بنقل 576 خادمًا تحتوي على شرائح NVIDIA. وفقًا للبيان، اتُهمت Megaspeed بالتآمر مع شركة Aperia…",
+      "url": "https://arabhardware.net/news/singapore-megaspeed-charges",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T12:42:22Z"
+    },
     {
       "id": "7eab846ea1f3b976",
       "title": "The year AI broke our faith in the written world",
@@ -261,61 +503,6 @@
       "published_at": "2026-12-28T10:30:00Z"
     },
     {
-      "id": "307acf894a1073b3",
-      "title": "أسعار كاميرات المراقبة في مصر: أفضل كاميرا لكل ميزانية",
-      "summary": "أسعار كاميرات المراقبة في مصر في ديسمبر 2026: داخلية وخارجية وواي فاي وأطقم سلكية مع جهاز تسجيل، وأفضل اختيار حتى 1000 و2000 و4000 جنيه.",
-      "url": "https://www.arageek.com/tech/best-security-cameras-in-egypt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:27:24Z"
-    },
-    {
-      "id": "4379de11c5b17983",
-      "title": "أفضل كاميرات كوداك في 2026: 8 كاميرات رقمية وفيلم وفورية بالأسعار",
-      "summary": "أفضل كاميرات كوداك في 2026 بأسعار السعودية: PIXPRO FZ55 وFZ45 وC1، وكاميرا البحر WPZ2، والميدالية Charmera، وكاميرات الفيلم والفورية.",
-      "url": "https://www.arageek.com/tech/best-kodak-cameras",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:27:23Z"
-    },
-    {
-      "id": "45a3c780fd6264b9",
-      "title": "أفضل كاميرات فورية في 2026: انستاكس وبولارويد بالأسعار",
-      "summary": "مقارنة أفضل الكاميرات الفورية من انستاكس وبولارويد: حجم الصورة وسعر الكاميرا والفيلم بالريال والجنيه، وأيها يناسب الهدية والسفر والأطفال.",
-      "url": "https://www.arageek.com/tech/best-instant-cameras",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:27:21Z"
-    },
-    {
-      "id": "391cade71e641a8e",
-      "title": "أفضل داش كام للسيارة في 2026: 6 كاميرات بالأسعار في السعودية",
-      "summary": "أفضل كاميرات السيارة (داش كام) في 2026 بأسعار السعودية ومصر: أمامية وخلفية وبثلاث عدسات، مع ما يتحمل حر الصيف، ووضع الركن، وحكم تركيبها.",
-      "url": "https://www.arageek.com/tech/best-dash-cams",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:27:20Z"
-    },
-    {
-      "id": "0db6e4a2ce0cd7b7",
-      "title": "أفضل كاميرات المراقبة في 2026: 10 كاميرات للمنزل من الداخل والخارج",
-      "summary": "أفضل كاميرات مراقبة منزلية في 2026 بأسعار السعودية: داخلية وخارجية وبالطاقة الشمسية وبشريحة، مع حكم تركيبها وما يحدث حين ينقطع الإنترنت.",
-      "url": "https://www.arageek.com/tech/best-security-cameras",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:27:18Z"
-    },
-    {
       "id": "e1e74f9c02a1e766",
       "title": "The Best Cheap Phone Plans for Calling on a Budget",
       "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
@@ -325,17 +512,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T10:15:00Z"
-    },
-    {
-      "id": "4326d1f6c1b5277b",
-      "title": "Anthropic توقف فحصاً خفياً في Claude Desktop كان قادراً على تفحّص أجهزة المستخدمين",
-      "summary": "أوقفت Anthropic فحصاً خفياً اسمه Umber Finch في تطبيق Claude Desktop بعدما كشف مطورون أنه قادر على جمع 136 تفصيلاً عن حاسوب المستخدم.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d9%88%d9%82%d9%81-%d9%81%d8%ad%d8%b5%d8%a7%d9%8b-%d8%ae%d9%81%d9%8a%d8%a7%d9%8b-%d9%81%d9%8a-claude-desktop-%d9%83%d8%a7%d9%86-%d9%82%d8%a7%d8%af%d8%b1%d8%a7%d9%8b-%d8%b9%d9%84%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:07:59Z"
     },
     {
       "id": "fd63a8e37767265b",
@@ -402,28 +578,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-28T02:14:24Z"
-    },
-    {
-      "id": "2026c0cd7bce85fb",
-      "title": "فودافون تؤكد اختراق بيانات عملاء في بريطانيا، وإشعار يذكر حسابات بنكية",
-      "summary": "أكدت شركة فودافون يوم 27 ديسمبر 2026 أن طرفًا غير مصرح له وصل إلى معلومات محدودة تخص أقل من 25 ألف عميل في المملكة المتحدة، بحسب تصريحاتها لموقع BleepingComputer . وقال متحدث باسم فودافون إن الشركة رصدت يوم 22 ديسمبر…",
-      "url": "https://arabhardware.net/news/vodafone-uk-data-breach",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T00:51:16Z"
-    },
-    {
-      "id": "a9ab33e3c849c250",
-      "title": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
-      "summary": "أعلنت شركة جيديا (Geidea) السعودية للمدفوعات حل العطل التقني الذي أوقف خدمة الدفع عبر أجهزة نقاط البيع التابعة لها في المملكة يوم الأحد 27 ديسمبر 2026، وعودة جميع الأجهزة المتأثرة إلى العمل بشكل طبيعي، بحسب بيان للشركة…",
-      "url": "https://arabhardware.net/news/geidea-pos-outage-saudi-arabia",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-27T23:21:15Z"
     },
     {
       "id": "7f526381658765fe",
@@ -514,6 +668,17 @@
       "published_at": "2026-12-27T15:00:00Z"
     },
     {
+      "id": "6e5bbff4142f557d",
+      "title": "أنثروبيك تحذّر من احتمال فقدان ملفات أو تلفها بعد عطل في «كلود»",
+      "summary": "دعت أنثروبيك إلى فحص ملفات جلسات «كلود» المستخدمة بين 14:40 و15:30 بتوقيت الإمارات يوم 27 ديسمبر، بما فيها الملفات التي حُفظت لاحقًا في الجلسات نفسها.",
+      "url": "https://aitnews.com/2026/12/27/%d8%b9%d8%b7%d9%84-%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-27T14:02:18Z"
+    },
+    {
       "id": "3f754c07673c5de6",
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with…",
@@ -523,6 +688,39 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-27T14:00:00Z"
+    },
+    {
+      "id": "b9c129e60eb18fcf",
+      "title": "انقطاع «بلاك بورد» يتجاوز 24 ساعة ويشمل خدمتها السحابية في السعودية",
+      "summary": "أوقفت «بلاك بورد» منصّتها التعليمية عالميًا للتحقيق في حادث أمني. وأتاحت جامعة لوفان البلجيكية أرشيفًا مؤقتًا للمقرّرات والتسجيلات، وأبقت مواعيد الاختبارات والتسليم من دون تغيير.",
+      "url": "https://aitnews.com/2026/12/27/%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-27T13:38:12Z"
+    },
+    {
+      "id": "c35611022400ad4c",
+      "title": "«ويجو» تحذّر من استغلال بيانات حجوزات الفنادق لطلب الدفع مجددًا",
+      "summary": "اطّلع متسلّل على أسماء نزلاء الفنادق ومواعيد إقامتهم وآخر أربعة أرقام من بطاقات الائتمان، وفقًا لرسالة من «ويجو». وقالت الشركة إنها أصلحت الثغرة في نظام الحجز.",
+      "url": "https://aitnews.com/2026/12/27/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%88%d9%8a%d8%ac%d9%88-%d8%ad%d8%ac%d9%88%d8%b2%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d8%af%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-27T13:33:53Z"
+    },
+    {
+      "id": "572a248ed9d3f8f3",
+      "title": "«إس كيه هاينكس» تبكّر بإنتاج ذاكرة HBM4E لمسرّعات الذكاء الاصطناعي",
+      "summary": "بدأت الشركة بنسخة من ثماني طبقات بسعة 32 جيجابايت، بعد أن أرسلت عيّنات من نسخة أكبر في يونيو. ويتيح الإنتاج المبكر للعملاء اختبار الذاكرة قبل توريدها بكميات كبيرة.",
+      "url": "https://aitnews.com/2026/12/27/%d9%87%d8%a7%d9%8a%d9%86%d9%83%d8%b3-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-27T13:29:37Z"
     },
     {
       "id": "5be1cb1148a25234",
@@ -558,28 +756,6 @@
       "published_at": "2026-12-27T11:30:00Z"
     },
     {
-      "id": "61370bd397a66a47",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-26T21:30:32Z"
-    },
-    {
-      "id": "6de3175d0fe43fb9",
-      "title": "It’s a tough time for influencers",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-26T20:56:38Z"
-    },
-    {
       "id": "202b42ca8e2ca61d",
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have…",
@@ -600,39 +776,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-26T12:00:00Z"
-    },
-    {
-      "id": "d46bdb390336892e",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-25T13:00:00Z"
-    },
-    {
-      "id": "de2833de112b3aca",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live…",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-25T12:00:00Z"
-    },
-    {
-      "id": "ac6276e20f0ce191",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-25T12:00:00Z"
     },
     {
       "id": "8c8fed670f1fcf0d",
@@ -699,39 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-23T23:10:59Z"
-    },
-    {
-      "id": "e84ba3e047d66ca6",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T21:00:50Z"
-    },
-    {
-      "id": "89d922f849af3cb6",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T19:00:10Z"
-    },
-    {
-      "id": "576ea6697707df7b",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T18:30:32Z"
     }
   ]
 }
