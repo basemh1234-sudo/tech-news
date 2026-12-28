@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:41:21Z",
+  "generated_at": "2026-12-28T18:40:12Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,182 @@
     }
   ],
   "items": [
+    {
+      "id": "77555e61acb2b699",
+      "title": "كيف تشارك تطبيقاتك المدفوعة مع أفراد عائلتك مع مكتبة جوجل للأسرة !",
+      "summary": "مكتبة العائلة في Google Play تتيح لك مشاركة التطبيقات والألعاب والأفلام والكتب التي اشتريتها مع أفراد عائلتك دون دفع ثمنها مرة أخرى.",
+      "url": "https://www.arageek.com/tech/google-play-family-library",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T18:30:00Z"
+    },
+    {
+      "id": "b0c5d39a32f8903f",
+      "title": "طالبان من فيينا يسيطران على طبق Starlink بالبرمجيات وحدها.. وSpaceX تكافئهما بـ100 ألف دولار",
+      "summary": "طالبان من TU Wien وجدا ثغرة تمنح سيطرة كاملة على طبق Starlink دون فتحه، فأصلحتها SpaceX في اليوم نفسه ودفعت لهما 100 ألف دولار.",
+      "url": "https://www.arageek.com/tech/%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%85%d9%86-%d9%81%d9%8a%d9%8a%d9%86%d8%a7-%d9%8a%d8%b3%d9%8a%d8%b7%d8%b1%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%b7%d8%a8%d9%82-starlink-%d8%a8%d8%a7%d9%84%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T18:07:23Z"
+    },
+    {
+      "id": "222b723126b3677a",
+      "title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
+      "summary": "قررت وزارة الدفاع الأمريكية (البنتاجون) إزالة شركة ChangXin Memory Technologies الصينية لصناعة الذاكرة، المعروفة باسم CXMT، من قائمة \"الشركات العسكرية الصينية\" العاملة في الولايات المتحدة، التزامًا بحكم قضائي صدر في…",
+      "url": "https://arabhardware.net/news/pentagon-removes-cxmt-1260h-list",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T18:05:27Z"
+    },
+    {
+      "id": "bdcab9cb6d8d9e99",
+      "title": "One UI 9.5 يكشف تاريخ صورك.. وهل تدخّل الذكاء الاصطناعي في صنعها",
+      "summary": "تسريبات One UI 9.5 تكشف قسماً جديداً في معرض صور Galaxy يعرض سجل الصورة ويبيّن إن كان الذكاء الاصطناعي قد عدّلها أو صنعها.",
+      "url": "https://www.arageek.com/tech/one-ui-9-5-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%b5%d9%88%d8%b1%d9%83-%d9%88%d9%87%d9%84-%d8%aa%d8%af%d8%ae%d9%91%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T18:04:31Z"
+    },
+    {
+      "id": "a6ecb11464f725cb",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the…",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T17:16:06Z"
+    },
+    {
+      "id": "b8caa7750b6d4dd9",
+      "title": "كاتب ذكي في عيادة الطبيب.. ومرضى يتلقون فواتير عن فحوص لم يجروها",
+      "summary": "أدوات الكاتب الذكي في عيادات الأطباء ترتبط بفواتير أعلى، ومرضى أمريكيون يتلقون رسوماً مفاجئة بعد فحوص سنوية مجانية. ما القصة؟",
+      "url": "https://www.arageek.com/tech/%d9%83%d8%a7%d8%aa%d8%a8-%d8%b0%d9%83%d9%8a-%d9%81%d9%8a-%d8%b9%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a8-%d9%88%d9%85%d8%b1%d8%b6%d9%89-%d9%8a%d8%aa%d9%84%d9%82%d9%88%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T17:08:33Z"
+    },
+    {
+      "id": "a677e679c707deb4",
+      "title": "Why zombie-ant corpses linger longer",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-28T17:05:07Z"
+    },
+    {
+      "id": "56340b59109870ee",
+      "title": "طالبان نمساويان يسيطران على طبق Starlink عن بعد.. وSpaceX تغلق الثغرة في يوم واحد",
+      "summary": "طالبان من جامعة فيينا التقنية اكتشفا ثغرة في طبق Starlink منحتهما سيطرة كاملة عليه عبر الشبكة المحلية، فأغلقتها SpaceX في اليوم نفسه.",
+      "url": "https://www.arageek.com/tech/%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%86%d9%85%d8%b3%d8%a7%d9%88%d9%8a%d8%a7%d9%86-%d9%8a%d8%b3%d9%8a%d8%b7%d8%b1%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%b7%d8%a8%d9%82-starlink-%d8%b9%d9%86-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T17:04:34Z"
+    },
+    {
+      "id": "a83e516249f130c5",
+      "title": "أهم المصادر والأدوات لتعلّم برمجة تطبيقات أندرويد 😌",
+      "summary": "اذا كنت تريد تعلم برمجة تطبيقات اندرويد فإليك هذه المصادر والأدوات لتساعدك على البدء بذلك والوصول إلى حد الاحتراف.",
+      "url": "https://www.arageek.com/tech/android-programming-tools",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T17:00:00Z"
+    },
+    {
+      "id": "7bd0ead7bd62594b",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-28T16:53:15Z"
+    },
+    {
+      "id": "ef10b957f8a92a78",
+      "title": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
+      "summary": "أتاح متجر Epic Games لعبة الرعب والبقاء Alien: Isolation مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 28 ديسمبر 2026، ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
+      "url": "https://arabhardware.net/news/alien-isolation-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T16:34:54Z"
+    },
+    {
+      "id": "6351f8140d2c8eaa",
+      "title": "FBI: هجمات يقودها الذكاء الاصطناعي تخترق الأنظمة بأقل تدخل بشري في 2026",
+      "summary": "الذكاء الاصطناعي في الهجمات السيبرانية: مسؤول في FBI يشرح كيف صارت أدوات مثل ARTEX تنفذ الاختراق كاملاً بأقل تدخل بشري.",
+      "url": "https://www.arageek.com/tech/fbi-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%8a%d9%82%d9%88%d8%af%d9%87%d8%a7-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%ae%d8%aa%d8%b1%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T16:13:34Z"
+    },
+    {
+      "id": "2c56598613721a67",
+      "title": "غوغل تشدد قواعد Gemini بدءاً من 5 يناير.. ما الذي يتغير لمستخدميها؟",
+      "summary": "سياسة جديدة لاستخدام Gemini وخدمات غوغل للذكاء الاصطناعي تبدأ في 5 يناير 2027، تغيّر قواعد مصدر المحتوى وتسمح بتقييد الوصول إلى الخدمات.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b4%d8%af%d8%af-%d9%82%d9%88%d8%a7%d8%b9%d8%af-gemini-%d8%a8%d8%af%d8%a1%d8%a7%d9%8b-%d9%85%d9%86-5-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T16:03:59Z"
+    },
+    {
+      "id": "abbc76d5fb1a141e",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on…",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T16:00:00Z"
+    },
+    {
+      "id": "dc52a7753d05e631",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a…",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-28T15:46:39Z"
+    },
+    {
+      "id": "1bbef19fb9b10249",
+      "title": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
+      "summary": "كشفت شركة Insta360 الصينية عن خطة لتطوير أول كاميرا عديمة المرآة (Mirrorless) بعدسات قابلة للتبديل في تاريخها، ضمن مشروع بميزانية 105.47 مليون يوان (نحو 15.8 مليون دولار)، بحسب إفصاح رسمي للشركة . يشمل المشروع أيضًا…",
+      "url": "https://arabhardware.net/news/insta360-first-mirrorless-camera",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T15:38:25Z"
+    },
     {
       "id": "d955ba03f814c671",
       "title": "أفضل خمس أدوات لكتابة سيرة ذاتية ذكية واحترافية",
@@ -184,17 +360,6 @@
       "published_at": "2026-12-28T14:23:48Z"
     },
     {
-      "id": "59fec3ac00933b3d",
-      "title": "OpenAI تتعثر قبل طرحها العام: نمو أبطأ وإنفاق ضخم وأولويات جديدة",
-      "summary": "نتائج OpenAI في الربع الرابع جاءت دون أهدافها الداخلية بحسب Financial Times، مع حرق 13.5 مليار دولار نقداً قبل طرح عام مستهدف في 2027.",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%aa%d8%b9%d8%ab%d8%b1-%d9%82%d8%a8%d9%84-%d8%b7%d8%b1%d8%ad%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%86%d9%85%d9%88-%d8%a3%d8%a8%d8%b7%d8%a3-%d9%88%d8%a5%d9%86%d9%81%d8%a7%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:10:16Z"
-    },
-    {
       "id": "30e34cf22c00a4cc",
       "title": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
       "summary": "خبر صحفي- كشفت شركة ASRock في 28 ديسمبر عن مجموعة من اللوحات الأم الجديدة بشريحة Intel Z990 ضمن منتجاتها في معرض CES 2027، وتضم 12 طرازًا تتصدرها عائلة Taichi الرائدة. تحمل الصور الرسمية للوحات Taichi وNova شعارات شريحة…",
@@ -219,24 +384,13 @@
     {
       "id": "180b7441791729a8",
       "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
       "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
       "source_id": "techcrunch",
       "source": "TechCrunch",
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-28T14:04:00Z"
-    },
-    {
-      "id": "007f993efd9dcd40",
-      "title": "تسريب: ChatGPT يستعد لتشغيل أغاني Spotify كاملة داخل المحادثة",
-      "summary": "تسريب يكشف أن OpenAI تعمل على مشغّل Spotify داخل ChatGPT يتيح تشغيل الأغاني كاملة وإدارة قائمة Liked Songs للمشتركين المجانيين وPremium.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-chatgpt-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%a3%d8%ba%d8%a7%d9%86%d9%8a-spotify-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d8%af%d8%a7%d8%ae",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:03:48Z"
     },
     {
       "id": "2e125ccb62e6ad86",
@@ -259,28 +413,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-28T14:00:00Z"
-    },
-    {
-      "id": "5dcb16bbcd84e63f",
-      "title": "كيف تبني حسابًا قويًا على Linkedin بخطوات بسيطة",
-      "summary": "سيساعدك هذا المقال على الاستفادة بشكل كبير من شبكة التواصل المهني Linkedin وتحقيق نتائج جيدة من خلاله في مسارك المهني وزيادة فرص وصولك لوظيفة حوالي خمسة",
-      "url": "https://www.arageek.com/tech/how-to-build-a-strong-linkedin-account",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:00:00Z"
-    },
-    {
-      "id": "39c25c7892126c91",
-      "title": "شهادة رقمية مسروقة من مورّد تفتح سحابة Samsung وتكشف بيانات موظفي قسم الرقائق",
-      "summary": "اختراق Samsung عبر أحد مورّديها: شهادة رقمية مسروقة فتحت سحابة العمل ثلاثة أيام وكشفت 1,625 معلومة عن موظفين في قسم الرقائق.",
-      "url": "https://www.arageek.com/tech/%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%a9-%d9%85%d9%86-%d9%85%d9%88%d8%b1%d9%91%d8%af-%d8%aa%d9%81%d8%aa%d8%ad-%d8%b3%d8%ad%d8%a7%d8%a8%d8%a9-s",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T13:22:03Z"
     },
     {
       "id": "ef8ec742d78d6dd3",
@@ -325,28 +457,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-28T12:30:00Z"
-    },
-    {
-      "id": "f8e30a67e9ebb468",
-      "title": "بعد هجمات استعان فيها القراصنة بالذكاء الاصطناعي.. بنوك الصين الكبرى ترفع ميزانية الأمن",
-      "summary": "بنوك صينية حكومية كبرى تخطط لرفع إنفاقها على الأمن السيبراني حتى 15% في 2027، وبعضها يقيّد الدفع ليلاً بعد هجمات بالذكاء الاصطناعي.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86-%d9%81%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T12:08:08Z"
-    },
-    {
-      "id": "89d8d9deed48e5d4",
-      "title": "غوغل توقف ميزتين في Gmail بداية 2027.. ماذا يحدث لبريدك من Yahoo وOutlook؟",
-      "summary": "توقف غوغل في يناير 2027 ميزتي جلب البريد من حسابات أخرى وGmailify في Gmail. إليك كيف تعرف إن كان حسابك متأثراً وما البديل.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%8a%d8%b2%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-gmail-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-2027-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T12:03:40Z"
     },
     {
       "id": "7baa2738d71be3d4",
@@ -437,28 +547,6 @@
       "published_at": "2026-12-28T11:30:00Z"
     },
     {
-      "id": "ea7f187b0d0bc906",
-      "title": "SK Hynix تبدأ إنتاج ذاكرة HBM4E مبكراً.. بثماني طبقات بدلاً من 12",
-      "summary": "بدأت SK Hynix الإنتاج الكمي لذاكرة HBM4E لرقائق الذكاء الاصطناعي قبل موعدها، بحزمة من 8 طبقات وسعة 32GB، وسط نقص متوقع حتى 2030.",
-      "url": "https://www.arageek.com/tech/sk-hynix-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-hbm4e-%d9%85%d8%a8%d9%83%d8%b1%d8%a7%d9%8b-%d8%a8%d8%ab%d9%85%d8%a7%d9%86%d9%8a-%d8%b7%d8%a8%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T11:09:22Z"
-    },
-    {
-      "id": "204174540e0335c5",
-      "title": "Galaxy S22 وPixel 7 وهواتف من شاومي تفقد تحديثات الأمان في 2027.. هل هاتفك بينها؟",
-      "summary": "تحديثات الأمان لهاتف Galaxy S22 تنتهي في 31 يناير 2027، وتلحقه هواتف Pixel وشاومي خلال العام. تعرّف على المواعيد وما يعنيه ذلك لك.",
-      "url": "https://www.arageek.com/tech/galaxy-s22-%d9%88pixel-7-%d9%88%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%81%d9%82%d8%af-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T11:03:53Z"
-    },
-    {
       "id": "271b09ef33a438fb",
       "title": "Carbon Removal’s New Hero? Big Oil",
       "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
@@ -547,39 +635,6 @@
       "published_at": "2026-12-28T06:38:28Z"
     },
     {
-      "id": "2082acddbf07106f",
-      "title": "مشروع قانون الذكاء الاصطناعي في الصين يدخل مرحلة المراجعة الأولى",
-      "summary": "أحالت الصين مشروع قانون الذكاء الاصطناعي إلى اللجنة الدائمة للمجلس الوطني لنواب الشعب، وهو الهيئة التشريعية في البلاد، لمراجعته للمرة الأولى يوم 28 ديسمبر 2026، وفقًا لتقرير وكالة الأنباء الصينية Xinhua . ويتكون المشروع…",
-      "url": "https://arabhardware.net/news/china-draft-ai-law",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T05:08:46Z"
-    },
-    {
-      "id": "fd9f1bbeca44e15f",
-      "title": "البريد المصري يطلق منصة \"بريدي\" رسميًا | بديل رقمي للبريد المسجل",
-      "summary": "أطلق البريد المصري وشركة Beyon Connect البحرينية يوم الأحد 27 ديسمبر 2026 العمليات الخاصة بمنصة \"بريدي\" لخدمة البريد الإلكتروني المسجل، لتكون بديلًا رقميًا للبريد المسجل التقليدي المعتمد على الورق. جاء الإعلان في…",
-      "url": "https://arabhardware.net/news/bareedi-egypt-bahrain-registered-email",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T03:44:05Z"
-    },
-    {
-      "id": "2115d255c483115c",
-      "title": "ترامب يتراجع ولن يوقع مشروع قيود تصدير الرقائق لكنه سيسمح بمروره!",
-      "summary": "أعلن الرئيس الأمريكي دونالد ترامب يوم الأحد 27 ديسمبر 2026 أنه لن يوقع مشروع قانون يشدد قيود تصدير رقائق الذكاء الاصطناعي، لكنه سيسمح بمروره دون توقيعه، وذلك في منشور على منصته Truth Social . يأتي ذلك بعد ثلاثة أيام فقط…",
-      "url": "https://arabhardware.net/news/trump-chip-bill-no-signature",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T02:14:24Z"
-    },
-    {
       "id": "7f526381658765fe",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -655,17 +710,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T16:00:00Z"
-    },
-    {
-      "id": "2fcb514787470ca1",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T15:00:00Z"
     },
     {
       "id": "6e5bbff4142f557d",
@@ -745,39 +789,6 @@
       "published_at": "2026-12-27T12:00:00Z"
     },
     {
-      "id": "fb4386ae856602ef",
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-27T11:30:00Z"
-    },
-    {
-      "id": "202b42ca8e2ca61d",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have…",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-26T13:00:00Z"
-    },
-    {
-      "id": "1708dfd70d91aa47",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge…",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-26T12:00:00Z"
-    },
-    {
       "id": "8c8fed670f1fcf0d",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "summary": "This holiday season, give the gift of repairability.",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-24T12:00:10Z"
-    },
-    {
-      "id": "33c0dfa01d9f2189",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-23T23:10:59Z"
     }
   ]
 }
