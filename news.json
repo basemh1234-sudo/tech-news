@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:07:20Z",
+  "generated_at": "2026-12-29T04:55:53Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "e3d4b00cf2ca688a",
+      "title": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
+      "summary": "خبر صحفي- أتاحت شركة Moonshot AI في 28 ديسمبر 2026 واجهة Kimi K3.2 Flash البرمجية (API) للمطورين عبر منصتها، وذلك بعد ستة أيام من إطلاق النموذج دون واجهة برمجية. يمكن استدعاء النموذج بالاسم kimi-k3.2-flash، بشرط وجود…",
+      "url": "https://arabhardware.net/news/kimi-k3-2-flash-api",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T03:32:06Z"
+    },
+    {
+      "id": "706a60c9932dd414",
+      "title": "مطور يرصد خللًا في تحديث AirPods Pro 3 يلتهم مساحة تخزين آيفون",
+      "summary": "رصد أحد المطورين خللًا في تحديث سماعات AirPods Pro 3، يجعل بعض هواتف آيفون تفك ضغط البرنامج الثابت (Firmware) نفسه بشكل متكرر، مما يستهلك مساحة التخزين دون علم المستخدم. ووفقًا لما نقله موقع iClarified عن منشور المطور…",
+      "url": "https://arabhardware.net/news/airpods-pro-3-storage-bug",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T02:02:14Z"
+    },
     {
       "id": "f0d32894df54eb69",
       "title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
@@ -514,17 +536,6 @@
       "published_at": "2026-12-28T14:23:48Z"
     },
     {
-      "id": "30e34cf22c00a4cc",
-      "title": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
-      "summary": "خبر صحفي- كشفت شركة ASRock في 28 ديسمبر عن مجموعة من اللوحات الأم الجديدة بشريحة Intel Z990 ضمن منتجاتها في معرض CES 2027، وتضم 12 طرازًا تتصدرها عائلة Taichi الرائدة. تحمل الصور الرسمية للوحات Taichi وNova شعارات شريحة…",
-      "url": "https://arabhardware.net/news/asrock-z990-motherboards-ces-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:08:12Z"
-    },
-    {
       "id": "10d67e57f9875b32",
       "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
       "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
@@ -589,17 +600,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-28T13:00:00Z"
-    },
-    {
-      "id": "e7e659efdfb4b88b",
-      "title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
-      "summary": "أعلنت شرطة سنغافورة يوم الاثنين 28 ديسمبر 2026 توجيه تهمتين إلى شركة Megaspeed International أمام المحكمة، في قضية تتعلق بنقل 576 خادمًا تحتوي على شرائح NVIDIA. وفقًا للبيان، اتُهمت Megaspeed بالتآمر مع شركة Aperia…",
-      "url": "https://arabhardware.net/news/singapore-megaspeed-charges",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T12:42:22Z"
     },
     {
       "id": "7eab846ea1f3b976",
