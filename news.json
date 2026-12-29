@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:45:17Z",
+  "generated_at": "2026-12-29T12:45:49Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,226 @@
   ],
   "items": [
     {
+      "id": "4532a594ba43228e",
+      "title": "دار الإفتاء المصرية تطلق منصة حصين للفتوى بالذكاء الاصطناعي",
+      "summary": "أعلن مفتي الجمهورية الدكتور نظير عياد، يوم الثلاثاء 29 ديسمبر 2026، إطلاق منصة حصين التابعة لدار الإفتاء المصرية، وهي مرجع رقمي يستخدم الذكاء الاصطناعي للإجابة عن الأسئلة الشرعية بتسع لغات مع عرض مصادر كل إجابة. جاء…",
+      "url": "https://arabhardware.net/news/dar-alifta-haseen-ai-platform",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T12:18:46Z"
+    },
+    {
+      "id": "8ead8af430045a6d",
+      "title": "رئيس Instagram آدم موسيري: أخطأت في توقعاتي عن OpenAI وسباق الذكاء الاصطناعي",
+      "summary": "آدم موسيري رئيس Instagram يعترف بأن توقعاته عن طرح OpenAI في البورصة وعن صدارة سباق الذكاء الاصطناعي في 2026 لم تتحقق.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-instagram-%d8%a2%d8%af%d9%85-%d9%85%d9%88%d8%b3%d9%8a%d8%b1%d9%8a-%d8%a3%d8%ae%d8%b7%d8%a3%d8%aa-%d9%81%d9%8a-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa%d9%8a-%d8%b9%d9%86-openai",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T12:07:26Z"
+    },
+    {
+      "id": "6076886191071d31",
+      "title": "تسريب: iPhone 18e قد يكون أول هاتف اقتصادي من آبل يحصل على زر Camera Control",
+      "summary": "تسريب جديد يشير إلى أن iPhone 18e سيأتي بتصميم جديد وزر Camera Control وشاشة 6.3 إنش، قبل كشفه المتوقع في ربيع 2027.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-iphone-18e-%d9%82%d8%af-%d9%8a%d9%83%d9%88%d9%86-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%85%d9%86-%d8%a2%d8%a8%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T12:03:47Z"
+    },
+    {
+      "id": "04f115ff508daed2",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-29T12:00:15Z"
+    },
+    {
+      "id": "e401ab6a0ce504ae",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "eb1bea319db9da05",
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "4a17119898ec8b8a",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the…",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-29T12:00:00Z"
+    },
+    {
+      "id": "ee6dc0a23f4276c6",
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T11:30:00Z"
+    },
+    {
+      "id": "0895c6e96f7aedd1",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-29T11:11:29Z"
+    },
+    {
+      "id": "211269edfdfae61e",
+      "title": "Microsoft تختبر فريق برمجة بلا قائد: وكلاء الذكاء الاصطناعي ينظمون أنفسهم بنجاح أكبر",
+      "summary": "تجربة من Microsoft Research Asia تكشف أن وكلاء البرمجة بالذكاء الاصطناعي ينجحون أكثر ويكلّفون أقل حين يعملون بلا وكيل قائد.",
+      "url": "https://www.arageek.com/tech/microsoft-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d9%81%d8%b1%d9%8a%d9%82-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%a8%d9%84%d8%a7-%d9%82%d8%a7%d8%a6%d8%af-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T11:07:42Z"
+    },
+    {
+      "id": "37ef1f9bfadd5f1b",
+      "title": "هواوي تكشف تصميم nova 17 رسمياً وتفتح الحجز المسبق في الصين قبل إطلاقه في 5 يناير",
+      "summary": "كشفت هواوي تصميم هاتف nova 17 وألوانه الأربعة وفتحت الحجز المسبق في الصين، قبل إطلاق السلسلة رسمياً في 5 يناير.",
+      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-nova-17-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d9%88%d8%aa%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%ad%d8%ac%d8%b2-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "7a183e72097204d3",
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+      "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T11:01:00Z"
+    },
+    {
+      "id": "f467a1eec5219d4b",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T11:00:00Z"
+    },
+    {
+      "id": "c582ec09b57ea37d",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T11:00:00Z"
+    },
+    {
+      "id": "9d58b10fedbd7038",
+      "title": "اروِ قصتك الخاصة من خلال الفن مع HUAWEI GoPaint",
+      "summary": "خبر صحفي- قد تكتسب صورة التُقطت خلال زيارة إلى الوطن، أو لأحد الشوارع المألوفة في الإمارات، أو لذكرى عائلية عزيزة، طابعًا مختلفًا عند إعادة تجسيدها من خلال الفن. ويتيح تطبيق HUAWEI GoPaint للمستخدمين وسيلة جديدة…",
+      "url": "https://arabhardware.net/news/huawei-gopaint-2026-competition",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T10:58:06Z"
+    },
+    {
+      "id": "4cb56e239688ae72",
+      "title": "الشرطة الصينية تحذر من هجمات بالذكاء الاصطناعي تستهدف أموال الشركات",
+      "summary": "حذر مكتب التحقيقات الجنائية في وزارة الأمن العام الصينية من هجمات تستعين بالذكاء الاصطناعي لسرقة أموال الشركات عبر خدمة الربط المباشر مع البنوك، وذلك في تنبيه نشره يوم 29 ديسمبر . وفقًا للتنبيه، اخترق المهاجمون منافذ…",
+      "url": "https://arabhardware.net/news/china-police-ai-bank-attacks",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T10:48:06Z"
+    },
+    {
+      "id": "4be04956ffb1ea55",
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+      "url": "https://www.wired.com/review/att-wireless",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T10:30:00Z"
+    },
+    {
+      "id": "31633481ad4ef37a",
+      "title": "بيل غيتس يضخ 10.2 مليار دولار في منظمة جديدة تملك حرية الضغط على المشرّعين",
+      "summary": "منظمة Gates Global Philanthropy تلقت 10.2 مليار دولار من بيل غيتس، وتملك حرية أكبر من مؤسسة Gates في التأثير على التشريعات.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d9%8a%d9%84-%d8%ba%d9%8a%d8%aa%d8%b3-%d9%8a%d8%b6%d8%ae-10-2-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d9%85%d9%86%d8%b8%d9%85%d8%a9-%d8%ac%d8%af%d9%8a%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T10:07:24Z"
+    },
+    {
+      "id": "7e8e9e9695db0946",
+      "title": "The Worst Hacks of 2026",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-29T10:00:00Z"
+    },
+    {
+      "id": "0016eaa5a2021a6f",
+      "title": "تقارير: TSMC قد ترفع أسعار الرقائق المتقدمة بنسبة 5% إلى 10% في 2027",
+      "summary": "رفضت شركة TSMC التعليق على تقارير جديدة تتحدث عن رفع أسعار تصنيع الرقائق المتقدمة بنسبة تتراوح بين 5% و 10% تقريبًا خلال عام 2027، وذلك في رد نقلته وكالة الأنباء المركزية التايوانية (CNA) يوم 29 ديسمبر. قالت الشركة إنها…",
+      "url": "https://arabhardware.net/news/tsmc-advanced-node-price-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T09:20:25Z"
+    },
+    {
       "id": "63a8af1a689b47f0",
       "title": "Robbyant التابعة لـ Ant Group تجمع 6 مليارات يوان لتعليم الروبوتات العمل في العالم الحقيقي",
       "summary": "Robbyant، شركة الروبوتات التي أسستها Ant Group، تجمع 6 مليارات يوان في جولة A لتطوير نماذج الذكاء الاصطناعي المجسّد ونشرها تجارياً.",
@@ -137,18 +357,7 @@
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-29T07:50:04Z"
-    },
-    {
-      "id": "99d097f507235241",
-      "title": "ثغرات أكثر من أي وقت مضى: هل يصنع الذكاء الاصطناعي وظائف الأمن السيبراني في 2027؟",
-      "summary": "الذكاء الاصطناعي ضاعف أعداد الثغرات الأمنية المكتشفة في 2026، وضيّق على المبرمجين المبتدئين، لكنه قد يفتح في 2027 باب وظائف الأمن السيبراني.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d8%a3%d9%8a-%d9%88%d9%82%d8%aa-%d9%85%d8%b6%d9%89-%d9%87%d9%84-%d9%8a%d8%b5%d9%86%d8%b9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T07:08:39Z"
+      "published_at": "2026-12-29T07:50:00Z"
     },
     {
       "id": "688cf939d7f1a965",
@@ -195,28 +404,6 @@
       "published_at": "2026-12-29T00:36:54Z"
     },
     {
-      "id": "4c4d7369c9e6c433",
-      "title": "نموذج غير معلن لدى OpenAI يقترب من حد 0.7.. ومقياس السرعة نفسه تحت المجهر",
-      "summary": "OpenAI تقترح مقياس perplexity لضبط سرعة الذكاء الاصطناعي، ونموذج لم تطلقه بعد يقترب من حد القفزة التالية، لكن الباحثين يرون ثغرات.",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86-%d9%84%d8%af%d9%89-openai-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%ad%d8%af-0-7-%d9%88%d9%85%d9%82%d9%8a%d8%a7%d8%b3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T00:08:43Z"
-    },
-    {
-      "id": "d02aab3ca0fd9aa1",
-      "title": "ديفيد ساكس يطالب واشنطن بكبح Anthropic بعد سنوات من رفض تنظيم الذكاء الاصطناعي",
-      "summary": "ديفيد ساكس، أشد معارضي تنظيم الذكاء الاصطناعي، يطالب واشنطن بكبح قوة Anthropic ويتهمها بالسباق نحو نماذج تطوّر نفسها بلا إشراف.",
-      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d9%83%d8%a8%d8%ad-anthropic-%d8%a8%d8%b9%d8%af-%d8%b3%d9%86%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T23:07:18Z"
-    },
-    {
       "id": "42890c9f985d27b5",
       "title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
       "summary": "أعلنت شركة OpenAI في 28 ديسمبر 2026 عن إتاحة بناء تطبيقات آيفون ومعاينتها داخل Codex Cloud ، من الحاسوب أو الهاتف ودون الحاجة إلى إعداد Xcode. وتدعم المعاينة تطبيقات آيباد أيضًا. تظهر المعاينة الحية بجوار المحادثة، حيث…",
@@ -237,28 +424,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-28T22:30:28Z"
-    },
-    {
-      "id": "4265704c772aa241",
-      "title": "خلل في تحديث AirPods Pro 3 يستهلك مساحة تخزين iPhone دون أن يلاحظ صاحبه",
-      "summary": "خلل في تحديثات AirPods Pro 3 يجعل iPhone يحمّل نسخ البرنامج نفسه مراراً فتتراكم وتأكل مساحة التخزين. هكذا تعرف إن كان هاتفك متأثراً.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-airpods-pro-3-%d9%8a%d8%b3%d8%aa%d9%87%d9%84%d9%83-%d9%85%d8%b3%d8%a7%d8%ad%d8%a9-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-iphone-%d8%af%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T22:03:38Z"
-    },
-    {
-      "id": "993eff7e7249ad58",
-      "title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
-      "summary": "كشفت شركة Nothing عن هاتفها الاقتصادي الجديد Nothing Phone 4c في الهند بمعالج MediaTek Dimensity 6300 وبطارية بسعة 5200 مللي أمبير، ويبلغ سعره 23999 روبية هندية، أي نحو 260 دولارًا. يعتمد المعالج على دقة تصنيع 6 نانومتر…",
-      "url": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T21:42:40Z"
     },
     {
       "id": "f1ea883f120616cf",
@@ -283,17 +448,6 @@
       "published_at": "2026-12-28T21:24:37Z"
     },
     {
-      "id": "fb0185ae15ee458a",
-      "title": "ChatGPT يتيح معاينة تطبيقات iPhone وiPad داخل Codex Cloud دون الحاجة إلى Xcode",
-      "summary": "أضافت OpenAI معاينات حية لتطبيقات iPhone وiPad في Codex Cloud: صف تطبيقك في ChatGPT وجربه وعدّله من هاتفك، مع حدود يجب معرفتها.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%85%d8%b9%d8%a7%d9%8a%d9%86%d8%a9-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-iphone-%d9%88ipad-%d8%af%d8%a7%d8%ae%d9%84-codex-cloud-%d8%af%d9%88%d9%86-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T21:07:43Z"
-    },
-    {
       "id": "9f47467b07da427d",
       "title": "Trump's attempts to prop up coal aren't working",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -303,17 +457,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T21:06:04Z"
-    },
-    {
-      "id": "62743ef245dbd622",
-      "title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
-      "summary": "أعلن عدد من المستخدمين نجاحهم في إعادة تفعيل بعض أنوية CUDA المعطلة في كروت GeForce RTX 40، وذلك باستخدام أداة nv-uefi-unlocker المجتمعية التي تعمل قبل تحميل تعريف الكارت. بدأت الأداة بهدف مختلف، وهو رفع القيود عن أداء…",
-      "url": "https://arabhardware.net/news/rtx-40-disabled-cores-unlock",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T20:42:50Z"
     },
     {
       "id": "20ef8f16fc8bf761",
@@ -336,17 +479,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T20:11:43Z"
-    },
-    {
-      "id": "82ee272c8c7426c2",
-      "title": "حادث أمني يوقف منصة Ansible Galaxy ولا موعد لعودتها حتى الآن",
-      "summary": "أكد فريق مجتمع Ansible في 28 ديسمبر وقوع حادث أمني مرتبط بمنصة Ansible Galaxy ، وذلك بعد توقف الموقع منذ 26 ديسمبر تحت عنوان الصيانة، ودون تحديد موعد لعودته. أداة Ansible مجانية ومفتوحة المصدر، تدعمها شركة Red Hat…",
-      "url": "https://arabhardware.net/news/ansible-galaxy-security-incident",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T19:42:20Z"
     },
     {
       "id": "6d90b30de4f3f385",
@@ -380,17 +512,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-28T19:08:14Z"
-    },
-    {
-      "id": "222b723126b3677a",
-      "title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
-      "summary": "قررت وزارة الدفاع الأمريكية (البنتاجون) إزالة شركة ChangXin Memory Technologies الصينية لصناعة الذاكرة، المعروفة باسم CXMT، من قائمة \"الشركات العسكرية الصينية\" العاملة في الولايات المتحدة، التزامًا بحكم قضائي صدر في…",
-      "url": "https://arabhardware.net/news/pentagon-removes-cxmt-1260h-list",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T18:05:27Z"
     },
     {
       "id": "a6ecb11464f725cb",
@@ -624,28 +745,6 @@
       "published_at": "2026-12-28T12:00:05Z"
     },
     {
-      "id": "1bcb0e2f4a8d2d39",
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T12:00:00Z"
-    },
-    {
-      "id": "bd9c58a240f2a197",
-      "title": "The 6 Best Laptops for Battery Life",
-      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
-      "url": "https://www.wired.com/story/best-laptops-for-battery-life",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T12:00:00Z"
-    },
-    {
       "id": "2ffd2c8577df023a",
       "title": "The Pixel Tag is almost the best Android tracker around",
       "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took…",
@@ -668,72 +767,6 @@
       "published_at": "2026-12-28T12:00:00Z"
     },
     {
-      "id": "cf590d2695c343da",
-      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
-      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
-      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T11:30:00Z"
-    },
-    {
-      "id": "271b09ef33a438fb",
-      "title": "Carbon Removal’s New Hero? Big Oil",
-      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
-      "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T11:00:00Z"
-    },
-    {
-      "id": "d95c6adf10be862a",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T11:00:00Z"
-    },
-    {
-      "id": "ed083f0e6000f181",
-      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
-      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T10:30:00Z"
-    },
-    {
-      "id": "e1e74f9c02a1e766",
-      "title": "The Best Cheap Phone Plans for Calling on a Budget",
-      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
-      "url": "https://www.wired.com/story/best-cheap-phone-plans",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T10:15:00Z"
-    },
-    {
-      "id": "fd63a8e37767265b",
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T10:00:00Z"
-    },
-    {
       "id": "7f526381658765fe",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -754,17 +787,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-27T14:02:18Z"
-    },
-    {
-      "id": "3f754c07673c5de6",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with…",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-27T14:00:00Z"
     },
     {
       "id": "b9c129e60eb18fcf",
@@ -800,17 +822,6 @@
       "published_at": "2026-12-27T13:29:37Z"
     },
     {
-      "id": "197e6073a0eb5056",
-      "title": "How China’s EVs became an existential threat to the US",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-27T12:00:00Z"
-    },
-    {
       "id": "8c8fed670f1fcf0d",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "summary": "This holiday season, give the gift of repairability.",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-24T18:44:38Z"
-    },
-    {
-      "id": "dd38114b6061c27e",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-24T15:00:23Z"
     }
   ]
 }
