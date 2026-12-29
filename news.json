@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:30:21Z",
+  "generated_at": "2026-12-29T01:07:20Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,83 @@
   ],
   "items": [
     {
+      "id": "f0d32894df54eb69",
+      "title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
+      "summary": "أعلنت وزارة النقل والخدمات اللوجستية السعودية، في 28 ديسمبر 2026، انطلاق أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في المملكة، وذلك بالشراكة مع الجهات ذات العلاقة. وتحمل الرسوم المرفقة بالإعلان شعارات تسلا…",
+      "url": "https://arabhardware.net/news/tesla-fsd-saudi-arabia",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T00:36:54Z"
+    },
+    {
+      "id": "4c4d7369c9e6c433",
+      "title": "نموذج غير معلن لدى OpenAI يقترب من حد 0.7.. ومقياس السرعة نفسه تحت المجهر",
+      "summary": "OpenAI تقترح مقياس perplexity لضبط سرعة الذكاء الاصطناعي، ونموذج لم تطلقه بعد يقترب من حد القفزة التالية، لكن الباحثين يرون ثغرات.",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86-%d9%84%d8%af%d9%89-openai-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%ad%d8%af-0-7-%d9%88%d9%85%d9%82%d9%8a%d8%a7%d8%b3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T00:08:43Z"
+    },
+    {
+      "id": "d02aab3ca0fd9aa1",
+      "title": "ديفيد ساكس يطالب واشنطن بكبح Anthropic بعد سنوات من رفض تنظيم الذكاء الاصطناعي",
+      "summary": "ديفيد ساكس، أشد معارضي تنظيم الذكاء الاصطناعي، يطالب واشنطن بكبح قوة Anthropic ويتهمها بالسباق نحو نماذج تطوّر نفسها بلا إشراف.",
+      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d9%83%d8%a8%d8%ad-anthropic-%d8%a8%d8%b9%d8%af-%d8%b3%d9%86%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T23:07:18Z"
+    },
+    {
+      "id": "42890c9f985d27b5",
+      "title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
+      "summary": "أعلنت شركة OpenAI في 28 ديسمبر 2026 عن إتاحة بناء تطبيقات آيفون ومعاينتها داخل Codex Cloud ، من الحاسوب أو الهاتف ودون الحاجة إلى إعداد Xcode. وتدعم المعاينة تطبيقات آيباد أيضًا. تظهر المعاينة الحية بجوار المحادثة، حيث…",
+      "url": "https://arabhardware.net/news/openai-codex-cloud-iphone-previews",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T23:07:01Z"
+    },
+    {
+      "id": "758f553da310a2db",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-28T22:30:28Z"
+    },
+    {
+      "id": "4265704c772aa241",
+      "title": "خلل في تحديث AirPods Pro 3 يستهلك مساحة تخزين iPhone دون أن يلاحظ صاحبه",
+      "summary": "خلل في تحديثات AirPods Pro 3 يجعل iPhone يحمّل نسخ البرنامج نفسه مراراً فتتراكم وتأكل مساحة التخزين. هكذا تعرف إن كان هاتفك متأثراً.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-airpods-pro-3-%d9%8a%d8%b3%d8%aa%d9%87%d9%84%d9%83-%d9%85%d8%b3%d8%a7%d8%ad%d8%a9-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-iphone-%d8%af%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-28T22:03:38Z"
+    },
+    {
+      "id": "993eff7e7249ad58",
+      "title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
+      "summary": "كشفت شركة Nothing عن هاتفها الاقتصادي الجديد Nothing Phone 4c في الهند بمعالج MediaTek Dimensity 6300 وبطارية بسعة 5200 مللي أمبير، ويبلغ سعره 23999 روبية هندية، أي نحو 260 دولارًا. يعتمد المعالج على دقة تصنيع 6 نانومتر…",
+      "url": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T21:42:40Z"
+    },
+    {
       "id": "f1ea883f120616cf",
       "title": "Can a word-guessing game keep AI under control?",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -127,6 +204,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-28T21:04:01Z"
+    },
+    {
+      "id": "62743ef245dbd622",
+      "title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
+      "summary": "أعلن عدد من المستخدمين نجاحهم في إعادة تفعيل بعض أنوية CUDA المعطلة في كروت GeForce RTX 40، وذلك باستخدام أداة nv-uefi-unlocker المجتمعية التي تعمل قبل تحميل تعريف الكارت. بدأت الأداة بهدف مختلف، وهو رفع القيود عن أداء…",
+      "url": "https://arabhardware.net/news/rtx-40-disabled-cores-unlock",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-28T20:42:50Z"
     },
     {
       "id": "20ef8f16fc8bf761",
@@ -250,17 +338,6 @@
       "published_at": "2026-12-28T18:30:00Z"
     },
     {
-      "id": "b0c5d39a32f8903f",
-      "title": "طالبان من فيينا يسيطران على طبق Starlink بالبرمجيات وحدها.. وSpaceX تكافئهما بـ100 ألف دولار",
-      "summary": "طالبان من TU Wien وجدا ثغرة تمنح سيطرة كاملة على طبق Starlink دون فتحه، فأصلحتها SpaceX في اليوم نفسه ودفعت لهما 100 ألف دولار.",
-      "url": "https://www.arageek.com/tech/%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86-%d9%85%d9%86-%d9%81%d9%8a%d9%8a%d9%86%d8%a7-%d9%8a%d8%b3%d9%8a%d8%b7%d8%b1%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%b7%d8%a8%d9%82-starlink-%d8%a8%d8%a7%d9%84%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T18:07:23Z"
-    },
-    {
       "id": "222b723126b3677a",
       "title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
       "summary": "قررت وزارة الدفاع الأمريكية (البنتاجون) إزالة شركة ChangXin Memory Technologies الصينية لصناعة الذاكرة، المعروفة باسم CXMT، من قائمة \"الشركات العسكرية الصينية\" العاملة في الولايات المتحدة، التزامًا بحكم قضائي صدر في…",
@@ -272,17 +349,6 @@
       "published_at": "2026-12-28T18:05:27Z"
     },
     {
-      "id": "bdcab9cb6d8d9e99",
-      "title": "One UI 9.5 يكشف تاريخ صورك.. وهل تدخّل الذكاء الاصطناعي في صنعها",
-      "summary": "تسريبات One UI 9.5 تكشف قسماً جديداً في معرض صور Galaxy يعرض سجل الصورة ويبيّن إن كان الذكاء الاصطناعي قد عدّلها أو صنعها.",
-      "url": "https://www.arageek.com/tech/one-ui-9-5-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%b5%d9%88%d8%b1%d9%83-%d9%88%d9%87%d9%84-%d8%aa%d8%af%d8%ae%d9%91%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T18:04:31Z"
-    },
-    {
       "id": "a6ecb11464f725cb",
       "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the…",
@@ -292,17 +358,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-28T17:16:06Z"
-    },
-    {
-      "id": "b8caa7750b6d4dd9",
-      "title": "كاتب ذكي في عيادة الطبيب.. ومرضى يتلقون فواتير عن فحوص لم يجروها",
-      "summary": "أدوات الكاتب الذكي في عيادات الأطباء ترتبط بفواتير أعلى، ومرضى أمريكيون يتلقون رسوماً مفاجئة بعد فحوص سنوية مجانية. ما القصة؟",
-      "url": "https://www.arageek.com/tech/%d9%83%d8%a7%d8%aa%d8%a8-%d8%b0%d9%83%d9%8a-%d9%81%d9%8a-%d8%b9%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a8-%d9%88%d9%85%d8%b1%d8%b6%d9%89-%d9%8a%d8%aa%d9%84%d9%82%d9%88%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T17:08:33Z"
     },
     {
       "id": "a677e679c707deb4",
@@ -613,28 +668,6 @@
       "published_at": "2026-12-28T12:00:00Z"
     },
     {
-      "id": "7a7451ebf3a2ea72",
-      "title": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
-      "summary": "لم تعلن سامسونج عن سلسلة Galaxy S27 حتى 28 ديسمبر 2026، ولا يوجد موعد أو سعر رسمي لها. أما التسريبات فتشير إلى أربعة طرازات، هي S27 و S27 Plus و S27 Pro و S27 Ultra، وإلى الكشف عنها في يناير أو فبراير 2027، والأحدث منها…",
-      "url": "https://arabhardware.net/articles/samsung-galaxy-s27-everything-we-know",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T12:00:00Z"
-    },
-    {
-      "id": "887f40ff80406f9c",
-      "title": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
-      "summary": "طالبت وزارة الخارجية الصينية الولايات المتحدة بعدم المضي في تنفيذ مشروع قانون يشدد قيود تصدير الرقائق، وإلا فإن الصين سترد بإجراءات مضادة حازمة، وفقًا لما قالته المتحدثة باسم الوزارة ماو نينغ (Mao Ning) اليوم الاثنين 28…",
-      "url": "https://arabhardware.net/news/china-response-chip-bill-law",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T11:42:13Z"
-    },
-    {
       "id": "cf590d2695c343da",
       "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
       "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
@@ -666,17 +699,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T11:00:00Z"
-    },
-    {
-      "id": "2fe2917ff55808ab",
-      "title": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
-      "summary": "كشفت سامسونج عن مستشعر ISOCELL HPU لكاميرات الهواتف، والذي يأتي بدقة 200 ميجابكسل وحجم 1/1.1 بوصة، مع بكسلات بحجم 0.7 ميكرومتر لالتقاط كمية أكبر من الضوء. نشرت الشركة صفحة المستشعر في 28 ديسمبر 2026، وتشير حالة المنتج…",
-      "url": "https://arabhardware.net/news/samsung-isocell-hpu-200mp-sensor",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T10:41:40Z"
     },
     {
       "id": "ed083f0e6000f181",
@@ -712,17 +734,6 @@
       "published_at": "2026-12-28T10:00:00Z"
     },
     {
-      "id": "a040247f32e83017",
-      "title": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
-      "summary": "حذر المركز الوطني الصيني للاستجابة لطوارئ فيروسات الحاسوب (CVERC) من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز، وذلك في تحذير نشره بتاريخ 28 ديسمبر 2026 . رصد المركز البرمجية داخل الصين بالتعاون مع…",
-      "url": "https://arabhardware.net/news/china-cverc-ai-dev-trojan",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T08:08:59Z"
-    },
-    {
       "id": "7f526381658765fe",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -732,17 +743,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-27T22:15:00Z"
-    },
-    {
-      "id": "aa29e6230b60c93f",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-27T22:00:00Z"
     },
     {
       "id": "6e5bbff4142f557d",
