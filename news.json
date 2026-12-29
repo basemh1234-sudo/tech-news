@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:06:24Z",
+  "generated_at": "2026-12-29T09:45:17Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,83 @@
     }
   ],
   "items": [
+    {
+      "id": "63a8af1a689b47f0",
+      "title": "Robbyant التابعة لـ Ant Group تجمع 6 مليارات يوان لتعليم الروبوتات العمل في العالم الحقيقي",
+      "summary": "Robbyant، شركة الروبوتات التي أسستها Ant Group، تجمع 6 مليارات يوان في جولة A لتطوير نماذج الذكاء الاصطناعي المجسّد ونشرها تجارياً.",
+      "url": "https://www.arageek.com/tech/robbyant-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%80-ant-group-%d8%aa%d8%ac%d9%85%d8%b9-6-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d8%aa%d8%b9%d9%84%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T09:08:06Z"
+    },
+    {
+      "id": "1f3cfe7e7e09a478",
+      "title": "أنثروبيك تعترف: تطبيقا Claude على iOS وAndroid احتويا كوداً لفحص الأجهزة",
+      "summary": "أنثروبيك تقر بأن تطبيق Claude على الهواتف احتوى كوداً لفحص الأجهزة يشبه وحدة Umber Finch في نسخة الحاسوب، وتقول إن الاختبار متوقف وبياناته تُحذف.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7-claude-%d8%b9%d9%84%d9%89-ios-%d9%88android-%d8%a7%d8%ad%d8%aa%d9%88%d9%8a%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T09:04:13Z"
+    },
+    {
+      "id": "2c08ba9dcf76fe81",
+      "title": "اختراق عبر تسجيل الدخول الموحد يوقف منصة Blackboard التعليمية حول العالم",
+      "summary": "أوقفت Blackboard منصتها التعليمية عالمياً بعد اختراق عبر خلل في إعدادات SSO، وبيانات عدد محدود من المؤسسات ربما تعرضت للخطر.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b9%d8%a8%d8%b1-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%ad%d8%af-%d9%8a%d9%88%d9%82%d9%81-%d9%85%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T08:07:51Z"
+    },
+    {
+      "id": "c17f613833169492",
+      "title": "ما وراء حظر نظارات Ray-Ban Meta في هولندا.. ضوء صغير وأسئلة كبيرة عن الخصوصية",
+      "summary": "لماذا منعت محكمة أمستردام بيع نظارات Ray-Ban Meta في هولندا؟ قصة ضوء التسجيل وتقرير هيئة البيانات وما يعنيه الحكم لمن يملك النظارة.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%81%d9%8a-%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%b6%d9%88%d8%a1-%d8%b5%d8%ba%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T08:04:17Z"
+    },
+    {
+      "id": "5cdd4fa6321795c5",
+      "title": "4 أسباب تجعل لغة روبي خيارًا جيدًا للبدايات البرمجية",
+      "summary": "لغة روبي سهلة التعلم وشيفرتها مقروءة، ومعها إطار Ruby On Rails تصبح خيارًا جيدًا للبدايات البرمجية.",
+      "url": "https://www.arageek.com/tech/4-reasons-make-ruby-good-alternative",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T08:00:00Z"
+    },
+    {
+      "id": "2ebac1b41f298a0c",
+      "title": "أنثروبيك أوقفت اختبارًا لمكافحة الاحتيال في Claude وتحذف ما جمعه",
+      "summary": "أوقفت شركة أنثروبيك اختبارًا لمكافحة الاحتيال أجرته في تطبيق Claude Desktop للحاسوب من 15 إلى 27 ديسمبر، وتحذف البيانات التي جمعتها من خلاله، وذلك وفقًا لصفحة نشرتها في مركز المساعدة وحدثتها في 29 ديسمبر. كما احتوى…",
+      "url": "https://arabhardware.net/news/claude-fraud-prevention-test-removed",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T07:50:04Z"
+    },
+    {
+      "id": "99d097f507235241",
+      "title": "ثغرات أكثر من أي وقت مضى: هل يصنع الذكاء الاصطناعي وظائف الأمن السيبراني في 2027؟",
+      "summary": "الذكاء الاصطناعي ضاعف أعداد الثغرات الأمنية المكتشفة في 2026، وضيّق على المبرمجين المبتدئين، لكنه قد يفتح في 2027 باب وظائف الأمن السيبراني.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d8%a3%d9%8a-%d9%88%d9%82%d8%aa-%d9%85%d8%b6%d9%89-%d9%87%d9%84-%d9%8a%d8%b5%d9%86%d8%b9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T07:08:39Z"
+    },
     {
       "id": "688cf939d7f1a965",
       "title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
@@ -228,17 +305,6 @@
       "published_at": "2026-12-28T21:06:04Z"
     },
     {
-      "id": "01822a84c554e6fd",
-      "title": "تحديث Samsung Notes يلمّح إلى عودة قلم S Pen في Galaxy Z Fold 9",
-      "summary": "رمز جديد في تطبيق Samsung Notes يشير إلى أن Galaxy Z Fold 9 قد يعيد دعم قلم S Pen بعد غيابه عن Fold 7 وFold 8.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-samsung-notes-%d9%8a%d9%84%d9%85%d9%91%d8%ad-%d8%a5%d9%84%d9%89-%d8%b9%d9%88%d8%af%d8%a9-%d9%82%d9%84%d9%85-s-pen-%d9%81%d9%8a-galaxy-z-fold-9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T21:04:01Z"
-    },
-    {
       "id": "62743ef245dbd622",
       "title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
       "summary": "أعلن عدد من المستخدمين نجاحهم في إعادة تفعيل بعض أنوية CUDA المعطلة في كروت GeForce RTX 40، وذلك باستخدام أداة nv-uefi-unlocker المجتمعية التي تعمل قبل تحميل تعريف الكارت. بدأت الأداة بهدف مختلف، وهو رفع القيود عن أداء…",
@@ -270,28 +336,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T20:11:43Z"
-    },
-    {
-      "id": "5dcfa81c93f73152",
-      "title": "باحثون يقنعون مساعد Health AI من Amazon بكشف طريقة عمله وثغرات محتملة",
-      "summary": "باحثو Rein Security أقنعوا مساعد Health AI من Amazon بأوامر إنجليزية بسيطة بوصف شيفرته وثغرات محتملة، وAmazon تقول إن الادعاءات مبالغ فيها.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d9%8a%d9%82%d9%86%d8%b9%d9%88%d9%86-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-health-ai-%d9%85%d9%86-amazon-%d8%a8%d9%83%d8%b4%d9%81-%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T20:07:55Z"
-    },
-    {
-      "id": "ce5083d7dd1b2002",
-      "title": "ChatGPT على iPhone يتيح لك وصف تطبيق وتجربته فوراً عبر Codex Cloud",
-      "summary": "أضافت OpenAI معاينات حية لتطبيقات iPhone وiPad إلى Codex Cloud، لتصف تطبيقك في ChatGPT وتجربه وتعدّله من الهاتف دون جهاز Mac.",
-      "url": "https://www.arageek.com/tech/chatgpt-%d8%b9%d9%84%d9%89-iphone-%d9%8a%d8%aa%d9%8a%d8%ad-%d9%84%d9%83-%d9%88%d8%b5%d9%81-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%88%d8%aa%d8%ac%d8%b1%d8%a8%d8%aa%d9%87-%d9%81%d9%88%d8%b1%d8%a7%d9%8b",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T20:03:55Z"
     },
     {
       "id": "82ee272c8c7426c2",
@@ -327,17 +371,6 @@
       "published_at": "2026-12-28T19:35:02Z"
     },
     {
-      "id": "0dc6ce869c55ce8c",
-      "title": "Mistral AI تكشف اختراقاً لبيئات Vibe وتطلب من عملائها تغيير بيانات الاعتماد",
-      "summary": "Mistral AI تؤكد وصول طرف مجهول إلى بيئات Vibe المؤقتة في نوفمبر، وتطلب من العملاء المتضررين تغيير كلمات المرور والمفاتيح فوراً.",
-      "url": "https://www.arageek.com/tech/mistral-ai-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82%d8%a7%d9%8b-%d9%84%d8%a8%d9%8a%d8%a6%d8%a7%d8%aa-vibe-%d9%88%d8%aa%d8%b7%d9%84%d8%a8-%d9%85%d9%86-%d8%b9%d9%85%d9%84%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T19:08:32Z"
-    },
-    {
       "id": "dcea11a1bac5edde",
       "title": "How Hinge is courting an AI-wary Gen Z",
       "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and…",
@@ -347,28 +380,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-28T19:08:14Z"
-    },
-    {
-      "id": "dd22ad4a1c9d595f",
-      "title": "WhatsApp يطرح التشفير ما بعد الكمّي لرسائلك تلقائياً.. والمكالمات في الطريق",
-      "summary": "بدأ WhatsApp طرح التشفير ما بعد الكمّي للرسائل الفردية وبعض المجموعات تلقائياً، لحمايتها من حواسيب المستقبل الكمّية دون أي إعداد.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%91%d9%8a-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84%d9%83-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T19:03:32Z"
-    },
-    {
-      "id": "77555e61acb2b699",
-      "title": "كيف تشارك تطبيقاتك المدفوعة مع أفراد عائلتك مع مكتبة جوجل للأسرة !",
-      "summary": "مكتبة العائلة في Google Play تتيح لك مشاركة التطبيقات والألعاب والأفلام والكتب التي اشتريتها مع أفراد عائلتك دون دفع ثمنها مرة أخرى.",
-      "url": "https://www.arageek.com/tech/google-play-family-library",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-28T18:30:00Z"
     },
     {
       "id": "222b723126b3677a",
@@ -413,17 +424,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T16:53:15Z"
-    },
-    {
-      "id": "ef10b957f8a92a78",
-      "title": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة الرعب والبقاء Alien: Isolation مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 28 ديسمبر 2026، ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
-      "url": "https://arabhardware.net/news/alien-isolation-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T16:34:54Z"
     },
     {
       "id": "abbc76d5fb1a141e",
