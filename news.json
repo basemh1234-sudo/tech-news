@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:55:53Z",
+  "generated_at": "2026-12-29T07:06:24Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,17 @@
     }
   ],
   "items": [
+    {
+      "id": "688cf939d7f1a965",
+      "title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
+      "summary": "كشفت شركة Moore Threads الصينية عن كارت الشاشة MTT S180 بذاكرة 96 جيجابايت ، وذلك في مؤتمر مطوريها MDC 2026 الذي انطلق في بكين يوم 29 ديسمبر 2026. الكارت موجّه لثلاثة استخدامات، وفقًا لتغطية موقع ITHome من قاعة المؤتمر…",
+      "url": "https://arabhardware.net/news/moore-threads-mtt-s180-96gb",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T05:02:28Z"
+    },
     {
       "id": "e3d4b00cf2ca688a",
       "title": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
@@ -435,17 +446,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-28T15:46:39Z"
-    },
-    {
-      "id": "1bbef19fb9b10249",
-      "title": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
-      "summary": "كشفت شركة Insta360 الصينية عن خطة لتطوير أول كاميرا عديمة المرآة (Mirrorless) بعدسات قابلة للتبديل في تاريخها، ضمن مشروع بميزانية 105.47 مليون يوان (نحو 15.8 مليون دولار)، بحسب إفصاح رسمي للشركة . يشمل المشروع أيضًا…",
-      "url": "https://arabhardware.net/news/insta360-first-mirrorless-camera",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-28T15:38:25Z"
     },
     {
       "id": "5e362da6e00d7318",
