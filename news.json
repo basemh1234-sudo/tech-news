@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:40:47Z",
+  "generated_at": "2026-12-29T21:32:46Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "0a8f57093314f6b1",
+      "title": "رئيس XPeng يتوقع أن تتفوق أرباح الروبوتات البشرية على السيارات خلال سنوات قليلة",
+      "summary": "رئيس XPeng يتوقع أن تربح الروبوتات البشرية أكثر من السيارات خلال 3 إلى 4 سنوات، مع بدء الإنتاج الضخم لروبوت IRON في يناير 2027.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-xpeng-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a3%d9%86-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T21:07:31Z"
+    },
+    {
+      "id": "d4ebc2d1f14ce087",
+      "title": "ميزتان جديدتان في One UI 9.5: الكاميرا تقترح لقطة أفضل ونسخ نصوص متعددة من الصورة",
+      "summary": "تختبر سامسونغ في One UI 9.5 ميزة Suggest framing لاقتراح لقطة أفضل في الكاميرا، وميزة Multi-select لنسخ عدة نصوص من صورة واحدة.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%8a%d8%b2%d8%aa%d8%a7%d9%86-%d8%ac%d8%af%d9%8a%d8%af%d8%aa%d8%a7%d9%86-%d9%81%d9%8a-one-ui-9-5-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%aa%d9%82%d8%aa%d8%b1%d8%ad-%d9%84%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T21:04:12Z"
+    },
+    {
+      "id": "3475446aa9fd384b",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-29T20:41:40Z"
+    },
+    {
+      "id": "061bafc76834cd50",
+      "title": "تأجيل لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027",
+      "summary": "خبر صحفي- أعلنت شركة Owlcat Games في 29 ديسمبر 2026 تأجيل إصدار لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027، أي بعد أربعة أسابيع من موعدها السابق. وكانت الشركة قد حددت 28 يناير 2027 موعدًا للإطلاق في إعلان…",
+      "url": "https://arabhardware.net/news/warhammer-40000-dark-heresy-delayed",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T20:29:35Z"
+    },
+    {
+      "id": "05ae997afa853400",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-29T20:15:00Z"
+    },
+    {
+      "id": "21a1ebb6fcaf4626",
+      "title": "برهان مجهول بمساعدة الذكاء الاصطناعي يقترب من حل جزء واسع من برنامج لانغلاندز",
+      "summary": "مستخدم مجهول ينشر على GitHub برهاناً مقترحاً لجزء من برنامج لانغلاندز بمساعدة الذكاء الاصطناعي، والمراجعة الأولى لم تجد أخطاء حتى الآن.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%85%d8%ac%d9%87%d9%88%d9%84-%d8%a8%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T20:08:44Z"
+    },
+    {
+      "id": "6565dc4eeca8c93b",
+      "title": "Gemini قد يعمل دون إنترنت قريباً عبر نموذج Gemma 4 على هاتفك",
+      "summary": "شيفرة في تطبيق Google على Android تكشف خيار محادثة Gemini دون اتصال، عبر نموذج Gemma 4 يعمل على الهاتف نفسه. ما الذي نعرفه حتى الآن؟",
+      "url": "https://www.arageek.com/tech/gemini-%d9%82%d8%af-%d9%8a%d8%b9%d9%85%d9%84-%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d8%b9%d8%a8%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-gemma-4",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T20:04:06Z"
+    },
+    {
+      "id": "81ccd875881b567f",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring…",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-29T19:44:30Z"
+    },
+    {
+      "id": "41ddd609aa44804b",
+      "title": "وايومنغ تعلن الطوارئ وتستدعي الحرس الوطني بعد موجة هجمات إلكترونية سرقت بيانات",
+      "summary": "ولاية وايومنغ الأمريكية تعلن الطوارئ بعد هجمات إلكترونية سرقت بيانات موظفين ومواطنين، ومسؤول يقول إن بعضها استعان بالذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d9%88%d8%a7%d9%8a%d9%88%d9%85%d9%86%d8%ba-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%88%d8%aa%d8%b3%d8%aa%d8%af%d8%b9%d9%8a-%d8%a7%d9%84%d8%ad%d8%b1%d8%b3-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T19:07:46Z"
+    },
+    {
+      "id": "46af82e9b6cffdef",
+      "title": "أسوس تطلب من أصحاب 239 طرازاً من حواسيبها القديمة التوقف عن استخدامها بسبب ثغرة",
+      "summary": "أسوس تنصح أصحاب 239 طرازاً من حواسيبها المحمولة القديمة بالتوقف عن استخدامها بسبب ثغرة في برنامج لوحة اللمس، فكيف تعرف إن كان جهازك منها؟",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d9%88%d8%b3-%d8%aa%d8%b7%d9%84%d8%a8-%d9%85%d9%86-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8-239-%d8%b7%d8%b1%d8%a7%d8%b2%d8%a7%d9%8b-%d9%85%d9%86-%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8%d9%87%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T19:03:24Z"
+    },
+    {
+      "id": "9cf74d7c2505984a",
+      "title": "لجنة برلمانية مصرية توصي بحظر الترويج للعبة GTA 6 للأطفال",
+      "summary": "أوصت لجنة الاتصالات وتكنولوجيا المعلومات بمجلس النواب المصري، يوم 29 ديسمبر 2026، بحظر الترويج للعبة GTA 6 للأطفال داخل محلات الألعاب الإلكترونية المعروفة باسم \"الجيم ستيشن\"، بحسب موقع القاهرة مباشر . وأوضح رئيس اللجنة…",
+      "url": "https://arabhardware.net/news/egypt-parliament-gta-6-recommendations",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T18:59:03Z"
+    },
     {
       "id": "895c9011676b7e25",
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -173,17 +294,6 @@
       "published_at": "2026-12-29T16:17:00Z"
     },
     {
-      "id": "33c54fc56d7f8012",
-      "title": "ماسك وألتمان وزوكربيرغ وبيتشاي وأمودي يمثلون معاً أمام الكونغرس في 9 فبراير",
-      "summary": "قادة خمس شركات ذكاء اصطناعي كبرى يوافقون على الإدلاء بشهاداتهم أمام الكونغرس الأمريكي عن سلامة الذكاء الاصطناعي في 9 فبراير.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b3%d9%83-%d9%88%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d9%88%d8%b2%d9%88%d9%83%d8%b1%d8%a8%d9%8a%d8%b1%d8%ba-%d9%88%d8%a8%d9%8a%d8%aa%d8%b4%d8%a7%d9%8a-%d9%88%d8%a3%d9%85%d9%88%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T16:07:07Z"
-    },
-    {
       "id": "1b541ee49c9594c2",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
@@ -204,17 +314,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-29T16:04:50Z"
-    },
-    {
-      "id": "eed18a2be4f6d80b",
-      "title": "Spotify تبدأ اختبار التحقق بخطوتين لحسابات المستمعين العاديين",
-      "summary": "خيارات التحقق بخطوتين في Spotify تظهر لبعض الحسابات العادية: تطبيقات المصادقة ورموز الرسائل النصية والرموز الاحتياطية.",
-      "url": "https://www.arageek.com/tech/spotify-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%82-%d8%a8%d8%ae%d8%b7%d9%88%d8%aa%d9%8a%d9%86-%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T16:04:45Z"
     },
     {
       "id": "e35dad2579907501",
@@ -239,17 +338,6 @@
       "published_at": "2026-12-29T15:45:00Z"
     },
     {
-      "id": "b98b29a55fb2118d",
-      "title": "دورة حياة ويندوز 10.. كيف أنهت مايكروسوفت دعم إصداراته تدريجيًا",
-      "summary": "نظام التشغيل Windows 10 هو نظام الحواسيب الذي أصدرته مايكروسوفت عام 2015، وقد حلّ محله Windows…",
-      "url": "https://www.arageek.com/tech/windows-ten-ends",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T15:30:00Z"
-    },
-    {
       "id": "5906e4cb4aac377c",
       "title": "ثغرة حرجة في Livewire 4 تهدد تطبيقات Laravel | الإصلاح في الإصدار 4.4.14",
       "summary": "كشف مشروع Livewire يوم 29 ديسمبر عن ثغرة حرجة تتيح تنفيذ شيفرات عن بُعد (Remote Code Execution) على خوادم تطبيقات Laravel، بشرط أن يصل المهاجم إلى مكون يستخدم WithPagination. الإصدارات المتأثرة هي من 4.3.2 إلى 4.4.13…",
@@ -261,17 +349,6 @@
       "published_at": "2026-12-29T15:19:09Z"
     },
     {
-      "id": "24734f9a321e4039",
-      "title": "Google تؤكد سرقة شيفرة نموذجي Gemini 4 Hydrogen وCarbon من بيئة اختبار سحابية",
-      "summary": "أكدت Google أن مخترقاً سرق شيفرة نموذجين من Gemini 4 عبر ثغرة تتعلق ببيانات اعتماد موظف خلال عطلة الميلاد. ماذا نعرف حتى الآن؟",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%a4%d9%83%d8%af-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac%d9%8a-gemini-4-hydrogen-%d9%88carbon-%d9%85%d9%86-%d8%a8%d9%8a%d8%a6%d8%a9-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T15:07:45Z"
-    },
-    {
       "id": "7789fc9f4a84b121",
       "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
       "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note…",
@@ -281,28 +358,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-29T15:00:00Z"
-    },
-    {
-      "id": "d760815a66e71185",
-      "title": "Anthropic تعتذر عن فحص Claude الخفي وتحذف البيانات.. وتكشف أن تطبيقات الهاتف فعلت الشيء نفسه",
-      "summary": "اعتذرت Anthropic عن وحدة Umber Finch الخفية في Claude وبدأت حذف بيانات الأجهزة، وكشفت أن تطبيقي iOS وAndroid احتويا على فحص مشابه.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d8%b9%d9%86-%d9%81%d8%ad%d8%b5-claude-%d8%a7%d9%84%d8%ae%d9%81%d9%8a-%d9%88%d8%aa%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T14:08:24Z"
-    },
-    {
-      "id": "b6a0960b0b5fc1e2",
-      "title": "استطلاعات WhatsApp وSignal قد تعرض نتائج مختلفة لأعضاء المجموعة نفسها",
-      "summary": "باحثون يكشفون أن استطلاعات WhatsApp وSignal في المجموعات قد تُظهر لكل عضو نتيجة مختلفة، فمتى يجب أن تتحقق من نتيجة التصويت؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%b3%d8%aa%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa-whatsapp-%d9%88signal-%d9%82%d8%af-%d8%aa%d8%b9%d8%b1%d8%b6-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d9%85%d8%ae%d8%aa%d9%84%d9%81%d8%a9-%d9%84%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T14:04:35Z"
     },
     {
       "id": "9b3ea557881544af",
@@ -591,28 +646,6 @@
       "published_at": "2026-12-29T09:20:25Z"
     },
     {
-      "id": "2ebac1b41f298a0c",
-      "title": "أنثروبيك أوقفت اختبارًا لمكافحة الاحتيال في Claude وتحذف ما جمعه",
-      "summary": "أوقفت شركة أنثروبيك اختبارًا لمكافحة الاحتيال أجرته في تطبيق Claude Desktop للحاسوب من 15 إلى 27 ديسمبر، وتحذف البيانات التي جمعتها من خلاله، وذلك وفقًا لصفحة نشرتها في مركز المساعدة وحدثتها في 29 ديسمبر. كما احتوى…",
-      "url": "https://arabhardware.net/news/claude-fraud-prevention-test-removed",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T07:50:00Z"
-    },
-    {
-      "id": "688cf939d7f1a965",
-      "title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
-      "summary": "كشفت شركة Moore Threads الصينية عن كارت الشاشة MTT S180 بذاكرة 96 جيجابايت ، وذلك في مؤتمر مطوريها MDC 2026 الذي انطلق في بكين يوم 29 ديسمبر 2026. الكارت موجّه لثلاثة استخدامات، وفقًا لتغطية موقع ITHome من قاعة المؤتمر…",
-      "url": "https://arabhardware.net/news/moore-threads-mtt-s180-96gb",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T05:02:28Z"
-    },
-    {
       "id": "758f553da310a2db",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -657,17 +690,6 @@
       "published_at": "2026-12-28T21:06:04Z"
     },
     {
-      "id": "20ef8f16fc8bf761",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-28T20:33:01Z"
-    },
-    {
       "id": "2cca1fa04288b78a",
       "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
       "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
@@ -677,17 +699,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-28T20:11:43Z"
-    },
-    {
-      "id": "6d90b30de4f3f385",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-28T19:41:10Z"
     },
     {
       "id": "3b483c9d0e744e98",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T13:00:38Z"
-    },
-    {
-      "id": "7baa2738d71be3d4",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T12:00:05Z"
     }
   ]
 }
