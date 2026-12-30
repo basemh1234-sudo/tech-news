@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:53:28Z",
+  "generated_at": "2026-12-30T09:43:03Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,72 @@
     }
   ],
   "items": [
+    {
+      "id": "3a4e45549ef7476b",
+      "title": "20 مليون دولار من حسابات العملاء.. هجمات على بنوك آسيا قد تجعل تحويلاتك أبطأ",
+      "summary": "هجمات سيبرانية على 4 بنوك آسيوية أخرجت نحو 20 مليون دولار من حسابات العملاء في 2026، والبنوك قد ترد بحدود تحويل أشد وخدمات أبطأ.",
+      "url": "https://www.arageek.com/tech/20-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T09:08:03Z"
+    },
+    {
+      "id": "967f598800982c62",
+      "title": "غوغل تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 بعد عام على إطلاقها",
+      "summary": "غوغل تحذف Camera Coach، مساعد التصوير المعتمد على Gemini، من هواتف Pixel 10 وPixel 11 بدءاً من 31 يناير 2027 لأن استخدامه كان محدوداً.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d8%a8%d8%b9%d8%af-%d8%b9%d8%a7%d9%85-%d8%b9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T09:04:25Z"
+    },
+    {
+      "id": "d8c678df00eaa061",
+      "title": "Google تقترب من Nvidia: إنتاج رقائق TPU قد يعادل إنتاج رقائقها في 2027",
+      "summary": "تتوقع Google أن يعادل إنتاج رقائق TPU لدى TSMC وغيرها إنتاج Nvidia العام المقبل، فيما يزداد عملاء Nvidia انفتاحاً على البدائل.",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-nvidia-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-tpu-%d9%82%d8%af-%d9%8a%d8%b9%d8%a7%d8%af%d9%84-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T08:07:23Z"
+    },
+    {
+      "id": "878701ee36f7619c",
+      "title": "WhatsApp يختبر ركناً جديداً يجمع الصور والملفات والروابط التي وصلتك في مكان واحد",
+      "summary": "يختبر WhatsApp ركناً للوسائط داخل الإعدادات يعرض الصور والملفات والروابط التي وصلتك مؤخراً مع اسم المحادثة وتوقيتها، فما الذي يعرضه وما الذي يستثنيه؟",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b1%d9%83%d9%86%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d9%8a%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T08:04:02Z"
+    },
+    {
+      "id": "7afe0235a0b5b1ef",
+      "title": "CISA تؤكد استغلال 4 ثغرات فعليًا | إحداها استُخدمت في اختراق W3C",
+      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 29 ديسمبر أربع ثغرات إلى قائمتها للثغرات المستغلة ، بناءً على أدلة على استغلالها فعليًا، ومنها ثغرة أداة Nu Html Checker التي استُخدمت في اختراق W3C. تحمل ثغرة الأداة…",
+      "url": "https://arabhardware.net/news/cisa-kev-w3c-nu-validator",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T07:40:46Z"
+    },
+    {
+      "id": "b20b4f45f249e6cf",
+      "title": "Oracle تقترض 15.7 مليار دولار من Broadcom لشراء رقائق Jalapeño من OpenAI",
+      "summary": "Oracle ترتب قرضاً من Broadcom يصل إلى 15.7 مليار دولار لشراء رقائق OpenAI المخصصة وتأجيرها لها، في خطوة قد تقلل الاعتماد على Nvidia.",
+      "url": "https://www.arageek.com/tech/oracle-%d8%aa%d9%82%d8%aa%d8%b1%d8%b6-15-7-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d9%86-broadcom-%d9%84%d8%b4%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-jalapeno",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T07:07:17Z"
+    },
     {
       "id": "ae3a68f8623688e2",
       "title": "إطلاق توزيعة deepin 27 رسميًا | شريط مهام جديد وإملاء صوتي دون إنترنت",
@@ -250,17 +316,6 @@
       "published_at": "2026-12-29T21:07:31Z"
     },
     {
-      "id": "d4ebc2d1f14ce087",
-      "title": "ميزتان جديدتان في One UI 9.5: الكاميرا تقترح لقطة أفضل ونسخ نصوص متعددة من الصورة",
-      "summary": "تختبر سامسونغ في One UI 9.5 ميزة Suggest framing لاقتراح لقطة أفضل في الكاميرا، وميزة Multi-select لنسخ عدة نصوص من صورة واحدة.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%8a%d8%b2%d8%aa%d8%a7%d9%86-%d8%ac%d8%af%d9%8a%d8%af%d8%aa%d8%a7%d9%86-%d9%81%d9%8a-one-ui-9-5-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%aa%d9%82%d8%aa%d8%b1%d8%ad-%d9%84%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T21:04:12Z"
-    },
-    {
       "id": "3475446aa9fd384b",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -294,28 +349,6 @@
       "published_at": "2026-12-29T20:15:00Z"
     },
     {
-      "id": "21a1ebb6fcaf4626",
-      "title": "برهان مجهول بمساعدة الذكاء الاصطناعي يقترب من حل جزء واسع من برنامج لانغلاندز",
-      "summary": "مستخدم مجهول ينشر على GitHub برهاناً مقترحاً لجزء من برنامج لانغلاندز بمساعدة الذكاء الاصطناعي، والمراجعة الأولى لم تجد أخطاء حتى الآن.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%85%d8%ac%d9%87%d9%88%d9%84-%d8%a8%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T20:08:44Z"
-    },
-    {
-      "id": "6565dc4eeca8c93b",
-      "title": "Gemini قد يعمل دون إنترنت قريباً عبر نموذج Gemma 4 على هاتفك",
-      "summary": "شيفرة في تطبيق Google على Android تكشف خيار محادثة Gemini دون اتصال، عبر نموذج Gemma 4 يعمل على الهاتف نفسه. ما الذي نعرفه حتى الآن؟",
-      "url": "https://www.arageek.com/tech/gemini-%d9%82%d8%af-%d9%8a%d8%b9%d9%85%d9%84-%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d8%b9%d8%a8%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-gemma-4",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T20:04:06Z"
-    },
-    {
       "id": "81ccd875881b567f",
       "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
       "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring…",
@@ -325,28 +358,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-29T19:44:30Z"
-    },
-    {
-      "id": "41ddd609aa44804b",
-      "title": "وايومنغ تعلن الطوارئ وتستدعي الحرس الوطني بعد موجة هجمات إلكترونية سرقت بيانات",
-      "summary": "ولاية وايومنغ الأمريكية تعلن الطوارئ بعد هجمات إلكترونية سرقت بيانات موظفين ومواطنين، ومسؤول يقول إن بعضها استعان بالذكاء الاصطناعي.",
-      "url": "https://www.arageek.com/tech/%d9%88%d8%a7%d9%8a%d9%88%d9%85%d9%86%d8%ba-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%88%d8%aa%d8%b3%d8%aa%d8%af%d8%b9%d9%8a-%d8%a7%d9%84%d8%ad%d8%b1%d8%b3-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T19:07:46Z"
-    },
-    {
-      "id": "46af82e9b6cffdef",
-      "title": "أسوس تطلب من أصحاب 239 طرازاً من حواسيبها القديمة التوقف عن استخدامها بسبب ثغرة",
-      "summary": "أسوس تنصح أصحاب 239 طرازاً من حواسيبها المحمولة القديمة بالتوقف عن استخدامها بسبب ثغرة في برنامج لوحة اللمس، فكيف تعرف إن كان جهازك منها؟",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d9%88%d8%b3-%d8%aa%d8%b7%d9%84%d8%a8-%d9%85%d9%86-%d8%a3%d8%b5%d8%ad%d8%a7%d8%a8-239-%d8%b7%d8%b1%d8%a7%d8%b2%d8%a7%d9%8b-%d9%85%d9%86-%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8%d9%87%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T19:03:24Z"
     },
     {
       "id": "9cf74d7c2505984a",
@@ -369,17 +380,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T18:10:01Z"
-    },
-    {
-      "id": "50cac2ad28a91446",
-      "title": "جوجل تكشف عن اختراق بيئة اختبار ونسخ كود يخص نموذجين من Gemini 4",
-      "summary": "كشفت جوجل في 29 ديسمبر 2026 عن اختراق بيئة اختبار سحابية مستقلة تستضيف نماذج Gemini، وقع يومي 24 و25 ديسمبر، وحصل المهاجم خلاله على نسخ من كود يخص إصدارات من نموذجين متاحين على نطاق واسع. النموذجان هما Gemini 4 Hydrogen…",
-      "url": "https://arabhardware.net/news/google-gemini-code-exfiltration",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T17:59:22Z"
     },
     {
       "id": "8782e5d879757f46",
@@ -490,6 +490,50 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-29T13:57:14Z"
+    },
+    {
+      "id": "ae8c5a7df7df3857",
+      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
+      "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
+      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-29T13:50:12Z"
+    },
+    {
+      "id": "723952823004da10",
+      "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
+      "summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص.",
+      "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-29T13:45:48Z"
+    },
+    {
+      "id": "f5a4b612db30702a",
+      "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
+      "summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر.",
+      "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-29T13:38:55Z"
+    },
+    {
+      "id": "e5194e9f21bf3058",
+      "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
+      "summary": "تقرير هيئة الاتصالات لعام 2026 يرصد تصدّر هيومين شات سرعة استجابة خدمات الذكاء الاصطناعي في السعودية، وديب سيك زمن الوصول إلى الواجهات البرمجية.",
+      "url": "https://aitnews.com/2026/12/29/%d8%b3%d8%b1%d8%b9%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-29T13:03:36Z"
     },
     {
       "id": "b41b729e14ae0d92",
@@ -710,6 +754,72 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T15:13:05Z"
+    },
+    {
+      "id": "46b0faa2acdcb9fd",
+      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:25:30Z"
+    },
+    {
+      "id": "630da8a83db89f99",
+      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:25:05Z"
+    },
+    {
+      "id": "149c2fa1e32ecc56",
+      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027.",
+      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:24:35Z"
+    },
+    {
+      "id": "8af48cfab0bd4cc2",
+      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
+      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة.",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:24:14Z"
+    },
+    {
+      "id": "bbc7f6581b91996c",
+      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
+      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها.",
+      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:23:48Z"
+    },
+    {
+      "id": "10d67e57f9875b32",
+      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+      "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
+      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-28T14:05:32Z"
     },
     {
       "id": "2e125ccb62e6ad86",
