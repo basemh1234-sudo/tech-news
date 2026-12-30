@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:43:03Z",
+  "generated_at": "2026-12-30T12:42:44Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,237 @@
   ],
   "items": [
     {
+      "id": "981241f22775765b",
+      "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
+      "summary": "حصل مهاجم على شيفرة من «هيدروجين» و«كربون» بعد اختراق بيئة اختبار سحابية. ولم ترصد جوجل وصولًا إلى بيانات المستخدمين أو التدريب، فيما لم تحسم مصير أوزان النموذجين.",
+      "url": "https://aitnews.com/2026/12/30/%d8%ac%d9%88%d8%ac%d9%84-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d9%8a-4",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T12:08:56Z"
+    },
+    {
+      "id": "1508afe4e475339c",
+      "title": "قادة الذكاء الاصطناعي أمام الكونغرس في 9 فبراير: ألتمان وأمودي وماسك وزوكربيرغ وبيتشاي",
+      "summary": "رؤساء OpenAI وAnthropic وGoogle وMeta وSpaceX يدلون بشهاداتهم أمام الكونغرس في 9 فبراير، مع وعود ديمقراطية بقواعد ملزمة للذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T12:06:57Z"
+    },
+    {
+      "id": "6ef0f84279d7c32c",
+      "title": "ما الذي يمنح الذكاء الاصطناعي قيمته الحقيقية",
+      "summary": "يتناول تي إم روه في مقال رأي حدود تفويض المهام إلى الذكاء الاصطناعي الوكيل، ويشرح كيف تعتزم سامسونج مراعاة تفضيلات أفراد الأسرة في جهاز تلفاز واحد.",
+      "url": "https://aitnews.com/2026/12/30/%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%88%d9%83%d9%8a%d9%84",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T12:05:17Z"
+    },
+    {
+      "id": "0c137a67183bdaf5",
+      "title": "ذاكرة الهواتف تغلو بسبب الذكاء الاصطناعي.. وآبل توافق على دفع 30% أكثر لسامسونغ",
+      "summary": "أسعار ذاكرة الهواتف قد ترتفع 21% مطلع 2027، وتقارير تقول إن آبل وافقت على دفع 30% أكثر، ما قد يرفع سعر iPhone وMacBook القادمين.",
+      "url": "https://www.arageek.com/tech/%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%aa%d8%ba%d9%84%d9%88-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T12:04:18Z"
+    },
+    {
+      "id": "b71970ea40cae611",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-30T12:00:04Z"
+    },
+    {
+      "id": "d3cf9ec9b0150a49",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T12:00:00Z"
+    },
+    {
+      "id": "8ec01399e1123d1f",
+      "title": "كوريا الجنوبية تقر خطة لإطلاق شركة ذكاء اصطناعي بأكثر من 9 تريليونات وون",
+      "summary": "وافقت حكومة كوريا الجنوبية يوم الأربعاء 30 ديسمبر 2026 على خطة لإطلاق شركة تطور نماذج الذكاء الاصطناعي المتقدمة (Frontier AI) ، باستثمارات عامة وخاصة لا تقل عن 9.29 تريليون وون (نحو 6.98 مليار دولار). تضخ الحكومة 4.645…",
+      "url": "https://arabhardware.net/news/south-korea-frontier-ai-plan",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T11:49:28Z"
+    },
+    {
+      "id": "cde1df7aced50cd3",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T11:30:00Z"
+    },
+    {
+      "id": "427056a31cc90b49",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T11:30:00Z"
+    },
+    {
+      "id": "45d4a91eee71b807",
+      "title": "ألكسندر وانغ يعتذر عن تصريحاته المسرّبة ويقول إنها تمرين فكري خرج عن سياقه",
+      "summary": "ألكسندر وانغ، كبير مسؤولي الذكاء الاصطناعي في Meta، يعتذر عن تسجيل قال فيه إن الذكاء الاصطناعي سيحل محل البشر، ويصفه بتمرين فكري.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%84%d9%83%d8%b3%d9%86%d8%af%d8%b1-%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%b9%d8%aa%d8%b0%d8%b1-%d8%b9%d9%86-%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%b3%d8%b1%d9%91",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T11:08:23Z"
+    },
+    {
+      "id": "761d98b5cd45c9d9",
+      "title": "الروبوت البشري NEO يصل إلى أول البيوت.. وشركة 1X تبدأ التسليم بدفعة محدودة",
+      "summary": "بدأت 1X تسليم روبوتها المنزلي NEO للأصدقاء والعائلة في كاليفورنيا، مع ذكاء اصطناعي يعمل داخل الروبوت نفسه وخطة توسع تبدأ بالمطورين في 2027.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d9%8a-neo-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d8%a8%d9%8a%d9%88%d8%aa-%d9%88%d8%b4%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T11:04:40Z"
+    },
+    {
+      "id": "2f6b552ac441a5c0",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T11:00:48Z"
+    },
+    {
+      "id": "e45b197c5e11aba4",
+      "title": "The Year That MAHA Crashed and Burned",
+      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "id": "101f373eec4a6cc9",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "id": "f34f5017fb69b66d",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "id": "b829e2f3a0d8c664",
+      "title": "أكبر انهيارات سعر بيتكوين في تاريخها",
+      "summary": "شكّلت بيتكوين منذ ظهورها لأول مرّة حدثًا مثيرًا للجدل في العالم التقني، فقد كنا نحلم بيوم…",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%83%d8%a8%d8%b1-%d9%83%d9%88%d8%a7%d8%b1%d8%ab-%d8%aa%d8%ad%d8%b7%d9%85-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a8%d9%8a%d8%aa%d9%83%d9%88%d9%8a%d9%86-%d9%81%d9%8a-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "id": "dc05436edea13cf0",
+      "title": "شركة SK hynix تشتري معدات من ASML بقيمة 6.53 مليار يورو لإنتاج الذاكرة",
+      "summary": "أعلنت شركة SK hynix يوم الأربعاء 30 ديسمبر 2026 عن شراء معدات طباعة ضوئية من شركة ASML الهولندية بقيمة 6.53 مليار يورو، أي نحو 9.31 تريليون وون، وذلك في إفصاح رسمي نشره نظام الإفصاح الكوري DART. المعدات من نوع DUV، أي…",
+      "url": "https://arabhardware.net/news/sk-hynix-asml-duv-order",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T10:48:46Z"
+    },
+    {
+      "id": "67435577ea1f1dbc",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T10:30:00Z"
+    },
+    {
+      "id": "c5bd7adc00b8919b",
+      "title": "مطوّر يترك مهنته بعد 13 عاماً: الذكاء الاصطناعي أخذ الجزء الذي أحببته",
+      "summary": "مطوّر واجهات يستقيل بعد 13 عاماً بسبب الذكاء الاصطناعي، وأرقام جديدة تكشف كم صار من شيفرة المبرمجين يُكتب آلياً.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%b7%d9%88%d9%91%d8%b1-%d9%8a%d8%aa%d8%b1%d9%83-%d9%85%d9%87%d9%86%d8%aa%d9%87-%d8%a8%d8%b9%d8%af-13-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T10:08:29Z"
+    },
+    {
+      "id": "7582c0e5bfa6f4c5",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-30T10:00:00Z"
+    },
+    {
+      "id": "0d54340e89ae02ba",
+      "title": "CES 2027: لابتوب LG gram Pro 17 بكارت RTX 5060 ووزن 1570 جرامًا",
+      "summary": "خبر صحفي- أعلنت شركة LG عن سلسلة لابتوبات LG gram Pro لعام 2027 التي ستعرضها في CES 2027، ويتصدرها طراز بشاشة 17 بوصة وكارت RTX 5060 ووزن 1570 جرامًا فقط. تصف LG هذا الطراز بأنه أخف لابتوب 17 بوصة في العالم بهيكل…",
+      "url": "https://arabhardware.net/news/lg-gram-pro-2027-ces",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T09:41:27Z"
+    },
+    {
       "id": "3a4e45549ef7476b",
       "title": "20 مليون دولار من حسابات العملاء.. هجمات على بنوك آسيا قد تجعل تحويلاتك أبطأ",
       "summary": "هجمات سيبرانية على 4 بنوك آسيوية أخرجت نحو 20 مليون دولار من حسابات العملاء في 2026، والبنوك قد ترد بحدود تحويل أشد وخدمات أبطأ.",
@@ -94,6 +325,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-30T09:04:25Z"
+    },
+    {
+      "id": "00d2d1e09c205f79",
+      "title": "جوجل تنقل اتصالات أندرويد إلى تشفير مقاوم للحوسبة الكمية",
+      "summary": "أعلنت جوجل عن خطة لترقية اتصالات الشبكة في نظام أندرويد إلى تشفير مقاوم للحوسبة الكمية، على أن يصل إلى الأجهزة المدعومة التي تعمل بنظام أندرويد 12 أو أحدث خلال يناير 2027. لن يحتاج المستخدم إلى تغيير أي إعدادات، إذ تصل…",
+      "url": "https://arabhardware.net/news/android-post-quantum-encryption",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T08:41:06Z"
     },
     {
       "id": "d8c678df00eaa061",
@@ -129,17 +371,6 @@
       "published_at": "2026-12-30T07:40:46Z"
     },
     {
-      "id": "b20b4f45f249e6cf",
-      "title": "Oracle تقترض 15.7 مليار دولار من Broadcom لشراء رقائق Jalapeño من OpenAI",
-      "summary": "Oracle ترتب قرضاً من Broadcom يصل إلى 15.7 مليار دولار لشراء رقائق OpenAI المخصصة وتأجيرها لها، في خطوة قد تقلل الاعتماد على Nvidia.",
-      "url": "https://www.arageek.com/tech/oracle-%d8%aa%d9%82%d8%aa%d8%b1%d8%b6-15-7-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d9%86-broadcom-%d9%84%d8%b4%d8%b1%d8%a7%d8%a1-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-jalapeno",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T07:07:17Z"
-    },
-    {
       "id": "ae3a68f8623688e2",
       "title": "إطلاق توزيعة deepin 27 رسميًا | شريط مهام جديد وإملاء صوتي دون إنترنت",
       "summary": "خبر صحفي- أعلن مطورو توزيعة deepin المبنية على Linux عن إطلاق النسخة النهائية من deepin 27 في 30 ديسمبر، مع شريط مهام جديد وميزة للإملاء الصوتي تعمل دون اتصال بالإنترنت. أبرز التغييرات هو عودة وضع Fashion Mode، حيث يصبح…",
@@ -149,17 +380,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-30T06:34:25Z"
-    },
-    {
-      "id": "6557f823147ed64b",
-      "title": "دليلك الكامل لاحتراف لعبة PUBG: Battlegrounds",
-      "summary": "لعبة PUBG: Battlegrounds من أشهر ألعاب باتل رويال. صدرت نسختها الكاملة على الحاسوب عام 2017، وأصبحت…",
-      "url": "https://www.arageek.com/tech/pubg-update-2018",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T06:30:00Z"
     },
     {
       "id": "bc80ccf56414a421",
@@ -206,17 +426,6 @@
       "published_at": "2026-12-30T00:41:51Z"
     },
     {
-      "id": "238ca464f0c905d5",
-      "title": "ثغرة حرجة في وكيل UI-TARS من ByteDance تُستغل الآن.. والإصلاح لم يصل إلى npm",
-      "summary": "مخترقون يستغلون ثغرة بأعلى درجة خطورة في وكيل UI-TARS من ByteDance، فالإصلاح وصل إلى GitHub ولم يُنشر على npm. ما الذي يجب على المطورين فعله؟",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%81%d9%8a-%d9%88%d9%83%d9%8a%d9%84-ui-tars-%d9%85%d9%86-bytedance-%d8%aa%d9%8f%d8%b3%d8%aa%d8%ba%d9%84-%d8%a7%d9%84%d8%a2%d9%86-%d9%88%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T00:07:39Z"
-    },
-    {
       "id": "307960b2b7004a75",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -226,17 +435,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-30T00:02:26Z"
-    },
-    {
-      "id": "25aded6117b68308",
-      "title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
-      "summary": "نشر مختبر Wakefield في 29 ديسمبر الشرح الكامل لثغرة عمرها 26 عامًا في glibc، وهي مكتبة لغة C التي تستخدمها توزيعات Linux مثل Ubuntu وDebian. وتسمح الثغرة لمستخدم محلي بالحصول على صلاحيات root، أي أعلى صلاحيات في النظام…",
-      "url": "https://arabhardware.net/news/glibc-local-root-flaw",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T23:42:00Z"
     },
     {
       "id": "a63c5f59bbb5bad8",
@@ -261,17 +459,6 @@
       "published_at": "2026-12-29T23:23:56Z"
     },
     {
-      "id": "a2191e917f003583",
-      "title": "ثغرة في glibc عمرها 26 عاماً تمنح صلاحيات الجذر على أغلب توزيعات Linux",
-      "summary": "ثغرة في مكتبة glibc بقيت 26 عاماً تتيح لمستخدم عادي صلاحيات الجذر على أغلب توزيعات Linux، ووكلاء Wakefield استغلوها في ساعتين.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-glibc-%d8%b9%d9%85%d8%b1%d9%87%d8%a7-26-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%aa%d9%85%d9%86%d8%ad-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T23:08:41Z"
-    },
-    {
       "id": "24f263f28eafc622",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point…",
@@ -283,39 +470,6 @@
       "published_at": "2026-12-29T22:44:41Z"
     },
     {
-      "id": "6b996b7b329b1f8e",
-      "title": "ثغرة ConfusedTCP في نواة Linux تسمح بتعطيل خوادم عن بُعد",
-      "summary": "كشف الباحث Juan Agustin Niccolini يوم 29 ديسمبر عن ثغرة ConfusedTCP في نواة Linux ، التي تسمح لمهاجم عن بُعد بإفساد ذاكرة النواة دون تسجيل الدخول، مما قد يؤدي إلى انهيار الخادم. نجح الباحث أيضًا في تنفيذ شيفرات عن بُعد…",
-      "url": "https://arabhardware.net/news/confusedtcp-linux-kernel-flaw",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T22:41:20Z"
-    },
-    {
-      "id": "2a308fb435e38b22",
-      "title": "الانتقال من ChatGPT إلى Gemini: ما الذي ينتقل معك وما الذي يبقى خلفك؟",
-      "summary": "أداة الاستيراد في Gemini تنقل محادثاتك من ChatGPT وClaude، لكنها تنقل النص فقط ولها شروط في الخصوصية والحسابات والدول. إليك التفاصيل.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d9%85%d9%86-chatgpt-%d8%a5%d9%84%d9%89-gemini-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d9%86%d8%aa%d9%82%d9%84-%d9%85%d8%b9%d9%83-%d9%88%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T22:03:38Z"
-    },
-    {
-      "id": "0a8f57093314f6b1",
-      "title": "رئيس XPeng يتوقع أن تتفوق أرباح الروبوتات البشرية على السيارات خلال سنوات قليلة",
-      "summary": "رئيس XPeng يتوقع أن تربح الروبوتات البشرية أكثر من السيارات خلال 3 إلى 4 سنوات، مع بدء الإنتاج الضخم لروبوت IRON في يناير 2027.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-xpeng-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a3%d9%86-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T21:07:31Z"
-    },
-    {
       "id": "3475446aa9fd384b",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -325,17 +479,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T20:41:40Z"
-    },
-    {
-      "id": "061bafc76834cd50",
-      "title": "تأجيل لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027",
-      "summary": "خبر صحفي- أعلنت شركة Owlcat Games في 29 ديسمبر 2026 تأجيل إصدار لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027، أي بعد أربعة أسابيع من موعدها السابق. وكانت الشركة قد حددت 28 يناير 2027 موعدًا للإطلاق في إعلان…",
-      "url": "https://arabhardware.net/news/warhammer-40000-dark-heresy-delayed",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T20:29:35Z"
     },
     {
       "id": "05ae997afa853400",
@@ -358,17 +501,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-29T19:44:30Z"
-    },
-    {
-      "id": "9cf74d7c2505984a",
-      "title": "لجنة برلمانية مصرية توصي بحظر الترويج للعبة GTA 6 للأطفال",
-      "summary": "أوصت لجنة الاتصالات وتكنولوجيا المعلومات بمجلس النواب المصري، يوم 29 ديسمبر 2026، بحظر الترويج للعبة GTA 6 للأطفال داخل محلات الألعاب الإلكترونية المعروفة باسم \"الجيم ستيشن\"، بحسب موقع القاهرة مباشر . وأوضح رئيس اللجنة…",
-      "url": "https://arabhardware.net/news/egypt-parliament-gta-6-recommendations",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T18:59:03Z"
     },
     {
       "id": "895c9011676b7e25",
@@ -547,17 +679,6 @@
       "published_at": "2026-12-29T13:00:18Z"
     },
     {
-      "id": "4905135ba5329afc",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T13:00:00Z"
-    },
-    {
       "id": "70727af19ff15382",
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?…",
@@ -602,17 +723,6 @@
       "published_at": "2026-12-29T12:00:00Z"
     },
     {
-      "id": "4a17119898ec8b8a",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the…",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T12:00:00Z"
-    },
-    {
       "id": "ee6dc0a23f4276c6",
       "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
       "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
@@ -622,61 +732,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-29T11:30:00Z"
-    },
-    {
-      "id": "7a183e72097204d3",
-      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
-      "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
-      "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T11:01:00Z"
-    },
-    {
-      "id": "f467a1eec5219d4b",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T11:00:00Z"
-    },
-    {
-      "id": "c582ec09b57ea37d",
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T11:00:00Z"
-    },
-    {
-      "id": "4be04956ffb1ea55",
-      "title": "AT&T Review: Reliable Service, No Frills",
-      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-      "url": "https://www.wired.com/review/att-wireless",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T10:30:00Z"
-    },
-    {
-      "id": "7e8e9e9695db0946",
-      "title": "The Worst Hacks of 2026",
-      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T10:00:00Z"
     },
     {
       "id": "758f553da310a2db",
@@ -701,17 +756,6 @@
       "published_at": "2026-12-28T21:06:04Z"
     },
     {
-      "id": "2cca1fa04288b78a",
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T20:11:43Z"
-    },
-    {
       "id": "3b483c9d0e744e98",
       "title": "Scientists turned fish cells into lasers",
       "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
@@ -732,17 +776,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T17:05:07Z"
-    },
-    {
-      "id": "7bd0ead7bd62594b",
-      "title": "Everything We Know About the US Attack on Cuba",
-      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-28T16:53:15Z"
     },
     {
       "id": "0beffc987bfcda2e",
@@ -768,8 +801,8 @@
     },
     {
       "id": "630da8a83db89f99",
-      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
-      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ.",
+      "title": "أكبر بنوك الصين تعيد المراجعة البشرية لتحويلات الشركات بعد سرقات إلكترونية",
+      "summary": "طلبت أكبر أربعة بنوك حكومية في الصين من الشركات فحص أنظمة الدفع وفصل الواجهات المعرّضة للخطر. وتشير المراجعة الأولية إلى أن الهجمات طالت أنظمة مالية لدى شركات.",
       "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
       "source_id": "aitnews",
       "source": "AIT News",
@@ -800,28 +833,6 @@
       "published_at": "2026-12-28T14:24:14Z"
     },
     {
-      "id": "bbc7f6581b91996c",
-      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
-      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:23:48Z"
-    },
-    {
-      "id": "10d67e57f9875b32",
-      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
-      "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
-      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:05:32Z"
-    },
-    {
       "id": "2e125ccb62e6ad86",
       "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
       "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T14:00:34Z"
-    },
-    {
-      "id": "ef8ec742d78d6dd3",
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T13:00:38Z"
     }
   ]
 }
