@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:32:46Z",
+  "generated_at": "2026-12-30T00:40:41Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,105 @@
     }
   ],
   "items": [
+    {
+      "id": "238ca464f0c905d5",
+      "title": "ثغرة حرجة في وكيل UI-TARS من ByteDance تُستغل الآن.. والإصلاح لم يصل إلى npm",
+      "summary": "مخترقون يستغلون ثغرة بأعلى درجة خطورة في وكيل UI-TARS من ByteDance، فالإصلاح وصل إلى GitHub ولم يُنشر على npm. ما الذي يجب على المطورين فعله؟",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%81%d9%8a-%d9%88%d9%83%d9%8a%d9%84-ui-tars-%d9%85%d9%86-bytedance-%d8%aa%d9%8f%d8%b3%d8%aa%d8%ba%d9%84-%d8%a7%d9%84%d8%a2%d9%86-%d9%88%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T00:07:39Z"
+    },
+    {
+      "id": "307960b2b7004a75",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-30T00:02:26Z"
+    },
+    {
+      "id": "25aded6117b68308",
+      "title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
+      "summary": "نشر مختبر Wakefield في 29 ديسمبر الشرح الكامل لثغرة عمرها 26 عامًا في glibc، وهي مكتبة لغة C التي تستخدمها توزيعات Linux مثل Ubuntu وDebian. وتسمح الثغرة لمستخدم محلي بالحصول على صلاحيات root، أي أعلى صلاحيات في النظام…",
+      "url": "https://arabhardware.net/news/glibc-local-root-flaw",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T23:42:00Z"
+    },
+    {
+      "id": "a63c5f59bbb5bad8",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas…",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-29T23:24:45Z"
+    },
+    {
+      "id": "38c697830291ac26",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-29T23:23:56Z"
+    },
+    {
+      "id": "a2191e917f003583",
+      "title": "ثغرة في glibc عمرها 26 عاماً تمنح صلاحيات الجذر على أغلب توزيعات Linux",
+      "summary": "ثغرة في مكتبة glibc بقيت 26 عاماً تتيح لمستخدم عادي صلاحيات الجذر على أغلب توزيعات Linux، ووكلاء Wakefield استغلوها في ساعتين.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-glibc-%d8%b9%d9%85%d8%b1%d9%87%d8%a7-26-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%aa%d9%85%d9%86%d8%ad-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T23:08:41Z"
+    },
+    {
+      "id": "24f263f28eafc622",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-29T22:44:41Z"
+    },
+    {
+      "id": "6b996b7b329b1f8e",
+      "title": "ثغرة ConfusedTCP في نواة Linux تسمح بتعطيل خوادم عن بُعد",
+      "summary": "كشف الباحث Juan Agustin Niccolini يوم 29 ديسمبر عن ثغرة ConfusedTCP في نواة Linux ، التي تسمح لمهاجم عن بُعد بإفساد ذاكرة النواة دون تسجيل الدخول، مما قد يؤدي إلى انهيار الخادم. نجح الباحث أيضًا في تنفيذ شيفرات عن بُعد…",
+      "url": "https://arabhardware.net/news/confusedtcp-linux-kernel-flaw",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-29T22:41:20Z"
+    },
+    {
+      "id": "2a308fb435e38b22",
+      "title": "الانتقال من ChatGPT إلى Gemini: ما الذي ينتقل معك وما الذي يبقى خلفك؟",
+      "summary": "أداة الاستيراد في Gemini تنقل محادثاتك من ChatGPT وClaude، لكنها تنقل النص فقط ولها شروط في الخصوصية والحسابات والدول. إليك التفاصيل.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d9%85%d9%86-chatgpt-%d8%a5%d9%84%d9%89-gemini-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d9%86%d8%aa%d9%82%d9%84-%d9%85%d8%b9%d9%83-%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-29T22:03:38Z"
+    },
     {
       "id": "0a8f57093314f6b1",
       "title": "رئيس XPeng يتوقع أن تتفوق أرباح الروبوتات البشرية على السيارات خلال سنوات قليلة",
@@ -120,7 +219,7 @@
     {
       "id": "05ae997afa853400",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "source_id": "techcrunch",
       "source": "TechCrunch",
@@ -217,17 +316,6 @@
       "published_at": "2026-12-29T18:08:47Z"
     },
     {
-      "id": "833df86522500ac2",
-      "title": "سماعات Galaxy Buds تختبر سمعك وتعمل كجهاز مساعد للسمع في الولايات المتحدة",
-      "summary": "سامسونغ تطلق ميزات السمع في Galaxy Buds 3 Pro وBuds 4 Pro: اختبار سمع في 5 دقائق، ومساعد للسمع، وحماية تلقائية من الأصوات العالية.",
-      "url": "https://www.arageek.com/tech/%d8%b3%d9%85%d8%a7%d8%b9%d8%a7%d8%aa-galaxy-buds-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b3%d9%85%d8%b9%d9%83-%d9%88%d8%aa%d8%b9%d9%85%d9%84-%d9%83%d8%ac%d9%87%d8%a7%d8%b2-%d9%85%d8%b3%d8%a7%d8%b9%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T18:03:36Z"
-    },
-    {
       "id": "50cac2ad28a91446",
       "title": "جوجل تكشف عن اختراق بيئة اختبار ونسخ كود يخص نموذجين من Gemini 4",
       "summary": "كشفت جوجل في 29 ديسمبر 2026 عن اختراق بيئة اختبار سحابية مستقلة تستضيف نماذج Gemini، وقع يومي 24 و25 ديسمبر، وحصل المهاجم خلاله على نسخ من كود يخص إصدارات من نموذجين متاحين على نطاق واسع. النموذجان هما Gemini 4 Hydrogen…",
@@ -237,28 +325,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-29T17:59:22Z"
-    },
-    {
-      "id": "0ce5f7ce29d88062",
-      "title": "سياسة خصوصية جديدة من Sony تتيح تدريب الذكاء الاصطناعي على بيانات لاعبي PlayStation",
-      "summary": "سياسة خصوصية PlayStation الجديدة تسمح لـ Sony باستخدام بيانات اللاعبين في تدريب الذكاء الاصطناعي، دون خيار واضح للرفض. ما الذي تغيّر؟",
-      "url": "https://www.arageek.com/tech/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-sony-%d8%aa%d8%aa%d9%8a%d8%ad-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b0%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T17:07:21Z"
-    },
-    {
-      "id": "3b8f12a7b577366d",
-      "title": "تسريب يكشف 10 تغييرات مخفية في iOS 27 لتسهيل ترتيب شاشة iPhone الرئيسية",
-      "summary": "تسريب من كود iOS 27 يكشف 10 تغييرات جرّبتها آبل لتعديل شاشة iPhone الرئيسية، منها زر Reflow وخيار التراجع ونقل عدة تطبيقات معاً.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%b4%d9%81-10-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-ios-27-%d9%84%d8%aa%d8%b3%d9%87%d9%8a%d9%84-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T17:04:53Z"
     },
     {
       "id": "daa2eec0259f3e2e",
@@ -393,17 +459,6 @@
       "published_at": "2026-12-29T13:57:14Z"
     },
     {
-      "id": "ae8c5a7df7df3857",
-      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
-      "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
-      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:50:12Z"
-    },
-    {
       "id": "84a88dc3c202d687",
       "title": "3 بنوك مصرية تشترط شريحة مصرية بالتجوال لاستخدام تطبيقاتها من الخارج",
       "summary": "أعلنت ثلاثة بنوك مصرية، هي البنك الأهلي المصري وبنك مصر والبنك التجاري الدولي CIB، تقييد استخدام تطبيقاتها من خارج مصر، حيث يحتاج العميل في الخارج إلى شريحة مصرية مع تفعيل خدمة التجوال الدولي (Roaming). نُشرت بيانات…",
@@ -413,39 +468,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-29T13:48:29Z"
-    },
-    {
-      "id": "723952823004da10",
-      "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
-      "summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص.",
-      "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:45:48Z"
-    },
-    {
-      "id": "f5a4b612db30702a",
-      "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
-      "summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر.",
-      "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:38:55Z"
-    },
-    {
-      "id": "e5194e9f21bf3058",
-      "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
-      "summary": "تقرير هيئة الاتصالات لعام 2026 يرصد تصدّر هيومين شات سرعة استجابة خدمات الذكاء الاصطناعي في السعودية، وديب سيك زمن الوصول إلى الواجهات البرمجية.",
-      "url": "https://aitnews.com/2026/12/29/%d8%b3%d8%b1%d8%b9%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:03:36Z"
     },
     {
       "id": "b41b729e14ae0d92",
@@ -547,17 +569,6 @@
       "published_at": "2026-12-29T11:30:00Z"
     },
     {
-      "id": "0895c6e96f7aedd1",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T11:11:29Z"
-    },
-    {
       "id": "7a183e72097204d3",
       "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
       "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
@@ -602,17 +613,6 @@
       "published_at": "2026-12-29T10:58:06Z"
     },
     {
-      "id": "4cb56e239688ae72",
-      "title": "الشرطة الصينية تحذر من هجمات بالذكاء الاصطناعي تستهدف أموال الشركات",
-      "summary": "حذر مكتب التحقيقات الجنائية في وزارة الأمن العام الصينية من هجمات تستعين بالذكاء الاصطناعي لسرقة أموال الشركات عبر خدمة الربط المباشر مع البنوك، وذلك في تنبيه نشره يوم 29 ديسمبر . وفقًا للتنبيه، اخترق المهاجمون منافذ…",
-      "url": "https://arabhardware.net/news/china-police-ai-bank-attacks",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T10:48:06Z"
-    },
-    {
       "id": "4be04956ffb1ea55",
       "title": "AT&T Review: Reliable Service, No Frills",
       "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
@@ -635,17 +635,6 @@
       "published_at": "2026-12-29T10:00:00Z"
     },
     {
-      "id": "0016eaa5a2021a6f",
-      "title": "تقارير: TSMC قد ترفع أسعار الرقائق المتقدمة بنسبة 5% إلى 10% في 2027",
-      "summary": "رفضت شركة TSMC التعليق على تقارير جديدة تتحدث عن رفع أسعار تصنيع الرقائق المتقدمة بنسبة تتراوح بين 5% و 10% تقريبًا خلال عام 2027، وذلك في رد نقلته وكالة الأنباء المركزية التايوانية (CNA) يوم 29 ديسمبر. قالت الشركة إنها…",
-      "url": "https://arabhardware.net/news/tsmc-advanced-node-price-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T09:20:25Z"
-    },
-    {
       "id": "758f553da310a2db",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -655,28 +644,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-28T22:30:28Z"
-    },
-    {
-      "id": "f1ea883f120616cf",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-28T21:27:00Z"
-    },
-    {
-      "id": "c5b4fb10fdeec4f7",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export…",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-28T21:24:37Z"
     },
     {
       "id": "9f47467b07da427d",
@@ -712,17 +679,6 @@
       "published_at": "2026-12-28T19:35:02Z"
     },
     {
-      "id": "a6ecb11464f725cb",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the…",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-28T17:16:06Z"
-    },
-    {
       "id": "a677e679c707deb4",
       "title": "Why zombie-ant corpses linger longer",
       "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
@@ -754,72 +710,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T15:13:05Z"
-    },
-    {
-      "id": "46b0faa2acdcb9fd",
-      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
-      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:30Z"
-    },
-    {
-      "id": "630da8a83db89f99",
-      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
-      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:05Z"
-    },
-    {
-      "id": "149c2fa1e32ecc56",
-      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
-      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:35Z"
-    },
-    {
-      "id": "8af48cfab0bd4cc2",
-      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
-      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:14Z"
-    },
-    {
-      "id": "bbc7f6581b91996c",
-      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
-      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:23:48Z"
-    },
-    {
-      "id": "10d67e57f9875b32",
-      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
-      "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
-      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:05:32Z"
     },
     {
       "id": "2e125ccb62e6ad86",
