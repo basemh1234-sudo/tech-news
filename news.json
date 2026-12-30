@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:39:30Z",
+  "generated_at": "2026-12-30T21:31:55Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,171 @@
     }
   ],
   "items": [
+    {
+      "id": "6b9b6686c7835637",
+      "title": "قانون الأسواق الرقمية الأوروبي يمنح Firefox أكثر من 8 ملايين مستخدم جديد",
+      "summary": "رئيس Mozilla يكشف أن Firefox كسب أكثر من 8 ملايين مستخدم بفضل شاشات اختيار المتصفح الأوروبية، وخسر مليوناً بسبب رسالة Edge في Windows 11.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%85%d9%86%d8%ad-firefox",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T21:08:29Z"
+    },
+    {
+      "id": "eb5f030f32ffc832",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-30T21:07:58Z"
+    },
+    {
+      "id": "538c1463f901dfe2",
+      "title": "ثلاث ميزات منتظرة في iOS 28 بحسب التسريبات: تعدد مهام جديد وإشعارات مختلفة وSiri أذكى",
+      "summary": "تسريبات مبكرة عن iOS 28: آبل تعيد التفكير في تعدد المهام وتغيّر مركز الإشعارات وتحوّل Siri إلى وكيل ينجز المهام نيابة عنك.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d9%84%d8%a7%d8%ab-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa-%d9%85%d9%86%d8%aa%d8%b8%d8%b1%d8%a9-%d9%81%d9%8a-ios-28-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%a7%d9%84%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T21:03:59Z"
+    },
+    {
+      "id": "62c283415ae28865",
+      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
+      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
+      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:30:59Z"
+    },
+    {
+      "id": "83a704e98501b669",
+      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
+      "summary": "تطابق سقف التمويل وموعد انتهاء السحب في إفصاحي أوراكل وبرودكوم، فيما نسب «ذا إنفورميشن» إلى مصدرين أن القرض مخصّص لشراء رقاقات «هالابينو».",
+      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:30:09Z"
+    },
+    {
+      "id": "74436c4b9857a7d1",
+      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
+      "summary": "أكّدت نيابة باريس فتح تحقيق في الهجوم الذي غيّر واجهتَي الموقعين، فيما لم يتأكد حجم البيانات التي ادّعى المهاجم نسخها أو عدد المتضرّرين.",
+      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:22:27Z"
+    },
+    {
+      "id": "f86ddff2e899eab2",
+      "title": "«سناب» توافق على تقييد تصفّح المراهقين في أمريكا بـ90 دقيقة يوميًا",
+      "summary": "تستثني التسوية الأمريكية المراسلات وبعض المقاطع الطويلة من حدّ التصفّح اليومي، وتتيح للوالدين ضبط المدّة التي يقضيها المراهق في سناب شات.",
+      "url": "https://aitnews.com/2026/12/31/%d8%b3%d9%86%d8%a7%d8%a8-%d8%b4%d8%a7%d8%aa-%d9%88%d9%82%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%87%d9%82%d9%8a%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:14:54Z"
+    },
+    {
+      "id": "19f2a28bc9722f06",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-30T20:12:33Z"
+    },
+    {
+      "id": "de16f105fda77f2e",
+      "title": "محاولات اختراق مشابهة لهجوم Google طالت Anthropic.. والشركة تؤكد أنها صدّتها",
+      "summary": "رصدت Anthropic محاولات لاختراق أنظمتها تشبه الهجوم الذي سرق شيفرة من Gemini 4، ولا مؤشرات على سرقة أي شيء بحسب رويترز.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d8%b4%d8%a7%d8%a8%d9%87%d8%a9-%d9%84%d9%87%d8%ac%d9%88%d9%85-google-%d8%b7%d8%a7%d9%84%d8%aa-anthropic-%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:08:27Z"
+    },
+    {
+      "id": "93c685ec93d19fce",
+      "title": "صور رسمية مسربة تكشف Razr 27 من موتورولا قبل إطلاقه في CES 2027",
+      "summary": "صور رسمية مسربة لهاتف Razr 27 من موتورولا تكشف شاشته الداخلية وشاشة خارجية أكبر وثلاثة ألوان قبل إعلانه المتوقع في CES 2027.",
+      "url": "https://www.arageek.com/tech/%d8%b5%d9%88%d8%b1-%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d9%85%d8%b3%d8%b1%d8%a8%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-razr-27-%d9%85%d9%86-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d9%88%d9%84%d8%a7-%d9%82%d8%a8%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:04:53Z"
+    },
+    {
+      "id": "72247d44d7d72457",
+      "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
+      "summary": "كشفت سوني عن ألعاب PlayStation Plus الشهرية لشهر يناير 2027 ، وهي أربع ألعاب تتوفر لجميع مشتركي الخدمة من الثلاثاء 5 يناير حتى الاثنين 1 فبراير 2027. اللعبة المنصات Ghost of Yōtei Legends PS5 Kena: Bridge of Spirits PS5…",
+      "url": "https://arabhardware.net/news/playstation-plus-january-2027-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T19:31:48Z"
+    },
+    {
+      "id": "5d2f287ba06cd9b4",
+      "title": "ماسك: نيويورك تايمز تتاجر بأنصاف الحقائق والأكاذيب الصريحة",
+      "summary": "قال ماسك إنه أوقف استخدام خدمات أنثروبيك في تسلا وسبيس إكس بسبب خلاف على حقوق البيانات، ثم أعادها خلال أيام. وقلّل من أهمية أمثلة برمجية من الشركة.",
+      "url": "https://aitnews.com/2026/12/30/%d9%85%d8%a7%d8%b3%d9%83-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%ba%d8%b1%d9%88%d9%83-%d9%83%d9%84%d9%88%d8%af",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T19:21:24Z"
+    },
+    {
+      "id": "b2b3e66232159277",
+      "title": "SeedWorld من ByteDance: عالم ثلاثي الأبعاد تبرمجه بالفأرة وتدرّب فيه الروبوتات",
+      "summary": "أطلقت ByteDance نموذج SeedWorld، نموذج عالم قابل للبرمجة يولّد مشاهد ثلاثية الأبعاد بالفيزياء والصوت، ويتيح التحكم بالكاميرا والأشياء والأحداث.",
+      "url": "https://www.arageek.com/tech/seedworld-%d9%85%d9%86-bytedance-%d8%b9%d8%a7%d9%84%d9%85-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%a7%d9%84%d8%a3%d8%a8%d8%b9%d8%a7%d8%af-%d8%aa%d8%a8%d8%b1%d9%85%d8%ac%d9%87-%d8%a8%d8%a7%d9%84%d9%81%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T19:07:22Z"
+    },
+    {
+      "id": "0becb446e65b8f1f",
+      "title": "4 ميزات مخفية في تطبيق Photos مع iOS 27 قد لا تجدها بسهولة على iPhone",
+      "summary": "تقييم بالنجوم وحفظ لقطة الفيديو كصورة وألبومات مشتركة أقوى وكلمات مفتاحية: أربع ميزات في تطبيق Photos مع iOS 27 مخبأة أو مطفأة افتراضياً.",
+      "url": "https://www.arageek.com/tech/4-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa-%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-photos-%d9%85%d8%b9-ios-27-%d9%82%d8%af-%d9%84%d8%a7-%d8%aa%d8%ac%d8%af%d9%87%d8%a7-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T19:05:33Z"
+    },
+    {
+      "id": "3f0ce73a63cb448a",
+      "title": "Is Kalshi stacked against the little guy?",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-30T18:49:46Z"
+    },
     {
       "id": "a9d2b0ce3830a6ae",
       "title": "Trump signs ban on prediction market gambling involving war and death",
@@ -184,28 +349,6 @@
       "published_at": "2026-12-30T16:43:04Z"
     },
     {
-      "id": "f4fb8799cf5f8607",
-      "title": "تحقيق: مهندسو SpaceX درّبوا Grok على إجابات Claude لأكثر من عام",
-      "summary": "تحقيق لنيويورك تايمز: مهندسو SpaceX استخدموا إجابات Claude لتدريب Grok، وAnthropic قطعت الوصول عن موظفين في SpaceX وTesla.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%87%d9%86%d8%af%d8%b3%d9%88-spacex-%d8%af%d8%b1%d9%91%d8%a8%d9%88%d8%a7-grok-%d8%b9%d9%84%d9%89-%d8%a5%d8%ac%d8%a7%d8%a8%d8%a7%d8%aa-claude-%d9%84%d8%a3%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T16:08:37Z"
-    },
-    {
-      "id": "3d5a18e7876fc1e3",
-      "title": "غوغل تجهّز Android 12 وما بعده لعصر الحواسيب الكمومية بتشفير جديد يصل تلقائياً",
-      "summary": "غوغل تضيف تشفيراً مقاوماً للحوسبة الكمومية إلى أجهزة Android 12 وأحدث بدءاً من يناير 2027 عبر تحديثات Google Play دون أي تدخل من المستخدم.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ac%d9%87%d9%91%d8%b2-android-12-%d9%88%d9%85%d8%a7-%d8%a8%d8%b9%d8%af%d9%87-%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T16:04:34Z"
-    },
-    {
       "id": "7ecdc5aed4902d32",
       "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
       "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
@@ -237,17 +380,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T15:23:46Z"
-    },
-    {
-      "id": "0fa1feff94c71dad",
-      "title": "Snap تدفع حتى 500 مليون دولار لتسوية دعاوى حماية المراهقين على Snapchat",
-      "summary": "تسوية Snapchat مع 38 ولاية أمريكية: حتى 500 مليون دولار وحدود يومية لوقت المراهقين وتمويه تلقائي للصور الحساسة وأدوات أوسع للأهل.",
-      "url": "https://www.arageek.com/tech/snap-%d8%aa%d8%af%d9%81%d8%b9-%d8%ad%d8%aa%d9%89-500-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%af%d8%b9%d8%a7%d9%88%d9%89-%d8%ad%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T15:07:11Z"
     },
     {
       "id": "4516f115a1d50ca0",
@@ -283,28 +415,6 @@
       "published_at": "2026-12-30T14:19:50Z"
     },
     {
-      "id": "67fec027a68f78db",
-      "title": "Anthropic تحتفظ ببيانات Claude Opus 5.6 لمدة 30 يوماً حتى لعملاء عدم الحفظ",
-      "summary": "وسّعت Anthropic سياسة الاحتفاظ بالبيانات 30 يوماً لتشمل Claude Opus 5.6، حتى للشركات التي وقّعت اتفاقيات عدم الاحتفاظ بالبيانات.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-claude-opus-5-6-%d9%84%d9%85%d8%af%d8%a9-30-%d9%8a%d9%88%d9%85%d8%a7%d9%8b-%d8%ad%d8%aa%d9%89-%d9%84%d8%b9%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T14:07:56Z"
-    },
-    {
-      "id": "47b2734b653f3bce",
-      "title": "تسريب: Galaxy S28 Ultra قد يحصل على كاميرا تقريب بدقة 200 ميغابكسل",
-      "summary": "تسريب جديد يشير إلى أن Galaxy S28 Ultra سيأتي بكاميرا تقريب بدقة 200 ميغابكسل، في خطوة قد تنهي أكبر شكوى من هواتف سامسونغ الرائدة.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s28-ultra-%d9%82%d8%af-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-%d8%a8%d8%af%d9%82%d8%a9-2",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T14:04:25Z"
-    },
-    {
       "id": "cb3a1eb56f501c37",
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's…",
@@ -313,17 +423,6 @@
       "source": "The Verge",
       "source_ar": "ذا فيرج",
       "lang": "en",
-      "published_at": "2026-12-30T14:00:00Z"
-    },
-    {
-      "id": "7767a87716ee69eb",
-      "title": "كواليس الجيل الخامس 5G، أهم الشركات التي ساهمت في الوصول لـ 5G",
-      "summary": "أصبحت تقنية الجيل الخامس 5G اليوم جزءًا من الاتصال اليومي في دول كثيرة، ومنها دول عربية…",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d9%85%d8%b3-5g%d8%8c-%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
       "published_at": "2026-12-30T14:00:00Z"
     },
     {
@@ -536,17 +635,6 @@
       "published_at": "2026-12-30T08:41:06Z"
     },
     {
-      "id": "7afe0235a0b5b1ef",
-      "title": "CISA تؤكد استغلال 4 ثغرات فعليًا | إحداها استُخدمت في اختراق W3C",
-      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 29 ديسمبر أربع ثغرات إلى قائمتها للثغرات المستغلة ، بناءً على أدلة على استغلالها فعليًا، ومنها ثغرة أداة Nu Html Checker التي استُخدمت في اختراق W3C. تحمل ثغرة الأداة…",
-      "url": "https://arabhardware.net/news/cisa-kev-w3c-nu-validator",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T07:40:46Z"
-    },
-    {
       "id": "307960b2b7004a75",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -646,17 +734,6 @@
       "published_at": "2026-12-29T16:30:00Z"
     },
     {
-      "id": "85c777a9d7c88f8f",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-29T16:17:00Z"
-    },
-    {
       "id": "ae8c5a7df7df3857",
       "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
       "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
@@ -688,17 +765,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-29T13:38:55Z"
-    },
-    {
-      "id": "e5194e9f21bf3058",
-      "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
-      "summary": "تقرير هيئة الاتصالات لعام 2026 يرصد تصدّر هيومين شات سرعة استجابة خدمات الذكاء الاصطناعي في السعودية، وديب سيك زمن الوصول إلى الواجهات البرمجية.",
-      "url": "https://aitnews.com/2026/12/29/%d8%b3%d8%b1%d8%b9%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:03:36Z"
     },
     {
       "id": "b41b729e14ae0d92",
@@ -776,72 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T19:35:02Z"
-    },
-    {
-      "id": "a677e679c707deb4",
-      "title": "Why zombie-ant corpses linger longer",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T17:05:07Z"
-    },
-    {
-      "id": "0beffc987bfcda2e",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T15:13:05Z"
-    },
-    {
-      "id": "46b0faa2acdcb9fd",
-      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
-      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:30Z"
-    },
-    {
-      "id": "630da8a83db89f99",
-      "title": "أكبر بنوك الصين تعيد المراجعة البشرية لتحويلات الشركات بعد سرقات إلكترونية",
-      "summary": "طلبت أكبر أربعة بنوك حكومية في الصين من الشركات فحص أنظمة الدفع وفصل الواجهات المعرّضة للخطر. وتشير المراجعة الأولية إلى أن الهجمات طالت أنظمة مالية لدى شركات.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:05Z"
-    },
-    {
-      "id": "149c2fa1e32ecc56",
-      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
-      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:35Z"
-    },
-    {
-      "id": "8af48cfab0bd4cc2",
-      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
-      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:14Z"
     }
   ]
 }
