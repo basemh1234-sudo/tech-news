@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:42:44Z",
+  "generated_at": "2026-12-30T15:41:31Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,160 @@
     }
   ],
   "items": [
+    {
+      "id": "fd4f1e2541cf0cd0",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-30T15:27:00Z"
+    },
+    {
+      "id": "7f9c40718ca90d52",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In…",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T15:23:46Z"
+    },
+    {
+      "id": "0fa1feff94c71dad",
+      "title": "Snap تدفع حتى 500 مليون دولار لتسوية دعاوى حماية المراهقين على Snapchat",
+      "summary": "تسوية Snapchat مع 38 ولاية أمريكية: حتى 500 مليون دولار وحدود يومية لوقت المراهقين وتمويه تلقائي للصور الحساسة وأدوات أوسع للأهل.",
+      "url": "https://www.arageek.com/tech/snap-%d8%aa%d8%af%d9%81%d8%b9-%d8%ad%d8%aa%d9%89-500-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%af%d8%b9%d8%a7%d9%88%d9%89-%d8%ad%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T15:07:11Z"
+    },
+    {
+      "id": "4516f115a1d50ca0",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what…",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-30T15:00:00Z"
+    },
+    {
+      "id": "db46be93d487f006",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T14:28:47Z"
+    },
+    {
+      "id": "f6a0b8fffda1fa5d",
+      "title": "إتاحة شرائح eSIM للمصريين بالخارج دون الحاجة إلى العودة لمصر",
+      "summary": "أعلن الجهاز القومي لتنظيم الاتصالات في مصر اليوم، 30 ديسمبر 2026، إجراءات تتضمن إتاحة شرائح المحمول الإلكترونية (eSIM) المصرية للمصريين المقيمين بالخارج، دون الحاجة إلى التواجد داخل مصر. ستكون الإتاحة من خلال التطبيقات…",
+      "url": "https://arabhardware.net/news/egypt-esim-abroad-banks",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T14:19:50Z"
+    },
+    {
+      "id": "67fec027a68f78db",
+      "title": "Anthropic تحتفظ ببيانات Claude Opus 5.6 لمدة 30 يوماً حتى لعملاء عدم الحفظ",
+      "summary": "وسّعت Anthropic سياسة الاحتفاظ بالبيانات 30 يوماً لتشمل Claude Opus 5.6، حتى للشركات التي وقّعت اتفاقيات عدم الاحتفاظ بالبيانات.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-claude-opus-5-6-%d9%84%d9%85%d8%af%d8%a9-30-%d9%8a%d9%88%d9%85%d8%a7%d9%8b-%d8%ad%d8%aa%d9%89-%d9%84%d8%b9%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T14:07:56Z"
+    },
+    {
+      "id": "47b2734b653f3bce",
+      "title": "تسريب: Galaxy S28 Ultra قد يحصل على كاميرا تقريب بدقة 200 ميغابكسل",
+      "summary": "تسريب جديد يشير إلى أن Galaxy S28 Ultra سيأتي بكاميرا تقريب بدقة 200 ميغابكسل، في خطوة قد تنهي أكبر شكوى من هواتف سامسونغ الرائدة.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s28-ultra-%d9%82%d8%af-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-%d8%a8%d8%af%d9%82%d8%a9-2",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T14:04:25Z"
+    },
+    {
+      "id": "cb3a1eb56f501c37",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's…",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T14:00:00Z"
+    },
+    {
+      "id": "7767a87716ee69eb",
+      "title": "كواليس الجيل الخامس 5G، أهم الشركات التي ساهمت في الوصول لـ 5G",
+      "summary": "أصبحت تقنية الجيل الخامس 5G اليوم جزءًا من الاتصال اليومي في دول كثيرة، ومنها دول عربية…",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d9%85%d8%b3-5g%d8%8c-%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T14:00:00Z"
+    },
+    {
+      "id": "cd522be619d453a0",
+      "title": "Alphabet تصف سرقة شيفرة Gemini بالجوهرية.. ولا تقول إن كانت الأوزان قد سُرقت",
+      "summary": "FBI يحقق في سرقة شيفرة نموذجين من Gemini، وAlphabet تصف الحادثة بالجوهرية دون أن تكشف إن كانت أوزان النماذج قد سُرقت أيضاً.",
+      "url": "https://www.arageek.com/tech/alphabet-%d8%aa%d8%b5%d9%81-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-gemini-%d8%a8%d8%a7%d9%84%d8%ac%d9%88%d9%87%d8%b1%d9%8a%d8%a9-%d9%88%d9%84%d8%a7-%d8%aa%d9%82%d9%88%d9%84-%d8%a5",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T13:07:59Z"
+    },
+    {
+      "id": "555d7c049c588a55",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-30T13:00:27Z"
+    },
+    {
+      "id": "990b5c8c6014cb46",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T13:00:00Z"
+    },
+    {
+      "id": "44d0d1aa376eb6c4",
+      "title": "Alibaba تطلق Qwen-Image-3.5 لتوليد الصور وتعديلها بما يصل إلى 10 صور مرجعية",
+      "summary": "أطلقت شركة Alibaba نموذج Qwen-Image-3.5 لتوليد الصور وتعديلها، مع دعم ما يصل إلى 10 صور مرجعية في الطلب الواحد، وأدرجته في ملاحظات إصدار منصة Alibaba Cloud Model Studio بتاريخ 30 ديسمبر 2026. يجمع النموذج بين إنشاء…",
+      "url": "https://arabhardware.net/news/qwen-image-3-5-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T12:49:28Z"
+    },
     {
       "id": "981241f22775765b",
       "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
@@ -272,17 +426,6 @@
       "published_at": "2026-12-30T10:30:00Z"
     },
     {
-      "id": "c5bd7adc00b8919b",
-      "title": "مطوّر يترك مهنته بعد 13 عاماً: الذكاء الاصطناعي أخذ الجزء الذي أحببته",
-      "summary": "مطوّر واجهات يستقيل بعد 13 عاماً بسبب الذكاء الاصطناعي، وأرقام جديدة تكشف كم صار من شيفرة المبرمجين يُكتب آلياً.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%b7%d9%88%d9%91%d8%b1-%d9%8a%d8%aa%d8%b1%d9%83-%d9%85%d9%87%d9%86%d8%aa%d9%87-%d8%a8%d8%b9%d8%af-13-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T10:08:29Z"
-    },
-    {
       "id": "7582c0e5bfa6f4c5",
       "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
       "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
@@ -305,28 +448,6 @@
       "published_at": "2026-12-30T09:41:27Z"
     },
     {
-      "id": "3a4e45549ef7476b",
-      "title": "20 مليون دولار من حسابات العملاء.. هجمات على بنوك آسيا قد تجعل تحويلاتك أبطأ",
-      "summary": "هجمات سيبرانية على 4 بنوك آسيوية أخرجت نحو 20 مليون دولار من حسابات العملاء في 2026، والبنوك قد ترد بحدود تحويل أشد وخدمات أبطأ.",
-      "url": "https://www.arageek.com/tech/20-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T09:08:03Z"
-    },
-    {
-      "id": "967f598800982c62",
-      "title": "غوغل تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 بعد عام على إطلاقها",
-      "summary": "غوغل تحذف Camera Coach، مساعد التصوير المعتمد على Gemini، من هواتف Pixel 10 وPixel 11 بدءاً من 31 يناير 2027 لأن استخدامه كان محدوداً.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d8%a8%d8%b9%d8%af-%d8%b9%d8%a7%d9%85-%d8%b9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T09:04:25Z"
-    },
-    {
       "id": "00d2d1e09c205f79",
       "title": "جوجل تنقل اتصالات أندرويد إلى تشفير مقاوم للحوسبة الكمية",
       "summary": "أعلنت جوجل عن خطة لترقية اتصالات الشبكة في نظام أندرويد إلى تشفير مقاوم للحوسبة الكمية، على أن يصل إلى الأجهزة المدعومة التي تعمل بنظام أندرويد 12 أو أحدث خلال يناير 2027. لن يحتاج المستخدم إلى تغيير أي إعدادات، إذ تصل…",
@@ -336,28 +457,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-30T08:41:06Z"
-    },
-    {
-      "id": "d8c678df00eaa061",
-      "title": "Google تقترب من Nvidia: إنتاج رقائق TPU قد يعادل إنتاج رقائقها في 2027",
-      "summary": "تتوقع Google أن يعادل إنتاج رقائق TPU لدى TSMC وغيرها إنتاج Nvidia العام المقبل، فيما يزداد عملاء Nvidia انفتاحاً على البدائل.",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-nvidia-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-tpu-%d9%82%d8%af-%d9%8a%d8%b9%d8%a7%d8%af%d9%84-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T08:07:23Z"
-    },
-    {
-      "id": "878701ee36f7619c",
-      "title": "WhatsApp يختبر ركناً جديداً يجمع الصور والملفات والروابط التي وصلتك في مكان واحد",
-      "summary": "يختبر WhatsApp ركناً للوسائط داخل الإعدادات يعرض الصور والملفات والروابط التي وصلتك مؤخراً مع اسم المحادثة وتوقيتها، فما الذي يعرضه وما الذي يستثنيه؟",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b1%d9%83%d9%86%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af%d8%a7%d9%8b-%d9%8a%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T08:04:02Z"
     },
     {
       "id": "7afe0235a0b5b1ef",
@@ -402,28 +501,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-30T03:34:11Z"
-    },
-    {
-      "id": "0fd737eeea749237",
-      "title": "سامسونج تحول Galaxy Buds4 Pro و Buds3 Pro إلى معين سمعي في أمريكا",
-      "summary": "خبر صحفي- أعلنت سامسونج عن إتاحة ثلاث ميزات لصحة السمع لمستخدمي سماعات Galaxy Buds4 Pro و Galaxy Buds3 Pro في الولايات المتحدة بدءًا من 29 ديسمبر 2026، وهي المعين السمعي (Hearing Aid) واختبار السمع (Hearing Test) وحماية…",
-      "url": "https://arabhardware.net/news/samsung-galaxy-buds-hearing-aid-us",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T02:03:48Z"
-    },
-    {
-      "id": "6199b45a96a76867",
-      "title": "ماسك وألتمان وزوكربيرج أمام الكونجرس في 9 فبراير بشأن الذكاء الاصطناعي",
-      "summary": "أعلن النائب الديمقراطي فرانك بالوني، الرئيس القادم للجنة الطاقة والتجارة في مجلس النواب الأمريكي، يوم 29 ديسمبر عن جلسة مع رؤساء كبرى شركات الذكاء الاصطناعي تُعقد في 9 فبراير 2027. وفقًا لشبكة CNBC، وافق خمسة رؤساء…",
-      "url": "https://arabhardware.net/news/ai-ceos-testify-us-house",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T00:41:51Z"
     },
     {
       "id": "307960b2b7004a75",
@@ -580,50 +657,6 @@
       "published_at": "2026-12-29T15:45:00Z"
     },
     {
-      "id": "7789fc9f4a84b121",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note…",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-29T15:00:00Z"
-    },
-    {
-      "id": "9b3ea557881544af",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help…",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T14:00:00Z"
-    },
-    {
-      "id": "1679e675f0388a2a",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a…",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T14:00:00Z"
-    },
-    {
-      "id": "d418ff94a46038c6",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a…",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T13:57:14Z"
-    },
-    {
       "id": "ae8c5a7df7df3857",
       "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
       "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
@@ -679,17 +712,6 @@
       "published_at": "2026-12-29T13:00:18Z"
     },
     {
-      "id": "70727af19ff15382",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T13:00:00Z"
-    },
-    {
       "id": "04f115ff508daed2",
       "title": "Film Technica: Our top picks for the best films of 2026",
       "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
@@ -732,17 +754,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-29T11:30:00Z"
-    },
-    {
-      "id": "758f553da310a2db",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-28T22:30:28Z"
     },
     {
       "id": "9f47467b07da427d",
@@ -831,17 +842,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-28T14:24:14Z"
-    },
-    {
-      "id": "2e125ccb62e6ad86",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T14:00:34Z"
     }
   ]
 }
