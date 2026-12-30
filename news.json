@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:45:31Z",
+  "generated_at": "2026-12-30T06:53:28Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,50 @@
     }
   ],
   "items": [
+    {
+      "id": "ae3a68f8623688e2",
+      "title": "إطلاق توزيعة deepin 27 رسميًا | شريط مهام جديد وإملاء صوتي دون إنترنت",
+      "summary": "خبر صحفي- أعلن مطورو توزيعة deepin المبنية على Linux عن إطلاق النسخة النهائية من deepin 27 في 30 ديسمبر، مع شريط مهام جديد وميزة للإملاء الصوتي تعمل دون اتصال بالإنترنت. أبرز التغييرات هو عودة وضع Fashion Mode، حيث يصبح…",
+      "url": "https://arabhardware.net/news/deepin-27-release",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T06:34:25Z"
+    },
+    {
+      "id": "6557f823147ed64b",
+      "title": "دليلك الكامل لاحتراف لعبة PUBG: Battlegrounds",
+      "summary": "لعبة PUBG: Battlegrounds من أشهر ألعاب باتل رويال. صدرت نسختها الكاملة على الحاسوب عام 2017، وأصبحت…",
+      "url": "https://www.arageek.com/tech/pubg-update-2018",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T06:30:00Z"
+    },
+    {
+      "id": "bc80ccf56414a421",
+      "title": "CES 2027: سامسونج تكشف عن 6 شاشات Odyssey للألعاب بحجم يصل إلى 57 بوصة",
+      "summary": "خبر صحفي- أعلنت شركة سامسونج أنها ستعرض تشكيلة شاشات Odyssey للألعاب لعام 2027 في معرض CES 2027، وتضم ستة طرازات بين 32 و 57 بوصة، خمسة منها بتقنية OLED. يصل معدل التحديث في التشكيلة إلى 720 هرتز، لكنه يخص طرازًا واحدًا…",
+      "url": "https://arabhardware.net/news/samsung-odyssey-ces-2027-monitors",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T05:03:53Z"
+    },
+    {
+      "id": "a172e910ce8f1e10",
+      "title": "Xbox تكشف عن يد تحكم خاصة برأس السنة القمرية بسعر 79.99 دولارًا",
+      "summary": "خبر صحفي- أعلنت Xbox عن يد التحكم اللاسلكية Xbox Wireless Controller Lunar New Year Special Edition ، وهي إصدار خاص برأس السنة القمرية يصل في 26 يناير 2027 بسعر رسمي يبلغ 79.99 دولارًا. تجمع اليد بين درجات الأحمر…",
+      "url": "https://arabhardware.net/news/xbox-lunar-new-year-controller",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T03:34:11Z"
+    },
     {
       "id": "0fd737eeea749237",
       "title": "سامسونج تحول Galaxy Buds4 Pro و Buds3 Pro إلى معين سمعي في أمريكا",
@@ -327,17 +371,6 @@
       "published_at": "2026-12-29T18:10:01Z"
     },
     {
-      "id": "b61cbb423aeb7a58",
-      "title": "139 صفقة في عام واحد: كيف أصبحت Nvidia ممول سباق الذكاء الاصطناعي",
-      "summary": "شاركت Nvidia في 139 صفقة استثمارية خلال 2026، من OpenAI وAnthropic إلى xAI وMistral. هذه أبرز رهاناتها وما قد يتغير في 2027.",
-      "url": "https://www.arageek.com/tech/139-%d8%b5%d9%81%d9%82%d8%a9-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d9%83%d9%8a%d9%81-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-nvidia-%d9%85%d9%85%d9%88%d9%84-%d8%b3%d8%a8%d8%a7%d9%82-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-29T18:08:47Z"
-    },
-    {
       "id": "50cac2ad28a91446",
       "title": "جوجل تكشف عن اختراق بيئة اختبار ونسخ كود يخص نموذجين من Gemini 4",
       "summary": "كشفت جوجل في 29 ديسمبر 2026 عن اختراق بيئة اختبار سحابية مستقلة تستضيف نماذج Gemini، وقع يومي 24 و25 ديسمبر، وحصل المهاجم خلاله على نسخ من كود يخص إصدارات من نموذجين متاحين على نطاق واسع. النموذجان هما Gemini 4 Hydrogen…",
@@ -347,17 +380,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-29T17:59:22Z"
-    },
-    {
-      "id": "daa2eec0259f3e2e",
-      "title": "لعبة The Survivalists مجانًا على Epic Games Store حتى 30 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة البقاء The Survivalists مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 29 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم الأربعاء…",
-      "url": "https://arabhardware.net/news/the-survivalists-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T16:58:41Z"
     },
     {
       "id": "8782e5d879757f46",
@@ -426,17 +448,6 @@
       "published_at": "2026-12-29T15:45:00Z"
     },
     {
-      "id": "5906e4cb4aac377c",
-      "title": "ثغرة حرجة في Livewire 4 تهدد تطبيقات Laravel | الإصلاح في الإصدار 4.4.14",
-      "summary": "كشف مشروع Livewire يوم 29 ديسمبر عن ثغرة حرجة تتيح تنفيذ شيفرات عن بُعد (Remote Code Execution) على خوادم تطبيقات Laravel، بشرط أن يصل المهاجم إلى مكون يستخدم WithPagination. الإصدارات المتأثرة هي من 4.3.2 إلى 4.4.13…",
-      "url": "https://arabhardware.net/news/livewire-critical-rce-pagination",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T15:19:09Z"
-    },
-    {
       "id": "7789fc9f4a84b121",
       "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
       "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note…",
@@ -479,61 +490,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-29T13:57:14Z"
-    },
-    {
-      "id": "ae8c5a7df7df3857",
-      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
-      "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
-      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:50:12Z"
-    },
-    {
-      "id": "84a88dc3c202d687",
-      "title": "3 بنوك مصرية تشترط شريحة مصرية بالتجوال لاستخدام تطبيقاتها من الخارج",
-      "summary": "أعلنت ثلاثة بنوك مصرية، هي البنك الأهلي المصري وبنك مصر والبنك التجاري الدولي CIB، تقييد استخدام تطبيقاتها من خارج مصر، حيث يحتاج العميل في الخارج إلى شريحة مصرية مع تفعيل خدمة التجوال الدولي (Roaming). نُشرت بيانات…",
-      "url": "https://arabhardware.net/news/egypt-banks-apps-abroad-sim",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:48:29Z"
-    },
-    {
-      "id": "723952823004da10",
-      "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
-      "summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص.",
-      "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:45:48Z"
-    },
-    {
-      "id": "f5a4b612db30702a",
-      "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
-      "summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر.",
-      "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:38:55Z"
-    },
-    {
-      "id": "e5194e9f21bf3058",
-      "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
-      "summary": "تقرير هيئة الاتصالات لعام 2026 يرصد تصدّر هيومين شات سرعة استجابة خدمات الذكاء الاصطناعي في السعودية، وديب سيك زمن الوصول إلى الواجهات البرمجية.",
-      "url": "https://aitnews.com/2026/12/29/%d8%b3%d8%b1%d8%b9%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:03:36Z"
     },
     {
       "id": "b41b729e14ae0d92",
@@ -754,72 +710,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T15:13:05Z"
-    },
-    {
-      "id": "46b0faa2acdcb9fd",
-      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
-      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:30Z"
-    },
-    {
-      "id": "630da8a83db89f99",
-      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
-      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:25:05Z"
-    },
-    {
-      "id": "149c2fa1e32ecc56",
-      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
-      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:35Z"
-    },
-    {
-      "id": "8af48cfab0bd4cc2",
-      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
-      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة.",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:24:14Z"
-    },
-    {
-      "id": "bbc7f6581b91996c",
-      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
-      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها.",
-      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:23:48Z"
-    },
-    {
-      "id": "10d67e57f9875b32",
-      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
-      "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص الجديد لصادرات الرقاقات المشمولة في 2 يناير.",
-      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-28T14:05:32Z"
     },
     {
       "id": "2e125ccb62e6ad86",
