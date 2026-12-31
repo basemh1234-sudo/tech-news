@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:44:15Z",
+  "generated_at": "2026-12-31T15:40:16Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "arageek",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "26feb751be05c5d2",
+      "title": "انتهى زمن الفضول؟ فنانو الذكاء الاصطناعي على Spotify يفقدون ثلثي مستمعيهم",
+      "summary": "فنانو الذكاء الاصطناعي على Spotify خسروا نحو ثلثي مستمعيهم الشهريين في ستة أشهر، من 14.3 مليون إلى 4.9 مليون. ما الذي حدث؟",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%86%d8%aa%d9%87%d9%89-%d8%b2%d9%85%d9%86-%d8%a7%d9%84%d9%81%d8%b6%d9%88%d9%84%d8%9f-%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T15:09:33Z"
+    },
+    {
+      "id": "9a220ddeb3aaa204",
+      "title": "تغيير كلمة واحدة يقلب حكم كاشف Pangram من نص آلي بالكامل إلى بشري",
+      "summary": "تجربة على كاشف Pangram تُظهر أن استبدال كلمة واحدة أو حذف فاصلة يقلب الحكم من نص آلي 100% إلى نص بشري بالكامل.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d9%83%d9%84%d9%85%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d9%8a%d9%82%d9%84%d8%a8-%d8%ad%d9%83%d9%85-%d9%83%d8%a7%d8%b4%d9%81-pangram-%d9%85%d9%86-%d9%86%d8%b5-%d8%a2",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T14:07:38Z"
+    },
+    {
+      "id": "80ac3a0cb7c982e1",
+      "title": "أسعار عقود DRAM للحواسيب تستقر في ديسمبر | شريحة DDR5 تهبط 9.8%!",
+      "summary": "كشفت شركة أبحاث السوق TrendForce في 31 ديسمبر أن أسعار عقود ذاكرة DRAM للحواسيب استقرت إلى حد كبير في ديسمبر 2026، مع خفض توقعاتها للربع الأول من 2027 لأسباب منها ارتفاع المخزون لدى مصنعي الحواسيب. سعر العقد هو ما يدفعه…",
+      "url": "https://arabhardware.net/news/dram-contract-prices-december",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T14:07:13Z"
+    },
+    {
+      "id": "20944bb7d73bf59f",
+      "title": "تحديثات Office على Mac قد تتوقف بعد 31 يناير.. وخطوة واحدة تحميك",
+      "summary": "مستخدمو Microsoft Office على Mac يحتاجون إلى AutoUpdate 4.87 قبل 31 يناير لتستمر التحديثات وإصلاحات الأمان. إليك السبب وطريقة التحقق.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-office-%d8%b9%d9%84%d9%89-mac-%d9%82%d8%af-%d8%aa%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d8%b9%d8%af-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%88%d8%ae%d8%b7%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T14:03:57Z"
+    },
+    {
+      "id": "2bc94fea4db6932c",
+      "title": "ASUS E-Shop في موسم الأعياد.. أجهزة ألعاب وهدايا ومكافآت",
+      "summary": "قد يكون كوب قهوة واحد سببًا في توقف حاسوب ألعاب انتظرت شراءه طويلًا؛ لهذا تمنح حماية ASUS من الحوادث العرضية معنى عمليًا لما يأتي بعد فتح العلبة، إذ تشمل انسكاب السوائل والسقوط للأجهزة المؤهلة بعد التسجيل وفق شروط…",
+      "url": "https://arabhardware.net/articles/asus-e-shop-holiday-gaming-rewards",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:15:37Z"
+    },
+    {
+      "id": "f40338709deed812",
+      "title": "وكلاء الذكاء الاصطناعي يدخلون صالات السيارات.. مفاوض لا يتعب ولا يقبل الرسوم الغامضة",
+      "summary": "مشترو السيارات في أمريكا يستعينون بوكلاء ذكاء اصطناعي مثل CarEdge للتفاوض مع الوكالات، والتجار يواجهون مفاوضاً لا يمكن إرهاقه.",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d8%ae%d9%84%d9%88%d9%86-%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:07:18Z"
+    },
+    {
+      "id": "f16215f14f131130",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-31T13:00:55Z"
+    },
+    {
+      "id": "97df6a57cfbb781d",
+      "title": "2026: a year in art on The Verge",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create…",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-31T13:00:00Z"
+    },
     {
       "id": "2f0274a4637ccffe",
       "title": "تنظيم الاتصالات في مصر: لا قرار بحجب لعبة GTA 6 حتى الآن",
@@ -316,17 +404,6 @@
       "published_at": "2026-12-31T09:08:58Z"
     },
     {
-      "id": "f8d1861a787d7895",
-      "title": "WhatsApp يتوقف من يناير على أجهزة iPhone بإصدارات iOS القديمة.. كيف تتحقق من هاتفك؟",
-      "summary": "WhatsApp سيتوقف من يناير على أجهزة iPhone التي تعمل بإصدار iOS قديم ومكشوف أمنياً. إليك السبب، والإصدارات المذكورة، وخطوات التحقق والتحديث.",
-      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%86-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d8%b9%d9%84%d9%89-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-iphone-%d8%a8%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-ios-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T09:03:52Z"
-    },
-    {
       "id": "5f88c9a702389f87",
       "title": "شركات المحمول تتيح تطبيقات بنوك مصرية في الخارج دون رسوم تجوال",
       "summary": "أعلنت شركات المحمول الأربع في مصر إعفاء عملائها في الخارج من رسوم بيانات التجوال عند استخدام تطبيقات بنوك محددة، اعتبارًا من الخميس 31 ديسمبر 2026. وتختلف البنوك المشمولة ومدة الإعفاء من شركة إلى أخرى. تشمل العروض…",
@@ -336,39 +413,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T08:12:10Z"
-    },
-    {
-      "id": "e43bae691914ec08",
-      "title": "NSA تسمّي أنواع التشفير المهددة بعد اكتشافات الذكاء الاصطناعي ومنها P-256",
-      "summary": "NSA وأربع جهات أمريكية تسمّي أنواع التشفير المهددة بعد اكتشافات الذكاء الاصطناعي، ومنها P-256 الذي يحمي جزءاً كبيراً من الويب.",
-      "url": "https://www.arageek.com/tech/nsa-%d8%aa%d8%b3%d9%85%d9%91%d9%8a-%d8%a3%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%87%d8%af%d8%af%d8%a9-%d8%a8%d8%b9%d8%af-%d8%a7%d9%83%d8%aa%d8%b4",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T08:07:32Z"
-    },
-    {
-      "id": "f068e8532cf43751",
-      "title": "هونر تؤكد رسمياً بطارية 13500 ملي أمبير في Honor X90 Pro Max قبل إطلاقه",
-      "summary": "أكدت هونر أن Honor X90 Pro Max يحمل بطارية 13500 ملي أمبير مع شحن 90 واط وشاشة 7 بوصات، والإطلاق في الصين يوم 4 يناير.",
-      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d8%a4%d9%83%d8%af-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-13500-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d9%81%d9%8a-honor-x",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T08:03:45Z"
-    },
-    {
-      "id": "91265b03934f002b",
-      "title": "أكثر من 10 مليارات دولار مسروقة: 2026 عام قياسي لاختراقات العملات المشفرة",
-      "summary": "سرقات العملات المشفرة تتجاوز 10 مليارات دولار في 2026 بحسب Chainalysis، واختراق Binance وحده شكّل معظم الخسائر، والذكاء الاصطناعي في الصورة.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%a9-2026-%d8%b9%d8%a7%d9%85-%d9%82%d9%8a%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T07:07:16Z"
     },
     {
       "id": "744c845bb52fee61",
@@ -426,17 +470,6 @@
       "published_at": "2026-12-30T22:59:07Z"
     },
     {
-      "id": "994b2be059473fde",
-      "title": "المحكمة العليا الصينية ترفض اعتبار الذكاء الاصطناعي مخترعًا",
-      "summary": "أعلنت محكمة الملكية الفكرية التابعة للمحكمة الشعبية العليا في الصين، يوم 30 ديسمبر 2026، عن حكم نهائي يقضي بأن نظام الذكاء الاصطناعي لا يمكن اعتباره مخترعًا وفق قانون البراءات الصيني. ورفضت المحكمة بذلك، في القضية رقم…",
-      "url": "https://arabhardware.net/news/china-supreme-court-ai-inventor-dabus",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T22:35:25Z"
-    },
-    {
       "id": "eb5f030f32ffc832",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -448,50 +481,6 @@
       "published_at": "2026-12-30T21:07:58Z"
     },
     {
-      "id": "62c283415ae28865",
-      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
-      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
-      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:30:59Z"
-    },
-    {
-      "id": "83a704e98501b669",
-      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
-      "summary": "تطابق سقف التمويل وموعد انتهاء السحب في إفصاحي أوراكل وبرودكوم، فيما نسب «ذا إنفورميشن» إلى مصدرين أن القرض مخصّص لشراء رقاقات «هالابينو».",
-      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:30:09Z"
-    },
-    {
-      "id": "74436c4b9857a7d1",
-      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
-      "summary": "أكّدت نيابة باريس فتح تحقيق في الهجوم الذي غيّر واجهتَي الموقعين، فيما لم يتأكد حجم البيانات التي ادّعى المهاجم نسخها أو عدد المتضرّرين.",
-      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:22:27Z"
-    },
-    {
-      "id": "f86ddff2e899eab2",
-      "title": "«سناب» توافق على تقييد تصفّح المراهقين في أمريكا بـ90 دقيقة يوميًا",
-      "summary": "تستثني التسوية الأمريكية المراسلات وبعض المقاطع الطويلة من حدّ التصفّح اليومي، وتتيح للوالدين ضبط المدّة التي يقضيها المراهق في سناب شات.",
-      "url": "https://aitnews.com/2026/12/31/%d8%b3%d9%86%d8%a7%d8%a8-%d8%b4%d8%a7%d8%aa-%d9%88%d9%82%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%87%d9%82%d9%8a%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:14:54Z"
-    },
-    {
       "id": "19f2a28bc9722f06",
       "title": "The Trump Administration doesn't have a science policy; it has four",
       "summary": "The administration's approach to science is even more confused than it needs to be.",
@@ -501,28 +490,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T20:12:33Z"
-    },
-    {
-      "id": "72247d44d7d72457",
-      "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
-      "summary": "كشفت سوني عن ألعاب PlayStation Plus الشهرية لشهر يناير 2027 ، وهي أربع ألعاب تتوفر لجميع مشتركي الخدمة من الثلاثاء 5 يناير حتى الاثنين 1 فبراير 2027. اللعبة المنصات Ghost of Yōtei Legends PS5 Kena: Bridge of Spirits PS5…",
-      "url": "https://arabhardware.net/news/playstation-plus-january-2027-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T19:31:48Z"
-    },
-    {
-      "id": "5d2f287ba06cd9b4",
-      "title": "ماسك: نيويورك تايمز تتاجر بأنصاف الحقائق والأكاذيب الصريحة",
-      "summary": "قال ماسك إنه أوقف استخدام خدمات أنثروبيك في تسلا وسبيس إكس بسبب خلاف على حقوق البيانات، ثم أعادها خلال أيام. وقلّل من أهمية أمثلة برمجية من الشركة.",
-      "url": "https://aitnews.com/2026/12/30/%d9%85%d8%a7%d8%b3%d9%83-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%ba%d8%b1%d9%88%d9%83-%d9%83%d9%84%d9%88%d8%af",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T19:21:24Z"
     },
     {
       "id": "3f0ce73a63cb448a",
@@ -657,28 +624,6 @@
       "published_at": "2026-12-30T13:00:00Z"
     },
     {
-      "id": "981241f22775765b",
-      "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
-      "summary": "حصل مهاجم على شيفرة من «هيدروجين» و«كربون» بعد اختراق بيئة اختبار سحابية. ولم ترصد جوجل وصولًا إلى بيانات المستخدمين أو التدريب، فيما لم تحسم مصير أوزان النموذجين.",
-      "url": "https://aitnews.com/2026/12/30/%d8%ac%d9%88%d8%ac%d9%84-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d9%8a-4",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T12:08:56Z"
-    },
-    {
-      "id": "6ef0f84279d7c32c",
-      "title": "ما الذي يمنح الذكاء الاصطناعي قيمته الحقيقية",
-      "summary": "يتناول تي إم روه في مقال رأي حدود تفويض المهام إلى الذكاء الاصطناعي الوكيل، ويشرح كيف تعتزم سامسونج مراعاة تفضيلات أفراد الأسرة في جهاز تلفاز واحد.",
-      "url": "https://aitnews.com/2026/12/30/%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%88%d9%83%d9%8a%d9%84",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T12:05:17Z"
-    },
-    {
       "id": "b71970ea40cae611",
       "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
       "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
@@ -699,17 +644,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T12:00:00Z"
-    },
-    {
-      "id": "2f6b552ac441a5c0",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T11:00:48Z"
     },
     {
       "id": "307960b2b7004a75",
@@ -778,39 +712,6 @@
       "published_at": "2026-12-29T18:10:01Z"
     },
     {
-      "id": "ae8c5a7df7df3857",
-      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
-      "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف.",
-      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:50:12Z"
-    },
-    {
-      "id": "723952823004da10",
-      "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
-      "summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص.",
-      "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:45:48Z"
-    },
-    {
-      "id": "f5a4b612db30702a",
-      "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
-      "summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر.",
-      "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-29T13:38:55Z"
-    },
-    {
       "id": "b41b729e14ae0d92",
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
@@ -831,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T12:00:15Z"
-    },
-    {
-      "id": "9f47467b07da427d",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T21:06:04Z"
     }
   ]
 }
