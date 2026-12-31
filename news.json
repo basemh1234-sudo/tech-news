@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:37:01Z",
+  "generated_at": "2026-12-31T21:29:16Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "7a549e51e0f2f797",
+      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "summary": "استدعت فرجينيا عناصر من الحرس الوطني وأجازت إنفاق ما يصل إلى 12 مليون دولار للاستجابة لهجمات طالت أنظمة المساعدات ومورّدًا لخدمات التراخيص.",
+      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:15:29Z"
+    },
+    {
+      "id": "9d287d653d7e27f2",
+      "title": "Grok 5 يصل في نسخة تجريبية.. وSpaceX تراهن عليه في البرمجة والهندسة",
+      "summary": "أطلقت SpaceX نسخة تجريبية من Grok 5 لمشتركي Ultra، وتقول إنه يتفوق على النماذج المتاحة في اختبارات هندسية تستخدمها SpaceX وTesla.",
+      "url": "https://www.arageek.com/tech/grok-5-%d9%8a%d8%b5%d9%84-%d9%81%d9%8a-%d9%86%d8%b3%d8%ae%d8%a9-%d8%aa%d8%ac%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d9%88spacex-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%8a%d9%87-%d9%81%d9%8a-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:08:00Z"
+    },
+    {
+      "id": "c1f9f92a900c79dd",
+      "title": "تسلا تكشف Optimus Gen 3.. روبوت يلعب كرة القدم بلا أي تحكم بشري",
+      "summary": "كشفت تسلا عن Optimus Gen 3، الجيل الثالث من روبوتها الشبيه بالإنسان، وهو يلعب كرة القدم ويتعلم من أخطائه بشكل ذاتي بالكامل.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d9%84%d8%a7-%d8%aa%d9%83%d8%b4%d9%81-optimus-gen-3-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%8a%d9%84%d8%b9%d8%a8-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a8%d9%84%d8%a7-%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:03:47Z"
+    },
+    {
+      "id": "6d12ab077612b327",
+      "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
+      "summary": "نقل «كودكس» تعديلات من ملفات لم يطلب المطوّر من المساعد فتحها. وتقول OpenAI إنها خزّنت البيانات دون معالجتها وبدأت حذفها.",
+      "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T20:59:40Z"
+    },
+    {
+      "id": "27c88f8f5f11da09",
+      "title": "خلل في تطبيق Codex أرسل شيفرة المطورين إلى OpenAI رغم إيقاف التحليلات",
+      "summary": "OpenAI تعطّل ميزة في تطبيق Codex بعد أن تبيّن أنه أرسل تغييرات Git المحلية إلى خوادمها منذ يونيو حتى عند إيقاف التحليلات.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-codex-%d8%a3%d8%b1%d8%b3%d9%84-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86-%d8%a5%d9%84%d9%89-openai",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T20:09:19Z"
+    },
+    {
+      "id": "a1a3863458009a90",
+      "title": "iOS 27 يضيف ميزة جديدة لباقات iCloud+ الكبيرة: وصف ذكي لتسجيلات كاميرات المنزل",
+      "summary": "مع iOS 27 صارت باقات iCloud+ الكبيرة تشمل وصفاً تلقائياً لتسجيلات كاميرات المنزل وبحثاً فيها بلغة عادية عبر Apple Intelligence.",
+      "url": "https://www.arageek.com/tech/ios-27-%d9%8a%d8%b6%d9%8a%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-icloud-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1%d8%a9-%d9%88%d8%b5%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T20:05:06Z"
+    },
+    {
+      "id": "0a9da094656c9387",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-31T19:27:58Z"
+    },
+    {
+      "id": "640c6e6dda2d512c",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing]…",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-31T19:24:54Z"
+    },
+    {
+      "id": "bf15998719c098df",
+      "title": "تسريب جديد يضرب وكالة الوثائق الفرنسية وقرصان يعرض بيانات الملايين للبيع",
+      "summary": "فرنسا تغلق موقع France Titres لجوازات السفر والهويات بعد تسريب بيانات، وقرصان يدّعي امتلاك نسخ من 70 ألف وثيقة رسمية.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b6%d8%b1%d8%a8-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T19:07:58Z"
+    },
+    {
+      "id": "7f8934673ee6e89e",
+      "title": "خلل في Galaxy Watch يجعل قراءات تقلب نبض القلب غير دقيقة بعد One UI 9",
+      "summary": "سامسونغ تؤكد خللاً في Galaxy Watch بعد تحديث One UI 9 يعرض قراءات HRV منخفضة بشكل غير دقيق، والإصلاح قادم دون موعد محدد.",
+      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-galaxy-watch-%d9%8a%d8%ac%d8%b9%d9%84-%d9%82%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%aa%d9%82%d9%84%d8%a8-%d9%86%d8%a8%d8%b6-%d8%a7%d9%84%d9%82%d9%84%d8%a8-%d8%ba%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T19:04:13Z"
+    },
+    {
+      "id": "f8a2252c6920a20c",
+      "title": "أسعار جديدة لنموذجي Gemini 3.8 Flash و3.6 Flash من 1 يناير 2027",
+      "summary": "حددت جوجل 31 ديسمبر 2026 موعدًا لنهاية السعر الترويجي لنموذجي Gemini 3.8 Flash و3.6 Flash، وبدءًا من 1 يناير 2027 يصبح سعر مليون رمز إدخال في الفئة القياسية 1.50 دولار بدلًا من 0.75، والإخراج 7.50 دولار بدلًا من 3.75…",
+      "url": "https://arabhardware.net/news/gemini-flash-api-price-2027",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T18:46:09Z"
+    },
     {
       "id": "34c9f6034f0eee03",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -118,6 +239,17 @@
       "published_at": "2026-12-31T18:04:20Z"
     },
     {
+      "id": "518540e3c029c530",
+      "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
+      "summary": "أوقفت دار الإفتاء المصرية مؤقتًا طرح الأسئلة في منصة حصين للفتوى بالذكاء الاصطناعي، بعد نحو يومين من إطلاقها، حتى يراجع علماء الدار وخبراء متخصصون الإجابات. وفقًا للبيان المنشور على موقع المنصة ، خصصت الدار \"فترة فحص…",
+      "url": "https://arabhardware.net/news/haseen-ai-questions-paused",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T17:46:39Z"
+    },
+    {
       "id": "b925e953c3a3ad1f",
       "title": "كيف توقف نافذة الكتابة مع Gemini في Google Docs وميزات Google الذكية؟",
       "summary": "خطوات بسيطة لإخفاء نافذة Gemini في Google Docs وتعطيل الميزات الذكية في Google Workspace من إعدادات Gmail، مع إضافة تخفيها في Chrome.",
@@ -138,6 +270,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-31T17:03:40Z"
+    },
+    {
+      "id": "f3fdbbe7333b1cb3",
+      "title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
+      "summary": "أتاح متجر Epic Games لعبة PAYDAY 3 مجانًا على الحاسب الشخصي بدءًا من 31 ديسمبر 2026، حيث يستمر العرض أسبوعًا كاملًا حتى 7 يناير 2027، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
+      "url": "https://arabhardware.net/news/payday-3-free-epic-games",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T16:45:48Z"
     },
     {
       "id": "8b20ad248256251e",
@@ -162,28 +305,6 @@
       "published_at": "2026-12-31T16:10:00Z"
     },
     {
-      "id": "ee0eb60f00faecab",
-      "title": "تسريب بيانات 8.9 مليون زائر من Vail Resorts بعد هجوم عصابة Inception",
-      "summary": "عصابة Inception تنشر بيانات مسروقة من Vail Resorts تضم 8.9 مليون بريد إلكتروني وأسماء وتواريخ ميلاد وبيانات جزئية لبطاقات الائتمان.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-8-9-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b2%d8%a7%d8%a6%d8%b1-%d9%85%d9%86-vail-resorts-%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%88%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T16:08:32Z"
-    },
-    {
-      "id": "8dd9cd28b68fb223",
-      "title": "تسريبات iPhone 20 Pro: زجاج يكسر الضوء ليخفي الحواف وقطعة MagSafe جديدة",
-      "summary": "تسريبان جديدان عن iPhone 20 Pro: زجاج منحنٍ يكسر الضوء ليخفي حواف الشاشة، وقطعة MagSafe مزعومة تجمع المغناطيس وملف الشحن وهوائي NFC.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-iphone-20-pro-%d8%b2%d8%ac%d8%a7%d8%ac-%d9%8a%d9%83%d8%b3%d8%b1-%d8%a7%d9%84%d8%b6%d9%88%d8%a1-%d9%84%d9%8a%d8%ae%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d9%88%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T16:04:32Z"
-    },
-    {
       "id": "dff3dab105f1bc8e",
       "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
       "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
@@ -193,28 +314,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-31T16:00:00Z"
-    },
-    {
-      "id": "26feb751be05c5d2",
-      "title": "انتهى زمن الفضول؟ فنانو الذكاء الاصطناعي على Spotify يفقدون ثلثي مستمعيهم",
-      "summary": "فنانو الذكاء الاصطناعي على Spotify خسروا نحو ثلثي مستمعيهم الشهريين في ستة أشهر، من 14.3 مليون إلى 4.9 مليون. ما الذي حدث؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%86%d8%aa%d9%87%d9%89-%d8%b2%d9%85%d9%86-%d8%a7%d9%84%d9%81%d8%b6%d9%88%d9%84%d8%9f-%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T15:09:33Z"
-    },
-    {
-      "id": "9a220ddeb3aaa204",
-      "title": "تغيير كلمة واحدة يقلب حكم كاشف Pangram من نص آلي بالكامل إلى بشري",
-      "summary": "تجربة على كاشف Pangram تُظهر أن استبدال كلمة واحدة أو حذف فاصلة يقلب الحكم من نص آلي 100% إلى نص بشري بالكامل.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d9%83%d9%84%d9%85%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d9%8a%d9%82%d9%84%d8%a8-%d8%ad%d9%83%d9%85-%d9%83%d8%a7%d8%b4%d9%81-pangram-%d9%85%d9%86-%d9%86%d8%b5-%d8%a2",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T14:07:38Z"
     },
     {
       "id": "80ac3a0cb7c982e1",
@@ -228,15 +327,59 @@
       "published_at": "2026-12-31T14:07:13Z"
     },
     {
-      "id": "20944bb7d73bf59f",
-      "title": "تحديثات Office على Mac قد تتوقف بعد 31 يناير.. وخطوة واحدة تحميك",
-      "summary": "مستخدمو Microsoft Office على Mac يحتاجون إلى AutoUpdate 4.87 قبل 31 يناير لتستمر التحديثات وإصلاحات الأمان. إليك السبب وطريقة التحقق.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-office-%d8%b9%d9%84%d9%89-mac-%d9%82%d8%af-%d8%aa%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d8%b9%d8%af-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%88%d8%ae%d8%b7%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
+      "id": "27d72eaafa1574b1",
+      "title": "الصين تشترط اختبار حماية خصوصية المحيطين بمستخدمي النظارات والساعات الذكية",
+      "summary": "تُلزم الصين الشركات بتقييم مخاطر وكلاء الذكاء الاصطناعي المثبّتين مسبقًا، وعرض بيانات الترخيص عند بيع الأجهزة عبر الإنترنت وتفعيلها.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
       "lang": "ar",
-      "published_at": "2026-12-31T14:03:57Z"
+      "published_at": "2026-12-31T13:47:09Z"
+    },
+    {
+      "id": "84cd4dd2e0181336",
+      "title": "«زوهو» تحذّر من طلبات دفع احتيالية بعد اختراق حسابَي موظّفَين ونسخ بيانات عملاء",
+      "summary": "نسخ المهاجم عناوين بريد وأرقام هواتف وتفاصيل مشتريات بعد خداع موظفَين. وتقول «زوهو» إن بيانات العملاء داخل تطبيقاتها وكلمات مرورهم بقيت آمنة.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d9%88%d9%87%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:54Z"
+    },
+    {
+      "id": "3b965af3771793be",
+      "title": "تحقيق لرويترز يكشف كيف تؤمّن مصانع الرقاقات الصينية قطع الغيار النادرة",
+      "summary": "تحتاج مصانع صينية إلى مهندسين داخل البلاد لخدمة معدات مستوردة، فيما تفكّك شركة صيانة محلية آلات مستعملة للحصول على قطع نادرة.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d9%85%d8%b9%d8%af%d8%a7%d8%aa-%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:32Z"
+    },
+    {
+      "id": "d1931aef61313412",
+      "title": "أنثروبيك تعلن صدّ محاولات اختراق وتضع الأمن أولًا ولو تباطأ تطوير نماذجها",
+      "summary": "قال داريو أمودي إن أنثروبيك تنقل موظفين من فرق تطوير النماذج إلى الأمن، وتؤيد ربط موارد الحوسبة المتاحة للأبحاث بمعايير الحماية.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:05Z"
+    },
+    {
+      "id": "b7054ffde4cc0958",
+      "title": "واشنطن تسرّع الانتقال إلى التشفير ما بعد الكمي.. ما الذي يتغيّر في 2028؟",
+      "summary": "تتيح المعايير الأمريكية التحقّق من توقيعات قديمة بعد نهاية 2027 حتى حين يتوقّف اعتماد التقنية نفسها لإنشاء توقيعات جديدة. وتشمل الخطة مراحل تمتد حتى 2032.",
+      "url": "https://aitnews.com/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:45:40Z"
     },
     {
       "id": "2bc94fea4db6932c",
@@ -248,17 +391,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T13:15:00Z"
-    },
-    {
-      "id": "f40338709deed812",
-      "title": "وكلاء الذكاء الاصطناعي يدخلون صالات السيارات.. مفاوض لا يتعب ولا يقبل الرسوم الغامضة",
-      "summary": "مشترو السيارات في أمريكا يستعينون بوكلاء ذكاء اصطناعي مثل CarEdge للتفاوض مع الوكالات، والتجار يواجهون مفاوضاً لا يمكن إرهاقه.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d8%ae%d9%84%d9%88%d9%86-%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:07:18Z"
     },
     {
       "id": "f16215f14f131130",
@@ -470,39 +602,6 @@
       "published_at": "2026-12-31T08:12:10Z"
     },
     {
-      "id": "744c845bb52fee61",
-      "title": "مستخدم يعيد تفعيل الأنوية المعطلة في نسخة TU106 من كارت GTX 1650!",
-      "summary": "أعلن أحد مستخدمي GitHub نجاحه في إعادة تفعيل الأنوية المعطلة في كارت GeForce GTX 1650، وذلك باستخدام أداة nv-uefi-unlocker المجانية. ولكن النتيجة تخص نسخة واحدة فقط من GTX 1650، وهي المبنية على شريحة TU106، ولا تنطبق…",
-      "url": "https://arabhardware.net/news/gtx-1650-tu106-disabled-cores-unlock",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T06:19:27Z"
-    },
-    {
-      "id": "b94310a5893e8625",
-      "title": "تقرير: كود مرتبط باختراق آيفون داخل أكثر من 2000 موقع | حدّث هاتفك الآن!",
-      "summary": "كشفت شركة الأمن السيبراني ReconX يوم 30 ديسمبر 2026 عن وجود برمجيات لاختراق هواتف آيفون ، أو نص برمجي يقود إليها، في أكثر من 2000 موقع. وتستهدف هذه البرمجيات أساسًا إصدارات iOS القديمة. وتوضح ReconX أن أكثر من 500 من…",
-      "url": "https://arabhardware.net/news/iphone-darksword-infected-websites",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T04:49:05Z"
-    },
-    {
-      "id": "de0734c5eec67a47",
-      "title": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
-      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 30 ديسمبر ثغرة في VMware vCenter إلى قائمتها للثغرات المستغلة ، ويتطلب استغلالها صلاحيات المسؤول والوصول إلى vCenter عبر الشبكة. والإصلاح متوفر من Broadcom. تحمل الثغرة…",
-      "url": "https://arabhardware.net/news/vmware-vcenter-exploited-cve-2026-149566",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T03:17:53Z"
-    },
-    {
       "id": "0e0505faf8fbf27d",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
@@ -523,6 +622,39 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T21:07:58Z"
+    },
+    {
+      "id": "62c283415ae28865",
+      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
+      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
+      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:30:59Z"
+    },
+    {
+      "id": "83a704e98501b669",
+      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
+      "summary": "تطابق سقف التمويل وموعد انتهاء السحب في إفصاحي أوراكل وبرودكوم، فيما نسب «ذا إنفورميشن» إلى مصدرين أن القرض مخصّص لشراء رقاقات «هالابينو».",
+      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:30:09Z"
+    },
+    {
+      "id": "74436c4b9857a7d1",
+      "title": "فرنسا تشتبه في جهة واحدة وراء أربع هجمات إلكترونية على مواقع حكومية",
+      "summary": "أقرّت الجمعية الوطنية باحتمال انكشاف بيانات بعض زوّارها، وعلّقت فرنسا خدمات الوثائق الرسمية والضرائب عبر الإنترنت احترازيًا.",
+      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:22:27Z"
     },
     {
       "id": "19f2a28bc9722f06",
@@ -613,17 +745,6 @@
       "published_at": "2026-12-30T15:23:46Z"
     },
     {
-      "id": "4516f115a1d50ca0",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what…",
-      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-30T15:00:00Z"
-    },
-    {
       "id": "db46be93d487f006",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
@@ -677,17 +798,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T12:00:04Z"
-    },
-    {
-      "id": "d3cf9ec9b0150a49",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T12:00:00Z"
     },
     {
       "id": "3475446aa9fd384b",
