@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:44:43Z",
+  "generated_at": "2026-12-31T12:44:15Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,237 @@
     }
   ],
   "items": [
+    {
+      "id": "2f0274a4637ccffe",
+      "title": "تنظيم الاتصالات في مصر: لا قرار بحجب لعبة GTA 6 حتى الآن",
+      "summary": "لم يصدر حتى الآن أي قرار بحجب لعبة GTA 6 في مصر، وفقًا لما نقله اليوم السابع يوم 30 ديسمبر 2026 عن المهندس محمد إبراهيم، نائب رئيس الجهاز القومي لتنظيم الاتصالات والمتحدث الرسمي باسمه. وفي مساء اليوم نفسه، قال إبراهيم…",
+      "url": "https://arabhardware.net/news/egypt-gta-6-no-block-decision",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T12:36:32Z"
+    },
+    {
+      "id": "df69de762e91eb7e",
+      "title": "Apple وOpenAI تستعدان لعام أجهزة الذكاء الاصطناعي في 2027: نظارات وسماعات ومكبر صوت",
+      "summary": "نظارات Apple الذكية وسماعات AirPods بكاميرات ومكبر صوت OpenAI من تصميم جوني آيف.. ما الذي ينتظرنا من أجهزة الذكاء الاصطناعي في 2027؟",
+      "url": "https://www.arageek.com/tech/apple-%d9%88openai-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d9%86-%d9%84%d8%b9%d8%a7%d9%85-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T12:07:20Z"
+    },
+    {
+      "id": "4284de753d9c9444",
+      "title": "زر التعديل يختفي من ChatGPT لدى بعض المستخدمين بعد دمج وضعي Chat وWork",
+      "summary": "بعض مستخدمي ChatGPT لم يعودوا يجدون زر تعديل الرسائل بعد دمج وضعي Chat وWork، وOpenAI تقر بالمشكلة دون موعد للإصلاح.",
+      "url": "https://www.arageek.com/tech/%d8%b2%d8%b1-%d8%a7%d9%84%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d9%8a%d8%ae%d8%aa%d9%81%d9%8a-%d9%85%d9%86-chatgpt-%d9%84%d8%af%d9%89-%d8%a8%d8%b9%d8%b6-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T12:03:53Z"
+    },
+    {
+      "id": "226862c55de02efa",
+      "title": "The best cars Ars Technica drove in 2026",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2026-12-31T12:00:03Z"
+    },
+    {
+      "id": "8e8e017239b58ca8",
+      "title": "6 App Settings I Changed for a Better New Year",
+      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T12:00:00Z"
+    },
+    {
+      "id": "3e3a8f10fb6836ad",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the…",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-31T12:00:00Z"
+    },
+    {
+      "id": "c6e810f02b94ead2",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three…",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-31T12:00:00Z"
+    },
+    {
+      "id": "4a6c49268c8a714c",
+      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+      "url": "https://www.wired.com/story/best-air-purifiers",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T11:30:00Z"
+    },
+    {
+      "id": "2aca666282fd6903",
+      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+      "url": "https://www.wired.com/review/razer-basilisk-v4-pro",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T11:30:00Z"
+    },
+    {
+      "id": "be1e6d2ea384b753",
+      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T11:15:00Z"
+    },
+    {
+      "id": "d4d6e90faa8eac50",
+      "title": "باحث يكشف أداة تتبّع في Claude Desktop ترسل عناوين المحادثات إلى Sift Science",
+      "summary": "باحث أمني يقول إن تطبيق Claude Desktop أرسل عناوين المحادثات وبيانات الجهاز إلى Sift Science عبر نطاق يحمل اسم Anthropic.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%af%d8%a7%d8%a9-%d8%aa%d8%aa%d8%a8%d9%91%d8%b9-%d9%81%d9%8a-claude-desktop-%d8%aa%d8%b1%d8%b3%d9%84-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T11:08:25Z"
+    },
+    {
+      "id": "cb8bbbb847ff5946",
+      "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
+      "summary": "رفع مستخدمان في الولايات المتحدة يوم 30 ديسمبر 2026 دعوى قضائية جماعية مقترحة ضد شركة أنثروبيك أمام المحكمة الفيدرالية للمنطقة الشمالية من كاليفورنيا، يتهمان فيها الشركة بفحص حواسيب مستخدمين لتطبيق Claude Desktop دون…",
+      "url": "https://arabhardware.net/news/anthropic-claude-desktop-lawsuit",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T11:06:22Z"
+    },
+    {
+      "id": "86fb9f3bb9397405",
+      "title": "Gemini Live قد ينفذ أوامرك داخل تطبيقات Android وأنت تشاهده على الشاشة",
+      "summary": "شيفرة جديدة في تطبيق Google تكشف أن Gemini Live قد يتحكم قريباً في التطبيق المفتوح على هاتف Android بالأوامر الصوتية أثناء المحادثة.",
+      "url": "https://www.arageek.com/tech/gemini-live-%d9%82%d8%af-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%88%d8%a7%d9%85%d8%b1%d9%83-%d8%af%d8%a7%d8%ae%d9%84-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-android-%d9%88%d8%a3%d9%86%d8%aa-%d8%aa%d8%b4",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T11:03:40Z"
+    },
+    {
+      "id": "b26006f59d6023f1",
+      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T11:00:00Z"
+    },
+    {
+      "id": "003ea397dcc22f30",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T11:00:00Z"
+    },
+    {
+      "id": "f78aa9382dc509f9",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T10:30:00Z"
+    },
+    {
+      "id": "f45537baa6e5ddf6",
+      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "url": "https://www.wired.com/gallery/best-travel-cameras",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T10:15:00Z"
+    },
+    {
+      "id": "b85979b1c48856d4",
+      "title": "مكالمة Teams بوجه مرشده القديم.. كيف خدع محتالون رئيساً تنفيذياً وسرقوا كلمة مروره",
+      "summary": "محتالون بثوا تسجيلاً لمرشد قديم في مكالمة Microsoft Teams صامتة، ثم أقنعوا رئيساً تنفيذياً بتثبيت تحديث مزيف عبر Telegram.",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%83%d8%a7%d9%84%d9%85%d8%a9-teams-%d8%a8%d9%88%d8%ac%d9%87-%d9%85%d8%b1%d8%b4%d8%af%d9%87-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85-%d9%83%d9%8a%d9%81-%d8%ae%d8%af%d8%b9-%d9%85%d8%ad%d8%aa%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T10:07:32Z"
+    },
+    {
+      "id": "ceaf7b3662ddf271",
+      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T10:01:00Z"
+    },
+    {
+      "id": "544e28a1cd10760b",
+      "title": "The QR Code Backlash Is Back",
+      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2026-12-31T10:00:00Z"
+    },
+    {
+      "id": "69942b2077478258",
+      "title": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
+      "summary": "خبر صحفي- أعلن مشروع Ladybird عن توفر متصفحه المستقل على ويندوز لأول مرة يوم الأربعاء 30 ديسمبر 2026، وذلك في نسخة ألفا تحمل رقم 2026.53.0 وتعمل على الحواسيب بمعمارية x64 فقط في الوقت الحالي. لم تكن نسخة ويندوز مقررة…",
+      "url": "https://arabhardware.net/news/ladybird-browser-windows-alpha",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T09:42:41Z"
+    },
     {
       "id": "ed733ac35801e221",
       "title": "1.2 تريليون دولار في 2027: خمس شركات تقنية قد تنفق أكثر من بقية S&P 500",
@@ -184,17 +415,6 @@
       "published_at": "2026-12-31T01:47:21Z"
     },
     {
-      "id": "b484e3c6e416e3ad",
-      "title": "القضاء الأمريكي يرفض وقف قانون كاليفورنيا لحماية من هم دون 16 عاماً من إدمان المنصات",
-      "summary": "قاضٍ فيدرالي يرفض طلب Google وMeta وTikTok وقف قانون كاليفورنيا AB 1709 الذي يحد من ميزات الإدمان للأطفال دون 16 عاماً.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d9%88%d9%82%d9%81-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%83%d8%a7%d9%84%d9%8a%d9%81%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T00:08:25Z"
-    },
-    {
       "id": "0e0505faf8fbf27d",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
@@ -217,39 +437,6 @@
       "published_at": "2026-12-30T22:35:25Z"
     },
     {
-      "id": "c13b0160ca437713",
-      "title": "Qwen-Image-3.5 من Alibaba: تعديل الصور مئة مرة دون أن تضيع التفاصيل",
-      "summary": "أطلقت Alibaba نموذج Qwen-Image-3.5 لتوليد الصور وتعديلها، مع حفاظ على التفاصيل عبر أكثر من 100 تعديل متتالٍ ودعم الكتابة بالعربية داخل الصور.",
-      "url": "https://www.arageek.com/tech/qwen-image-3-5-%d9%85%d9%86-alibaba-%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%85%d8%a6%d8%a9-%d9%85%d8%b1%d8%a9-%d8%af%d9%88%d9%86-%d8%a3%d9%86-%d8%aa%d8%b6%d9%8a%d8%b9-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T22:09:07Z"
-    },
-    {
-      "id": "46475904cbaa4468",
-      "title": "تقارير: سامسونغ تكشف سلسلة Galaxy S27 في 17 فبراير بأربعة هواتف",
-      "summary": "تشير تقارير إلى أن حدث Galaxy Unpacked لكشف سلسلة Galaxy S27 سيقام في 17 فبراير، مع هاتف رابع جديد هو Galaxy S27 Pro.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d9%83%d8%b4%d9%81-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-galaxy-s27-%d9%81%d9%8a-17-%d9%81%d8%a8%d8%b1%d8%a7%d9%8a%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T22:04:08Z"
-    },
-    {
-      "id": "6b9b6686c7835637",
-      "title": "قانون الأسواق الرقمية الأوروبي يمنح Firefox أكثر من 8 ملايين مستخدم جديد",
-      "summary": "رئيس Mozilla يكشف أن Firefox كسب أكثر من 8 ملايين مستخدم بفضل شاشات اختيار المتصفح الأوروبية، وخسر مليوناً بسبب رسالة Edge في Windows 11.",
-      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%85%d9%86%d8%ad-firefox",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T21:08:29Z"
-    },
-    {
       "id": "eb5f030f32ffc832",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -259,17 +446,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T21:07:58Z"
-    },
-    {
-      "id": "538c1463f901dfe2",
-      "title": "ثلاث ميزات منتظرة في iOS 28 بحسب التسريبات: تعدد مهام جديد وإشعارات مختلفة وSiri أذكى",
-      "summary": "تسريبات مبكرة عن iOS 28: آبل تعيد التفكير في تعدد المهام وتغيّر مركز الإشعارات وتحوّل Siri إلى وكيل ينجز المهام نيابة عنك.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d9%84%d8%a7%d8%ab-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa-%d9%85%d9%86%d8%aa%d8%b8%d8%b1%d8%a9-%d9%81%d9%8a-ios-28-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%a7%d9%84%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T21:03:59Z"
     },
     {
       "id": "62c283415ae28865",
@@ -371,17 +547,6 @@
       "published_at": "2026-12-30T18:25:25Z"
     },
     {
-      "id": "677a90eff7f3f2f2",
-      "title": "تسوية تجعل 90 دقيقة حدًا يوميًا افتراضيًا لمراهقي سناب شات في أمريكا",
-      "summary": "وافقت شركة Snap المالكة لتطبيق سناب شات على تسوية مع 38 مدعيًا عامًا في الولايات المتحدة ، تفرض على حسابات المراهقين بين 13 و17 عامًا حدًا يوميًا افتراضيًا مدته 90 دقيقة، مع تقييد الاستخدام ليلًا. أعلن مكتب المدعي العام…",
-      "url": "https://arabhardware.net/news/snapchat-teen-limits-settlement",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T18:01:06Z"
-    },
-    {
       "id": "f356e9c9ed6aded3",
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
@@ -393,17 +558,6 @@
       "published_at": "2026-12-30T17:05:00Z"
     },
     {
-      "id": "e6d7587ee8287dd5",
-      "title": "لعبة Another Crab's Treasure مجانًا على Epic Games Store حتى 31 ديسمبر",
-      "summary": "أتاح متجر Epic Games لعبة Another Crab's Treasure مجانًا لمدة 24 ساعة، بدءًا من الساعة 6 مساءً بتوقيت القاهرة يوم 30 ديسمبر 2026، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم الخميس…",
-      "url": "https://arabhardware.net/news/another-crabs-treasure-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T17:00:26Z"
-    },
-    {
       "id": "abb9696488cc3fd7",
       "title": "Geothermal promises to start reshaping the grid in 2027",
       "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
@@ -413,17 +567,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-30T16:45:00Z"
-    },
-    {
-      "id": "d2fdcbb12f04b2ee",
-      "title": "Ubiquiti تصلح 10 ثغرات في UniFi OS بينها 3 حرجة | حدّث جهازك الآن!",
-      "summary": "كشفت شركة Ubiquiti يوم 30 ديسمبر، في نشرتها الأمنية رقم 075 ، عن 10 ثغرات أمنية أصلحتها في نظام UniFi OS، بينها 3 ثغرات حرجة. عند توفر شروط معينة، قد يستغل مهاجم لديه وصول إلى الشبكة إحدى الثغرات الحرجة لتجاوز المصادقة…",
-      "url": "https://arabhardware.net/news/ubiquiti-unifi-os-critical-flaws",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T16:43:04Z"
     },
     {
       "id": "7ecdc5aed4902d32",
@@ -558,28 +701,6 @@
       "published_at": "2026-12-30T12:00:00Z"
     },
     {
-      "id": "cde1df7aced50cd3",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T11:30:00Z"
-    },
-    {
-      "id": "427056a31cc90b49",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T11:30:00Z"
-    },
-    {
       "id": "2f6b552ac441a5c0",
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
@@ -589,61 +710,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T11:00:48Z"
-    },
-    {
-      "id": "e45b197c5e11aba4",
-      "title": "The Year That MAHA Crashed and Burned",
-      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T11:00:00Z"
-    },
-    {
-      "id": "101f373eec4a6cc9",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T11:00:00Z"
-    },
-    {
-      "id": "f34f5017fb69b66d",
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "url": "https://www.wired.com/review/focal-diva-mezza-utopia",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T11:00:00Z"
-    },
-    {
-      "id": "67435577ea1f1dbc",
-      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T10:30:00Z"
-    },
-    {
-      "id": "7582c0e5bfa6f4c5",
-      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-30T10:00:00Z"
     },
     {
       "id": "307960b2b7004a75",
@@ -657,17 +723,6 @@
       "published_at": "2026-12-30T00:02:26Z"
     },
     {
-      "id": "a63c5f59bbb5bad8",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas…",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T23:24:45Z"
-    },
-    {
       "id": "38c697830291ac26",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -677,17 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-29T23:23:56Z"
-    },
-    {
-      "id": "24f263f28eafc622",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T22:44:41Z"
     },
     {
       "id": "3475446aa9fd384b",
@@ -789,39 +833,6 @@
       "published_at": "2026-12-29T12:00:15Z"
     },
     {
-      "id": "e401ab6a0ce504ae",
-      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T12:00:00Z"
-    },
-    {
-      "id": "eb1bea319db9da05",
-      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
-      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T12:00:00Z"
-    },
-    {
-      "id": "ee6dc0a23f4276c6",
-      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
-      "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-29T11:30:00Z"
-    },
-    {
       "id": "9f47467b07da427d",
       "title": "Trump's attempts to prop up coal aren't working",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-28T21:06:04Z"
-    },
-    {
-      "id": "3b483c9d0e744e98",
-      "title": "Scientists turned fish cells into lasers",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-28T19:35:02Z"
     }
   ]
 }
