@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:40:16Z",
+  "generated_at": "2026-12-31T18:37:01Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,127 @@
   ],
   "items": [
     {
+      "id": "34c9f6034f0eee03",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-31T18:30:00Z"
+    },
+    {
+      "id": "382131b26924c478",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-31T18:13:23Z"
+    },
+    {
+      "id": "94bbfcda1a4da528",
+      "title": "وكيلك الذكي في حسابك البنكي: ما الذي يجب أن تعرفه قبل أن تمنحه أموالك",
+      "summary": "وكلاء الذكاء الاصطناعي الشخصيون مثل Muse من Meta ينتشرون، لكن بنوكاً كبرى تقيّد دخولهم وبعضها يحمّل العميل أخطاءهم. إليك المخاطر.",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-%d9%81%d9%8a-%d8%ad%d8%b3%d8%a7%d8%a8%d9%83-%d8%a7%d9%84%d8%a8%d9%86%d9%83%d9%8a-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ac%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T18:08:01Z"
+    },
+    {
+      "id": "96b03cf3b21a29a9",
+      "title": "ثغرة جديدة تهدد 350 مليون iPhone لم تُحدَّث.. والهجوم لا يحتاج إلى نقرة",
+      "summary": "باحثون يحذرون من شيفرة خبيثة تستهدف iPhone عبر مواقع مخترقة وقد تسرق بيانات الدخول، والحل في تحديث iOS 27.3 أو أحدث.",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d9%87%d8%af%d8%af-350-%d9%85%d9%84%d9%8a%d9%88%d9%86-iphone-%d9%84%d9%85-%d8%aa%d9%8f%d8%ad%d8%af%d9%8e%d9%91%d8%ab-%d9%88%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T18:04:20Z"
+    },
+    {
+      "id": "b925e953c3a3ad1f",
+      "title": "كيف توقف نافذة الكتابة مع Gemini في Google Docs وميزات Google الذكية؟",
+      "summary": "خطوات بسيطة لإخفاء نافذة Gemini في Google Docs وتعطيل الميزات الذكية في Google Workspace من إعدادات Gmail، مع إضافة تخفيها في Chrome.",
+      "url": "https://www.arageek.com/tech/%d9%83%d9%8a%d9%81-%d8%aa%d9%88%d9%82%d9%81-%d9%86%d8%a7%d9%81%d8%b0%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d9%85%d8%b9-gemini-%d9%81%d9%8a-google-docs-%d9%88%d9%85%d9%8a%d8%b2%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T17:07:59Z"
+    },
+    {
+      "id": "11d600e20ced3686",
+      "title": "Gmail على Android يعيد ترتيب إعداداته في 6 أقسام واضحة بتصميم جديد",
+      "summary": "غوغل تنشر تصميماً جديداً لإعدادات Gmail على Android يقسمها إلى 6 أقسام واضحة. ما الذي تغير، وأين تجد خياراتك الآن؟",
+      "url": "https://www.arageek.com/tech/gmail-%d8%b9%d9%84%d9%89-android-%d9%8a%d8%b9%d9%8a%d8%af-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a5%d8%b9%d8%af%d8%a7%d8%af%d8%a7%d8%aa%d9%87-%d9%81%d9%8a-6-%d8%a3%d9%82%d8%b3%d8%a7%d9%85-%d9%88%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T17:03:40Z"
+    },
+    {
+      "id": "8b20ad248256251e",
+      "title": "دليل اختيار لابتوب ROG في موسم الأعياد | من RTX 5050 حتى RTX 5090",
+      "summary": "هذا المقال برعاية ASUS ROG Powered By GeForce RTX 50 Series . يأتي موسم الأعياد كل عام ومعه السؤال نفسه: أي لابتوب ROG يستحق ميزانيتك؟ ومع وصول كروت NVIDIA GeForce RTX 50 إلى أجهزة ASUS ROG Powered By GeForce RTX 50…",
+      "url": "https://arabhardware.net/articles/rog-laptops-holiday-buying-guide-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T16:14:59Z"
+    },
+    {
+      "id": "f6cbd15ca35f112e",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-31T16:10:00Z"
+    },
+    {
+      "id": "ee0eb60f00faecab",
+      "title": "تسريب بيانات 8.9 مليون زائر من Vail Resorts بعد هجوم عصابة Inception",
+      "summary": "عصابة Inception تنشر بيانات مسروقة من Vail Resorts تضم 8.9 مليون بريد إلكتروني وأسماء وتواريخ ميلاد وبيانات جزئية لبطاقات الائتمان.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-8-9-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b2%d8%a7%d8%a6%d8%b1-%d9%85%d9%86-vail-resorts-%d8%a8%d8%b9%d8%af-%d9%87%d8%ac%d9%88%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T16:08:32Z"
+    },
+    {
+      "id": "8dd9cd28b68fb223",
+      "title": "تسريبات iPhone 20 Pro: زجاج يكسر الضوء ليخفي الحواف وقطعة MagSafe جديدة",
+      "summary": "تسريبان جديدان عن iPhone 20 Pro: زجاج منحنٍ يكسر الضوء ليخفي حواف الشاشة، وقطعة MagSafe مزعومة تجمع المغناطيس وملف الشحن وهوائي NFC.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-iphone-20-pro-%d8%b2%d8%ac%d8%a7%d8%ac-%d9%8a%d9%83%d8%b3%d8%b1-%d8%a7%d9%84%d8%b6%d9%88%d8%a1-%d9%84%d9%8a%d8%ae%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d9%88%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T16:04:32Z"
+    },
+    {
+      "id": "dff3dab105f1bc8e",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2026-12-31T16:00:00Z"
+    },
+    {
       "id": "26feb751be05c5d2",
       "title": "انتهى زمن الفضول؟ فنانو الذكاء الاصطناعي على Spotify يفقدون ثلثي مستمعيهم",
       "summary": "فنانو الذكاء الاصطناعي على Spotify خسروا نحو ثلثي مستمعيهم الشهريين في ستة أشهر، من 14.3 مليون إلى 4.9 مليون. ما الذي حدث؟",
@@ -126,7 +247,7 @@
       "source": "Arab Hardware",
       "source_ar": "عرب هاردوير",
       "lang": "ar",
-      "published_at": "2026-12-31T13:15:37Z"
+      "published_at": "2026-12-31T13:15:00Z"
     },
     {
       "id": "f40338709deed812",
@@ -171,28 +292,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T12:36:32Z"
-    },
-    {
-      "id": "df69de762e91eb7e",
-      "title": "Apple وOpenAI تستعدان لعام أجهزة الذكاء الاصطناعي في 2027: نظارات وسماعات ومكبر صوت",
-      "summary": "نظارات Apple الذكية وسماعات AirPods بكاميرات ومكبر صوت OpenAI من تصميم جوني آيف.. ما الذي ينتظرنا من أجهزة الذكاء الاصطناعي في 2027؟",
-      "url": "https://www.arageek.com/tech/apple-%d9%88openai-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d9%86-%d9%84%d8%b9%d8%a7%d9%85-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T12:07:20Z"
-    },
-    {
-      "id": "4284de753d9c9444",
-      "title": "زر التعديل يختفي من ChatGPT لدى بعض المستخدمين بعد دمج وضعي Chat وWork",
-      "summary": "بعض مستخدمي ChatGPT لم يعودوا يجدون زر تعديل الرسائل بعد دمج وضعي Chat وWork، وOpenAI تقر بالمشكلة دون موعد للإصلاح.",
-      "url": "https://www.arageek.com/tech/%d8%b2%d8%b1-%d8%a7%d9%84%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d9%8a%d8%ae%d8%aa%d9%81%d9%8a-%d9%85%d9%86-chatgpt-%d9%84%d8%af%d9%89-%d8%a8%d8%b9%d8%b6-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T12:03:53Z"
     },
     {
       "id": "226862c55de02efa",
@@ -272,17 +371,6 @@
       "published_at": "2026-12-31T11:15:00Z"
     },
     {
-      "id": "d4d6e90faa8eac50",
-      "title": "باحث يكشف أداة تتبّع في Claude Desktop ترسل عناوين المحادثات إلى Sift Science",
-      "summary": "باحث أمني يقول إن تطبيق Claude Desktop أرسل عناوين المحادثات وبيانات الجهاز إلى Sift Science عبر نطاق يحمل اسم Anthropic.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%af%d8%a7%d8%a9-%d8%aa%d8%aa%d8%a8%d9%91%d8%b9-%d9%81%d9%8a-claude-desktop-%d8%aa%d8%b1%d8%b3%d9%84-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T11:08:25Z"
-    },
-    {
       "id": "cb8bbbb847ff5946",
       "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
       "summary": "رفع مستخدمان في الولايات المتحدة يوم 30 ديسمبر 2026 دعوى قضائية جماعية مقترحة ضد شركة أنثروبيك أمام المحكمة الفيدرالية للمنطقة الشمالية من كاليفورنيا، يتهمان فيها الشركة بفحص حواسيب مستخدمين لتطبيق Claude Desktop دون…",
@@ -292,17 +380,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T11:06:22Z"
-    },
-    {
-      "id": "86fb9f3bb9397405",
-      "title": "Gemini Live قد ينفذ أوامرك داخل تطبيقات Android وأنت تشاهده على الشاشة",
-      "summary": "شيفرة جديدة في تطبيق Google تكشف أن Gemini Live قد يتحكم قريباً في التطبيق المفتوح على هاتف Android بالأوامر الصوتية أثناء المحادثة.",
-      "url": "https://www.arageek.com/tech/gemini-live-%d9%82%d8%af-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%88%d8%a7%d9%85%d8%b1%d9%83-%d8%af%d8%a7%d8%ae%d9%84-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-android-%d9%88%d8%a3%d9%86%d8%aa-%d8%aa%d8%b4",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T11:03:40Z"
     },
     {
       "id": "b26006f59d6023f1",
@@ -349,17 +426,6 @@
       "published_at": "2026-12-31T10:15:00Z"
     },
     {
-      "id": "b85979b1c48856d4",
-      "title": "مكالمة Teams بوجه مرشده القديم.. كيف خدع محتالون رئيساً تنفيذياً وسرقوا كلمة مروره",
-      "summary": "محتالون بثوا تسجيلاً لمرشد قديم في مكالمة Microsoft Teams صامتة، ثم أقنعوا رئيساً تنفيذياً بتثبيت تحديث مزيف عبر Telegram.",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%83%d8%a7%d9%84%d9%85%d8%a9-teams-%d8%a8%d9%88%d8%ac%d9%87-%d9%85%d8%b1%d8%b4%d8%af%d9%87-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85-%d9%83%d9%8a%d9%81-%d8%ae%d8%af%d8%b9-%d9%85%d8%ad%d8%aa%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T10:07:32Z"
-    },
-    {
       "id": "ceaf7b3662ddf271",
       "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
       "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
@@ -391,17 +457,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T09:42:41Z"
-    },
-    {
-      "id": "ed733ac35801e221",
-      "title": "1.2 تريليون دولار في 2027: خمس شركات تقنية قد تنفق أكثر من بقية S&P 500",
-      "summary": "تقديرات المحللين: إنفاق Amazon وAlphabet وMeta وMicrosoft وOracle الرأسمالي قد يبلغ 1.2 تريليون دولار في 2027، معظمه لمراكز بيانات الذكاء الاصطناعي.",
-      "url": "https://www.arageek.com/tech/1-2-%d8%aa%d8%b1%d9%8a%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-2027-%d8%ae%d9%85%d8%b3-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%82%d8%af-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T09:08:58Z"
     },
     {
       "id": "5f88c9a702389f87",
@@ -446,17 +501,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T03:17:53Z"
-    },
-    {
-      "id": "a51992696cc0a962",
-      "title": "أمريكا تحدد خوارزميات التشفير المطلوب استبدالها أولًا | مواعيد جديدة",
-      "summary": "أصدرت خمس جهات أمريكية، منها وكالة الأمن القومي NSA والمعهد الوطني للمعايير والتكنولوجيا NIST، بيانًا مشتركًا في 30 ديسمبر 2026 يحدد الخوارزميات ذات الأولوية في الانتقال إلى التشفير المقاوم للحوسبة الكمية. يأتي ذلك…",
-      "url": "https://arabhardware.net/news/nist-post-quantum-migration-priorities",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T01:47:21Z"
     },
     {
       "id": "0e0505faf8fbf27d",
@@ -646,28 +690,6 @@
       "published_at": "2026-12-30T12:00:00Z"
     },
     {
-      "id": "307960b2b7004a75",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-30T00:02:26Z"
-    },
-    {
-      "id": "38c697830291ac26",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-29T23:23:56Z"
-    },
-    {
       "id": "3475446aa9fd384b",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -677,28 +699,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T20:41:40Z"
-    },
-    {
-      "id": "05ae997afa853400",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-29T20:15:00Z"
-    },
-    {
-      "id": "81ccd875881b567f",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring…",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-29T19:44:30Z"
     },
     {
       "id": "895c9011676b7e25",
