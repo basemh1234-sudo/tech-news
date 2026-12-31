@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:31:55Z",
+  "generated_at": "2026-12-31T00:38:26Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,61 @@
     }
   ],
   "items": [
+    {
+      "id": "b484e3c6e416e3ad",
+      "title": "القضاء الأمريكي يرفض وقف قانون كاليفورنيا لحماية من هم دون 16 عاماً من إدمان المنصات",
+      "summary": "قاضٍ فيدرالي يرفض طلب Google وMeta وTikTok وقف قانون كاليفورنيا AB 1709 الذي يحد من ميزات الإدمان للأطفال دون 16 عاماً.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d9%88%d9%82%d9%81-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%83%d8%a7%d9%84%d9%8a%d9%81%d9%88",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T00:08:25Z"
+    },
+    {
+      "id": "0e0505faf8fbf27d",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2026-12-30T22:59:07Z"
+    },
+    {
+      "id": "994b2be059473fde",
+      "title": "المحكمة العليا الصينية ترفض اعتبار الذكاء الاصطناعي مخترعًا",
+      "summary": "أعلنت محكمة الملكية الفكرية التابعة للمحكمة الشعبية العليا في الصين، يوم 30 ديسمبر 2026، عن حكم نهائي يقضي بأن نظام الذكاء الاصطناعي لا يمكن اعتباره مخترعًا وفق قانون البراءات الصيني. ورفضت المحكمة بذلك، في القضية رقم…",
+      "url": "https://arabhardware.net/news/china-supreme-court-ai-inventor-dabus",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-30T22:35:25Z"
+    },
+    {
+      "id": "c13b0160ca437713",
+      "title": "Qwen-Image-3.5 من Alibaba: تعديل الصور مئة مرة دون أن تضيع التفاصيل",
+      "summary": "أطلقت Alibaba نموذج Qwen-Image-3.5 لتوليد الصور وتعديلها، مع حفاظ على التفاصيل عبر أكثر من 100 تعديل متتالٍ ودعم الكتابة بالعربية داخل الصور.",
+      "url": "https://www.arageek.com/tech/qwen-image-3-5-%d9%85%d9%86-alibaba-%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%85%d8%a6%d8%a9-%d9%85%d8%b1%d8%a9-%d8%af%d9%88%d9%86-%d8%a3%d9%86-%d8%aa%d8%b6%d9%8a%d8%b9-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T22:09:07Z"
+    },
+    {
+      "id": "46475904cbaa4468",
+      "title": "تقارير: سامسونغ تكشف سلسلة Galaxy S27 في 17 فبراير بأربعة هواتف",
+      "summary": "تشير تقارير إلى أن حدث Galaxy Unpacked لكشف سلسلة Galaxy S27 سيقام في 17 فبراير، مع هاتف رابع جديد هو Galaxy S27 Pro.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d9%83%d8%b4%d9%81-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-galaxy-s27-%d9%81%d9%8a-17-%d9%81%d8%a8%d8%b1%d8%a7%d9%8a%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-30T22:04:08Z"
+    },
     {
       "id": "6b9b6686c7835637",
       "title": "قانون الأسواق الرقمية الأوروبي يمنح Firefox أكثر من 8 ملايين مستخدم جديد",
@@ -261,17 +316,6 @@
       "published_at": "2026-12-30T18:07:34Z"
     },
     {
-      "id": "9e1717c19345d393",
-      "title": "بعد تحديث One UI 9 Watch.. شكاوى من تراجع قراءات HRV على ساعات Galaxy Watch إلى النصف",
-      "summary": "مستخدمو Galaxy Watch يشكون من تراجع قراءات تقلب معدل ضربات القلب الليلية إلى النصف تقريباً بعد تحديث One UI 9 Watch، وسامسونغ لم تشرح السبب بعد.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-watch-%d8%b4%d9%83%d8%a7%d9%88%d9%89-%d9%85%d9%86-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d9%82%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-hrv-%d8%b9%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T18:04:53Z"
-    },
-    {
       "id": "677a90eff7f3f2f2",
       "title": "تسوية تجعل 90 دقيقة حدًا يوميًا افتراضيًا لمراهقي سناب شات في أمريكا",
       "summary": "وافقت شركة Snap المالكة لتطبيق سناب شات على تسوية مع 38 مدعيًا عامًا في الولايات المتحدة ، تفرض على حسابات المراهقين بين 13 و17 عامًا حدًا يوميًا افتراضيًا مدته 90 دقيقة، مع تقييد الاستخدام ليلًا. أعلن مكتب المدعي العام…",
@@ -283,17 +327,6 @@
       "published_at": "2026-12-30T18:01:06Z"
     },
     {
-      "id": "1599c1b7d95fa3fa",
-      "title": "كوريا الجنوبية تمنح موظفي الخطوط الحكومية حق إنهاء مكالمات مساعدي الذكاء الاصطناعي",
-      "summary": "إرشادات طارئة في كوريا الجنوبية تسمح لموظفي مراكز الاتصال الحكومية بإنهاء مكالمات مساعدي الذكاء الاصطناعي المتكررة أو المسيئة دون أي عقوبة.",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d9%85%d9%88%d8%b8%d9%81%d9%8a-%d8%a7%d9%84%d8%ae%d8%b7%d9%88%d8%b7-%d8%a7%d9%84%d8%ad%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T17:09:32Z"
-    },
-    {
       "id": "f356e9c9ed6aded3",
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
@@ -303,17 +336,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-30T17:05:00Z"
-    },
-    {
-      "id": "9c3852254fb7b8a4",
-      "title": "Siri يصبح تطبيقاً مستقلاً على iPhone لأول مرة مع iOS 27.. ماذا يقدّم؟",
-      "summary": "مع iOS 27 صار Siri تطبيقاً مستقلاً على iPhone يحفظ محادثاتك ويحلل صورك وملفاتك. تعرّف على ما يقدمه والأجهزة التي تدعمه.",
-      "url": "https://www.arageek.com/tech/siri-%d9%8a%d8%b5%d8%a8%d8%ad-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d9%8b-%d9%85%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%8b-%d8%b9%d9%84%d9%89-iphone-%d9%84%d8%a3%d9%88%d9%84-%d9%85%d8%b1%d8%a9-%d9%85%d8%b9-i",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T17:04:22Z"
     },
     {
       "id": "e6d7587ee8287dd5",
@@ -624,17 +646,6 @@
       "published_at": "2026-12-30T09:41:27Z"
     },
     {
-      "id": "00d2d1e09c205f79",
-      "title": "جوجل تنقل اتصالات أندرويد إلى تشفير مقاوم للحوسبة الكمية",
-      "summary": "أعلنت جوجل عن خطة لترقية اتصالات الشبكة في نظام أندرويد إلى تشفير مقاوم للحوسبة الكمية، على أن يصل إلى الأجهزة المدعومة التي تعمل بنظام أندرويد 12 أو أحدث خلال يناير 2027. لن يحتاج المستخدم إلى تغيير أي إعدادات، إذ تصل…",
-      "url": "https://arabhardware.net/news/android-post-quantum-encryption",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T08:41:06Z"
-    },
-    {
       "id": "307960b2b7004a75",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -721,17 +732,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T18:10:01Z"
-    },
-    {
-      "id": "8782e5d879757f46",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the…",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-29T16:30:00Z"
     },
     {
       "id": "ae8c5a7df7df3857",
