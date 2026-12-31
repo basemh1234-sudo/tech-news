@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:43:37Z",
+  "generated_at": "2026-12-31T06:54:48Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,39 @@
     }
   ],
   "items": [
+    {
+      "id": "744c845bb52fee61",
+      "title": "مستخدم يعيد تفعيل الأنوية المعطلة في نسخة TU106 من كارت GTX 1650!",
+      "summary": "أعلن أحد مستخدمي GitHub نجاحه في إعادة تفعيل الأنوية المعطلة في كارت GeForce GTX 1650، وذلك باستخدام أداة nv-uefi-unlocker المجانية. ولكن النتيجة تخص نسخة واحدة فقط من GTX 1650، وهي المبنية على شريحة TU106، ولا تنطبق…",
+      "url": "https://arabhardware.net/news/gtx-1650-tu106-disabled-cores-unlock",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T06:19:27Z"
+    },
+    {
+      "id": "b94310a5893e8625",
+      "title": "تقرير: كود مرتبط باختراق آيفون داخل أكثر من 2000 موقع | حدّث هاتفك الآن!",
+      "summary": "كشفت شركة الأمن السيبراني ReconX يوم 30 ديسمبر 2026 عن وجود برمجيات لاختراق هواتف آيفون ، أو نص برمجي يقود إليها، في أكثر من 2000 موقع. وتستهدف هذه البرمجيات أساسًا إصدارات iOS القديمة. وتوضح ReconX أن أكثر من 500 من…",
+      "url": "https://arabhardware.net/news/iphone-darksword-infected-websites",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T04:49:05Z"
+    },
+    {
+      "id": "de0734c5eec67a47",
+      "title": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
+      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 30 ديسمبر ثغرة في VMware vCenter إلى قائمتها للثغرات المستغلة ، ويتطلب استغلالها صلاحيات المسؤول والوصول إلى vCenter عبر الشبكة. والإصلاح متوفر من Broadcom. تحمل الثغرة…",
+      "url": "https://arabhardware.net/news/vmware-vcenter-exploited-cve-2026-149566",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T03:17:53Z"
+    },
     {
       "id": "a51992696cc0a962",
       "title": "أمريكا تحدد خوارزميات التشفير المطلوب استبدالها أولًا | مواعيد جديدة",
@@ -481,17 +514,6 @@
       "published_at": "2026-12-30T13:00:00Z"
     },
     {
-      "id": "44d0d1aa376eb6c4",
-      "title": "Alibaba تطلق Qwen-Image-3.5 لتوليد الصور وتعديلها بما يصل إلى 10 صور مرجعية",
-      "summary": "أطلقت شركة Alibaba نموذج Qwen-Image-3.5 لتوليد الصور وتعديلها، مع دعم ما يصل إلى 10 صور مرجعية في الطلب الواحد، وأدرجته في ملاحظات إصدار منصة Alibaba Cloud Model Studio بتاريخ 30 ديسمبر 2026. يجمع النموذج بين إنشاء…",
-      "url": "https://arabhardware.net/news/qwen-image-3-5-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T12:49:28Z"
-    },
-    {
       "id": "981241f22775765b",
       "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
       "summary": "حصل مهاجم على شيفرة من «هيدروجين» و«كربون» بعد اختراق بيئة اختبار سحابية. ولم ترصد جوجل وصولًا إلى بيانات المستخدمين أو التدريب، فيما لم تحسم مصير أوزان النموذجين.",
@@ -534,17 +556,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T12:00:00Z"
-    },
-    {
-      "id": "8ec01399e1123d1f",
-      "title": "كوريا الجنوبية تقر خطة لإطلاق شركة ذكاء اصطناعي بأكثر من 9 تريليونات وون",
-      "summary": "وافقت حكومة كوريا الجنوبية يوم الأربعاء 30 ديسمبر 2026 على خطة لإطلاق شركة تطور نماذج الذكاء الاصطناعي المتقدمة (Frontier AI) ، باستثمارات عامة وخاصة لا تقل عن 9.29 تريليون وون (نحو 6.98 مليار دولار). تضخ الحكومة 4.645…",
-      "url": "https://arabhardware.net/news/south-korea-frontier-ai-plan",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T11:49:28Z"
     },
     {
       "id": "cde1df7aced50cd3",
@@ -611,17 +622,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-30T11:00:00Z"
-    },
-    {
-      "id": "dc05436edea13cf0",
-      "title": "شركة SK hynix تشتري معدات من ASML بقيمة 6.53 مليار يورو لإنتاج الذاكرة",
-      "summary": "أعلنت شركة SK hynix يوم الأربعاء 30 ديسمبر 2026 عن شراء معدات طباعة ضوئية من شركة ASML الهولندية بقيمة 6.53 مليار يورو، أي نحو 9.31 تريليون وون، وذلك في إفصاح رسمي نشره نظام الإفصاح الكوري DART. المعدات من نوع DUV، أي…",
-      "url": "https://arabhardware.net/news/sk-hynix-asml-duv-order",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T10:48:46Z"
     },
     {
       "id": "67435577ea1f1dbc",
