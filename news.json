@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:54:48Z",
+  "generated_at": "2026-12-31T09:44:43Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,72 @@
     }
   ],
   "items": [
+    {
+      "id": "ed733ac35801e221",
+      "title": "1.2 تريليون دولار في 2027: خمس شركات تقنية قد تنفق أكثر من بقية S&P 500",
+      "summary": "تقديرات المحللين: إنفاق Amazon وAlphabet وMeta وMicrosoft وOracle الرأسمالي قد يبلغ 1.2 تريليون دولار في 2027، معظمه لمراكز بيانات الذكاء الاصطناعي.",
+      "url": "https://www.arageek.com/tech/1-2-%d8%aa%d8%b1%d9%8a%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-2027-%d8%ae%d9%85%d8%b3-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%82%d8%af-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T09:08:58Z"
+    },
+    {
+      "id": "f8d1861a787d7895",
+      "title": "WhatsApp يتوقف من يناير على أجهزة iPhone بإصدارات iOS القديمة.. كيف تتحقق من هاتفك؟",
+      "summary": "WhatsApp سيتوقف من يناير على أجهزة iPhone التي تعمل بإصدار iOS قديم ومكشوف أمنياً. إليك السبب، والإصدارات المذكورة، وخطوات التحقق والتحديث.",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%86-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d8%b9%d9%84%d9%89-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-iphone-%d8%a8%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-ios-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T09:03:52Z"
+    },
+    {
+      "id": "5f88c9a702389f87",
+      "title": "شركات المحمول تتيح تطبيقات بنوك مصرية في الخارج دون رسوم تجوال",
+      "summary": "أعلنت شركات المحمول الأربع في مصر إعفاء عملائها في الخارج من رسوم بيانات التجوال عند استخدام تطبيقات بنوك محددة، اعتبارًا من الخميس 31 ديسمبر 2026. وتختلف البنوك المشمولة ومدة الإعفاء من شركة إلى أخرى. تشمل العروض…",
+      "url": "https://arabhardware.net/news/egypt-bank-apps-free-roaming",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T08:12:10Z"
+    },
+    {
+      "id": "e43bae691914ec08",
+      "title": "NSA تسمّي أنواع التشفير المهددة بعد اكتشافات الذكاء الاصطناعي ومنها P-256",
+      "summary": "NSA وأربع جهات أمريكية تسمّي أنواع التشفير المهددة بعد اكتشافات الذكاء الاصطناعي، ومنها P-256 الذي يحمي جزءاً كبيراً من الويب.",
+      "url": "https://www.arageek.com/tech/nsa-%d8%aa%d8%b3%d9%85%d9%91%d9%8a-%d8%a3%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%87%d8%af%d8%af%d8%a9-%d8%a8%d8%b9%d8%af-%d8%a7%d9%83%d8%aa%d8%b4",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T08:07:32Z"
+    },
+    {
+      "id": "f068e8532cf43751",
+      "title": "هونر تؤكد رسمياً بطارية 13500 ملي أمبير في Honor X90 Pro Max قبل إطلاقه",
+      "summary": "أكدت هونر أن Honor X90 Pro Max يحمل بطارية 13500 ملي أمبير مع شحن 90 واط وشاشة 7 بوصات، والإطلاق في الصين يوم 4 يناير.",
+      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d8%a4%d9%83%d8%af-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-13500-%d9%85%d9%84%d9%8a-%d8%a3%d9%85%d8%a8%d9%8a%d8%b1-%d9%81%d9%8a-honor-x",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T08:03:45Z"
+    },
+    {
+      "id": "91265b03934f002b",
+      "title": "أكثر من 10 مليارات دولار مسروقة: 2026 عام قياسي لاختراقات العملات المشفرة",
+      "summary": "سرقات العملات المشفرة تتجاوز 10 مليارات دولار في 2026 بحسب Chainalysis، واختراق Binance وحده شكّل معظم الخسائر، والذكاء الاصطناعي في الصورة.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%a9-2026-%d8%b9%d8%a7%d9%85-%d9%82%d9%8a%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T07:07:16Z"
+    },
     {
       "id": "744c845bb52fee61",
       "title": "مستخدم يعيد تفعيل الأنوية المعطلة في نسخة TU106 من كارت GTX 1650!",
@@ -261,28 +327,6 @@
       "published_at": "2026-12-30T20:12:33Z"
     },
     {
-      "id": "de16f105fda77f2e",
-      "title": "محاولات اختراق مشابهة لهجوم Google طالت Anthropic.. والشركة تؤكد أنها صدّتها",
-      "summary": "رصدت Anthropic محاولات لاختراق أنظمتها تشبه الهجوم الذي سرق شيفرة من Gemini 4، ولا مؤشرات على سرقة أي شيء بحسب رويترز.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d8%b4%d8%a7%d8%a8%d9%87%d8%a9-%d9%84%d9%87%d8%ac%d9%88%d9%85-google-%d8%b7%d8%a7%d9%84%d8%aa-anthropic-%d9%88",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:08:27Z"
-    },
-    {
-      "id": "93c685ec93d19fce",
-      "title": "صور رسمية مسربة تكشف Razr 27 من موتورولا قبل إطلاقه في CES 2027",
-      "summary": "صور رسمية مسربة لهاتف Razr 27 من موتورولا تكشف شاشته الداخلية وشاشة خارجية أكبر وثلاثة ألوان قبل إعلانه المتوقع في CES 2027.",
-      "url": "https://www.arageek.com/tech/%d8%b5%d9%88%d8%b1-%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d9%85%d8%b3%d8%b1%d8%a8%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-razr-27-%d9%85%d9%86-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d9%88%d9%84%d8%a7-%d9%82%d8%a8%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:04:53Z"
-    },
-    {
       "id": "72247d44d7d72457",
       "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
       "summary": "كشفت سوني عن ألعاب PlayStation Plus الشهرية لشهر يناير 2027 ، وهي أربع ألعاب تتوفر لجميع مشتركي الخدمة من الثلاثاء 5 يناير حتى الاثنين 1 فبراير 2027. اللعبة المنصات Ghost of Yōtei Legends PS5 Kena: Bridge of Spirits PS5…",
@@ -305,28 +349,6 @@
       "published_at": "2026-12-30T19:21:24Z"
     },
     {
-      "id": "b2b3e66232159277",
-      "title": "SeedWorld من ByteDance: عالم ثلاثي الأبعاد تبرمجه بالفأرة وتدرّب فيه الروبوتات",
-      "summary": "أطلقت ByteDance نموذج SeedWorld، نموذج عالم قابل للبرمجة يولّد مشاهد ثلاثية الأبعاد بالفيزياء والصوت، ويتيح التحكم بالكاميرا والأشياء والأحداث.",
-      "url": "https://www.arageek.com/tech/seedworld-%d9%85%d9%86-bytedance-%d8%b9%d8%a7%d9%84%d9%85-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%a7%d9%84%d8%a3%d8%a8%d8%b9%d8%a7%d8%af-%d8%aa%d8%a8%d8%b1%d9%85%d8%ac%d9%87-%d8%a8%d8%a7%d9%84%d9%81%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T19:07:22Z"
-    },
-    {
-      "id": "0becb446e65b8f1f",
-      "title": "4 ميزات مخفية في تطبيق Photos مع iOS 27 قد لا تجدها بسهولة على iPhone",
-      "summary": "تقييم بالنجوم وحفظ لقطة الفيديو كصورة وألبومات مشتركة أقوى وكلمات مفتاحية: أربع ميزات في تطبيق Photos مع iOS 27 مخبأة أو مطفأة افتراضياً.",
-      "url": "https://www.arageek.com/tech/4-%d9%85%d9%8a%d8%b2%d8%a7%d8%aa-%d9%85%d8%ae%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-photos-%d9%85%d8%b9-ios-27-%d9%82%d8%af-%d9%84%d8%a7-%d8%aa%d8%ac%d8%af%d9%87%d8%a7-%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T19:05:33Z"
-    },
-    {
       "id": "3f0ce73a63cb448a",
       "title": "Is Kalshi stacked against the little guy?",
       "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
@@ -347,17 +369,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T18:25:25Z"
-    },
-    {
-      "id": "5ea19d6a7f6dce36",
-      "title": "شيفرة لاختراق iPhone مخبأة في إعلانات أكثر من 2,000 موقع.. وهاتفك القديم هو الهدف",
-      "summary": "شيفرة لاختراق iPhone ظهرت على أكثر من 2,000 موقع بينها Roll Call، وتستهدف الإصدارات القديمة من iOS. ما الذي تسرقه وكيف تحمي هاتفك؟",
-      "url": "https://www.arageek.com/tech/%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-iphone-%d9%85%d8%ae%d8%a8%d8%a3%d8%a9-%d9%81%d9%8a-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-30T18:07:34Z"
     },
     {
       "id": "677a90eff7f3f2f2",
@@ -468,17 +479,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-30T14:28:47Z"
-    },
-    {
-      "id": "f6a0b8fffda1fa5d",
-      "title": "إتاحة شرائح eSIM للمصريين بالخارج دون الحاجة إلى العودة لمصر",
-      "summary": "أعلن الجهاز القومي لتنظيم الاتصالات في مصر اليوم، 30 ديسمبر 2026، إجراءات تتضمن إتاحة شرائح المحمول الإلكترونية (eSIM) المصرية للمصريين المقيمين بالخارج، دون الحاجة إلى التواجد داخل مصر. ستكون الإتاحة من خلال التطبيقات…",
-      "url": "https://arabhardware.net/news/egypt-esim-abroad-banks",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-30T14:19:50Z"
     },
     {
       "id": "cb3a1eb56f501c37",
