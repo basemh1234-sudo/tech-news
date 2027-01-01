@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:42:21Z",
+  "generated_at": "2027-01-01T15:41:05Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,215 @@
     }
   ],
   "items": [
+    {
+      "id": "5deb1f2c0b0f4f34",
+      "title": "أداة d0wnp0ur: اختراق جديد يستهدف أجهزة iPhone بمجرد زيارة موقع مخترق",
+      "summary": "أداة اختراق جديدة باسم d0wnp0ur تستهدف أجهزة iPhone القديمة التحديث لسرقة جلسات Safari. ما الذي نعرفه عنها وكيف تحمي هاتفك؟",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%af%d8%a7%d8%a9-d0wnp0ur-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-iphone-%d8%a8%d9%85%d8%ac%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T15:09:34Z"
+    },
+    {
+      "id": "80bccf9a2de10d04",
+      "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
+      "summary": "قد يظل مفتاح الوصول صالحًا بعد حذف المهمة من «زابير». وأداة الفحص لا تشمل المهام المحذوفة أو إصداراتها القديمة، فما البيانات التي توصي المنصة بتغييرها؟",
+      "url": "https://aitnews.com/2027/01/01/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:22:18Z"
+    },
+    {
+      "id": "11ca24777364dec5",
+      "title": "نيويورك تفرض الإبلاغ عن حوادث الذكاء الاصطناعي الحرجة خلال 72 ساعة",
+      "summary": "تبدأ مهلة الإبلاغ حين تتوافر لدى المطوّر أسباب معقولة للاعتقاد بوقوع حادث حرج. وعند وجود خطر وشيك بالوفاة أو الإصابة الخطيرة، يجب إخطار الجهة المختصة خلال 24 ساعة.",
+      "url": "https://aitnews.com/2027/01/01/%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:22:00Z"
+    },
+    {
+      "id": "8fc161fb97409c3d",
+      "title": "بكين تتعهّد بالردّ مع بدء قيود أمريكية على استيراد السيارات الصينية وبيعها",
+      "summary": "تعهّدت بكين بإجراءات مضادة من دون تحديدها. وتشمل القيود الأمريكية برمجيات القيادة الذاتية ومكوّنات الاتصال في سيارات من دول أخرى، مع مهل خاصة لبعض الطرز.",
+      "url": "https://aitnews.com/2027/01/01/%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:18:10Z"
+    },
+    {
+      "id": "a4e39c28c8b50094",
+      "title": "واشنطن تمدّد التزامها باستخدام محطة الفضاء حتى 2032 وتطلب من ناسا خطة لقاعدة قمرية",
+      "summary": "تُطلع ناسا الكونغرس خلال 120 يومًا على المنطقة التي تختارها لأول منشآت القاعدة القمرية. ويتيح القانون للوكالة إنهاء استخدام المحطة قبل الموعد الجديد إذا تعذّر ضمان سلامة تشغيلها.",
+      "url": "https://aitnews.com/2027/01/01/%d9%86%d8%a7%d8%b3%d8%a7-%d9%85%d8%ad%d8%b7%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d9%82%d9%85%d8%b1%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:18:03Z"
+    },
+    {
+      "id": "51d66ee7eae3c7db",
+      "title": "الهند تُلزم واتساب وتطبيقات أخرى بربط الحسابات الجديدة بشريحة الهاتف",
+      "summary": "يوسّع واتساب التحقّق من وجود الشريحة على أندرويد وآيفون في الهند. ويُشترط الربط عند إنشاء حساب برقم هندي، مع تطبيقه تدريجيًا على الحسابات القائمة.",
+      "url": "https://aitnews.com/2027/01/01/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:17:54Z"
+    },
+    {
+      "id": "d27a1838c5a199bf",
+      "title": "أنثروبيك أرسلت عناوين محادثات «كلود» بالخطأ إلى شركة لمكافحة الاحتيال",
+      "summary": "قد تنقل عناوين محادثات «كلود» نصّ طلب المستخدم حرفيًا. وشملت المشاركة خطط الفِرق والمؤسسات، فيما تواصل أنثروبيك العمل مع «سيفت» لحذف البيانات.",
+      "url": "https://aitnews.com/2027/01/01/%d9%83%d9%84%d9%88%d8%af-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:17:49Z"
+    },
+    {
+      "id": "9d340a18b127b65e",
+      "title": "الرقاقات تشكّل 52.7% من قيمة صادرات كوريا الجنوبية في ديسمبر",
+      "summary": "استحوذت الذاكرة على نحو 92% من قيمة صادرات الرقاقات الكورية في ديسمبر، مع استمرار طلب مراكز البيانات وتركّز الشحنات في نهاية العام.",
+      "url": "https://aitnews.com/2027/01/01/%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:17:39Z"
+    },
+    {
+      "id": "c304aeda7d637951",
+      "title": "سبيس إكس تطرح «غروك 5» تجريبيًا لمهام البرمجة والهندسة",
+      "summary": "اختبرت «سبيس إكس» نموذجها في مسائل توجيه الصواريخ وبرمجة السيارات. وفي تقييم مستقل، حقّق «غروك 5» النتيجة الإجمالية نفسها عند مستويين للاستدلال بفارق كبير في التكلفة.",
+      "url": "https://aitnews.com/2027/01/01/%d8%ba%d8%b1%d9%88%d9%83-5-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d9%88%d8%a7%d9%84%d9%87%d9%86%d8%af%d8%b3%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:16:56Z"
+    },
+    {
+      "id": "2ba741122e35697a",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T14:11:07Z"
+    },
+    {
+      "id": "3ae7dd2517870f4d",
+      "title": "قالب في إصدار Nuclei Templates v10.5.6 يسرق بيانات الدخول",
+      "summary": "كشفت شركة SafeDep للأمن السيبراني، في تقرير تقني بتاريخ 1 يناير 2027، أن الإصدار v10.5.6 من Nuclei Templates، وهي قوالب أداة Nuclei لفحص الثغرات الأمنية، تضمن قالبًا يسرق بيانات الدخول. كما طبعت أداة nuclei-action@v3…",
+      "url": "https://arabhardware.net/news/nuclei-templates-credential-stealer",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:09:57Z"
+    },
+    {
+      "id": "24a1514f3129fbca",
+      "title": "شركات الذكاء الاصطناعي الكبرى عيّنت مدققين لسلامة نماذجها.. والأسماء ما زالت مجهولة",
+      "summary": "OpenAI وAnthropic وMeta عيّنت مدققين خارجيين لسلامة الذكاء الاصطناعي وفق اتفاق البيت الأبيض، لكن الاتفاق لا يُلزمها بكشف أسمائهم أو نتائجهم.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d8%b9%d9%8a%d9%91%d9%86%d8%aa-%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:07:23Z"
+    },
+    {
+      "id": "85353634c3414fae",
+      "title": "هونر تكشف أول هاتف قابل للطي عريض في MWC 2027 بألوان ARRI السينمائية",
+      "summary": "أكد الرئيس التنفيذي لهونر أن أول هاتف Honor قابل للطي بتصميم عريض سيُكشف في MWC 2027 ببرشلونة، بشاشة بلا طيّة وألوان ARRI السينمائية.",
+      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-%d9%82%d8%a7%d8%a8%d9%84-%d9%84%d9%84%d8%b7%d9%8a-%d8%b9%d8%b1%d9%8a%d8%b6-%d9%81%d9%8a-mwc-2027-%d8%a8",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T14:04:12Z"
+    },
+    {
+      "id": "7788eae504e165e6",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition…",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T14:00:00Z"
+    },
+    {
+      "id": "f89de43738923606",
+      "title": "اختراق iCIMS يُخفي أكثر من 190 ألف وظيفة ويترك الباحثين عن عمل في انتظار مفتوح",
+      "summary": "اختراق منصة التوظيف iCIMS أوقف صفحات الوظائف لدى آلاف الشركات منذ 17 ديسمبر، ولا تعرف الشركة بعد إن وصل المخترق إلى بيانات المتقدمين.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-icims-%d9%8a%d9%8f%d8%ae%d9%81%d9%8a-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-190-%d8%a3%d9%84%d9%81-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%88%d9%8a%d8%aa%d8%b1%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T13:07:43Z"
+    },
+    {
+      "id": "1365932f81fcaab5",
+      "title": "What to expect at CES 2027",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding…",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T13:00:00Z"
+    },
+    {
+      "id": "051a73eec8c92e7d",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T13:00:00Z"
+    },
+    {
+      "id": "2e2676f3fd0cbfac",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T13:00:00Z"
+    },
+    {
+      "id": "82dc4b7535d5122f",
+      "title": "قانون السلامة الرقمية للطفل في الإمارات: 1 يناير 2027 موعد الامتثال",
+      "summary": "حلّ في 1 يناير 2027 موعد الامتثال الكامل لقانون السلامة الرقمية للطفل في الإمارات، وفقًا لتحليلين قانونيين، بعد مهلة عام واحد للمنصات الرقمية ومزودي خدمة الإنترنت لتوفيق أوضاعهم منذ بدء العمل بالقانون في 1 يناير 2026.…",
+      "url": "https://arabhardware.net/news/uae-child-digital-safety-deadline",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T12:47:25Z"
+    },
     {
       "id": "00263a577771a7c4",
       "title": "قانون RAISE يبدأ في نيويورك: 72 ساعة أمام OpenAI وAnthropic وGoogle للإبلاغ عن حوادث السلامة",
@@ -228,17 +437,6 @@
       "published_at": "2027-01-01T09:10:08Z"
     },
     {
-      "id": "166482225483e9c2",
-      "title": "تقرير: أسعار Galaxy S27 أعلى بنحو 10% من إطلاق S26.. والذاكرة هي السبب",
-      "summary": "تقرير كوري يتوقع أن تصل أسعار Galaxy S27 إلى نحو 1000 دولار للطراز الأساسي و1400 دولار لـ Ultra، بسبب ارتفاع أسعار رقاقات الذاكرة.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-galaxy-s27-%d8%a3%d8%b9%d9%84%d9%89-%d8%a8%d9%86%d8%ad%d9%88-10-%d9%85%d9%86-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-s26-%d9%88%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T09:04:01Z"
-    },
-    {
       "id": "c6f659cdea8a80e9",
       "title": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
       "summary": "نشرت OpenAI في مستودعها العام على GitHub مساء 31 ديسمبر 2026 بتوقيت غرينتش 55 ورقة بحثية جديدة ، تزعم في إحداها إثبات فرضية ريمان الكبرى (Grand Riemann Hypothesis). والأوراق من إنتاج نموذج داخلي لم تذكر الشركة اسمه.…",
@@ -250,28 +448,6 @@
       "published_at": "2027-01-01T08:54:29Z"
     },
     {
-      "id": "bc3d0bf32c2a622b",
-      "title": "Meta تدفع 150 مليون دولار لتكساس لتسوية دعاوى فضيحة Cambridge Analytica",
-      "summary": "وافقت Meta على دفع 150 مليون دولار لولاية تكساس على أقساط سنوية لمدة ثماني سنوات لتسوية دعاوى فضيحة Cambridge Analytica.",
-      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%af%d9%81%d8%b9-150-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%aa%d9%83%d8%b3%d8%a7%d8%b3-%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%af%d8%b9%d8%a7%d9%88%d9%89",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T08:09:04Z"
-    },
-    {
-      "id": "3c3776678ae5acef",
-      "title": "غوغل ترفع أسعار Pixel 11 في بريطانيا وألمانيا واليابان بنسبة تصل إلى 29%",
-      "summary": "رفعت غوغل أسعار هواتف Pixel 11 في متجرها الرسمي بعد أربعة أشهر من الإطلاق، والزيادة الأكبر على نسخ التخزين العالية بسبب غلاء الذاكرة.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-pixel-11-%d9%81%d9%8a-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T08:03:58Z"
-    },
-    {
       "id": "cfd67ce0d908d3b4",
       "title": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
       "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 31 ديسمبر 2026 ثغرة في برنامج HaloPSA إلى قائمتها للثغرات المستغلة ، وحددت 3 يناير 2027 موعدًا نهائيًا للوكالات الفيدرالية الأمريكية لمعالجتها. أصدرت شركة Halo الإصلاح…",
@@ -281,17 +457,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T07:54:08Z"
-    },
-    {
-      "id": "c5c71e90132be0b4",
-      "title": "فيرجينيا تعلن الطوارئ بسبب هجمات الذكاء الاصطناعي وتستدعي الحرس الوطني",
-      "summary": "فيرجينيا تعلن الطوارئ بسبب هجمات سيبرانية يغذيها الذكاء الاصطناعي، وتخصص 12 مليون دولار وتستدعي الحرس الوطني لحماية أنظمتها.",
-      "url": "https://www.arageek.com/tech/%d9%81%d9%8a%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d8%a8%d8%b3%d8%a8%d8%a8-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T07:08:43Z"
     },
     {
       "id": "9473247cf78ac324",
@@ -349,10 +514,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "5da3d7fee187b0c4",
-      "title": "B&H Photo Promo Codes and Deals This January 2027",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "url": "https://www.wired.com/story/bh-photo-coupon",
+      "id": "0e90e53034603737",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "url": "https://www.wired.com/story/canon-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -393,17 +558,6 @@
       "published_at": "2027-01-01T02:12:53Z"
     },
     {
-      "id": "d5fa7abc04d70975",
-      "title": "اليونان تحظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا",
-      "summary": "يسري في اليونان بداية من 1 يناير 2027 حظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا، وذلك بموجب القانون رقم 5350 لعام 2026، بحسب الموقع الحكومي المخصص للقرار . يشمل الحظر عند بدايته كل من وُلد في عام 2013 أو بعده…",
-      "url": "https://arabhardware.net/news/greece-social-media-ban-under-15",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T00:47:39Z"
-    },
-    {
       "id": "1b8c5ced9b3e87c5",
       "title": "The government squeezes in one more startup stake before 2027",
       "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
@@ -413,17 +567,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2027-01-01T00:27:13Z"
-    },
-    {
-      "id": "6a8f7487f774917f",
-      "title": "OpenAI تعترف بخلل في Codex أرسل تعديلات الكود رغم إيقاف التحليلات",
-      "summary": "اعترفت شركة OpenAI في 31 ديسمبر 2026 بخلل في تطبيق Codex أرسل تعديلات الكود المحلية إلى خوادمها حتى مع إيقاف التحليلات (Analytics)، وفقًا لمنشور تيبو سوتيو من فريق Codex وChatGPT في الشركة. وصل الخلل إلى التطبيق في…",
-      "url": "https://arabhardware.net/news/codex-git-diffs-analytics-bug",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T23:47:39Z"
     },
     {
       "id": "35bac69ad801ff37",
@@ -446,28 +589,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-31T21:30:15Z"
-    },
-    {
-      "id": "7a549e51e0f2f797",
-      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
-      "summary": "استدعت فرجينيا عناصر من الحرس الوطني وأجازت إنفاق ما يصل إلى 12 مليون دولار للاستجابة لهجمات طالت أنظمة المساعدات ومورّدًا لخدمات التراخيص.",
-      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:15:29Z"
-    },
-    {
-      "id": "6d12ab077612b327",
-      "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
-      "summary": "نقل «كودكس» تعديلات من ملفات لم يطلب المطوّر من المساعد فتحها. وتقول OpenAI إنها خزّنت البيانات دون معالجتها وبدأت حذفها.",
-      "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T20:59:40Z"
     },
     {
       "id": "0a9da094656c9387",
@@ -534,61 +655,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-31T16:00:00Z"
-    },
-    {
-      "id": "27d72eaafa1574b1",
-      "title": "الصين تشترط اختبار حماية خصوصية المحيطين بمستخدمي النظارات والساعات الذكية",
-      "summary": "تُلزم الصين الشركات بتقييم مخاطر وكلاء الذكاء الاصطناعي المثبّتين مسبقًا، وعرض بيانات الترخيص عند بيع الأجهزة عبر الإنترنت وتفعيلها.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:47:09Z"
-    },
-    {
-      "id": "84cd4dd2e0181336",
-      "title": "«زوهو» تحذّر من طلبات دفع احتيالية بعد اختراق حسابَي موظّفَين ونسخ بيانات عملاء",
-      "summary": "نسخ المهاجم عناوين بريد وأرقام هواتف وتفاصيل مشتريات بعد خداع موظفَين. وتقول «زوهو» إن بيانات العملاء داخل تطبيقاتها وكلمات مرورهم بقيت آمنة.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d9%88%d9%87%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:54Z"
-    },
-    {
-      "id": "3b965af3771793be",
-      "title": "تحقيق لرويترز يكشف كيف تؤمّن مصانع الرقاقات الصينية قطع الغيار النادرة",
-      "summary": "تحتاج مصانع صينية إلى مهندسين داخل البلاد لخدمة معدات مستوردة، فيما تفكّك شركة صيانة محلية آلات مستعملة للحصول على قطع نادرة.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d9%85%d8%b9%d8%af%d8%a7%d8%aa-%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:32Z"
-    },
-    {
-      "id": "d1931aef61313412",
-      "title": "أنثروبيك تعلن صدّ محاولات اختراق وتضع الأمن أولًا ولو تباطأ تطوير نماذجها",
-      "summary": "قال داريو أمودي إن أنثروبيك تنقل موظفين من فرق تطوير النماذج إلى الأمن، وتؤيد ربط موارد الحوسبة المتاحة للأبحاث بمعايير الحماية.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:05Z"
-    },
-    {
-      "id": "b7054ffde4cc0958",
-      "title": "واشنطن تسرّع الانتقال إلى التشفير ما بعد الكمي.. ما الذي يتغيّر في 2028؟",
-      "summary": "تتيح المعايير الأمريكية التحقّق من توقيعات قديمة بعد نهاية 2027 حتى حين يتوقّف اعتماد التقنية نفسها لإنشاء توقيعات جديدة. وتشمل الخطة مراحل تمتد حتى 2032.",
-      "url": "https://aitnews.com/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:45:40Z"
     },
     {
       "id": "f16215f14f131130",
@@ -668,17 +734,6 @@
       "published_at": "2026-12-30T21:07:58Z"
     },
     {
-      "id": "62c283415ae28865",
-      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
-      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
-      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:30:59Z"
-    },
-    {
       "id": "19f2a28bc9722f06",
       "title": "The Trump Administration doesn't have a science policy; it has four",
       "summary": "The administration's approach to science is even more confused than it needs to be.",
@@ -756,28 +811,6 @@
       "published_at": "2026-12-30T15:23:46Z"
     },
     {
-      "id": "db46be93d487f006",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T14:28:47Z"
-    },
-    {
-      "id": "cb3a1eb56f501c37",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's…",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T14:00:00Z"
-    },
-    {
       "id": "555d7c049c588a55",
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
@@ -787,17 +820,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T13:00:27Z"
-    },
-    {
-      "id": "990b5c8c6014cb46",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T13:00:00Z"
     },
     {
       "id": "b71970ea40cae611",
@@ -820,28 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T20:41:40Z"
-    },
-    {
-      "id": "895c9011676b7e25",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-29T18:10:01Z"
-    },
-    {
-      "id": "b41b729e14ae0d92",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-29T13:00:18Z"
     }
   ]
 }
