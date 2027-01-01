@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:57:28Z",
+  "generated_at": "2027-01-01T09:43:05Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "arageek",
@@ -73,6 +73,72 @@
     }
   ],
   "items": [
+    {
+      "id": "1ec5d0a69ee56339",
+      "title": "Anthropic تعترف بإرسال عناوين محادثات Claude إلى شركة Sift لأكثر من عامين",
+      "summary": "اعترفت Anthropic بأن Claude أرسل عناوين المحادثات وعناوين الصفحات إلى شركة Sift لكشف الاحتيال منذ يونيو 2024، ووعدت بمراجعة كل مورديها.",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-claude-%d8%a5%d9%84%d9%89-%d8%b4%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T09:10:08Z"
+    },
+    {
+      "id": "166482225483e9c2",
+      "title": "تقرير: أسعار Galaxy S27 أعلى بنحو 10% من إطلاق S26.. والذاكرة هي السبب",
+      "summary": "تقرير كوري يتوقع أن تصل أسعار Galaxy S27 إلى نحو 1000 دولار للطراز الأساسي و1400 دولار لـ Ultra، بسبب ارتفاع أسعار رقاقات الذاكرة.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-galaxy-s27-%d8%a3%d8%b9%d9%84%d9%89-%d8%a8%d9%86%d8%ad%d9%88-10-%d9%85%d9%86-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-s26-%d9%88%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T09:04:01Z"
+    },
+    {
+      "id": "bc3d0bf32c2a622b",
+      "title": "Meta تدفع 150 مليون دولار لتكساس لتسوية دعاوى فضيحة Cambridge Analytica",
+      "summary": "وافقت Meta على دفع 150 مليون دولار لولاية تكساس على أقساط سنوية لمدة ثماني سنوات لتسوية دعاوى فضيحة Cambridge Analytica.",
+      "url": "https://www.arageek.com/tech/meta-%d8%aa%d8%af%d9%81%d8%b9-150-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%aa%d9%83%d8%b3%d8%a7%d8%b3-%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%af%d8%b9%d8%a7%d9%88%d9%89",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T08:09:04Z"
+    },
+    {
+      "id": "3c3776678ae5acef",
+      "title": "غوغل ترفع أسعار Pixel 11 في بريطانيا وألمانيا واليابان بنسبة تصل إلى 29%",
+      "summary": "رفعت غوغل أسعار هواتف Pixel 11 في متجرها الرسمي بعد أربعة أشهر من الإطلاق، والزيادة الأكبر على نسخ التخزين العالية بسبب غلاء الذاكرة.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-pixel-11-%d9%81%d9%8a-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T08:03:58Z"
+    },
+    {
+      "id": "cfd67ce0d908d3b4",
+      "title": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
+      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 31 ديسمبر 2026 ثغرة في برنامج HaloPSA إلى قائمتها للثغرات المستغلة ، وحددت 3 يناير 2027 موعدًا نهائيًا للوكالات الفيدرالية الأمريكية لمعالجتها. أصدرت شركة Halo الإصلاح…",
+      "url": "https://arabhardware.net/news/halopsa-halo2shell-cisa-kev",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T07:54:08Z"
+    },
+    {
+      "id": "c5c71e90132be0b4",
+      "title": "فيرجينيا تعلن الطوارئ بسبب هجمات الذكاء الاصطناعي وتستدعي الحرس الوطني",
+      "summary": "فيرجينيا تعلن الطوارئ بسبب هجمات سيبرانية يغذيها الذكاء الاصطناعي، وتخصص 12 مليون دولار وتستدعي الحرس الوطني لحماية أنظمتها.",
+      "url": "https://www.arageek.com/tech/%d9%81%d9%8a%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d8%a8%d8%b3%d8%a8%d8%a8-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T07:08:43Z"
+    },
     {
       "id": "9473247cf78ac324",
       "title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
@@ -151,10 +217,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "30e785795a66fa70",
-      "title": "Dell Coupon Codes: 20% Off for January 2027",
-      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-      "url": "https://www.wired.com/story/dell-coupon-code",
+      "id": "5265f0877bea2c2c",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "url": "https://www.wired.com/story/disney-plus-discounts",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -305,6 +371,39 @@
       "published_at": "2026-12-31T22:04:48Z"
     },
     {
+      "id": "35bac69ad801ff37",
+      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+      "summary": "قالت «ريفر» إن نموذجها يفعّل نحو 2% من معاملاته لكل رمز ويستوعب مليون رمز في سياق واحد. ويبلغ حجم ملفات النسخة المتاحة للتنزيل 5.32 تيرابايت.",
+      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:45:50Z"
+    },
+    {
+      "id": "911db86219c7b5fb",
+      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار.",
+      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:30:15Z"
+    },
+    {
+      "id": "7a549e51e0f2f797",
+      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "summary": "استدعت فرجينيا عناصر من الحرس الوطني وأجازت إنفاق ما يصل إلى 12 مليون دولار للاستجابة لهجمات طالت أنظمة المساعدات ومورّدًا لخدمات التراخيص.",
+      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:15:29Z"
+    },
+    {
       "id": "9d287d653d7e27f2",
       "title": "Grok 5 يصل في نسخة تجريبية.. وSpaceX تراهن عليه في البرمجة والهندسة",
       "summary": "أطلقت SpaceX نسخة تجريبية من Grok 5 لمشتركي Ultra، وتقول إنه يتفوق على النماذج المتاحة في اختبارات هندسية تستخدمها SpaceX وTesla.",
@@ -327,26 +426,15 @@
       "published_at": "2026-12-31T21:03:47Z"
     },
     {
-      "id": "27c88f8f5f11da09",
-      "title": "خلل في تطبيق Codex أرسل شيفرة المطورين إلى OpenAI رغم إيقاف التحليلات",
-      "summary": "OpenAI تعطّل ميزة في تطبيق Codex بعد أن تبيّن أنه أرسل تغييرات Git المحلية إلى خوادمها منذ يونيو حتى عند إيقاف التحليلات.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-codex-%d8%a3%d8%b1%d8%b3%d9%84-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86-%d8%a5%d9%84%d9%89-openai",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
+      "id": "6d12ab077612b327",
+      "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
+      "summary": "نقل «كودكس» تعديلات من ملفات لم يطلب المطوّر من المساعد فتحها. وتقول OpenAI إنها خزّنت البيانات دون معالجتها وبدأت حذفها.",
+      "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
       "lang": "ar",
-      "published_at": "2026-12-31T20:09:19Z"
-    },
-    {
-      "id": "a1a3863458009a90",
-      "title": "iOS 27 يضيف ميزة جديدة لباقات iCloud+ الكبيرة: وصف ذكي لتسجيلات كاميرات المنزل",
-      "summary": "مع iOS 27 صارت باقات iCloud+ الكبيرة تشمل وصفاً تلقائياً لتسجيلات كاميرات المنزل وبحثاً فيها بلغة عادية عبر Apple Intelligence.",
-      "url": "https://www.arageek.com/tech/ios-27-%d9%8a%d8%b6%d9%8a%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-icloud-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1%d8%a9-%d9%88%d8%b5%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T20:05:06Z"
+      "published_at": "2026-12-31T20:59:40Z"
     },
     {
       "id": "0a9da094656c9387",
@@ -369,28 +457,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2026-12-31T19:24:54Z"
-    },
-    {
-      "id": "bf15998719c098df",
-      "title": "تسريب جديد يضرب وكالة الوثائق الفرنسية وقرصان يعرض بيانات الملايين للبيع",
-      "summary": "فرنسا تغلق موقع France Titres لجوازات السفر والهويات بعد تسريب بيانات، وقرصان يدّعي امتلاك نسخ من 70 ألف وثيقة رسمية.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b6%d8%b1%d8%a8-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T19:07:58Z"
-    },
-    {
-      "id": "7f8934673ee6e89e",
-      "title": "خلل في Galaxy Watch يجعل قراءات تقلب نبض القلب غير دقيقة بعد One UI 9",
-      "summary": "سامسونغ تؤكد خللاً في Galaxy Watch بعد تحديث One UI 9 يعرض قراءات HRV منخفضة بشكل غير دقيق، والإصلاح قادم دون موعد محدد.",
-      "url": "https://www.arageek.com/tech/%d8%ae%d9%84%d9%84-%d9%81%d9%8a-galaxy-watch-%d9%8a%d8%ac%d8%b9%d9%84-%d9%82%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%aa%d9%82%d9%84%d8%a8-%d9%86%d8%a8%d8%b6-%d8%a7%d9%84%d9%82%d9%84%d8%a8-%d8%ba%d9%8a%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T19:04:13Z"
     },
     {
       "id": "f8a2252c6920a20c",
@@ -426,17 +492,6 @@
       "published_at": "2026-12-31T18:13:23Z"
     },
     {
-      "id": "94bbfcda1a4da528",
-      "title": "وكيلك الذكي في حسابك البنكي: ما الذي يجب أن تعرفه قبل أن تمنحه أموالك",
-      "summary": "وكلاء الذكاء الاصطناعي الشخصيون مثل Muse من Meta ينتشرون، لكن بنوكاً كبرى تقيّد دخولهم وبعضها يحمّل العميل أخطاءهم. إليك المخاطر.",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%8a%d9%84%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-%d9%81%d9%8a-%d8%ad%d8%b3%d8%a7%d8%a8%d9%83-%d8%a7%d9%84%d8%a8%d9%86%d9%83%d9%8a-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ac%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T18:08:01Z"
-    },
-    {
       "id": "518540e3c029c530",
       "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
       "summary": "أوقفت دار الإفتاء المصرية مؤقتًا طرح الأسئلة في منصة حصين للفتوى بالذكاء الاصطناعي، بعد نحو يومين من إطلاقها، حتى يراجع علماء الدار وخبراء متخصصون الإجابات. وفقًا للبيان المنشور على موقع المنصة ، خصصت الدار \"فترة فحص…",
@@ -446,17 +501,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T17:46:39Z"
-    },
-    {
-      "id": "f3fdbbe7333b1cb3",
-      "title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
-      "summary": "أتاح متجر Epic Games لعبة PAYDAY 3 مجانًا على الحاسب الشخصي بدءًا من 31 ديسمبر 2026، حيث يستمر العرض أسبوعًا كاملًا حتى 7 يناير 2027، وذلك ضمن الألعاب الغامضة (Mystery Games) في تخفيضات نهاية العام. ينتهي العرض يوم…",
-      "url": "https://arabhardware.net/news/payday-3-free-epic-games",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T16:45:48Z"
     },
     {
       "id": "f6cbd15ca35f112e",
@@ -479,6 +523,61 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-31T16:00:00Z"
+    },
+    {
+      "id": "27d72eaafa1574b1",
+      "title": "الصين تشترط اختبار حماية خصوصية المحيطين بمستخدمي النظارات والساعات الذكية",
+      "summary": "تُلزم الصين الشركات بتقييم مخاطر وكلاء الذكاء الاصطناعي المثبّتين مسبقًا، وعرض بيانات الترخيص عند بيع الأجهزة عبر الإنترنت وتفعيلها.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:47:09Z"
+    },
+    {
+      "id": "84cd4dd2e0181336",
+      "title": "«زوهو» تحذّر من طلبات دفع احتيالية بعد اختراق حسابَي موظّفَين ونسخ بيانات عملاء",
+      "summary": "نسخ المهاجم عناوين بريد وأرقام هواتف وتفاصيل مشتريات بعد خداع موظفَين. وتقول «زوهو» إن بيانات العملاء داخل تطبيقاتها وكلمات مرورهم بقيت آمنة.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d9%88%d9%87%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:54Z"
+    },
+    {
+      "id": "3b965af3771793be",
+      "title": "تحقيق لرويترز يكشف كيف تؤمّن مصانع الرقاقات الصينية قطع الغيار النادرة",
+      "summary": "تحتاج مصانع صينية إلى مهندسين داخل البلاد لخدمة معدات مستوردة، فيما تفكّك شركة صيانة محلية آلات مستعملة للحصول على قطع نادرة.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d9%85%d8%b9%d8%af%d8%a7%d8%aa-%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:32Z"
+    },
+    {
+      "id": "d1931aef61313412",
+      "title": "أنثروبيك تعلن صدّ محاولات اختراق وتضع الأمن أولًا ولو تباطأ تطوير نماذجها",
+      "summary": "قال داريو أمودي إن أنثروبيك تنقل موظفين من فرق تطوير النماذج إلى الأمن، وتؤيد ربط موارد الحوسبة المتاحة للأبحاث بمعايير الحماية.",
+      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:46:05Z"
+    },
+    {
+      "id": "b7054ffde4cc0958",
+      "title": "واشنطن تسرّع الانتقال إلى التشفير ما بعد الكمي.. ما الذي يتغيّر في 2028؟",
+      "summary": "تتيح المعايير الأمريكية التحقّق من توقيعات قديمة بعد نهاية 2027 حتى حين يتوقّف اعتماد التقنية نفسها لإنشاء توقيعات جديدة. وتشمل الخطة مراحل تمتد حتى 2032.",
+      "url": "https://aitnews.com/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T13:45:40Z"
     },
     {
       "id": "f16215f14f131130",
@@ -556,6 +655,17 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T21:07:58Z"
+    },
+    {
+      "id": "62c283415ae28865",
+      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
+      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
+      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-30T20:30:59Z"
     },
     {
       "id": "19f2a28bc9722f06",
