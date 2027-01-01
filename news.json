@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:48:26Z",
+  "generated_at": "2027-01-01T06:57:28Z",
   "sources": [
     {
       "id": "verge",
@@ -47,9 +47,9 @@
       "name_ar": "البوابة التقنية",
       "lang": "ar",
       "site": "https://www.aitnews.com",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "id": "arageek",
@@ -73,6 +73,149 @@
     }
   ],
   "items": [
+    {
+      "id": "9473247cf78ac324",
+      "title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
+      "summary": "خبر صحفي- أعلنت شركة River AI في 31 ديسمبر 2026 عن إطلاق نموذج River-1-Base مفتوح الأوزان، والذي يضم 2.66 تريليون معلمة (Parameters) مع نافذة سياق تبلغ مليون رمز (Token). يعتمد النموذج على بنية مزيج الخبراء…",
+      "url": "https://arabhardware.net/news/river-1-base-open-weight-model",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T06:37:17Z"
+    },
+    {
+      "id": "4c346cc33c30b604",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "url": "https://www.wired.com/story/turbotax-coupon",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "8066e0f2df936858",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "url": "https://www.wired.com/story/peacock-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "fadd4507c6b1eb6b",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "27895939c2dc3627",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "url": "https://www.wired.com/story/home-depot-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "b2c77d3930b951d9",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "url": "https://www.wired.com/story/google-workspace-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "eeb0a48b6d82e744",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "url": "https://www.wired.com/story/doordash-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "30e785795a66fa70",
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "url": "https://www.wired.com/story/dell-coupon-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "c34a511eabd0709c",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "url": "https://www.wired.com/story/columbia-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "8e6fcdc9588dc6c8",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "url": "https://www.wired.com/story/chewy-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "5da3d7fee187b0c4",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "url": "https://www.wired.com/story/bh-photo-coupon",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
+      "id": "79fb7955480fee71",
+      "title": "أنثروبيك تقر بإرسال عناوين محادثات Claude بالخطأ إلى شركة خارجية",
+      "summary": "أقرت شركة أنثروبيك بأنها أرسلت دون قصد عناوين المحادثات والمشاريع والمخرجات (Artifacts) في Claude إلى شركة Sift، التي تستعين بها لكشف الحسابات المزيفة والاحتيال، وذلك وفقًا لصفحة في مركز المساعدة حدثتها في 1 يناير 2027.…",
+      "url": "https://arabhardware.net/news/anthropic-claude-titles-shared-sift",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T05:07:35Z"
+    },
+    {
+      "id": "c5d9e88c3a6fdaec",
+      "title": "ولاية فيرجينيا تعلن حالة الطوارئ بعد هجمات سيبرانية على جهات حكومية",
+      "summary": "أعلنت حاكمة ولاية فيرجينيا الأمريكية أبيجيل سبانبرجر حالة الطوارئ في 31 ديسمبر 2026، بسبب تصاعد التهديدات السيبرانية واستمرار الهجمات على جهات حكومية في الولاية. يسري الأمر التنفيذي رقم 27 لمدة 45 يومًا، إلا إذا صدر أمر…",
+      "url": "https://arabhardware.net/news/virginia-state-of-emergency-ai-cyberattacks",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T03:42:54Z"
+    },
     {
       "id": "78a6290a002c9c85",
       "title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
@@ -162,39 +305,6 @@
       "published_at": "2026-12-31T22:04:48Z"
     },
     {
-      "id": "35bac69ad801ff37",
-      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
-      "summary": "قالت «ريفر» إن نموذجها يفعّل نحو 2% من معاملاته لكل رمز ويستوعب مليون رمز في سياق واحد. ويبلغ حجم ملفات النسخة المتاحة للتنزيل 5.32 تيرابايت.",
-      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:45:50Z"
-    },
-    {
-      "id": "911db86219c7b5fb",
-      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
-      "summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار.",
-      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:30:15Z"
-    },
-    {
-      "id": "7a549e51e0f2f797",
-      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
-      "summary": "استدعت فرجينيا عناصر من الحرس الوطني وأجازت إنفاق ما يصل إلى 12 مليون دولار للاستجابة لهجمات طالت أنظمة المساعدات ومورّدًا لخدمات التراخيص.",
-      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:15:29Z"
-    },
-    {
       "id": "9d287d653d7e27f2",
       "title": "Grok 5 يصل في نسخة تجريبية.. وSpaceX تراهن عليه في البرمجة والهندسة",
       "summary": "أطلقت SpaceX نسخة تجريبية من Grok 5 لمشتركي Ultra، وتقول إنه يتفوق على النماذج المتاحة في اختبارات هندسية تستخدمها SpaceX وTesla.",
@@ -215,17 +325,6 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2026-12-31T21:03:47Z"
-    },
-    {
-      "id": "6d12ab077612b327",
-      "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
-      "summary": "نقل «كودكس» تعديلات من ملفات لم يطلب المطوّر من المساعد فتحها. وتقول OpenAI إنها خزّنت البيانات دون معالجتها وبدأت حذفها.",
-      "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T20:59:40Z"
     },
     {
       "id": "27c88f8f5f11da09",
@@ -360,17 +459,6 @@
       "published_at": "2026-12-31T16:45:48Z"
     },
     {
-      "id": "8b20ad248256251e",
-      "title": "دليل اختيار لابتوب ROG في موسم الأعياد | من RTX 5050 حتى RTX 5090",
-      "summary": "هذا المقال برعاية ASUS ROG Powered By GeForce RTX 50 Series . يأتي موسم الأعياد كل عام ومعه السؤال نفسه: أي لابتوب ROG يستحق ميزانيتك؟ ومع وصول كروت NVIDIA GeForce RTX 50 إلى أجهزة ASUS ROG Powered By GeForce RTX 50…",
-      "url": "https://arabhardware.net/articles/rog-laptops-holiday-buying-guide-2026",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T16:14:59Z"
-    },
-    {
       "id": "f6cbd15ca35f112e",
       "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
@@ -391,83 +479,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-31T16:00:00Z"
-    },
-    {
-      "id": "80ac3a0cb7c982e1",
-      "title": "أسعار عقود DRAM للحواسيب تستقر في ديسمبر | شريحة DDR5 تهبط 9.8%!",
-      "summary": "كشفت شركة أبحاث السوق TrendForce في 31 ديسمبر أن أسعار عقود ذاكرة DRAM للحواسيب استقرت إلى حد كبير في ديسمبر 2026، مع خفض توقعاتها للربع الأول من 2027 لأسباب منها ارتفاع المخزون لدى مصنعي الحواسيب. سعر العقد هو ما يدفعه…",
-      "url": "https://arabhardware.net/news/dram-contract-prices-december",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T14:07:13Z"
-    },
-    {
-      "id": "27d72eaafa1574b1",
-      "title": "الصين تشترط اختبار حماية خصوصية المحيطين بمستخدمي النظارات والساعات الذكية",
-      "summary": "تُلزم الصين الشركات بتقييم مخاطر وكلاء الذكاء الاصطناعي المثبّتين مسبقًا، وعرض بيانات الترخيص عند بيع الأجهزة عبر الإنترنت وتفعيلها.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:47:09Z"
-    },
-    {
-      "id": "84cd4dd2e0181336",
-      "title": "«زوهو» تحذّر من طلبات دفع احتيالية بعد اختراق حسابَي موظّفَين ونسخ بيانات عملاء",
-      "summary": "نسخ المهاجم عناوين بريد وأرقام هواتف وتفاصيل مشتريات بعد خداع موظفَين. وتقول «زوهو» إن بيانات العملاء داخل تطبيقاتها وكلمات مرورهم بقيت آمنة.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d9%88%d9%87%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:54Z"
-    },
-    {
-      "id": "3b965af3771793be",
-      "title": "تحقيق لرويترز يكشف كيف تؤمّن مصانع الرقاقات الصينية قطع الغيار النادرة",
-      "summary": "تحتاج مصانع صينية إلى مهندسين داخل البلاد لخدمة معدات مستوردة، فيما تفكّك شركة صيانة محلية آلات مستعملة للحصول على قطع نادرة.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d9%85%d8%b9%d8%af%d8%a7%d8%aa-%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:32Z"
-    },
-    {
-      "id": "d1931aef61313412",
-      "title": "أنثروبيك تعلن صدّ محاولات اختراق وتضع الأمن أولًا ولو تباطأ تطوير نماذجها",
-      "summary": "قال داريو أمودي إن أنثروبيك تنقل موظفين من فرق تطوير النماذج إلى الأمن، وتؤيد ربط موارد الحوسبة المتاحة للأبحاث بمعايير الحماية.",
-      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:46:05Z"
-    },
-    {
-      "id": "b7054ffde4cc0958",
-      "title": "واشنطن تسرّع الانتقال إلى التشفير ما بعد الكمي.. ما الذي يتغيّر في 2028؟",
-      "summary": "تتيح المعايير الأمريكية التحقّق من توقيعات قديمة بعد نهاية 2027 حتى حين يتوقّف اعتماد التقنية نفسها لإنشاء توقيعات جديدة. وتشمل الخطة مراحل تمتد حتى 2032.",
-      "url": "https://aitnews.com/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:45:40Z"
-    },
-    {
-      "id": "2bc94fea4db6932c",
-      "title": "ASUS E-Shop في موسم الأعياد.. أجهزة ألعاب وهدايا ومكافآت",
-      "summary": "قد يكون كوب قهوة واحد سببًا في توقف حاسوب ألعاب انتظرت شراءه طويلًا؛ لهذا تمنح حماية ASUS من الحوادث العرضية معنى عمليًا لما يأتي بعد فتح العلبة، إذ تشمل انسكاب السوائل والسقوط للأجهزة المؤهلة بعد التسجيل وفق شروط…",
-      "url": "https://arabhardware.net/articles/asus-e-shop-holiday-gaming-rewards",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T13:15:00Z"
     },
     {
       "id": "f16215f14f131130",
@@ -503,17 +514,6 @@
       "published_at": "2026-12-31T12:00:03Z"
     },
     {
-      "id": "8e8e017239b58ca8",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T12:00:00Z"
-    },
-    {
       "id": "3e3a8f10fb6836ad",
       "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
       "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the…",
@@ -536,105 +536,6 @@
       "published_at": "2026-12-31T12:00:00Z"
     },
     {
-      "id": "4a6c49268c8a714c",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "url": "https://www.wired.com/story/best-air-purifiers",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T11:30:00Z"
-    },
-    {
-      "id": "2aca666282fd6903",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T11:30:00Z"
-    },
-    {
-      "id": "be1e6d2ea384b753",
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T11:15:00Z"
-    },
-    {
-      "id": "b26006f59d6023f1",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T11:00:00Z"
-    },
-    {
-      "id": "003ea397dcc22f30",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T11:00:00Z"
-    },
-    {
-      "id": "f78aa9382dc509f9",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T10:30:00Z"
-    },
-    {
-      "id": "f45537baa6e5ddf6",
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
-      "url": "https://www.wired.com/gallery/best-travel-cameras",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T10:15:00Z"
-    },
-    {
-      "id": "ceaf7b3662ddf271",
-      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T10:01:00Z"
-    },
-    {
-      "id": "544e28a1cd10760b",
-      "title": "The QR Code Backlash Is Back",
-      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2026-12-31T10:00:00Z"
-    },
-    {
       "id": "0e0505faf8fbf27d",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
@@ -655,17 +556,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T21:07:58Z"
-    },
-    {
-      "id": "62c283415ae28865",
-      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
-      "summary": "تعتزم «نافر فاينانشال» و«دونامو» إعادة بحث اتفاق مبادلة الأسهم بعدما حذّرت هيئة المنافسة من الجمع بين خدمات البحث والدفع وتداول الأصول الرقمية.",
-      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:30:59Z"
     },
     {
       "id": "19f2a28bc9722f06",
