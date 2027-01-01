@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:29:16Z",
+  "generated_at": "2027-01-01T00:42:48Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,94 @@
     }
   ],
   "items": [
+    {
+      "id": "1b8c5ced9b3e87c5",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2027-01-01T00:27:13Z"
+    },
+    {
+      "id": "70f9b140c055befb",
+      "title": "Tesla تكشف Optimus Gen 3: روبوت يلعب الكرة ويحمل الأثاث ويتعلم من أخطائه",
+      "summary": "كشفت Tesla عن روبوت Optimus Gen 3 في فيديو يلعب فيه كرة القدم ويحمل أريكة ويفرز البضائع، وتقول إن كل ذلك يجري ذاتياً بلا تحكم عن بعد.",
+      "url": "https://www.arageek.com/tech/tesla-%d8%aa%d9%83%d8%b4%d9%81-optimus-gen-3-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%8a%d9%84%d8%b9%d8%a8-%d8%a7%d9%84%d9%83%d8%b1%d8%a9-%d9%88%d9%8a%d8%ad%d9%85%d9%84-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T00:07:28Z"
+    },
+    {
+      "id": "6a8f7487f774917f",
+      "title": "OpenAI تعترف بخلل في Codex أرسل تعديلات الكود رغم إيقاف التحليلات",
+      "summary": "اعترفت شركة OpenAI في 31 ديسمبر 2026 بخلل في تطبيق Codex أرسل تعديلات الكود المحلية إلى خوادمها حتى مع إيقاف التحليلات (Analytics)، وفقًا لمنشور تيبو سوتيو من فريق Codex وChatGPT في الشركة. وصل الخلل إلى التطبيق في…",
+      "url": "https://arabhardware.net/news/codex-git-diffs-analytics-bug",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T23:47:39Z"
+    },
+    {
+      "id": "1427cce1edc9ea16",
+      "title": "Grok 5 في المركز الرابع.. اختبار مستقل يضع نموذج ماسك خلف Anthropic وOpenAI",
+      "summary": "منحت Artificial Analysis نموذج Grok 5 درجة 60 ليحل رابعاً خلف Anthropic وOpenAI، مع قفزة كبيرة عن Grok 4.7 وتكلفة أقل بكثير لكل مهمة.",
+      "url": "https://www.arageek.com/tech/grok-5-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%85%d8%b3%d8%aa%d9%82%d9%84-%d9%8a%d8%b6%d8%b9-%d9%86%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T23:08:55Z"
+    },
+    {
+      "id": "67dea9eb8602baab",
+      "title": "SpaceX تطلق نسخة تجريبية محدودة من Grok 5 للبرمجة والهندسة",
+      "summary": "أطلقت SpaceX Super Intelligence، ذراع SpaceX للذكاء الاصطناعي، نموذج Grok 5 في نسخة تجريبية يوم 31 ديسمبر 2026، وهو نموذجها المتقدم الجديد للبرمجة والهندسة والعمل المعرفي. الوصول إلى النموذج محدود في البداية، إذ كتب…",
+      "url": "https://arabhardware.net/news/grok-5-beta-launch",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2026-12-31T22:47:08Z"
+    },
+    {
+      "id": "1f9d352b73c88e64",
+      "title": "أصوات Gemini الغامضة: غوغل تعتذر وتعد بإصلاح.. وهذا ما يمكنك فعله حتى ذلك الحين",
+      "summary": "غوغل ترد على شكاوى أصوات Gemini الغامضة في المحادثة الصوتية: تعتذر وتعد بإصلاح دون موعد. إليك ما نعرفه وما يمكنك فعله الآن.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-gemini-%d8%a7%d9%84%d8%ba%d8%a7%d9%85%d8%b6%d8%a9-%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d9%88%d8%aa%d8%b9%d8%af-%d8%a8%d8%a5%d8%b5%d9%84%d8%a7%d8%ad",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2026-12-31T22:04:48Z"
+    },
+    {
+      "id": "35bac69ad801ff37",
+      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+      "summary": "قالت «ريفر» إن نموذجها يفعّل نحو 2% من معاملاته لكل رمز ويستوعب مليون رمز في سياق واحد. ويبلغ حجم ملفات النسخة المتاحة للتنزيل 5.32 تيرابايت.",
+      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:45:50Z"
+    },
+    {
+      "id": "911db86219c7b5fb",
+      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار.",
+      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2026-12-31T21:30:15Z"
+    },
     {
       "id": "7a549e51e0f2f797",
       "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
@@ -228,17 +316,6 @@
       "published_at": "2026-12-31T18:08:01Z"
     },
     {
-      "id": "96b03cf3b21a29a9",
-      "title": "ثغرة جديدة تهدد 350 مليون iPhone لم تُحدَّث.. والهجوم لا يحتاج إلى نقرة",
-      "summary": "باحثون يحذرون من شيفرة خبيثة تستهدف iPhone عبر مواقع مخترقة وقد تسرق بيانات الدخول، والحل في تحديث iOS 27.3 أو أحدث.",
-      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d9%87%d8%af%d8%af-350-%d9%85%d9%84%d9%8a%d9%88%d9%86-iphone-%d9%84%d9%85-%d8%aa%d9%8f%d8%ad%d8%af%d9%8e%d9%91%d8%ab-%d9%88%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T18:04:20Z"
-    },
-    {
       "id": "518540e3c029c530",
       "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
       "summary": "أوقفت دار الإفتاء المصرية مؤقتًا طرح الأسئلة في منصة حصين للفتوى بالذكاء الاصطناعي، بعد نحو يومين من إطلاقها، حتى يراجع علماء الدار وخبراء متخصصون الإجابات. وفقًا للبيان المنشور على موقع المنصة ، خصصت الدار \"فترة فحص…",
@@ -248,28 +325,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T17:46:39Z"
-    },
-    {
-      "id": "b925e953c3a3ad1f",
-      "title": "كيف توقف نافذة الكتابة مع Gemini في Google Docs وميزات Google الذكية؟",
-      "summary": "خطوات بسيطة لإخفاء نافذة Gemini في Google Docs وتعطيل الميزات الذكية في Google Workspace من إعدادات Gmail، مع إضافة تخفيها في Chrome.",
-      "url": "https://www.arageek.com/tech/%d9%83%d9%8a%d9%81-%d8%aa%d9%88%d9%82%d9%81-%d9%86%d8%a7%d9%81%d8%b0%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d9%85%d8%b9-gemini-%d9%81%d9%8a-google-docs-%d9%88%d9%85%d9%8a%d8%b2%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T17:07:59Z"
-    },
-    {
-      "id": "11d600e20ced3686",
-      "title": "Gmail على Android يعيد ترتيب إعداداته في 6 أقسام واضحة بتصميم جديد",
-      "summary": "غوغل تنشر تصميماً جديداً لإعدادات Gmail على Android يقسمها إلى 6 أقسام واضحة. ما الذي تغير، وأين تجد خياراتك الآن؟",
-      "url": "https://www.arageek.com/tech/gmail-%d8%b9%d9%84%d9%89-android-%d9%8a%d8%b9%d9%8a%d8%af-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a5%d8%b9%d8%af%d8%a7%d8%af%d8%a7%d8%aa%d9%87-%d9%81%d9%8a-6-%d8%a3%d9%82%d8%b3%d8%a7%d9%85-%d9%88%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T17:03:40Z"
     },
     {
       "id": "f3fdbbe7333b1cb3",
@@ -295,7 +350,7 @@
     },
     {
       "id": "f6cbd15ca35f112e",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
       "source_id": "techcrunch",
@@ -580,28 +635,6 @@
       "published_at": "2026-12-31T10:00:00Z"
     },
     {
-      "id": "69942b2077478258",
-      "title": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
-      "summary": "خبر صحفي- أعلن مشروع Ladybird عن توفر متصفحه المستقل على ويندوز لأول مرة يوم الأربعاء 30 ديسمبر 2026، وذلك في نسخة ألفا تحمل رقم 2026.53.0 وتعمل على الحواسيب بمعمارية x64 فقط في الوقت الحالي. لم تكن نسخة ويندوز مقررة…",
-      "url": "https://arabhardware.net/news/ladybird-browser-windows-alpha",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T09:42:41Z"
-    },
-    {
-      "id": "5f88c9a702389f87",
-      "title": "شركات المحمول تتيح تطبيقات بنوك مصرية في الخارج دون رسوم تجوال",
-      "summary": "أعلنت شركات المحمول الأربع في مصر إعفاء عملائها في الخارج من رسوم بيانات التجوال عند استخدام تطبيقات بنوك محددة، اعتبارًا من الخميس 31 ديسمبر 2026. وتختلف البنوك المشمولة ومدة الإعفاء من شركة إلى أخرى. تشمل العروض…",
-      "url": "https://arabhardware.net/news/egypt-bank-apps-free-roaming",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T08:12:10Z"
-    },
-    {
       "id": "0e0505faf8fbf27d",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
@@ -633,28 +666,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2026-12-30T20:30:59Z"
-    },
-    {
-      "id": "83a704e98501b669",
-      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
-      "summary": "تطابق سقف التمويل وموعد انتهاء السحب في إفصاحي أوراكل وبرودكوم، فيما نسب «ذا إنفورميشن» إلى مصدرين أن القرض مخصّص لشراء رقاقات «هالابينو».",
-      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:30:09Z"
-    },
-    {
-      "id": "74436c4b9857a7d1",
-      "title": "فرنسا تشتبه في جهة واحدة وراء أربع هجمات إلكترونية على مواقع حكومية",
-      "summary": "أقرّت الجمعية الوطنية باحتمال انكشاف بيانات بعض زوّارها، وعلّقت فرنسا خدمات الوثائق الرسمية والضرائب عبر الإنترنت احترازيًا.",
-      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-30T20:22:27Z"
     },
     {
       "id": "19f2a28bc9722f06",
@@ -721,17 +732,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-30T15:43:18Z"
-    },
-    {
-      "id": "fd4f1e2541cf0cd0",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-30T15:27:00Z"
     },
     {
       "id": "7f9c40718ca90d52",
