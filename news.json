@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:42:48Z",
+  "generated_at": "2027-01-01T03:48:26Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,28 @@
     }
   ],
   "items": [
+    {
+      "id": "78a6290a002c9c85",
+      "title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
+      "summary": "بدأ الاتحاد الدولي للنقل الجوي (IATA) في 1 يناير 2027 العمل بالإصدار 68 من لوائح البضائع الخطرة ، الذي يمنع الركاب وأفراد الطاقم من حمل أي باور بانك ببطارية ليثيوم أيون تتجاوز سعتها 100 واط ساعة (Wh). كما يسمح الإصدار…",
+      "url": "https://arabhardware.net/news/iata-power-bank-flight-rules",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T02:12:53Z"
+    },
+    {
+      "id": "d5fa7abc04d70975",
+      "title": "اليونان تحظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا",
+      "summary": "يسري في اليونان بداية من 1 يناير 2027 حظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا، وذلك بموجب القانون رقم 5350 لعام 2026، بحسب الموقع الحكومي المخصص للقرار . يشمل الحظر عند بدايته كل من وُلد في عام 2013 أو بعده…",
+      "url": "https://arabhardware.net/news/greece-social-media-ban-under-15",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T00:47:39Z"
+    },
     {
       "id": "1b8c5ced9b3e87c5",
       "title": "The government squeezes in one more startup stake before 2027",
@@ -470,17 +492,6 @@
       "published_at": "2026-12-31T13:00:00Z"
     },
     {
-      "id": "2f0274a4637ccffe",
-      "title": "تنظيم الاتصالات في مصر: لا قرار بحجب لعبة GTA 6 حتى الآن",
-      "summary": "لم يصدر حتى الآن أي قرار بحجب لعبة GTA 6 في مصر، وفقًا لما نقله اليوم السابع يوم 30 ديسمبر 2026 عن المهندس محمد إبراهيم، نائب رئيس الجهاز القومي لتنظيم الاتصالات والمتحدث الرسمي باسمه. وفي مساء اليوم نفسه، قال إبراهيم…",
-      "url": "https://arabhardware.net/news/egypt-gta-6-no-block-decision",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T12:36:32Z"
-    },
-    {
       "id": "226862c55de02efa",
       "title": "The best cars Ars Technica drove in 2026",
       "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
@@ -556,17 +567,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2026-12-31T11:15:00Z"
-    },
-    {
-      "id": "cb8bbbb847ff5946",
-      "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
-      "summary": "رفع مستخدمان في الولايات المتحدة يوم 30 ديسمبر 2026 دعوى قضائية جماعية مقترحة ضد شركة أنثروبيك أمام المحكمة الفيدرالية للمنطقة الشمالية من كاليفورنيا، يتهمان فيها الشركة بفحص حواسيب مستخدمين لتطبيق Claude Desktop دون…",
-      "url": "https://arabhardware.net/news/anthropic-claude-desktop-lawsuit",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T11:06:22Z"
     },
     {
       "id": "b26006f59d6023f1",
