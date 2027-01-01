@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:35:00Z",
+  "generated_at": "2027-01-01T21:28:05Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,116 @@
   ],
   "items": [
     {
+      "id": "a6bf70dcb215c9b9",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T21:08:31Z"
+    },
+    {
+      "id": "d27eebaf7040b391",
+      "title": "حكيم جيفريز يطالب بإيقاف تطوير نماذج الذكاء الاصطناعي المتقدمة مؤقتاً",
+      "summary": "رئيس مجلس النواب الأمريكي القادم حكيم جيفريز يدعو إلى إبطاء تطوير نماذج الذكاء الاصطناعي المتقدمة وإيقافها حتى تُضمن سلامة الأمريكيين والبشرية.",
+      "url": "https://www.arageek.com/tech/%d8%ad%d9%83%d9%8a%d9%85-%d8%ac%d9%8a%d9%81%d8%b1%d9%8a%d8%b2-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T21:08:05Z"
+    },
+    {
+      "id": "69b15576a82adec9",
+      "title": "Galaxy Z TriFold 2 أخف وزناً بحسب تقارير.. سامسونغ تريده هاتفاً يُستخدم بيد واحدة",
+      "summary": "تقرير كوري: سامسونغ تريد Galaxy Z TriFold 2 أخف وزناً ليُستخدم بيد واحدة، مع حواف أنحف وإنتاج محدود لا يتجاوز 40 ألف وحدة.",
+      "url": "https://www.arageek.com/tech/galaxy-z-trifold-2-%d8%a3%d8%ae%d9%81-%d9%88%d8%b2%d9%86%d8%a7%d9%8b-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%b1%d9%8a%d8%af",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T21:03:53Z"
+    },
+    {
+      "id": "ff368609ea3b9227",
+      "title": "اختراق في خوادم Plaud يكشف تسجيلات صوتية ونصوصاً وملخصات لعملائها",
+      "summary": "Plaud تؤكد وصول طرف غير مصرح له إلى تسجيلات ونصوص وملخصات لبعض عملائها. ما الذي حدث، وكيف تعرف إن كان حسابك متأثراً؟",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%81%d9%8a-%d8%ae%d9%88%d8%a7%d8%af%d9%85-plaud-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84%d8%a7%d8%aa-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%88%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T20:07:12Z"
+    },
+    {
+      "id": "3febfbe1f3f65ec2",
+      "title": "شاومي تؤكد معالج Redmi A8 Pro 5G وبطاريته الضخمة قبل إطلاقه في 11 يناير",
+      "summary": "أكدت شاومي أن Redmi A8 Pro 5G يعمل بمعالج Snapdragon 4 Gen 5 وبطارية 7900 ملي أمبير، قبل إطلاقه في الهند يوم 11 يناير.",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d8%b9%d8%a7%d9%84%d8%ac-redmi-a8-pro-5g-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%aa%d9%87-%d8%a7%d9%84%d8%b6%d8%ae%d9%85%d8%a9-%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T20:03:47Z"
+    },
+    {
+      "id": "c254f5a492d6e0cc",
+      "title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
+      "summary": "رفعت جوجل أسعار معظم نسخ هواتف Pixel 11 في الولايات المتحدة، إذ يعرض متجرها الأمريكي في 1 يناير 2027 أسعارًا جديدة لهاتف Pixel 11 Pro تبدأ من 1199 دولارًا بدلًا من 1099 دولارًا، بينما تصل الزيادة في بعض النسخ إلى 350…",
+      "url": "https://arabhardware.net/news/google-pixel-11-price-increase",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T19:56:34Z"
+    },
+    {
+      "id": "7fa259f2e058e991",
+      "title": "رغم إيقاف التحليلات.. تطبيق OpenAI لسطح المكتب أرسل ملفات المطورين إلى خوادمها",
+      "summary": "تطبيق OpenAI لسطح المكتب أرسل تغييرات الشيفرة وملفات المشاريع إلى خوادم الشركة رغم إيقاف التحليلات. الشركة تؤكد الخلل وتوقف الميزة.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%ba%d9%85-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%aa%d8%ad%d9%84%d9%8a%d9%84%d8%a7%d8%aa-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-openai-%d9%84%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d9%85%d9%83%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T19:08:22Z"
+    },
+    {
+      "id": "af9b112b2a85d127",
+      "title": "تسريب جديد: iPhone Air 2 يظهر بكاميرتين خلفيتين في نماذج تجريبية",
+      "summary": "صور مسرّبة لنماذج تجريبية من iPhone Air 2 تكشف كاميرتين خلفيتين بدل واحدة، مع توقعات ببطارية أكبر ومعالج A20 Pro.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-iphone-air-2-%d9%8a%d8%b8%d9%87%d8%b1-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%ae%d9%84%d9%81%d9%8a%d8%aa%d9%8a%d9%86-%d9%81",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T19:04:26Z"
+    },
+    {
+      "id": "833c886cffe13f78",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T19:01:50Z"
+    },
+    {
+      "id": "7f7574ce5e1fbbea",
+      "title": "نيويورك تبدأ تطبيق قانون RAISE لسلامة نماذج الذكاء الاصطناعي",
+      "summary": "بدأ يوم 1 يناير 2027 تطبيق قانون RAISE في ولاية نيويورك ، ليلزم مطوري نماذج الذكاء الاصطناعي المتقدمة بالإبلاغ عن حوادث السلامة الحرجة خلال 72 ساعة. يشرف على التنفيذ مكتب DIGIT الجديد التابع لإدارة الخدمات المالية في…",
+      "url": "https://arabhardware.net/news/new-york-raise-act",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T18:36:53Z"
+    },
+    {
       "id": "74ec1e1a585c3757",
       "title": "ماسك يقول إن Grok 5 بلا قيود لأبحاث الذكاء الاصطناعي.. فماذا تقول قواعد SpaceXSI؟",
       "summary": "إيلون ماسك يؤكد أن Grok 5 غير مُضعَف لأبحاث الذكاء الاصطناعي، لكن سياسة استخدام SpaceXSI تمنع استعماله لبناء منتجات منافسة.",
@@ -127,6 +237,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2027-01-01T17:09:13Z"
+    },
+    {
+      "id": "f66419e3d7816a33",
+      "title": "ميشلان تعلن عن حادث أمن سيبراني | خدماتها قد تتأثر",
+      "summary": "خبر صحفي- أعلنت شركة ميشلان (Michelin) الفرنسية لصناعة الإطارات يوم 1 يناير 2027 أنها تواجه حادث أمن سيبراني يؤثر في جزء من أنظمة المعلومات لديها، وذلك في بيان رسمي نشرته على موقعها. بحسب البيان، كلفت الشركة فرقها فور…",
+      "url": "https://arabhardware.net/news/michelin-cyber-incident",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T17:06:21Z"
     },
     {
       "id": "d2a4cb225c2aa27a",
@@ -184,28 +305,6 @@
       "published_at": "2027-01-01T16:21:15Z"
     },
     {
-      "id": "3292d82f1d24b8fa",
-      "title": "قاضٍ أمريكي يرفض إعادة 25 موظفاً سابقاً إلى Meta في قضية تسريحات الذكاء الاصطناعي",
-      "summary": "قاضٍ أمريكي يرفض إعادة 25 موظفاً سابقاً إلى Meta مؤقتاً في قضية يتهمون فيها الشركة باستخدام الذكاء الاصطناعي في تسريحات مايو.",
-      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%b6%d9%8d-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-25-%d9%85%d9%88%d8%b8%d9%81%d8%a7%d9%8b-%d8%b3%d8%a7%d8%a8%d9%82%d8%a7%d9%8b",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T16:17:00Z"
-    },
-    {
-      "id": "a7dd177950950c13",
-      "title": "iPhone 18 وMacBook Neo في المقدمة.. هذه أول أجهزة آبل المتوقعة في 2027",
-      "summary": "أول أجهزة آبل في 2027 بحسب مارك غورمان: iPhone 18e وiPhone 18 وiPad وMacBook Neo وMacBook Air، مع موعد متوقع بين فبراير ومارس.",
-      "url": "https://www.arageek.com/tech/iphone-18-%d9%88macbook-neo-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d9%82%d8%af%d9%85%d8%a9-%d9%87%d8%b0%d9%87-%d8%a3%d9%88%d9%84-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a2%d8%a8%d9%84-%d8%a7%d9%84%d9%85%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T16:04:05Z"
-    },
-    {
       "id": "f175d52409c0fe43",
       "title": "صادرات الرقائق الكورية تقفز 258.5% إلى 74.45 مليار دولار في ديسمبر",
       "summary": "سجلت صادرات كوريا الجنوبية من أشباه الموصلات رقمًا قياسيًا شهريًا بلغ 74.45 مليار دولار في ديسمبر 2026، بزيادة 258.5% على أساس سنوي، وفقًا لـ بيانات وزارة التجارة والصناعة والموارد الكورية الصادرة في 1 يناير 2027. هذه…",
@@ -215,17 +314,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T15:40:18Z"
-    },
-    {
-      "id": "5deb1f2c0b0f4f34",
-      "title": "أداة d0wnp0ur: اختراق جديد يستهدف أجهزة iPhone بمجرد زيارة موقع مخترق",
-      "summary": "أداة اختراق جديدة باسم d0wnp0ur تستهدف أجهزة iPhone القديمة التحديث لسرقة جلسات Safari. ما الذي نعرفه عنها وكيف تحمي هاتفك؟",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%af%d8%a7%d8%a9-d0wnp0ur-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-iphone-%d8%a8%d9%85%d8%ac%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T15:09:34Z"
     },
     {
       "id": "80bccf9a2de10d04",
@@ -338,28 +426,6 @@
       "published_at": "2027-01-01T14:09:57Z"
     },
     {
-      "id": "24a1514f3129fbca",
-      "title": "شركات الذكاء الاصطناعي الكبرى عيّنت مدققين لسلامة نماذجها.. والأسماء ما زالت مجهولة",
-      "summary": "OpenAI وAnthropic وMeta عيّنت مدققين خارجيين لسلامة الذكاء الاصطناعي وفق اتفاق البيت الأبيض، لكن الاتفاق لا يُلزمها بكشف أسمائهم أو نتائجهم.",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d8%b9%d9%8a%d9%91%d9%86%d8%aa-%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T14:07:23Z"
-    },
-    {
-      "id": "85353634c3414fae",
-      "title": "هونر تكشف أول هاتف قابل للطي عريض في MWC 2027 بألوان ARRI السينمائية",
-      "summary": "أكد الرئيس التنفيذي لهونر أن أول هاتف Honor قابل للطي بتصميم عريض سيُكشف في MWC 2027 ببرشلونة، بشاشة بلا طيّة وألوان ARRI السينمائية.",
-      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-%d9%82%d8%a7%d8%a8%d9%84-%d9%84%d9%84%d8%b7%d9%8a-%d8%b9%d8%b1%d9%8a%d8%b6-%d9%81%d9%8a-mwc-2027-%d8%a8",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T14:04:12Z"
-    },
-    {
       "id": "7788eae504e165e6",
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
       "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition…",
@@ -369,17 +435,6 @@
       "source_ar": "ذا فيرج",
       "lang": "en",
       "published_at": "2027-01-01T14:00:00Z"
-    },
-    {
-      "id": "f89de43738923606",
-      "title": "اختراق iCIMS يُخفي أكثر من 190 ألف وظيفة ويترك الباحثين عن عمل في انتظار مفتوح",
-      "summary": "اختراق منصة التوظيف iCIMS أوقف صفحات الوظائف لدى آلاف الشركات منذ 17 ديسمبر، ولا تعرف الشركة بعد إن وصل المخترق إلى بيانات المتقدمين.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-icims-%d9%8a%d9%8f%d8%ae%d9%81%d9%8a-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-190-%d8%a3%d9%84%d9%81-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%88%d9%8a%d8%aa%d8%b1%d9%83",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T13:07:43Z"
     },
     {
       "id": "1365932f81fcaab5",
@@ -536,28 +591,6 @@
       "published_at": "2027-01-01T07:54:08Z"
     },
     {
-      "id": "9473247cf78ac324",
-      "title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
-      "summary": "خبر صحفي- أعلنت شركة River AI في 31 ديسمبر 2026 عن إطلاق نموذج River-1-Base مفتوح الأوزان، والذي يضم 2.66 تريليون معلمة (Parameters) مع نافذة سياق تبلغ مليون رمز (Token). يعتمد النموذج على بنية مزيج الخبراء…",
-      "url": "https://arabhardware.net/news/river-1-base-open-weight-model",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T06:37:17Z"
-    },
-    {
-      "id": "4c346cc33c30b604",
-      "title": "TurboTax Full Service Coupons This January 2027",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "url": "https://www.wired.com/story/turbotax-coupon",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
       "id": "8066e0f2df936858",
       "title": "Peacock Promo Codes: 40% Off January 2027",
       "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
@@ -569,10 +602,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "27895939c2dc3627",
-      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "url": "https://www.wired.com/story/home-depot-promo-code",
+      "id": "fadd4507c6b1eb6b",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -580,10 +613,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "eeb0a48b6d82e744",
-      "title": "50% Off DoorDash Promo Code | January 2027",
-      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-      "url": "https://www.wired.com/story/doordash-promo-code",
+      "id": "b2c77d3930b951d9",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "url": "https://www.wired.com/story/google-workspace-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -591,10 +624,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "5265f0877bea2c2c",
-      "title": "Disney Plus Discount Codes: 52% Off January 2027",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "url": "https://www.wired.com/story/disney-plus-discounts",
+      "id": "c34a511eabd0709c",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "url": "https://www.wired.com/story/columbia-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -602,26 +635,15 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "79fb7955480fee71",
-      "title": "أنثروبيك تقر بإرسال عناوين محادثات Claude بالخطأ إلى شركة خارجية",
-      "summary": "أقرت شركة أنثروبيك بأنها أرسلت دون قصد عناوين المحادثات والمشاريع والمخرجات (Artifacts) في Claude إلى شركة Sift، التي تستعين بها لكشف الحسابات المزيفة والاحتيال، وذلك وفقًا لصفحة في مركز المساعدة حدثتها في 1 يناير 2027.…",
-      "url": "https://arabhardware.net/news/anthropic-claude-titles-shared-sift",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T05:07:35Z"
-    },
-    {
-      "id": "c5d9e88c3a6fdaec",
-      "title": "ولاية فيرجينيا تعلن حالة الطوارئ بعد هجمات سيبرانية على جهات حكومية",
-      "summary": "أعلنت حاكمة ولاية فيرجينيا الأمريكية أبيجيل سبانبرجر حالة الطوارئ في 31 ديسمبر 2026، بسبب تصاعد التهديدات السيبرانية واستمرار الهجمات على جهات حكومية في الولاية. يسري الأمر التنفيذي رقم 27 لمدة 45 يومًا، إلا إذا صدر أمر…",
-      "url": "https://arabhardware.net/news/virginia-state-of-emergency-ai-cyberattacks",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T03:42:54Z"
+      "id": "0e90e53034603737",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "url": "https://www.wired.com/story/canon-promo-code",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
     },
     {
       "id": "1b8c5ced9b3e87c5",
@@ -778,17 +800,6 @@
       "published_at": "2026-12-31T12:00:00Z"
     },
     {
-      "id": "0e0505faf8fbf27d",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T22:59:07Z"
-    },
-    {
       "id": "eb5f030f32ffc832",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -831,17 +842,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-30T17:05:00Z"
-    },
-    {
-      "id": "555d7c049c588a55",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-30T13:00:27Z"
     }
   ]
 }
