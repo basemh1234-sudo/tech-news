@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:41:05Z",
+  "generated_at": "2027-01-01T18:35:00Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,149 @@
     }
   ],
   "items": [
+    {
+      "id": "74ec1e1a585c3757",
+      "title": "ماسك يقول إن Grok 5 بلا قيود لأبحاث الذكاء الاصطناعي.. فماذا تقول قواعد SpaceXSI؟",
+      "summary": "إيلون ماسك يؤكد أن Grok 5 غير مُضعَف لأبحاث الذكاء الاصطناعي، لكن سياسة استخدام SpaceXSI تمنع استعماله لبناء منتجات منافسة.",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b3%d9%83-%d9%8a%d9%82%d9%88%d9%84-%d8%a5%d9%86-grok-5-%d8%a8%d9%84%d8%a7-%d9%82%d9%8a%d9%88%d8%af-%d9%84%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T18:08:20Z"
+    },
+    {
+      "id": "4abef621c5014aee",
+      "title": "Mercedes-AMG GT SUV تسجّل 737 كيلوواط وتضيف 111 كيلوواط ساعة في 14 دقيقة",
+      "summary": "Mercedes-AMG GT SUV الكهربائية تسجّل ذروة شحن 737 كيلوواط في هامبورغ، متجاوزة الرقم الذي أعلنته مرسيدس، وتحافظ على سرعة عالية حتى 80%.",
+      "url": "https://www.arageek.com/tech/mercedes-amg-gt-suv-%d8%aa%d8%b3%d8%ac%d9%91%d9%84-737-%d9%83%d9%8a%d9%84%d9%88%d9%88%d8%a7%d8%b7-%d9%88%d8%aa%d8%b6%d9%8a%d9%81-111-%d9%83%d9%8a%d9%84%d9%88%d9%88%d8%a7%d8%b7-%d8%b3%d8%a7%d8%b9%d8%a9",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T18:04:01Z"
+    },
+    {
+      "id": "7b4eed71bda5f746",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as…",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T18:03:32Z"
+    },
+    {
+      "id": "ab2c18cb3db2a7db",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2027-01-01T18:00:00Z"
+    },
+    {
+      "id": "07e93ecc759937ba",
+      "title": "الصين تنشر مسودة أول قانون شامل للذكاء الاصطناعي: سيطرة البشر أولاً وإيقاف طارئ للأنظمة الحرجة",
+      "summary": "مسودة قانون الذكاء الاصطناعي في الصين تلزم المطورين بإبقاء الأنظمة تحت سيطرة البشر، وتتيح إغلاق الأنظمة المخالفة أو تدميرها.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%86%d8%b4%d8%b1-%d9%85%d8%b3%d9%88%d8%af%d8%a9-%d8%a3%d9%88%d9%84-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%b4%d8%a7%d9%85%d9%84-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T17:09:13Z"
+    },
+    {
+      "id": "d2a4cb225c2aa27a",
+      "title": "برنامج خبيث يتنكر في تحديث Chrome على Mac ويسرق كلمات المرور وبيانات أدوات الذكاء الاصطناعي",
+      "summary": "تحديث Chrome مزيف على Mac يسرق كلمات المرور ومحافظ العملات الرقمية وبيانات Claude Code وCodex. إليك كيف تكشفه وماذا تفعل إن أصابك.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ae%d8%a8%d9%8a%d8%ab-%d9%8a%d8%aa%d9%86%d9%83%d8%b1-%d9%81%d9%8a-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-chrome-%d8%b9%d9%84%d9%89-mac-%d9%88%d9%8a%d8%b3%d8%b1%d9%82",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T17:04:29Z"
+    },
+    {
+      "id": "8c602ccee1640524",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T17:01:02Z"
+    },
+    {
+      "id": "da8f3a969db548b9",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "source_id": "techcrunch",
+      "source": "TechCrunch",
+      "source_ar": "تك كرانش",
+      "lang": "en",
+      "published_at": "2027-01-01T17:00:00Z"
+    },
+    {
+      "id": "370867f0ec601c2d",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source_id": "verge",
+      "source": "The Verge",
+      "source_ar": "ذا فيرج",
+      "lang": "en",
+      "published_at": "2027-01-01T16:56:47Z"
+    },
+    {
+      "id": "38cf3dadcbeb7820",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T16:21:15Z"
+    },
+    {
+      "id": "3292d82f1d24b8fa",
+      "title": "قاضٍ أمريكي يرفض إعادة 25 موظفاً سابقاً إلى Meta في قضية تسريحات الذكاء الاصطناعي",
+      "summary": "قاضٍ أمريكي يرفض إعادة 25 موظفاً سابقاً إلى Meta مؤقتاً في قضية يتهمون فيها الشركة باستخدام الذكاء الاصطناعي في تسريحات مايو.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d8%b6%d9%8d-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-25-%d9%85%d9%88%d8%b8%d9%81%d8%a7%d9%8b-%d8%b3%d8%a7%d8%a8%d9%82%d8%a7%d9%8b",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T16:17:00Z"
+    },
+    {
+      "id": "a7dd177950950c13",
+      "title": "iPhone 18 وMacBook Neo في المقدمة.. هذه أول أجهزة آبل المتوقعة في 2027",
+      "summary": "أول أجهزة آبل في 2027 بحسب مارك غورمان: iPhone 18e وiPhone 18 وiPad وMacBook Neo وMacBook Air، مع موعد متوقع بين فبراير ومارس.",
+      "url": "https://www.arageek.com/tech/iphone-18-%d9%88macbook-neo-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d9%82%d8%af%d9%85%d8%a9-%d9%87%d8%b0%d9%87-%d8%a3%d9%88%d9%84-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a2%d8%a8%d9%84-%d8%a7%d9%84%d9%85%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T16:04:05Z"
+    },
+    {
+      "id": "f175d52409c0fe43",
+      "title": "صادرات الرقائق الكورية تقفز 258.5% إلى 74.45 مليار دولار في ديسمبر",
+      "summary": "سجلت صادرات كوريا الجنوبية من أشباه الموصلات رقمًا قياسيًا شهريًا بلغ 74.45 مليار دولار في ديسمبر 2026، بزيادة 258.5% على أساس سنوي، وفقًا لـ بيانات وزارة التجارة والصناعة والموارد الكورية الصادرة في 1 يناير 2027. هذه…",
+      "url": "https://arabhardware.net/news/korea-semiconductor-exports-record-december-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T15:40:18Z"
+    },
     {
       "id": "5deb1f2c0b0f4f34",
       "title": "أداة d0wnp0ur: اختراق جديد يستهدف أجهزة iPhone بمجرد زيارة موقع مخترق",
@@ -283,28 +426,6 @@
       "published_at": "2027-01-01T12:47:25Z"
     },
     {
-      "id": "00263a577771a7c4",
-      "title": "قانون RAISE يبدأ في نيويورك: 72 ساعة أمام OpenAI وAnthropic وGoogle للإبلاغ عن حوادث السلامة",
-      "summary": "دخل قانون RAISE لسلامة الذكاء الاصطناعي في نيويورك حيز التنفيذ، ويلزم OpenAI وAnthropic وGoogle وMeta بالإبلاغ عن الحوادث الخطيرة خلال 72 ساعة.",
-      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d9%86%d9%88%d9%86-raise-%d9%8a%d8%a8%d8%af%d8%a3-%d9%81%d9%8a-%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-72-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a3%d9%85%d8%a7%d9%85-openai-%d9%88anthropic",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T12:07:04Z"
-    },
-    {
-      "id": "b7919ccfd78da41c",
-      "title": "غوغل تحصّن اتصالات التطبيقات على Android 12 وأحدث من حواسيب الكم المستقبلية",
-      "summary": "تحديث من غوغل يضيف تشفيراً مقاوماً لحواسيب الكم إلى اتصالات التطبيقات على هواتف Android 12 وأحدث عبر Google Play دون أي إعداد منك.",
-      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ad%d8%b5%d9%91%d9%86-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-android-12-%d9%88%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T12:03:55Z"
-    },
-    {
       "id": "2e1d2af3602328b6",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
@@ -360,28 +481,6 @@
       "published_at": "2027-01-01T11:09:00Z"
     },
     {
-      "id": "24cfe8c484160c1f",
-      "title": "رهان ضد ستيفن هوكينغ عمره 30 عاماً.. هل حسمته أوراق OpenAI الجديدة؟",
-      "summary": "نشرت OpenAI ‏55 ورقة رياضية كتبها نموذج لم تطلقه، وإحداها قد تحسم رهاناً عقده ستيفن هوكينغ عام 1997 حول التفرد العاري.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d9%87%d8%a7%d9%86-%d8%b6%d8%af-%d8%b3%d8%aa%d9%8a%d9%81%d9%86-%d9%87%d9%88%d9%83%d9%8a%d9%86%d8%ba-%d8%b9%d9%85%d8%b1%d9%87-30-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%87%d9%84-%d8%ad%d8%b3%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T11:08:03Z"
-    },
-    {
-      "id": "a6e7fe956552b2da",
-      "title": "ChatGPT على Mac أرسل شيفرة المبرمجين إلى OpenAI رغم إطفاء إعدادات الخصوصية",
-      "summary": "تطبيق ChatGPT على Mac أرسل تعديلات الشيفرة المحلية إلى OpenAI رغم إطفاء التدريب والتحليلات. ما الذي حدث وكيف تحمي مشاريعك؟",
-      "url": "https://www.arageek.com/tech/chatgpt-%d8%b9%d9%84%d9%89-mac-%d8%a3%d8%b1%d8%b3%d9%84-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%a8%d8%b1%d9%85%d8%ac%d9%8a%d9%86-%d8%a5%d9%84%d9%89-openai-%d8%b1%d8%ba%d9%85-%d8%a5%d8%b7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T11:04:13Z"
-    },
-    {
       "id": "952d8529bbb5d086",
       "title": "The 17 Best EVs Coming in 2027",
       "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
@@ -391,17 +490,6 @@
       "source_ar": "وايرد",
       "lang": "en",
       "published_at": "2027-01-01T10:30:00Z"
-    },
-    {
-      "id": "7ae77876795af4aa",
-      "title": "تحليل تقني: WhatsApp لأجهزة Mac يرسم خريطة علاقاتك دون قراءة رسائلك",
-      "summary": "تحليل لنسخة WhatsApp على Mac يكشف سجلاً من 198 حقلاً لمحادثة واحدة: مكالمات مرفوضة ورسائل صوتية ورسائل مختفية لم تُقرأ.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d9%84%d9%8a%d9%84-%d8%aa%d9%82%d9%86%d9%8a-whatsapp-%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-mac-%d9%8a%d8%b1%d8%b3%d9%85-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T10:08:24Z"
     },
     {
       "id": "e32e84c0d5be23a0",
@@ -424,17 +512,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T09:54:29Z"
-    },
-    {
-      "id": "1ec5d0a69ee56339",
-      "title": "Anthropic تعترف بإرسال عناوين محادثات Claude إلى شركة Sift لأكثر من عامين",
-      "summary": "اعترفت Anthropic بأن Claude أرسل عناوين المحادثات وعناوين الصفحات إلى شركة Sift لكشف الاحتيال منذ يونيو 2024، ووعدت بمراجعة كل مورديها.",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-claude-%d8%a5%d9%84%d9%89-%d8%b4%d8%b1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T09:10:08Z"
     },
     {
       "id": "c6f659cdea8a80e9",
@@ -470,6 +547,17 @@
       "published_at": "2027-01-01T06:37:17Z"
     },
     {
+      "id": "4c346cc33c30b604",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "url": "https://www.wired.com/story/turbotax-coupon",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T06:00:00Z"
+    },
+    {
       "id": "8066e0f2df936858",
       "title": "Peacock Promo Codes: 40% Off January 2027",
       "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
@@ -481,10 +569,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "fadd4507c6b1eb6b",
-      "title": "Paramount+ Coupon Codes and Deals for January 2027",
-      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-      "url": "https://www.wired.com/story/paramount-plus-coupon-code",
+      "id": "27895939c2dc3627",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "url": "https://www.wired.com/story/home-depot-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -492,10 +580,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "b2c77d3930b951d9",
-      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-      "url": "https://www.wired.com/story/google-workspace-promo-code",
+      "id": "eeb0a48b6d82e744",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "url": "https://www.wired.com/story/doordash-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -503,21 +591,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "c34a511eabd0709c",
-      "title": "Columbia Promo Codes: 15% Off | January 2027",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "url": "https://www.wired.com/story/columbia-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
-      "id": "0e90e53034603737",
-      "title": "30% Off Canon Promo Codes | January 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
-      "url": "https://www.wired.com/story/canon-promo-code",
+      "id": "5265f0877bea2c2c",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "url": "https://www.wired.com/story/disney-plus-discounts",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -545,17 +622,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T03:42:54Z"
-    },
-    {
-      "id": "78a6290a002c9c85",
-      "title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
-      "summary": "بدأ الاتحاد الدولي للنقل الجوي (IATA) في 1 يناير 2027 العمل بالإصدار 68 من لوائح البضائع الخطرة ، الذي يمنع الركاب وأفراد الطاقم من حمل أي باور بانك ببطارية ليثيوم أيون تتجاوز سعتها 100 واط ساعة (Wh). كما يسمح الإصدار…",
-      "url": "https://arabhardware.net/news/iata-power-bank-flight-rules",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T02:12:53Z"
     },
     {
       "id": "1b8c5ced9b3e87c5",
@@ -756,17 +822,6 @@
       "published_at": "2026-12-30T18:49:46Z"
     },
     {
-      "id": "a9d2b0ce3830a6ae",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and…",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T18:25:25Z"
-    },
-    {
       "id": "f356e9c9ed6aded3",
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
@@ -778,39 +833,6 @@
       "published_at": "2026-12-30T17:05:00Z"
     },
     {
-      "id": "abb9696488cc3fd7",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-30T16:45:00Z"
-    },
-    {
-      "id": "7ecdc5aed4902d32",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
-      "source_id": "techcrunch",
-      "source": "TechCrunch",
-      "source_ar": "تك كرانش",
-      "lang": "en",
-      "published_at": "2026-12-30T15:43:18Z"
-    },
-    {
-      "id": "7f9c40718ca90d52",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In…",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "source_id": "verge",
-      "source": "The Verge",
-      "source_ar": "ذا فيرج",
-      "lang": "en",
-      "published_at": "2026-12-30T15:23:46Z"
-    },
-    {
       "id": "555d7c049c588a55",
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
@@ -820,28 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-30T13:00:27Z"
-    },
-    {
-      "id": "b71970ea40cae611",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-30T12:00:04Z"
-    },
-    {
-      "id": "3475446aa9fd384b",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-29T20:41:40Z"
     }
   ]
 }
