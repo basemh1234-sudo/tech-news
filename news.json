@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:43:05Z",
+  "generated_at": "2027-01-01T12:42:21Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,149 @@
   ],
   "items": [
     {
+      "id": "00263a577771a7c4",
+      "title": "قانون RAISE يبدأ في نيويورك: 72 ساعة أمام OpenAI وAnthropic وGoogle للإبلاغ عن حوادث السلامة",
+      "summary": "دخل قانون RAISE لسلامة الذكاء الاصطناعي في نيويورك حيز التنفيذ، ويلزم OpenAI وAnthropic وGoogle وMeta بالإبلاغ عن الحوادث الخطيرة خلال 72 ساعة.",
+      "url": "https://www.arageek.com/tech/%d9%82%d8%a7%d9%86%d9%88%d9%86-raise-%d9%8a%d8%a8%d8%af%d8%a3-%d9%81%d9%8a-%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-72-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a3%d9%85%d8%a7%d9%85-openai-%d9%88anthropic",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T12:07:04Z"
+    },
+    {
+      "id": "b7919ccfd78da41c",
+      "title": "غوغل تحصّن اتصالات التطبيقات على Android 12 وأحدث من حواسيب الكم المستقبلية",
+      "summary": "تحديث من غوغل يضيف تشفيراً مقاوماً لحواسيب الكم إلى اتصالات التطبيقات على هواتف Android 12 وأحدث عبر Google Play دون أي إعداد منك.",
+      "url": "https://www.arageek.com/tech/%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%ad%d8%b5%d9%91%d9%86-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-android-12-%d9%88%d8%a3",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T12:03:55Z"
+    },
+    {
+      "id": "2e1d2af3602328b6",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source_id": "arstechnica",
+      "source": "Ars Technica",
+      "source_ar": "آرس تكنيكا",
+      "lang": "en",
+      "published_at": "2027-01-01T12:00:59Z"
+    },
+    {
+      "id": "7f94ae39d773cfa5",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "url": "https://www.wired.com/review/hyte-y50",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T12:00:00Z"
+    },
+    {
+      "id": "1907ebd1f3f8a107",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "url": "https://www.wired.com/story/best-humidifiers",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T11:34:00Z"
+    },
+    {
+      "id": "7cf452a734e00fba",
+      "title": "الصين تُلزم طرازات السيارات الجديدة بمقابض أبواب ميكانيكية",
+      "summary": "بدأت الصين في 1 يناير 2027 تطبيق معيار إلزامي لسلامة مقابض أبواب السيارات يحمل رقم GB 48001-2026، ويشترط إمكانية فتح الأبواب ميكانيكيًا من الداخل والخارج، لكنه يسري على مراحل، حيث يبدأ بالطرازات التي تتقدم بطلب اعتماد…",
+      "url": "https://arabhardware.net/news/china-car-door-handle-standard",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T11:17:41Z"
+    },
+    {
+      "id": "6e6e49631c69f019",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T11:09:00Z"
+    },
+    {
+      "id": "24cfe8c484160c1f",
+      "title": "رهان ضد ستيفن هوكينغ عمره 30 عاماً.. هل حسمته أوراق OpenAI الجديدة؟",
+      "summary": "نشرت OpenAI ‏55 ورقة رياضية كتبها نموذج لم تطلقه، وإحداها قد تحسم رهاناً عقده ستيفن هوكينغ عام 1997 حول التفرد العاري.",
+      "url": "https://www.arageek.com/tech/%d8%b1%d9%87%d8%a7%d9%86-%d8%b6%d8%af-%d8%b3%d8%aa%d9%8a%d9%81%d9%86-%d9%87%d9%88%d9%83%d9%8a%d9%86%d8%ba-%d8%b9%d9%85%d8%b1%d9%87-30-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%87%d9%84-%d8%ad%d8%b3%d9%85",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T11:08:03Z"
+    },
+    {
+      "id": "a6e7fe956552b2da",
+      "title": "ChatGPT على Mac أرسل شيفرة المبرمجين إلى OpenAI رغم إطفاء إعدادات الخصوصية",
+      "summary": "تطبيق ChatGPT على Mac أرسل تعديلات الشيفرة المحلية إلى OpenAI رغم إطفاء التدريب والتحليلات. ما الذي حدث وكيف تحمي مشاريعك؟",
+      "url": "https://www.arageek.com/tech/chatgpt-%d8%b9%d9%84%d9%89-mac-%d8%a3%d8%b1%d8%b3%d9%84-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%a8%d8%b1%d9%85%d8%ac%d9%8a%d9%86-%d8%a5%d9%84%d9%89-openai-%d8%b1%d8%ba%d9%85-%d8%a5%d8%b7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T11:04:13Z"
+    },
+    {
+      "id": "952d8529bbb5d086",
+      "title": "The 17 Best EVs Coming in 2027",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T10:30:00Z"
+    },
+    {
+      "id": "7ae77876795af4aa",
+      "title": "تحليل تقني: WhatsApp لأجهزة Mac يرسم خريطة علاقاتك دون قراءة رسائلك",
+      "summary": "تحليل لنسخة WhatsApp على Mac يكشف سجلاً من 198 حقلاً لمحادثة واحدة: مكالمات مرفوضة ورسائل صوتية ورسائل مختفية لم تُقرأ.",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d9%84%d9%8a%d9%84-%d8%aa%d9%82%d9%86%d9%8a-whatsapp-%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-mac-%d9%8a%d8%b1%d8%b3%d9%85-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T10:08:24Z"
+    },
+    {
+      "id": "e32e84c0d5be23a0",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-01T10:00:00Z"
+    },
+    {
+      "id": "5e96d39711802add",
+      "title": "هيئة TDRA الإماراتية تصبح الهيئة الوطنية للاتصالات وتنظم مراكز البيانات",
+      "summary": "بدأت هيئة تنظيم الاتصالات والحكومة الرقمية في الإمارات (TDRA) العمل باسمها الجديد، الهيئة الوطنية للاتصالات، مع بداية عام 2027، إذ يظهر الاسم على موقعها الرسمي ، كما أصبح تنظيم مراكز البيانات وترخيصها ضمن مهامها. تستخدم…",
+      "url": "https://arabhardware.net/news/uae-national-communications-authority",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T09:54:29Z"
+    },
+    {
       "id": "1ec5d0a69ee56339",
       "title": "Anthropic تعترف بإرسال عناوين محادثات Claude إلى شركة Sift لأكثر من عامين",
       "summary": "اعترفت Anthropic بأن Claude أرسل عناوين المحادثات وعناوين الصفحات إلى شركة Sift لكشف الاحتيال منذ يونيو 2024، ووعدت بمراجعة كل مورديها.",
@@ -94,6 +237,17 @@
       "source_ar": "أراجيك",
       "lang": "ar",
       "published_at": "2027-01-01T09:04:01Z"
+    },
+    {
+      "id": "c6f659cdea8a80e9",
+      "title": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
+      "summary": "نشرت OpenAI في مستودعها العام على GitHub مساء 31 ديسمبر 2026 بتوقيت غرينتش 55 ورقة بحثية جديدة ، تزعم في إحداها إثبات فرضية ريمان الكبرى (Grand Riemann Hypothesis). والأوراق من إنتاج نموذج داخلي لم تذكر الشركة اسمه.…",
+      "url": "https://arabhardware.net/news/openai-grand-riemann-claim",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T08:54:29Z"
     },
     {
       "id": "bc3d0bf32c2a622b",
@@ -151,17 +305,6 @@
       "published_at": "2027-01-01T06:37:17Z"
     },
     {
-      "id": "4c346cc33c30b604",
-      "title": "TurboTax Full Service Coupons This January 2027",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "url": "https://www.wired.com/story/turbotax-coupon",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
       "id": "8066e0f2df936858",
       "title": "Peacock Promo Codes: 40% Off January 2027",
       "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
@@ -184,17 +327,6 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "27895939c2dc3627",
-      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "url": "https://www.wired.com/story/home-depot-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
       "id": "b2c77d3930b951d9",
       "title": "Google Workspace Promo Codes: 14% Off for January 2027",
       "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
@@ -206,43 +338,10 @@
       "published_at": "2027-01-01T06:00:00Z"
     },
     {
-      "id": "eeb0a48b6d82e744",
-      "title": "50% Off DoorDash Promo Code | January 2027",
-      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-      "url": "https://www.wired.com/story/doordash-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
-      "id": "5265f0877bea2c2c",
-      "title": "Disney Plus Discount Codes: 52% Off January 2027",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "url": "https://www.wired.com/story/disney-plus-discounts",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
       "id": "c34a511eabd0709c",
       "title": "Columbia Promo Codes: 15% Off | January 2027",
       "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
       "url": "https://www.wired.com/story/columbia-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-01T06:00:00Z"
-    },
-    {
-      "id": "8e6fcdc9588dc6c8",
-      "title": "Chewy Promo Codes: 50% Off January 2027",
-      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
-      "url": "https://www.wired.com/story/chewy-promo-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -316,17 +415,6 @@
       "published_at": "2027-01-01T00:27:13Z"
     },
     {
-      "id": "70f9b140c055befb",
-      "title": "Tesla تكشف Optimus Gen 3: روبوت يلعب الكرة ويحمل الأثاث ويتعلم من أخطائه",
-      "summary": "كشفت Tesla عن روبوت Optimus Gen 3 في فيديو يلعب فيه كرة القدم ويحمل أريكة ويفرز البضائع، وتقول إن كل ذلك يجري ذاتياً بلا تحكم عن بعد.",
-      "url": "https://www.arageek.com/tech/tesla-%d8%aa%d9%83%d8%b4%d9%81-optimus-gen-3-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%8a%d9%84%d8%b9%d8%a8-%d8%a7%d9%84%d9%83%d8%b1%d8%a9-%d9%88%d9%8a%d8%ad%d9%85%d9%84-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T00:07:28Z"
-    },
-    {
       "id": "6a8f7487f774917f",
       "title": "OpenAI تعترف بخلل في Codex أرسل تعديلات الكود رغم إيقاف التحليلات",
       "summary": "اعترفت شركة OpenAI في 31 ديسمبر 2026 بخلل في تطبيق Codex أرسل تعديلات الكود المحلية إلى خوادمها حتى مع إيقاف التحليلات (Analytics)، وفقًا لمنشور تيبو سوتيو من فريق Codex وChatGPT في الشركة. وصل الخلل إلى التطبيق في…",
@@ -336,39 +424,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2026-12-31T23:47:39Z"
-    },
-    {
-      "id": "1427cce1edc9ea16",
-      "title": "Grok 5 في المركز الرابع.. اختبار مستقل يضع نموذج ماسك خلف Anthropic وOpenAI",
-      "summary": "منحت Artificial Analysis نموذج Grok 5 درجة 60 ليحل رابعاً خلف Anthropic وOpenAI، مع قفزة كبيرة عن Grok 4.7 وتكلفة أقل بكثير لكل مهمة.",
-      "url": "https://www.arageek.com/tech/grok-5-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%85%d8%b3%d8%aa%d9%82%d9%84-%d9%8a%d8%b6%d8%b9-%d9%86%d9%85",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T23:08:55Z"
-    },
-    {
-      "id": "67dea9eb8602baab",
-      "title": "SpaceX تطلق نسخة تجريبية محدودة من Grok 5 للبرمجة والهندسة",
-      "summary": "أطلقت SpaceX Super Intelligence، ذراع SpaceX للذكاء الاصطناعي، نموذج Grok 5 في نسخة تجريبية يوم 31 ديسمبر 2026، وهو نموذجها المتقدم الجديد للبرمجة والهندسة والعمل المعرفي. الوصول إلى النموذج محدود في البداية، إذ كتب…",
-      "url": "https://arabhardware.net/news/grok-5-beta-launch",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T22:47:08Z"
-    },
-    {
-      "id": "1f9d352b73c88e64",
-      "title": "أصوات Gemini الغامضة: غوغل تعتذر وتعد بإصلاح.. وهذا ما يمكنك فعله حتى ذلك الحين",
-      "summary": "غوغل ترد على شكاوى أصوات Gemini الغامضة في المحادثة الصوتية: تعتذر وتعد بإصلاح دون موعد. إليك ما نعرفه وما يمكنك فعله الآن.",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-gemini-%d8%a7%d9%84%d8%ba%d8%a7%d9%85%d8%b6%d8%a9-%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d9%88%d8%aa%d8%b9%d8%af-%d8%a8%d8%a5%d8%b5%d9%84%d8%a7%d8%ad",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T22:04:48Z"
     },
     {
       "id": "35bac69ad801ff37",
@@ -404,28 +459,6 @@
       "published_at": "2026-12-31T21:15:29Z"
     },
     {
-      "id": "9d287d653d7e27f2",
-      "title": "Grok 5 يصل في نسخة تجريبية.. وSpaceX تراهن عليه في البرمجة والهندسة",
-      "summary": "أطلقت SpaceX نسخة تجريبية من Grok 5 لمشتركي Ultra، وتقول إنه يتفوق على النماذج المتاحة في اختبارات هندسية تستخدمها SpaceX وTesla.",
-      "url": "https://www.arageek.com/tech/grok-5-%d9%8a%d8%b5%d9%84-%d9%81%d9%8a-%d9%86%d8%b3%d8%ae%d8%a9-%d8%aa%d8%ac%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d9%88spacex-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%8a%d9%87-%d9%81%d9%8a-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:08:00Z"
-    },
-    {
-      "id": "c1f9f92a900c79dd",
-      "title": "تسلا تكشف Optimus Gen 3.. روبوت يلعب كرة القدم بلا أي تحكم بشري",
-      "summary": "كشفت تسلا عن Optimus Gen 3، الجيل الثالث من روبوتها الشبيه بالإنسان، وهو يلعب كرة القدم ويتعلم من أخطائه بشكل ذاتي بالكامل.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d9%84%d8%a7-%d8%aa%d9%83%d8%b4%d9%81-optimus-gen-3-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%8a%d9%84%d8%b9%d8%a8-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a8%d9%84%d8%a7-%d8%a3",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:03:47Z"
-    },
-    {
       "id": "6d12ab077612b327",
       "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
       "summary": "نقل «كودكس» تعديلات من ملفات لم يطلب المطوّر من المساعد فتحها. وتقول OpenAI إنها خزّنت البيانات دون معالجتها وبدأت حذفها.",
@@ -459,17 +492,6 @@
       "published_at": "2026-12-31T19:24:54Z"
     },
     {
-      "id": "f8a2252c6920a20c",
-      "title": "أسعار جديدة لنموذجي Gemini 3.8 Flash و3.6 Flash من 1 يناير 2027",
-      "summary": "حددت جوجل 31 ديسمبر 2026 موعدًا لنهاية السعر الترويجي لنموذجي Gemini 3.8 Flash و3.6 Flash، وبدءًا من 1 يناير 2027 يصبح سعر مليون رمز إدخال في الفئة القياسية 1.50 دولار بدلًا من 0.75، والإخراج 7.50 دولار بدلًا من 3.75…",
-      "url": "https://arabhardware.net/news/gemini-flash-api-price-2027",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T18:46:09Z"
-    },
-    {
       "id": "34c9f6034f0eee03",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
@@ -490,17 +512,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2026-12-31T18:13:23Z"
-    },
-    {
-      "id": "518540e3c029c530",
-      "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
-      "summary": "أوقفت دار الإفتاء المصرية مؤقتًا طرح الأسئلة في منصة حصين للفتوى بالذكاء الاصطناعي، بعد نحو يومين من إطلاقها، حتى يراجع علماء الدار وخبراء متخصصون الإجابات. وفقًا للبيان المنشور على موقع المنصة ، خصصت الدار \"فترة فحص…",
-      "url": "https://arabhardware.net/news/haseen-ai-questions-paused",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2026-12-31T17:46:39Z"
     },
     {
       "id": "f6cbd15ca35f112e",
@@ -831,17 +842,6 @@
       "source_ar": "آرس تكنيكا",
       "lang": "en",
       "published_at": "2026-12-29T13:00:18Z"
-    },
-    {
-      "id": "04f115ff508daed2",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026",
-      "source_id": "arstechnica",
-      "source": "Ars Technica",
-      "source_ar": "آرس تكنيكا",
-      "lang": "en",
-      "published_at": "2026-12-29T12:00:15Z"
     }
   ]
 }
