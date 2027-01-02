@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:28:05Z",
+  "generated_at": "2027-01-02T00:39:22Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,50 @@
     }
   ],
   "items": [
+    {
+      "id": "d60b0d429aaa6063",
+      "title": "618.5 مليار دولار في عام واحد: الذكاء الاصطناعي يستحوذ على 80% من تمويل الشركات الناشئة الأمريكية",
+      "summary": "جمعت الشركات الناشئة الأمريكية رقماً قياسياً في 2026 بلغ 618.5 مليار دولار، ذهب 80% منه إلى شركات الذكاء الاصطناعي بحسب PitchBook.",
+      "url": "https://www.arageek.com/tech/618-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T00:07:36Z"
+    },
+    {
+      "id": "266d34d8b5d1c0d1",
+      "title": "جنسن هوانغ يتبرع بأسهم Nvidia قيمتها 126 مليون دولار.. وثلثها إلى صندوق مجهول",
+      "summary": "تبرع جنسن هوانغ بأسهم Nvidia قيمتها نحو 126 مليون دولار في يوم واحد، ذهب ثلثها إلى صندوق خيري لا يكشف الإفصاح اسمه.",
+      "url": "https://www.arageek.com/tech/%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%aa%d8%a8%d8%b1%d8%b9-%d8%a8%d8%a3%d8%b3%d9%87%d9%85-nvidia-%d9%82%d9%8a%d9%85%d8%aa%d9%87%d8%a7-126-%d9%85%d9%84%d9%8a%d9%88%d9%86",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T23:07:11Z"
+    },
+    {
+      "id": "7fd82112c7950688",
+      "title": "Gmail يوقف جلب البريد من Yahoo وOutlook هذا الشهر.. كيف تتأكد وما البدائل المتاحة؟",
+      "summary": "Gmail يوقف في يناير جلب الرسائل من الحسابات الأخرى وميزة Gmailify. إليك طريقة التأكد من حسابك والبدائل التي تقترحها غوغل قبل التوقف.",
+      "url": "https://www.arageek.com/tech/gmail-%d9%8a%d9%88%d9%82%d9%81-%d8%ac%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d9%85%d9%86-yahoo-%d9%88outlook-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%83%d9%8a%d9%81-%d8%aa",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-01T22:04:04Z"
+    },
+    {
+      "id": "8dfa61af1714e560",
+      "title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
+      "summary": "دخلت قواعد ربط حسابات تطبيقات المراسلة بشريحة الهاتف (SIM Binding) حيز التنفيذ في الهند في 1 يناير 2027، وفقًا لبيان وزارة الاتصالات الهندية الصادر في 12 ديسمبر 2026. تستهدف القواعد المحتالين الذين ينشئون حسابًا…",
+      "url": "https://arabhardware.net/news/india-sim-binding-messaging-apps",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-01T21:27:07Z"
+    },
     {
       "id": "a6bf70dcb215c9b9",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -195,17 +239,6 @@
       "published_at": "2027-01-01T18:08:20Z"
     },
     {
-      "id": "4abef621c5014aee",
-      "title": "Mercedes-AMG GT SUV تسجّل 737 كيلوواط وتضيف 111 كيلوواط ساعة في 14 دقيقة",
-      "summary": "Mercedes-AMG GT SUV الكهربائية تسجّل ذروة شحن 737 كيلوواط في هامبورغ، متجاوزة الرقم الذي أعلنته مرسيدس، وتحافظ على سرعة عالية حتى 80%.",
-      "url": "https://www.arageek.com/tech/mercedes-amg-gt-suv-%d8%aa%d8%b3%d8%ac%d9%91%d9%84-737-%d9%83%d9%8a%d9%84%d9%88%d9%88%d8%a7%d8%b7-%d9%88%d8%aa%d8%b6%d9%8a%d9%81-111-%d9%83%d9%8a%d9%84%d9%88%d9%88%d8%a7%d8%b7-%d8%b3%d8%a7%d8%b9%d8%a9",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T18:04:01Z"
-    },
-    {
       "id": "7b4eed71bda5f746",
       "title": "Google raises Pixel 11 prices by up to $350",
       "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as…",
@@ -228,17 +261,6 @@
       "published_at": "2027-01-01T18:00:00Z"
     },
     {
-      "id": "07e93ecc759937ba",
-      "title": "الصين تنشر مسودة أول قانون شامل للذكاء الاصطناعي: سيطرة البشر أولاً وإيقاف طارئ للأنظمة الحرجة",
-      "summary": "مسودة قانون الذكاء الاصطناعي في الصين تلزم المطورين بإبقاء الأنظمة تحت سيطرة البشر، وتتيح إغلاق الأنظمة المخالفة أو تدميرها.",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%86%d8%b4%d8%b1-%d9%85%d8%b3%d9%88%d8%af%d8%a9-%d8%a3%d9%88%d9%84-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%b4%d8%a7%d9%85%d9%84-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T17:09:13Z"
-    },
-    {
       "id": "f66419e3d7816a33",
       "title": "ميشلان تعلن عن حادث أمن سيبراني | خدماتها قد تتأثر",
       "summary": "خبر صحفي- أعلنت شركة ميشلان (Michelin) الفرنسية لصناعة الإطارات يوم 1 يناير 2027 أنها تواجه حادث أمن سيبراني يؤثر في جزء من أنظمة المعلومات لديها، وذلك في بيان رسمي نشرته على موقعها. بحسب البيان، كلفت الشركة فرقها فور…",
@@ -248,17 +270,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T17:06:21Z"
-    },
-    {
-      "id": "d2a4cb225c2aa27a",
-      "title": "برنامج خبيث يتنكر في تحديث Chrome على Mac ويسرق كلمات المرور وبيانات أدوات الذكاء الاصطناعي",
-      "summary": "تحديث Chrome مزيف على Mac يسرق كلمات المرور ومحافظ العملات الرقمية وبيانات Claude Code وCodex. إليك كيف تكشفه وماذا تفعل إن أصابك.",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ae%d8%a8%d9%8a%d8%ab-%d9%8a%d8%aa%d9%86%d9%83%d8%b1-%d9%81%d9%8a-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-chrome-%d8%b9%d9%84%d9%89-mac-%d9%88%d9%8a%d8%b3%d8%b1%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T17:04:29Z"
     },
     {
       "id": "8c602ccee1640524",
@@ -578,17 +589,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T08:54:29Z"
-    },
-    {
-      "id": "cfd67ce0d908d3b4",
-      "title": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
-      "summary": "أضافت وكالة الأمن السيبراني الأمريكية CISA يوم 31 ديسمبر 2026 ثغرة في برنامج HaloPSA إلى قائمتها للثغرات المستغلة ، وحددت 3 يناير 2027 موعدًا نهائيًا للوكالات الفيدرالية الأمريكية لمعالجتها. أصدرت شركة Halo الإصلاح…",
-      "url": "https://arabhardware.net/news/halopsa-halo2shell-cisa-kev",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T07:54:08Z"
     },
     {
       "id": "8066e0f2df936858",
