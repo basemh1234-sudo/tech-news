@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:39:22Z",
+  "generated_at": "2027-01-02T03:39:05Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,17 @@
     }
   ],
   "items": [
+    {
+      "id": "2c94800c47995fca",
+      "title": "كارت RTX 3060 يعود إلى صدارة كروت الشاشة على Steam في ديسمبر",
+      "summary": "عاد كارت GeForce RTX 3060 إلى صدارة كروت الشاشة الأكثر استخدامًا على Steam خلال ديسمبر 2026 بحصة 3.72%، متقدمًا بفارق ضئيل على RTX 5070 الذي سجل 3.69%، وذلك في صفحة كروت الشاشة ضمن استطلاع Steam للأجهزة والبرامج الذي…",
+      "url": "https://arabhardware.net/news/steam-hardware-survey-december-2026",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-02T01:40:10Z"
+    },
     {
       "id": "d60b0d429aaa6063",
       "title": "618.5 مليار دولار في عام واحد: الذكاء الاصطناعي يستحوذ على 80% من تمويل الشركات الناشئة الأمريكية",
@@ -578,17 +589,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T09:54:29Z"
-    },
-    {
-      "id": "c6f659cdea8a80e9",
-      "title": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
-      "summary": "نشرت OpenAI في مستودعها العام على GitHub مساء 31 ديسمبر 2026 بتوقيت غرينتش 55 ورقة بحثية جديدة ، تزعم في إحداها إثبات فرضية ريمان الكبرى (Grand Riemann Hypothesis). والأوراق من إنتاج نموذج داخلي لم تذكر الشركة اسمه.…",
-      "url": "https://arabhardware.net/news/openai-grand-riemann-claim",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T08:54:29Z"
     },
     {
       "id": "8066e0f2df936858",
