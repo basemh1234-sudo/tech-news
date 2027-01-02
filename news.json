@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:29:23Z",
+  "generated_at": "2027-01-02T12:35:01Z",
   "sources": [
     {
       "id": "verge",
@@ -74,6 +74,182 @@
   ],
   "items": [
     {
+      "id": "12efd8f850b51327",
+      "title": "بدء سريان قيود أمريكية على تصدير رقاقات الذكاء الاصطناعي إلى الصين",
+      "summary": "بدأ سريان شرط الترخيص من دون توقيع ترامب. ويحدّد القانون فئات يُحظر تصديرها إلى الصين، ويمنح وزارة التجارة مهلًا منفصلة لإصدار قواعد الوصول السحابي والصيانة.",
+      "url": "https://aitnews.com/2027/01/02/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d9%8a%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-02T12:31:46Z"
+    },
+    {
+      "id": "29fba47f746ba910",
+      "title": "انقطاع الإنترنت في إيران يتواصل بعد هبوط الاتصال إلى 2% من المعتاد",
+      "summary": "سجّل «نت بلوكس» هبوط الاتصال إلى 8% ثم إلى 2% صباح السبت. وأظهرت قياسات مستقلة استمرار الانقطاع الواسع عصرًا، بعد نحو 13 ساعة من بدايته.",
+      "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%86%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%81%d9%8a-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-02T12:30:35Z"
+    },
+    {
+      "id": "1eafcd4ac1e4dcae",
+      "title": "الإمارات تعتمد التعلّم عن بُعد من 4 يناير مع تقييم أسبوعي للوضع",
+      "summary": "يشمل القرار الطلبة والكوادر التعليمية والإدارية من الحضانات إلى مؤسسات التعليم العالي. ويخضع الوضع لتقييم أسبوعي، ولم يُحدّد موعد للعودة الحضورية.",
+      "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1",
+      "source_id": "aitnews",
+      "source": "AIT News",
+      "source_ar": "البوابة التقنية",
+      "lang": "ar",
+      "published_at": "2027-01-02T12:27:36Z"
+    },
+    {
+      "id": "cf11e07ec0489f93",
+      "title": "اختراق Foxit يتسع: 11 ألف مؤسسة قد تكون إعدادات دخولها مكشوفة",
+      "summary": "اختراق Foxit يمتد إلى خدمة التوقيع eSign وحسابات العملاء، ويطال إعدادات دخول نحو 11 ألف مؤسسة، والشركة تقول إنه لم يُحتوَ بعد.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-foxit-%d9%8a%d8%aa%d8%b3%d8%b9-11-%d8%a3%d9%84%d9%81-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d9%82%d8%af-%d8%aa%d9%83%d9%88%d9%86-%d8%a5%d8%b9%d8%af%d8%a7%d8%af%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T12:09:20Z"
+    },
+    {
+      "id": "686a8fa949cfec12",
+      "title": "iOS 27 يوسّع GymKit: تمرين الجيم بـ iPhone وAirPods Pro 3 دون Apple Watch",
+      "summary": "ميزة GymKit في iOS 27 تتيح تسجيل تمرين جهاز المشي ببيانات دقيقة عبر iPhone وAirPods Pro 3، حتى لو نسيت Apple Watch في البيت.",
+      "url": "https://www.arageek.com/tech/ios-27-%d9%8a%d9%88%d8%b3%d9%91%d8%b9-gymkit-%d8%aa%d9%85%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d8%ac%d9%8a%d9%85-%d8%a8%d9%80-iphone-%d9%88airpods-pro-3-%d8%af%d9%88%d9%86-apple-watch",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T12:03:52Z"
+    },
+    {
+      "id": "fc051efdaf111ea1",
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "summary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
+      "url": "https://www.wired.com/story/best-gaming-monitors",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T12:00:00Z"
+    },
+    {
+      "id": "3f7586d6065f43a5",
+      "title": "Exoskeletons Are Coming for Your Knees",
+      "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+      "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T11:30:00Z"
+    },
+    {
+      "id": "3e6cea5b34ed26e2",
+      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
+      "url": "https://www.wired.com/story/best-handheld-vacuums",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T11:30:00Z"
+    },
+    {
+      "id": "948d7d6978387fb8",
+      "title": "المفوضية الأوروبية تخطط لتعديل حقوق النشر كي يحصل المبدعون على مقابل من شركات الذكاء الاصطناعي",
+      "summary": "المفوضية الأوروبية تعدّ تعديلاً لقانون حقوق النشر يمنح المبدعين صفقات أفضل مع شركات الذكاء الاصطناعي، والمقترح متوقع في الربيع.",
+      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%ad%d9%82%d9%88%d9%82-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T11:08:42Z"
+    },
+    {
+      "id": "6457f16908d10bcb",
+      "title": "أسوس تتراجع عن نصيحة التقاعد: أداة تعالج ثغرة لوحة اللمس في 239 حاسوباً قديماً",
+      "summary": "ثغرة في تعريف لوحة اللمس تصيب 239 طرازاً قديماً من حواسيب أسوس، والشركة تطرح أداة إزالة تتيح مواصلة استخدام الحاسوب بأمان.",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%b3%d9%88%d8%b3-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%b9%d9%86-%d9%86%d8%b5%d9%8a%d8%ad%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b9%d8%af-%d8%a3%d8%af%d8%a7%d8%a9-%d8%aa%d8%b9%d8%a7%d9%84",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T11:04:11Z"
+    },
+    {
+      "id": "8cdf2bc1ed4ac15b",
+      "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+      "summary": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+      "url": "https://www.wired.com/gallery/the-best-juicer-2027",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T11:03:00Z"
+    },
+    {
+      "id": "cf2ca872fee05652",
+      "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+      "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
+      "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T10:30:00Z"
+    },
+    {
+      "id": "d839ef70627e7264",
+      "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+      "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
+      "url": "https://www.wired.com/story/best-laptops",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T10:30:00Z"
+    },
+    {
+      "id": "d58780a8abf5a43d",
+      "title": "باحث في Google DeepMind يرد على سيناريوهات الهلاك: الذكاء الاصطناعي مورد لا نوع منافس",
+      "summary": "سيباستيان كرير من Google DeepMind يرى أن الذكاء الاصطناعي مورد يمكن التحكم فيه بمبادئ هندسية مألوفة، لا كائن غريب يسعى للسيطرة.",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab-%d9%81%d9%8a-google-deepmind-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%83-%d8%a7",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T10:07:21Z"
+    },
+    {
+      "id": "29244fe44c2ae63d",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "source_id": "wired",
+      "source": "WIRED",
+      "source_ar": "وايرد",
+      "lang": "en",
+      "published_at": "2027-01-02T10:00:00Z"
+    },
+    {
+      "id": "3c571146f5c247b1",
+      "title": "شركة Loongson تعرض معالج 3B6600 لأول مرة وتقارنه بالجيل 15 من Intel",
+      "summary": "عرضت شركة Loongson الصينية معالجها المكتبي 3B6600 لأول مرة اليوم 2 يناير 2027، في فيديو لقناة CCTV News. وقال رئيس مجلس إدارة الشركة Hu Weiwu إن أداء المعالج يصل على الأقل إلى مستوى الجيل 15 من Intel Core. كما ذكر أن…",
+      "url": "https://arabhardware.net/news/loongson-3b6600-first-look",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-02T09:44:21Z"
+    },
+    {
       "id": "f2c774de1dfb16f4",
       "title": "هندسة الموترات: رياضيات جديدة من OpenAI يعترف كبار العلماء بأنهم لا يفهمونها بعد",
       "summary": "نظرية هندسة الموترات من OpenAI قادت إلى برهان لفرضية ريمان، وعلماء رياضيات كبار يقولون إنها تبدو غريبة ولم يفهموها بالكامل بعد.",
@@ -129,61 +305,6 @@
       "published_at": "2027-01-02T08:33:45Z"
     },
     {
-      "id": "0e9e0846558ecb0c",
-      "title": "أفضل شاشة تلفزيون في 2027: أي حجم وأي نوع يناسب غرفتك؟",
-      "summary": "أفضل شاشة تلفزيون لكل غرفة وميزانية: جدول الحجم حسب مسافة الجلوس، والفرق بين OLED وMini LED، و8 موديلات بأسعارها في السعودية، وقسم لأسعار مصر.",
-      "url": "https://www.arageek.com/tech/best-tvs",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T08:33:39Z"
-    },
-    {
-      "id": "97a8b506dd1b3086",
-      "title": "بلايستيشن 6: كل ما نعرفه عن موعد الإصدار والسعر والمواصفات حتى اليوم",
-      "summary": "هل أعلنت سوني بلايستيشن 6؟ جدول يفصل الرسمي عن المسرّب في الموعد والسعر والمواصفات، مع تقدير للسعر بالريال والجنيه وأسعار PS5 اليوم.",
-      "url": "https://www.arageek.com/tech/ps6",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T08:33:34Z"
-    },
-    {
-      "id": "55edd2c158f05a88",
-      "title": "Gemini أم ChatGPT: أيهما أفضل للاشتراك في 2027؟",
-      "summary": "مقارنة اشتراك Gemini وChatGPT بالمبلغ نفسه: السعر بالريال والجنيه، والتخزين، والصور والفيديو، والعربية، والخصوصية، ونتائج الاختبارات المنشورة.",
-      "url": "https://www.arageek.com/tech/gemini-vs-chatgpt",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T08:33:30Z"
-    },
-    {
-      "id": "14b810c7759dbb1f",
-      "title": "أسعار ChatGPT في السعودية ومصر: الباقات والفرق بينها وطريقة الدفع",
-      "summary": "أسعار اشتراك ChatGPT بالريال والجنيه والدولار في يناير 2027: الفرق بين Go وPlus وPro، وأين تظهر الإعلانات، وكيف تدفع من مصر والسعودية وتلغي.",
-      "url": "https://www.arageek.com/tech/chatgpt-prices",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T08:33:25Z"
-    },
-    {
-      "id": "77835a927ee8ad3e",
-      "title": "أفضل أدوات الذكاء الاصطناعي في 2027: أيها تختار لكل مهمة؟",
-      "summary": "أفضل ذكاء اصطناعي للكتابة والدراسة والصور والفيديو والصوت والعروض والبرمجة والترجمة في 2027، مع بديل مجاني لكل مهمة والأسعار في السعودية ومصر.",
-      "url": "https://www.arageek.com/tech/best-ai-tools",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T08:33:21Z"
-    },
-    {
       "id": "e447ebe71317c890",
       "title": "القيود الأمريكية على تصدير الرقائق تصبح قانونًا دون توقيع ترامب",
       "summary": "أصبحت القيود الأمريكية الجديدة على تصدير رقائق الذكاء الاصطناعي إلى الصين قانونًا يوم السبت 2 يناير 2027 دون توقيع الرئيس دونالد ترامب، وفقًا لوكالة رويترز . ذكرت الوكالة أن ترامب لم يوقع قانون تحديث ضوابط التصدير لعام…",
@@ -195,87 +316,10 @@
       "published_at": "2027-01-02T08:13:59Z"
     },
     {
-      "id": "174445cd46c6cf16",
-      "title": "Wayfair Coupons: Up to 80% Off January 2027",
-      "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
-      "url": "https://www.wired.com/story/wayfair-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "6fc04e8c580a7073",
-      "title": "Udemy Coupon Codes: 20% Off January 2027",
-      "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
-      "url": "https://www.wired.com/story/udemy-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "6cca885ba8f4837f",
-      "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
-      "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
-      "url": "https://www.wired.com/story/nordvpn-coupon",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
       "id": "7bb2654e7a7383dc",
       "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
       "summary": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
       "url": "https://www.wired.com/story/nomad-discount-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "5c1878a40a5bcdb9",
-      "title": "Nike Promo Codes and Discounts: 30% for January 2027",
-      "summary": "Check out our deals for Nike this January 2027, including 15% off select purchases.",
-      "url": "https://www.wired.com/story/nike-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "61d96f6706fa0d12",
-      "title": "Newegg Promo Codes and Coupons for January 2027",
-      "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
-      "url": "https://www.wired.com/story/newegg-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "0f708737a31a65dd",
-      "title": "LG Promo Code: 20% Off for January 2027",
-      "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-      "url": "https://www.wired.com/story/lg-promo-code",
-      "source_id": "wired",
-      "source": "WIRED",
-      "source_ar": "وايرد",
-      "lang": "en",
-      "published_at": "2027-01-02T06:00:00Z"
-    },
-    {
-      "id": "387bb3bfdb549829",
-      "title": "Lenovo Coupon Codes: 15% Off in January 2027",
-      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "url": "https://www.wired.com/story/lenovo-coupon-code",
       "source_id": "wired",
       "source": "WIRED",
       "source_ar": "وايرد",
@@ -515,8 +559,8 @@
     },
     {
       "id": "d27a1838c5a199bf",
-      "title": "أنثروبيك أرسلت عناوين محادثات «كلود» بالخطأ إلى شركة لمكافحة الاحتيال",
-      "summary": "قد تنقل عناوين محادثات «كلود» نصّ طلب المستخدم حرفيًا. وشملت المشاركة خطط الفِرق والمؤسسات، فيما تواصل أنثروبيك العمل مع «سيفت» لحذف البيانات.",
+      "title": "مستخدمان يقاضيان أنثروبيك بعد مشاركة عناوين محادثات «كلود» مع «سيفت»",
+      "summary": "يطلب مستخدمان تمثيل المتضرّرين في الولايات المتحدة ومنع مشاركة بياناتهم دون موافقة صريحة مسبقة. وتقول أنثروبيك إن «سيفت» لم تتلقَّ المحادثات كاملة.",
       "url": "https://aitnews.com/2027/01/01/%d9%83%d9%84%d9%88%d8%af-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa",
       "source_id": "aitnews",
       "source": "AIT News",
@@ -534,17 +578,6 @@
       "source_ar": "البوابة التقنية",
       "lang": "ar",
       "published_at": "2027-01-01T14:17:39Z"
-    },
-    {
-      "id": "c304aeda7d637951",
-      "title": "سبيس إكس تطرح «غروك 5» تجريبيًا لمهام البرمجة والهندسة",
-      "summary": "اختبرت «سبيس إكس» نموذجها في مسائل توجيه الصواريخ وبرمجة السيارات. وفي تقييم مستقل، حقّق «غروك 5» النتيجة الإجمالية نفسها عند مستويين للاستدلال بفارق كبير في التكلفة.",
-      "url": "https://aitnews.com/2027/01/01/%d8%ba%d8%b1%d9%88%d9%83-5-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d9%88%d8%a7%d9%84%d9%87%d9%86%d8%af%d8%b3%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2027-01-01T14:16:56Z"
     },
     {
       "id": "2ba741122e35697a",
@@ -635,17 +668,6 @@
       "published_at": "2027-01-01T12:00:59Z"
     },
     {
-      "id": "7cf452a734e00fba",
-      "title": "الصين تُلزم طرازات السيارات الجديدة بمقابض أبواب ميكانيكية",
-      "summary": "بدأت الصين في 1 يناير 2027 تطبيق معيار إلزامي لسلامة مقابض أبواب السيارات يحمل رقم GB 48001-2026، ويشترط إمكانية فتح الأبواب ميكانيكيًا من الداخل والخارج، لكنه يسري على مراحل، حيث يبدأ بالطرازات التي تتقدم بطلب اعتماد…",
-      "url": "https://arabhardware.net/news/china-car-door-handle-standard",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T11:17:41Z"
-    },
-    {
       "id": "1b8c5ced9b3e87c5",
       "title": "The government squeezes in one more startup stake before 2027",
       "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
@@ -655,28 +677,6 @@
       "source_ar": "تك كرانش",
       "lang": "en",
       "published_at": "2027-01-01T00:27:13Z"
-    },
-    {
-      "id": "35bac69ad801ff37",
-      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
-      "summary": "قالت «ريفر» إن نموذجها يفعّل نحو 2% من معاملاته لكل رمز ويستوعب مليون رمز في سياق واحد. ويبلغ حجم ملفات النسخة المتاحة للتنزيل 5.32 تيرابايت.",
-      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:45:50Z"
-    },
-    {
-      "id": "911db86219c7b5fb",
-      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
-      "summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار.",
-      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9",
-      "source_id": "aitnews",
-      "source": "AIT News",
-      "source_ar": "البوابة التقنية",
-      "lang": "ar",
-      "published_at": "2026-12-31T21:30:15Z"
     },
     {
       "id": "0a9da094656c9387",
