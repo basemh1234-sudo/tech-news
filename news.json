@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:40:23Z",
+  "generated_at": "2027-01-02T09:29:23Z",
   "sources": [
     {
       "id": "verge",
@@ -73,6 +73,127 @@
     }
   ],
   "items": [
+    {
+      "id": "f2c774de1dfb16f4",
+      "title": "هندسة الموترات: رياضيات جديدة من OpenAI يعترف كبار العلماء بأنهم لا يفهمونها بعد",
+      "summary": "نظرية هندسة الموترات من OpenAI قادت إلى برهان لفرضية ريمان، وعلماء رياضيات كبار يقولون إنها تبدو غريبة ولم يفهموها بالكامل بعد.",
+      "url": "https://www.arageek.com/tech/%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%aa%d8%b1%d8%a7%d8%aa-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-openai-%d9%8a%d8%b9%d8%aa%d8%b1",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T09:08:02Z"
+    },
+    {
+      "id": "14b33470c6949177",
+      "title": "أنثروبيك تعترف بإرسال عناوين محادثات Claude إلى شركة خارجية لمكافحة الاحتيال وتعتذر",
+      "summary": "أنثروبيك تكشف أن عناوين محادثات Claude ومشاريعه وصلت بالخطأ إلى شركة Sift، مع بيانات موقع في حالات محدودة. ما الذي شاركته وماذا تفعل الآن؟",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-cla",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T09:03:41Z"
+    },
+    {
+      "id": "9481d8e2a6830ac4",
+      "title": "أفضل السيارات الكهربائية في السعودية 2027: الأسعار والمدى وتكلفة الشحن",
+      "summary": "أسعار السيارات الكهربائية في السعودية في يناير 2027 ومداها: Chevrolet وBYD وKia وTesla وZeekr وLucid وCEER، وكم يكلف شحنها في البيت وفي الشواحن العامة.",
+      "url": "https://www.arageek.com/tech/best-electric-cars-saudi-arabia",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:34:01Z"
+    },
+    {
+      "id": "29ef6e8df4c7a06f",
+      "title": "أفضل قفل ذكي لباب المنزل في السعودية: كيف تختاره وكم يكلّف؟",
+      "summary": "أفضل قفل ذكي لباب المنزل: كيف تقيس السماكة وعلبة القفل، و7 أقفال تباع في السعودية بأسعارها وحرارتها القصوى، وما يحدث عند نفاد البطارية.",
+      "url": "https://www.arageek.com/tech/best-smart-locks",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:51Z"
+    },
+    {
+      "id": "5fde37969f2175b4",
+      "title": "أفضل ساعة ذكية في 2027 لكل هاتف ولكل ميزانية",
+      "summary": "أفضل ساعة ذكية لهاتفك وميزانيتك: 9 ساعات من Apple وسامسونج وهواوي وGarmin وRedmi بأسعار السعودية ومصر، وما يعمل منها مع iPhone وما لا يعمل.",
+      "url": "https://www.arageek.com/tech/best-smartwatches",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:45Z"
+    },
+    {
+      "id": "0e9e0846558ecb0c",
+      "title": "أفضل شاشة تلفزيون في 2027: أي حجم وأي نوع يناسب غرفتك؟",
+      "summary": "أفضل شاشة تلفزيون لكل غرفة وميزانية: جدول الحجم حسب مسافة الجلوس، والفرق بين OLED وMini LED، و8 موديلات بأسعارها في السعودية، وقسم لأسعار مصر.",
+      "url": "https://www.arageek.com/tech/best-tvs",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:39Z"
+    },
+    {
+      "id": "97a8b506dd1b3086",
+      "title": "بلايستيشن 6: كل ما نعرفه عن موعد الإصدار والسعر والمواصفات حتى اليوم",
+      "summary": "هل أعلنت سوني بلايستيشن 6؟ جدول يفصل الرسمي عن المسرّب في الموعد والسعر والمواصفات، مع تقدير للسعر بالريال والجنيه وأسعار PS5 اليوم.",
+      "url": "https://www.arageek.com/tech/ps6",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:34Z"
+    },
+    {
+      "id": "55edd2c158f05a88",
+      "title": "Gemini أم ChatGPT: أيهما أفضل للاشتراك في 2027؟",
+      "summary": "مقارنة اشتراك Gemini وChatGPT بالمبلغ نفسه: السعر بالريال والجنيه، والتخزين، والصور والفيديو، والعربية، والخصوصية، ونتائج الاختبارات المنشورة.",
+      "url": "https://www.arageek.com/tech/gemini-vs-chatgpt",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:30Z"
+    },
+    {
+      "id": "14b810c7759dbb1f",
+      "title": "أسعار ChatGPT في السعودية ومصر: الباقات والفرق بينها وطريقة الدفع",
+      "summary": "أسعار اشتراك ChatGPT بالريال والجنيه والدولار في يناير 2027: الفرق بين Go وPlus وPro، وأين تظهر الإعلانات، وكيف تدفع من مصر والسعودية وتلغي.",
+      "url": "https://www.arageek.com/tech/chatgpt-prices",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:25Z"
+    },
+    {
+      "id": "77835a927ee8ad3e",
+      "title": "أفضل أدوات الذكاء الاصطناعي في 2027: أيها تختار لكل مهمة؟",
+      "summary": "أفضل ذكاء اصطناعي للكتابة والدراسة والصور والفيديو والصوت والعروض والبرمجة والترجمة في 2027، مع بديل مجاني لكل مهمة والأسعار في السعودية ومصر.",
+      "url": "https://www.arageek.com/tech/best-ai-tools",
+      "source_id": "arageek",
+      "source": "Arageek",
+      "source_ar": "أراجيك",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:33:21Z"
+    },
+    {
+      "id": "e447ebe71317c890",
+      "title": "القيود الأمريكية على تصدير الرقائق تصبح قانونًا دون توقيع ترامب",
+      "summary": "أصبحت القيود الأمريكية الجديدة على تصدير رقائق الذكاء الاصطناعي إلى الصين قانونًا يوم السبت 2 يناير 2027 دون توقيع الرئيس دونالد ترامب، وفقًا لوكالة رويترز . ذكرت الوكالة أن ترامب لم يوقع قانون تحديث ضوابط التصدير لعام…",
+      "url": "https://arabhardware.net/news/us-chip-export-act-becomes-law",
+      "source_id": "arabhardware",
+      "source": "Arab Hardware",
+      "source_ar": "عرب هاردوير",
+      "lang": "ar",
+      "published_at": "2027-01-02T08:13:59Z"
+    },
     {
       "id": "174445cd46c6cf16",
       "title": "Wayfair Coupons: Up to 80% Off January 2027",
@@ -195,39 +316,6 @@
       "published_at": "2027-01-02T01:40:10Z"
     },
     {
-      "id": "d60b0d429aaa6063",
-      "title": "618.5 مليار دولار في عام واحد: الذكاء الاصطناعي يستحوذ على 80% من تمويل الشركات الناشئة الأمريكية",
-      "summary": "جمعت الشركات الناشئة الأمريكية رقماً قياسياً في 2026 بلغ 618.5 مليار دولار، ذهب 80% منه إلى شركات الذكاء الاصطناعي بحسب PitchBook.",
-      "url": "https://www.arageek.com/tech/618-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-02T00:07:36Z"
-    },
-    {
-      "id": "266d34d8b5d1c0d1",
-      "title": "جنسن هوانغ يتبرع بأسهم Nvidia قيمتها 126 مليون دولار.. وثلثها إلى صندوق مجهول",
-      "summary": "تبرع جنسن هوانغ بأسهم Nvidia قيمتها نحو 126 مليون دولار في يوم واحد، ذهب ثلثها إلى صندوق خيري لا يكشف الإفصاح اسمه.",
-      "url": "https://www.arageek.com/tech/%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%aa%d8%a8%d8%b1%d8%b9-%d8%a8%d8%a3%d8%b3%d9%87%d9%85-nvidia-%d9%82%d9%8a%d9%85%d8%aa%d9%87%d8%a7-126-%d9%85%d9%84%d9%8a%d9%88%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T23:07:11Z"
-    },
-    {
-      "id": "7fd82112c7950688",
-      "title": "Gmail يوقف جلب البريد من Yahoo وOutlook هذا الشهر.. كيف تتأكد وما البدائل المتاحة؟",
-      "summary": "Gmail يوقف في يناير جلب الرسائل من الحسابات الأخرى وميزة Gmailify. إليك طريقة التأكد من حسابك والبدائل التي تقترحها غوغل قبل التوقف.",
-      "url": "https://www.arageek.com/tech/gmail-%d9%8a%d9%88%d9%82%d9%81-%d8%ac%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d9%85%d9%86-yahoo-%d9%88outlook-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%83%d9%8a%d9%81-%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T22:04:04Z"
-    },
-    {
       "id": "8dfa61af1714e560",
       "title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
       "summary": "دخلت قواعد ربط حسابات تطبيقات المراسلة بشريحة الهاتف (SIM Binding) حيز التنفيذ في الهند في 1 يناير 2027، وفقًا لبيان وزارة الاتصالات الهندية الصادر في 12 ديسمبر 2026. تستهدف القواعد المحتالين الذين ينشئون حسابًا…",
@@ -250,50 +338,6 @@
       "published_at": "2027-01-01T21:08:31Z"
     },
     {
-      "id": "d27eebaf7040b391",
-      "title": "حكيم جيفريز يطالب بإيقاف تطوير نماذج الذكاء الاصطناعي المتقدمة مؤقتاً",
-      "summary": "رئيس مجلس النواب الأمريكي القادم حكيم جيفريز يدعو إلى إبطاء تطوير نماذج الذكاء الاصطناعي المتقدمة وإيقافها حتى تُضمن سلامة الأمريكيين والبشرية.",
-      "url": "https://www.arageek.com/tech/%d8%ad%d9%83%d9%8a%d9%85-%d8%ac%d9%8a%d9%81%d8%b1%d9%8a%d8%b2-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T21:08:05Z"
-    },
-    {
-      "id": "69b15576a82adec9",
-      "title": "Galaxy Z TriFold 2 أخف وزناً بحسب تقارير.. سامسونغ تريده هاتفاً يُستخدم بيد واحدة",
-      "summary": "تقرير كوري: سامسونغ تريد Galaxy Z TriFold 2 أخف وزناً ليُستخدم بيد واحدة، مع حواف أنحف وإنتاج محدود لا يتجاوز 40 ألف وحدة.",
-      "url": "https://www.arageek.com/tech/galaxy-z-trifold-2-%d8%a3%d8%ae%d9%81-%d9%88%d8%b2%d9%86%d8%a7%d9%8b-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ba-%d8%aa%d8%b1%d9%8a%d8%af",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T21:03:53Z"
-    },
-    {
-      "id": "ff368609ea3b9227",
-      "title": "اختراق في خوادم Plaud يكشف تسجيلات صوتية ونصوصاً وملخصات لعملائها",
-      "summary": "Plaud تؤكد وصول طرف غير مصرح له إلى تسجيلات ونصوص وملخصات لبعض عملائها. ما الذي حدث، وكيف تعرف إن كان حسابك متأثراً؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%81%d9%8a-%d8%ae%d9%88%d8%a7%d8%af%d9%85-plaud-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84%d8%a7%d8%aa-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%88%d9%86",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T20:07:12Z"
-    },
-    {
-      "id": "3febfbe1f3f65ec2",
-      "title": "شاومي تؤكد معالج Redmi A8 Pro 5G وبطاريته الضخمة قبل إطلاقه في 11 يناير",
-      "summary": "أكدت شاومي أن Redmi A8 Pro 5G يعمل بمعالج Snapdragon 4 Gen 5 وبطارية 7900 ملي أمبير، قبل إطلاقه في الهند يوم 11 يناير.",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d8%b9%d8%a7%d9%84%d8%ac-redmi-a8-pro-5g-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%aa%d9%87-%d8%a7%d9%84%d8%b6%d8%ae%d9%85%d8%a9-%d9%82",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T20:03:47Z"
-    },
-    {
       "id": "c254f5a492d6e0cc",
       "title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
       "summary": "رفعت جوجل أسعار معظم نسخ هواتف Pixel 11 في الولايات المتحدة، إذ يعرض متجرها الأمريكي في 1 يناير 2027 أسعارًا جديدة لهاتف Pixel 11 Pro تبدأ من 1199 دولارًا بدلًا من 1099 دولارًا، بينما تصل الزيادة في بعض النسخ إلى 350…",
@@ -303,28 +347,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T19:56:34Z"
-    },
-    {
-      "id": "7fa259f2e058e991",
-      "title": "رغم إيقاف التحليلات.. تطبيق OpenAI لسطح المكتب أرسل ملفات المطورين إلى خوادمها",
-      "summary": "تطبيق OpenAI لسطح المكتب أرسل تغييرات الشيفرة وملفات المشاريع إلى خوادم الشركة رغم إيقاف التحليلات. الشركة تؤكد الخلل وتوقف الميزة.",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%ba%d9%85-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%aa%d8%ad%d9%84%d9%8a%d9%84%d8%a7%d8%aa-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-openai-%d9%84%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d9%85%d9%83%d8%aa",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T19:08:22Z"
-    },
-    {
-      "id": "af9b112b2a85d127",
-      "title": "تسريب جديد: iPhone Air 2 يظهر بكاميرتين خلفيتين في نماذج تجريبية",
-      "summary": "صور مسرّبة لنماذج تجريبية من iPhone Air 2 تكشف كاميرتين خلفيتين بدل واحدة، مع توقعات ببطارية أكبر ومعالج A20 Pro.",
-      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-iphone-air-2-%d9%8a%d8%b8%d9%87%d8%b1-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%ae%d9%84%d9%81%d9%8a%d8%aa%d9%8a%d9%86-%d9%81",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T19:04:26Z"
     },
     {
       "id": "833c886cffe13f78",
@@ -347,17 +369,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T18:36:53Z"
-    },
-    {
-      "id": "74ec1e1a585c3757",
-      "title": "ماسك يقول إن Grok 5 بلا قيود لأبحاث الذكاء الاصطناعي.. فماذا تقول قواعد SpaceXSI؟",
-      "summary": "إيلون ماسك يؤكد أن Grok 5 غير مُضعَف لأبحاث الذكاء الاصطناعي، لكن سياسة استخدام SpaceXSI تمنع استعماله لبناء منتجات منافسة.",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%a7%d8%b3%d9%83-%d9%8a%d9%82%d9%88%d9%84-%d8%a5%d9%86-grok-5-%d8%a8%d9%84%d8%a7-%d9%82%d9%8a%d9%88%d8%af-%d9%84%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84",
-      "source_id": "arageek",
-      "source": "Arageek",
-      "source_ar": "أراجيك",
-      "lang": "ar",
-      "published_at": "2027-01-01T18:08:20Z"
     },
     {
       "id": "7b4eed71bda5f746",
@@ -633,17 +644,6 @@
       "source_ar": "عرب هاردوير",
       "lang": "ar",
       "published_at": "2027-01-01T11:17:41Z"
-    },
-    {
-      "id": "5e96d39711802add",
-      "title": "هيئة TDRA الإماراتية تصبح الهيئة الوطنية للاتصالات وتنظم مراكز البيانات",
-      "summary": "بدأت هيئة تنظيم الاتصالات والحكومة الرقمية في الإمارات (TDRA) العمل باسمها الجديد، الهيئة الوطنية للاتصالات، مع بداية عام 2027، إذ يظهر الاسم على موقعها الرسمي ، كما أصبح تنظيم مراكز البيانات وترخيصها ضمن مهامها. تستخدم…",
-      "url": "https://arabhardware.net/news/uae-national-communications-authority",
-      "source_id": "arabhardware",
-      "source": "Arab Hardware",
-      "source_ar": "عرب هاردوير",
-      "lang": "ar",
-      "published_at": "2027-01-01T09:54:29Z"
     },
     {
       "id": "1b8c5ced9b3e87c5",
